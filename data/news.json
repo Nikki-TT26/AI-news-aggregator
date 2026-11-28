@@ -1,6 +1,527 @@
 {
-  "updatedAt": "2026-11-28T00:44:47Z",
+  "updatedAt": "2026-11-28T14:37:08Z",
   "latest": [
+    {
+      "id": "f60a979ca5b6",
+      "title": "金融汪 on X: \"看我的Substack的文章https://jinrongwang.substack.com/p/aiai?r=93s8ia&utm_medium=ios 【英伟达面临的竞争态势及其扶持的AI生态规模…\"",
+      "summary": "# 金融汪 on X: \"看我的Substack的文章 【英伟达面临的竞争态势及其扶持的AI生态规模…\"\n\n看我的Substack的文章\n【英伟达面临的竞争态势及其扶持的AI生态规模】\n“在已公布的、计划于 2026 年或之后部署的前沿实验室计算容量协议（共约 43.86 GW）中，英伟达 GPU 的占比骤降至 28%（12.11 GW），其余 72% 的市场已被竞争对手瓜分(加速芯片主要包含通用...",
+      "highlights": [
+        "# 金融汪 on X: \"看我的Substack的文章 【英伟达面临的竞争态势及其扶持的AI生态规模…\"",
+        "看我的Substack的文章",
+        "【英伟达面临的竞争态势及其扶持的AI生态规模】"
+      ],
+      "url": "https://x.com/yuyy614893671/status/2125986195406786609",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-26T16:13:02Z"
+    },
+    {
+      "id": "2e5efe4d513d",
+      "title": "人工智能(AI)数据中心业界因贷款和企业公开(IPO)市场的同时萎缩,资金筹措面临困难。 由于美国加强AI半导体出口管制,亚洲银行接连中断或重新讨论与中国大技术相关的数十亿美元规模的数据中心融资。 随.. - MK",
+      "summary": "上市市场也出现了异常现象。 《金融时报》(FT)当天报道说,NVIDIA投资的英国数据中心企业Nscale正在讨论推迟IPO,暂时维持非上市状态的方案。 Enscale首席执行官(CEO)乔希•佩恩在前一天的全体职员会议上表示:\"考虑到到目前为止确保的资金,短期内可能会成为非上市企业。\" 只是维持了尽快上市的目标。\n\n今年9月向纽约证券交易所(NYSE)申请上市的Nscale的目标企业价值为350...",
+      "highlights": [
+        "上市市场也出现了异常现象",
+        "《金融时报》(FT)当天报道说,NVIDIA投资的英国数据中心企业Nscale正在讨论推迟IPO,暂时维持非上市状态的方案",
+        "Enscale首席执行官(CEO)乔希•佩恩在前一天的全体职员会议上表示:\"考虑到到目前为止确保的资金,短期内可能会成为非上市企业"
+      ],
+      "url": "https://www.mk.co.kr/cn/it/12219809",
+      "source": "mk.co.kr",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-26T20:56:40Z"
+    },
+    {
+      "id": "48944319af75",
+      "title": "After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead",
+      "summary": "As a result, Z.AI's roughly 3-trillion-parameter GLM-5.5 model, planned for November, is likely to slip into the first quarter of 2027, Reuters reports, citing sources. To bridge the gap, the company ...",
+      "highlights": [
+        "As a result, Z.AI's roughly 3-trillion-parameter GLM-5.5 model, planned for November, is likely to slip into the first quarter of 2027, Reuters reports, citing sources. To bridge the gap, the company released the 750-billion-parameter GLM-5.4 on Monday and says a new design lets it keep up with systems that have 2 to 3 trillion parameters. Without foreign computing power, Moonshot AI's development cycle could double from six to 12 months, likely delaying its next major model, Kimi K4, until [...] With OpenAI and Anthropic blocking data scraping for distillation, Moonshot is now turning to the latest models from Google and Meta for training and stepping up its search for compute capacity in Europe, according to the sources.",
+        "THE DECODER+",
+        "## AI News Without the Hype – Curated by Humans"
+      ],
+      "url": "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead",
+      "source": "the-decoder.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-26T15:45:08Z"
+    },
+    {
+      "id": "06d7c665878b",
+      "title": "OpenAI, Google and Anthropic Gain Edge as China's AI Race Slows",
+      "summary": "### Key takeaways\n\n- Chinese AI developers face delays launching flagship models\n- US chip restrictions threaten access to overseas computing\n- OpenAI and Anthropic strengthen defenses against unautho...",
+      "highlights": [
+        "### Key takeaways",
+        "- Chinese AI developers face delays launching flagship models",
+        "- US chip restrictions threaten access to overseas computing"
+      ],
+      "url": "https://coinpaper.com/39476/open-ai-google-and-anthropic-gain-breathing-room-as-chinese-ai-developers-face-delays",
+      "source": "coinpaper.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-26T20:07:50Z"
+    },
+    {
+      "id": "1658df1c583b",
+      "title": "After Using Google Antigravity, I'm Starting to Think the Ul... - moomoo Community",
+      "summary": "Google's proprietary Tensor Processing Units, or TPUs, are particularly important in this context. Unlike AI companies that rely heavily on external chip suppliers, Google can optimize its chip archit...",
+      "highlights": [
+        "Google's proprietary Tensor Processing Units, or TPUs, are particularly important in this context. Unlike AI companies that rely heavily on external chip suppliers, Google can optimize its chip architecture, data centers, model training, inference systems and applications as part of a vertically integrated technology stack. The strategic value of this integration extends far beyond reducing hardware procurement costs. It creates an opportunity to reduce the overall unit cost of delivering AI [...] NVIDIA controls a significant portion of the world's AI computing supply. Microsoft has an established position in enterprise productivity. Amazon operates enormous cloud computing infrastructure. OpenAI and Anthropic are competing at the frontier of AI models and autonomous agents. Google's unique position, however, is that it participates in almost every one of these areas while already owning an ecosystem connecting billions of users with global commercial activity. This degree of vertical [...] As someone who frequently uses AI tools for software development and everyday work, I have been closely following the competition between OpenAI, Anthropic and Google. Previously, I evaluated these companies primarily based on their model capabilities: which model had stronger reasoning abilities, which generated better code, and which could handle more complex tasks. However, after experiencing Google Antigravity, I began to realize that evaluating the AI industry purely through the lens of"
+      ],
+      "url": "https://www.moomoo.com/community/feed/after-using-google-antigravity-i-m-starting-to-think-the-117686996631558",
+      "source": "moomoo.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-27T06:00:00Z"
+    },
+    {
+      "id": "ca7d177890b9",
+      "title": "AI进化速递 | 腾讯混元发布最新一代3D大模型Hy3D 3.6 _ 东方财富网",
+      "summary": "AI进化速递 | 腾讯混元发布最新一代3D大模型Hy3D 3.6\n\n①我国发布地球大模型引擎SUICE V0.1版；\n\n②首个农耕文明领域大模型“天稷”发布；\n\n③腾讯混元发布最新一代3D大模型Hy3D 3.6；\n\n④月之暗面：Kimi科研支持计划开放申请；\n\n　　⑤灵心巧手公布新专利，可用于机器人演奏钢琴的指法编排；\n\n　　⑥智元精灵G2在龙旗科技产线承担喇叭BOX安装任务并实现并线生产；\n\n　...",
+      "highlights": [
+        "AI进化速递 | 腾讯混元发布最新一代3D大模型Hy3D 3.6",
+        "①我国发布地球大模型引擎SUICE V0.1版；",
+        "②首个农耕文明领域大模型“天稷”发布；"
+      ],
+      "url": "https://finance.eastmoney.com/a/202611273941928865.html",
+      "source": "finance.eastmoney.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-27T13:00:00Z"
+    },
+    {
+      "id": "0fd675931022",
+      "title": "大厂加入AI个人助理大战，隐私保护有哪些更新？ _ 东方财富网",
+      "summary": "从9月开始，Personal Agent（个人助理）在海外流行。先是Meta推出Muse，该产品在一个多月时间里获得千万次下载，成为Meta增长最快的产品之一。随后，蚂蚁灵光2.0、字节跳动豆包旗下的小豆相继入场，国内Personal Agent的赛道也开始升温。\n\n与“龙虾一代”智能体不同，个人助理的新能力是主动执行。它无需等待用户指令，而是自己判断哪些事情需要关注，什么时候需要采取行动。\n\n以...",
+      "highlights": [
+        "从9月开始，Personal Agent（个人助理）在海外流行",
+        "先是Meta推出Muse，该产品在一个多月时间里获得千万次下载，成为Meta增长最快的产品之一",
+        "随后，蚂蚁灵光2.0、字节跳动豆包旗下的小豆相继入场，国内Personal Agent的赛道也开始升温"
+      ],
+      "url": "https://finance.eastmoney.com/a/202611273941776367.html",
+      "source": "finance.eastmoney.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-11-27T11:00:00Z"
+    },
+    {
+      "id": "351f128b04da",
+      "title": "AI数据中心开发商LIAN选定伦敦上市 IPO拟募资5亿美元_新浪财经_新浪网",
+      "summary": "人工智能和计算基础设施开发商LIAN Group已选择伦敦作为明年潜在首次公开募股（IPO）的地点，这可能为当地低迷的新股市场带来提振。\n\n这家总部位于卢森堡的公司联合创始人兼管理合伙人Fiorenzo Manganiello表示，LIAN已选定法国巴黎银行、Berenberg、Investec和法国兴业银行负责安排此次发行。公司还在洽谈增加一家美国银行参与此次发行。\n\n此前有报道称，LIAN正考...",
+      "highlights": [
+        "人工智能和计算基础设施开发商LIAN Group已选择伦敦作为明年潜在首次公开募股（IPO）的地点，这可能为当地低迷的新股市场带来提振",
+        "这家总部位于卢森堡的公司联合创始人兼管理合伙人Fiorenzo Manganiello表示，LIAN已选定法国巴黎银行、Berenberg、Investec和法国兴业银行负责安排此次发行",
+        "公司还在洽谈增加一家美国银行参与此次发行"
+      ],
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-27/doc-inkaesnc3168881.shtml",
+      "source": "finance.sina.com.cn",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-27T12:28:34Z"
+    },
+    {
+      "id": "f0c34778723c",
+      "title": "欧洲AI数据中心开发商LIAN选定伦敦上市 拟募资约5亿美元 _ 东方财富网",
+      "summary": "权威精选\n\n总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元。\n\nLIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队。\n\n今年9月，L...",
+      "highlights": [
+        "总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元",
+        "LIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队",
+        "今年9月，LIAN仍在考虑赴欧洲还是美国上市，当时提出的募资目标延续至今"
+      ],
+      "url": "https://wap.eastmoney.com/a/202611273942072966.html",
+      "source": "wap.eastmoney.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-27T14:00:00Z"
+    },
+    {
+      "id": "10ed235a82f1",
+      "title": "小鹏发布图灵具身智能架构 IRON机器人2027年进门店|自动驾驶|iron|小鹏汽车|人形机器人_网易订阅",
+      "summary": "11月25日，第八届小鹏科技日在广州举办，主题为“Origin 原点”。小鹏汽车现场发布图灵具身智能架构，并披露第二代VLA、人形机器人IRON及Robotaxi等业务进展。\n\n据小鹏介绍，图灵具身智能架构贯通System 2、System 1、System 0与硬件本体：System 2负责目标理解、推理与任务规划，System 1结合环境与身体状态形成行动策略，System 0承担底层实时控制...",
+      "highlights": [
+        "11月25日，第八届小鹏科技日在广州举办，主题为“Origin 原点”",
+        "小鹏汽车现场发布图灵具身智能架构，并披露第二代VLA、人形机器人IRON及Robotaxi等业务进展",
+        "据小鹏介绍，图灵具身智能架构贯通System 2、System 1、System 0与硬件本体：System 2负责目标理解、推理与任务规划，System 1结合环境与身体状态形成行动策略，System 0承担底层实时控制"
+      ],
+      "url": "https://www.163.com/dy/article/LCO8MU7H0527DNB6.html",
+      "source": "163.com",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-11-27T04:42:56Z"
+    },
+    {
+      "id": "0db2a2785baf",
+      "title": "OpenAI & Anthropic Just Ordered 26 MILLION Google Chips",
+      "summary": "Google had been building its own chip for years, the TPU, Tensor Processing Unit. At first, it was Google's private weapon. [music] Search YouTube Gemini. Google has been refining this chip for a deca...",
+      "highlights": [
+        "Google had been building its own chip for years, the TPU, Tensor Processing Unit. At first, it was Google's private weapon. [music] Search YouTube Gemini. Google has been refining this chip for a decade now, eight generations deep. The newest models, the 8T and the 8i, were built for exactly this moment. Massive AI training at a scale Google itself runs every single day. [music] Then Google started selling it to others and Anthropic moved first. In October 2025, Anthropic announced it would [...] On November 16, 2026, analyst Ming-Chi Kuo reported that OpenAI and Anthropic are set to take about 26 million Google TPUs across 2028 and 2029 — roughly 80% of all the TPUs Google is expected to ship. OpenAI: about 12 million TPU 8t chips, designed by MediaTek. Anthropic: about 14 million TPU 8i chips, designed by Broadcom. If the estimate holds, the two labs building the smartest AI on Earth just picked a new favorite chipmaker — and Google's chip visibility now runs to 2029, further than [...] after 33 years. The company that defined the AI era is changing leaders at the exact moment its biggest customers start shopping elsewhere. [music] Act two, the flip. Here's what analyst Mingchi Quo reported on November 16th. [music] Based on his latest industry survey, Open AAI is set to take about 12 million TPU8T chips across 2028 and 2029. Enthropic [music] about 14 million TPU8 chips. together 26 million. [music] That is roughly 80% of all the TPUs Google is expected to ship in those two"
+      ],
+      "url": "https://www.youtube.com/watch?v=f1kt0WTmsfM",
+      "source": "youtube.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-27T00:00:00Z"
+    },
+    {
+      "id": "2c6401b5792a",
+      "title": "Will DeepSeek beat Anthropic and OpenAI?",
+      "summary": "DeepSeek releases its new and cheapest model , claiming to beat Anthropic and OpenAI",
+      "highlights": [
+        "DeepSeek releases its new and cheapest model , claiming to beat Anthropic and OpenAI"
+      ],
+      "url": "https://www.reddit.com/r/DeepSeek/comments/1y4pqq4/will_deepseek_beat_anthropic_and_openai",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-27T01:11:59Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
+      "highlights": [
+        "ID: p4PyTakV77G9",
+        "Website: www.openai.com",
+        "Headquarters: San Francisco, CA, United States"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-27T01:11:59Z"
+    },
+    {
+      "id": "f59b6e2fb369",
+      "title": "AI进化速递 | 腾讯混元发布最新一代3D大模型Hy3D 3.6_Kimi_智元_指法",
+      "summary": "①我国发布地球大模型引擎SUICE V0.1版； ②首个农耕文明领域大模型“天稷”发布； ③腾讯混元发布最新一代3D大模型Hy3D 3.6； ④月之暗面：Kimi科研支持计划开放申请； ⑤灵心巧手公布新专利，可用于机器人演奏钢琴的指法编排； ⑥智元精灵G2在龙旗科技产线承担喇叭BOX安装任务并实现并线生产； ⑦英伟达联手铠侠，突破仅靠HBM的容量限制。返回搜狐，查看更多",
+      "highlights": [
+        "①我国发布地球大模型引擎SUICE V0.1版； ②首个农耕文明领域大模型“天稷”发布； ③腾讯混元发布最新一代3D大模型Hy3D 3.6； ④月之暗面：Kimi科研支持计划开放申请； ⑤灵心巧手公布新专利，可用于机器人演奏钢琴的指法编排； ⑥智元精灵G2在龙旗科技产线承担喇叭BOX安装任务并实现并线生产； ⑦英伟达联手铠侠，突破仅靠HBM的容量限制"
+      ],
+      "url": "https://www.sohu.com/a/1107339625_114986?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "sohu.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-27T12:00:00Z"
+    },
+    {
+      "id": "2f5db1565bab",
+      "title": "零成本体验AIAgent！一句话生成AI Agent，容智最新智能体来了",
+      "summary": "5月16日，在容智“100+To B智能体暨超级智能体开发平台”发布会上，容智信息正式发布Agent-100智能体平台和Hyper Agent智能体开发平台，为企业在AI Agent的落地应用打造了一",
+      "highlights": [
+        "5月16日，在容智“100+To B智能体暨超级智能体开发平台”发布会上，容智信息正式发布Agent-100智能体平台和Hyper Agent智能体开发平台，为企业在AI Agent的落地应用打造了一"
+      ],
+      "url": "https://www.ldyrlj.com/news/lijiang9902",
+      "source": "ldyrlj.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-11-26T15:00:00Z"
+    },
+    {
+      "id": "733fe08cc89d",
+      "title": "Israeli venture capital firm Team8 expands into AI infrastructure with new initiative at NYSE - Ynetnews",
+      "summary": "# Israeli venture capital firm Team8 expands into AI infrastructure with new initiative at NYSE. ## With more than $2 billion under management, Team8 launches Infra Village to connect enterprise techn...",
+      "highlights": [
+        "# Israeli venture capital firm Team8 expands into AI infrastructure with new initiative at NYSE. ## With more than $2 billion under management, Team8 launches Infra Village to connect enterprise technology executives with startups developing AI infrastructure; the New York event also recognized 20 emerging AI leaders from companies including Microsoft, Meta and Anthropic. Israeli venture capital firm Team8 has launched a new initiative focused on artificial intelligence and software infrastructure, expanding its investment and company-building activities as businesses increasingly move from experimenting with AI to deploying it across their operations. The expansion reflects a growing challenge for companies adopting AI: While developing and testing models has become increasingly accessible, operating them at scale requires substantial investment in computing infrastructure, data management, security and monitoring systems. Infra Village will use a similar approach, bringing together executives responsible for enterprise AI infrastructure to exchange information about technological challenges, infrastructure costs and emerging solutions. Alongside the launch, Team8 announced its Next AI Leaders of 2027, recognizing 20 technology executives involved in developing and deploying AI infrastructure."
+      ],
+      "url": "https://www.ynetnews.com/business/article/skqpg2h1xe",
+      "source": "ynetnews.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-27T01:07:16Z"
+    },
+    {
+      "id": "b1ff91bc87d2",
+      "title": "支付宝发布AI原生车载智能体 助力智能座舱从“对话智能”迈向“行动智能”_凤凰网",
+      "summary": "# 支付宝发布AI原生车载智能体 助力智能座舱从“对话智能”迈向“行动智能”\n\n独家抢先看\n\n11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。\n\n依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、...",
+      "highlights": [
+        "# 支付宝发布AI原生车载智能体 助力智能座舱从“对话智能”迈向“行动智能”",
+        "11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”",
+        "依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付，开口即办、开口即付”，全程无需掏手机，将座舱从功能入口变成智能生活服务入口"
+      ],
+      "url": "https://finance.ifeng.com/c/8yOkuoGMdlT",
+      "source": "finance.ifeng.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-11-27T10:23:56Z"
+    },
+    {
+      "id": "884c212c0dc1",
+      "title": "座舱里来了个会办事的AI助手：支付宝车载助手3.0发布_服务_智能_车主",
+      "summary": "北京商报讯（记者 刘四红）11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。\n\n依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付...",
+      "highlights": [
+        "北京商报讯（记者 刘四红）11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”",
+        "依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付，开口即办、开口即付”，全程无需掏手机，将座舱从功能入口变成智能生活服务入口",
+        "其中，车主意图体系结合出行与服务场景意图、服务偏好与授权记忆，听懂车主需求后能主动推荐服务"
+      ],
+      "url": "https://www.sohu.com/a/1107286796_115865?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "sohu.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-11-27T10:00:00Z"
+    },
+    {
+      "id": "9ebc04734236",
+      "title": "座舱里来了个会办事的AI助手：支付宝车载助手3.0发布",
+      "summary": "支付宝正式发布AI原生车载智能体(Agent)“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。 … 全程无需掏手机，将座舱从功能入口变成智能生活服务入口。",
+      "highlights": [
+        "支付宝正式发布AI原生车载智能体(Agent)“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”",
+        "… 全程无需掏手机，将座舱从功能入口变成智能生活服务入口"
+      ],
+      "url": "https://m.10jqka.com.cn/20261127/c682313309.shtml",
+      "source": "m.10jqka.com.cn",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-11-27T10:00:00Z"
+    },
+    {
+      "id": "80954c03b3a3",
+      "title": "Anthropic and OpenAI: If AI can help solve the Riemann Hypothesis, why can't we reinvent how AI uses memory?",
+      "summary": "Yesterday, an Anthropic researcher, Levent Alpöge, announced that he and Claude may have found a proof of the Riemann Hypothesis, one of the most",
+      "highlights": [
+        "Yesterday, an Anthropic researcher, Levent Alpöge, announced that he and Claude may have found a proof of the Riemann Hypothesis, one of the most"
+      ],
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1y21jlr/anthropic_and_openai_if_ai_can_help_solve_the",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-28T00:44:47Z"
+    },
+    {
+      "id": "656e8c7acb5a",
+      "title": "电厂 | 小鹏图灵具身智能架构：从底层打通机器人、汽车的物理AI形态_搜狐网",
+      "summary": "## 电厂 | 小鹏图灵具身智能架构：从底层打通机器人、汽车的物理AI形态\n\n11月25日，小鹏在第八届科技日发布了图灵具身智能架构，以System 1中第二代VLA为基础，打通“系统到硬件”的链路。按照规划，小鹏的具身机器人IRON将于2027年一季度作为导购进入小鹏门店，实现商业化应用，并在应用场景中进一步积累数据。\n\n小鹏集团董事长 CEO何小鹏认为，当AI从数字世界走入物理世界，参与越来越...",
+      "highlights": [
+        "## 电厂 | 小鹏图灵具身智能架构：从底层打通机器人、汽车的物理AI形态",
+        "11月25日，小鹏在第八届科技日发布了图灵具身智能架构，以System 1中第二代VLA为基础，打通“系统到硬件”的链路",
+        "按照规划，小鹏的具身机器人IRON将于2027年一季度作为导购进入小鹏门店，实现商业化应用，并在应用场景中进一步积累数据"
+      ],
+      "url": "https://m.sohu.com/a/1107165393_313745?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-11-27T06:00:00Z"
+    },
+    {
+      "id": "3948ec7ae268",
+      "title": "算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业，谁才能拿到下一个十年的超级船票。 难道说，老马会先做出来",
+      "summary": "人形机器人之间是共享的。 … 把自动驾驶沉淀下来的物理世界基座模型、算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业",
+      "highlights": [
+        "人形机器人之间是共享的",
+        "… 把自动驾驶沉淀下来的物理世界基座模型、算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业"
+      ],
+      "url": "https://x.com/python_xxt/status/2124436651221172541?lang=en",
+      "source": "x.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "be541b544cd3",
+      "title": "Medium",
+      "summary": "Member-only story\n\n# The AI Boom Has a Hidden Money Loop. Here’s How It Works.\n\nCodeTune\n\nSome of the world’s largest technology companies are financing the very businesses that purchase their product...",
+      "highlights": [
+        "Member-only story",
+        "# The AI Boom Has a Hidden Money Loop. Here’s How It Works.",
+        "Some of the world’s largest technology companies are financing the very businesses that purchase their products. Understanding this relationship changes how we interpret the extraordinary numbers behind the AI boom."
+      ],
+      "url": "https://medium.com/@codetune/the-ai-boom-has-a-hidden-money-loop-heres-how-it-works-9d3542ebd95a",
+      "source": "medium.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-11-27T19:41:09Z"
+    },
+    {
+      "id": "ac6920ac50b2",
+      "title": "Startup Stories By DOC on Instagram: \"At 20, Yash Patil sent an email to Sam Altman that changed his career. At 23, he became one of the f…\"",
+      "summary": "Disclaimer: The proposed acquisition is subject to regulatory approvals and closing conditions. INR figures are approximate.\n\n(Yash Patil, Applied Compute, OpenAI, Sam Altman, Palo Alto Networks, Deep...",
+      "highlights": [
+        "Disclaimer: The proposed acquisition is subject to regulatory approvals and closing conditions. INR figures are approximate.",
+        "(Yash Patil, Applied Compute, OpenAI, Sam Altman, Palo Alto Networks, DeepSeek, AI Startup, Indian-Origin Entrepreneur)",
+        "[Image: Photo by Startup Stories By DOC on November 26, 2026.]"
+      ],
+      "url": "https://www.instagram.com/p/DgO4QGyFF2k",
+      "source": "instagram.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-27T05:00:12Z"
+    },
+    {
+      "id": "f27b8aa8b1b2",
+      "title": "从单机智能到场景智能，三一集团在矿山跑通智能工程装备机器人商业闭环",
+      "summary": "... 机器人数据底座与SanVIST工程数智化运营平台、SANY Neo智能助理，明确提出向“AI原生机器人公司”转型。 过去几年，具身智能的讨论大多集中在人形机器人与乘用车自动驾驶上。",
+      "highlights": [
+        "... 机器人数据底座与SanVIST工程数智化运营平台、SANY Neo智能助理，明确提出向“AI原生机器人公司”转型",
+        "过去几年，具身智能的讨论大多集中在人形机器人与乘用车自动驾驶上"
+      ],
+      "url": "https://36kr.com/p/4088769994586754",
+      "source": "36kr.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-11-27T14:00:00Z"
+    },
+    {
+      "id": "1d5b5579fe43",
+      "title": "2dot5 Blog - AI技术博客",
+      "summary": "2dot5 Blog ← 返回列表 加载中…",
+      "highlights": [
+        "2dot5 Blog ← 返回列表 加载中…"
+      ],
+      "url": "https://www.2dot5.com/articles/10",
+      "source": "2dot5.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "91bcc5e86158",
+      "title": "https://news.cnblogs.com/n/846792/",
+      "summary": "No information is available for this page.",
+      "highlights": [
+        "No information is available for this page."
+      ],
+      "url": "https://news.cnblogs.com/n/846792",
+      "source": "news.cnblogs.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "4b537d29a272",
+      "title": "https://www.nanosic.com/index.php/news/32362817.ht...",
+      "summary": "6 days ago",
+      "highlights": [
+        "6 days ago"
+      ],
+      "url": "https://www.nanosic.com/index.php/news/32362817.html?id=844321_821137.shtml",
+      "source": "nanosic.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "0b05da08ac92",
+      "title": "https://jinfuchun.com/news.asp?id=451060_572398.shtml",
+      "summary": "6 days ago",
+      "highlights": [
+        "6 days ago"
+      ],
+      "url": "https://jinfuchun.com/news.asp?id=451060_572398.shtml",
+      "source": "jinfuchun.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "80809452c2f5",
+      "title": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&...",
+      "summary": "环境异常 当前环境异常，完成验证后即可继续访问。 去验证 : ， . Video Mini Program Like ，轻点两下取消赞 Wow ，轻点两下取消在看",
+      "highlights": [
+        "环境异常 当前环境异常，完成验证后即可继续访问",
+        "去验证 : ， . Video Mini Program Like ，轻点两下取消赞 Wow ，轻点两下取消在看"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247880424&idx=3&sn=3868d0d1895009a9e1b0c3c9ba9878ab&scene=21",
+      "source": "mp.weixin.qq.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "80954c03b3a3",
+      "title": "Anthropic and OpenAI: If AI can help solve the Riemann Hypothesis, why can't we reinvent how AI uses memory?",
+      "summary": "Yesterday, an Anthropic researcher, Levent Alpöge, announced that he and Claude may have found a proof of the Riemann Hypothesis, one of the most",
+      "highlights": [
+        "Yesterday, an Anthropic researcher, Levent Alpöge, announced that he and Claude may have found a proof of the Riemann Hypothesis, one of the most"
+      ],
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1y21jlr/anthropic_and_openai_if_ai_can_help_solve_the",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-28T00:44:47Z"
+    },
+    {
+      "id": "3948ec7ae268",
+      "title": "算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业，谁才能拿到下一个十年的超级船票。 难道说，老马会先做出来",
+      "summary": "人形机器人之间是共享的。 … 把自动驾驶沉淀下来的物理世界基座模型、算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业",
+      "highlights": [
+        "人形机器人之间是共享的",
+        "… 把自动驾驶沉淀下来的物理世界基座模型、算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业"
+      ],
+      "url": "https://x.com/python_xxt/status/2124436651221172541?lang=en",
+      "source": "x.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "1d5b5579fe43",
+      "title": "2dot5 Blog - AI技术博客",
+      "summary": "2dot5 Blog ← 返回列表 加载中…",
+      "highlights": [
+        "2dot5 Blog ← 返回列表 加载中…"
+      ],
+      "url": "https://www.2dot5.com/articles/10",
+      "source": "2dot5.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "91bcc5e86158",
+      "title": "https://news.cnblogs.com/n/846792/",
+      "summary": "No information is available for this page.",
+      "highlights": [
+        "No information is available for this page."
+      ],
+      "url": "https://news.cnblogs.com/n/846792",
+      "source": "news.cnblogs.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "4b537d29a272",
+      "title": "https://www.nanosic.com/index.php/news/32362817.ht...",
+      "summary": "6 days ago",
+      "highlights": [
+        "6 days ago"
+      ],
+      "url": "https://www.nanosic.com/index.php/news/32362817.html?id=844321_821137.shtml",
+      "source": "nanosic.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "0b05da08ac92",
+      "title": "https://jinfuchun.com/news.asp?id=451060_572398.shtml",
+      "summary": "6 days ago",
+      "highlights": [
+        "6 days ago"
+      ],
+      "url": "https://jinfuchun.com/news.asp?id=451060_572398.shtml",
+      "source": "jinfuchun.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    },
+    {
+      "id": "80809452c2f5",
+      "title": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&...",
+      "summary": "环境异常 当前环境异常，完成验证后即可继续访问。 去验证 : ， . Video Mini Program Like ，轻点两下取消赞 Wow ，轻点两下取消在看",
+      "highlights": [
+        "环境异常 当前环境异常，完成验证后即可继续访问",
+        "去验证 : ， . Video Mini Program Like ，轻点两下取消赞 Wow ，轻点两下取消在看"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247880424&idx=3&sn=3868d0d1895009a9e1b0c3c9ba9878ab&scene=21",
+      "source": "mp.weixin.qq.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-28T14:37:08Z"
+    }
+  ],
+  "week": [
     {
       "id": "2d4b07fd7a77",
       "title": "2026小鹏科技日发布图灵具身智能架构，人形机器人明年将进店“实习” _ 东方财富网",
@@ -223,268 +744,9 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-11-26T03:56:54Z"
-    },
-    {
-      "id": "0fd675931022",
-      "title": "大厂加入AI个人助理大战，隐私保护有哪些更新？ _ 东方财富网",
-      "summary": "从9月开始，Personal Agent（个人助理）在海外流行。先是Meta推出Muse，该产品在一个多月时间里获得千万次下载，成为Meta增长最快的产品之一。随后，蚂蚁灵光2.0、字节跳动豆包旗下的小豆相继入场，国内Personal Agent的赛道也开始升温。\n\n与“龙虾一代”智能体不同，个人助理的新能力是主动执行。它无需等待用户指令，而是自己判断哪些事情需要关注，什么时候需要采取行动。\n\n以...",
-      "highlights": [
-        "从9月开始，Personal Agent（个人助理）在海外流行",
-        "先是Meta推出Muse，该产品在一个多月时间里获得千万次下载，成为Meta增长最快的产品之一",
-        "随后，蚂蚁灵光2.0、字节跳动豆包旗下的小豆相继入场，国内Personal Agent的赛道也开始升温"
-      ],
-      "url": "https://finance.eastmoney.com/a/202611273941776367.html",
-      "source": "finance.eastmoney.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-11-27T11:00:00Z"
-    },
-    {
-      "id": "351f128b04da",
-      "title": "AI数据中心开发商LIAN选定伦敦上市 IPO拟募资5亿美元_新浪财经_新浪网",
-      "summary": "人工智能和计算基础设施开发商LIAN Group已选择伦敦作为明年潜在首次公开募股（IPO）的地点，这可能为当地低迷的新股市场带来提振。\n\n这家总部位于卢森堡的公司联合创始人兼管理合伙人Fiorenzo Manganiello表示，LIAN已选定法国巴黎银行、Berenberg、Investec和法国兴业银行负责安排此次发行。公司还在洽谈增加一家美国银行参与此次发行。\n\n此前有报道称，LIAN正考...",
-      "highlights": [
-        "人工智能和计算基础设施开发商LIAN Group已选择伦敦作为明年潜在首次公开募股（IPO）的地点，这可能为当地低迷的新股市场带来提振",
-        "这家总部位于卢森堡的公司联合创始人兼管理合伙人Fiorenzo Manganiello表示，LIAN已选定法国巴黎银行、Berenberg、Investec和法国兴业银行负责安排此次发行",
-        "公司还在洽谈增加一家美国银行参与此次发行"
-      ],
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-27/doc-inkaesnc3168881.shtml",
-      "source": "finance.sina.com.cn",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-27T12:28:34Z"
-    },
-    {
-      "id": "f0c34778723c",
-      "title": "欧洲AI数据中心开发商LIAN选定伦敦上市 拟募资约5亿美元 _ 东方财富网",
-      "summary": "权威精选\n\n总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元。\n\nLIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队。\n\n今年9月，L...",
-      "highlights": [
-        "总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元",
-        "LIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队",
-        "今年9月，LIAN仍在考虑赴欧洲还是美国上市，当时提出的募资目标延续至今"
-      ],
-      "url": "https://wap.eastmoney.com/a/202611273942072966.html",
-      "source": "wap.eastmoney.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-27T14:00:00Z"
-    },
-    {
-      "id": "10ed235a82f1",
-      "title": "小鹏发布图灵具身智能架构 IRON机器人2027年进门店|自动驾驶|iron|小鹏汽车|人形机器人_网易订阅",
-      "summary": "11月25日，第八届小鹏科技日在广州举办，主题为“Origin 原点”。小鹏汽车现场发布图灵具身智能架构，并披露第二代VLA、人形机器人IRON及Robotaxi等业务进展。\n\n据小鹏介绍，图灵具身智能架构贯通System 2、System 1、System 0与硬件本体：System 2负责目标理解、推理与任务规划，System 1结合环境与身体状态形成行动策略，System 0承担底层实时控制...",
-      "highlights": [
-        "11月25日，第八届小鹏科技日在广州举办，主题为“Origin 原点”",
-        "小鹏汽车现场发布图灵具身智能架构，并披露第二代VLA、人形机器人IRON及Robotaxi等业务进展",
-        "据小鹏介绍，图灵具身智能架构贯通System 2、System 1、System 0与硬件本体：System 2负责目标理解、推理与任务规划，System 1结合环境与身体状态形成行动策略，System 0承担底层实时控制"
-      ],
-      "url": "https://www.163.com/dy/article/LCO8MU7H0527DNB6.html",
-      "source": "163.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-11-27T04:42:56Z"
-    },
-    {
-      "id": "2c6401b5792a",
-      "title": "Will DeepSeek beat Anthropic and OpenAI?",
-      "summary": "DeepSeek releases its new and cheapest model , claiming to beat Anthropic and OpenAI",
-      "highlights": [
-        "DeepSeek releases its new and cheapest model , claiming to beat Anthropic and OpenAI"
-      ],
-      "url": "https://www.reddit.com/r/DeepSeek/comments/1y4pqq4/will_deepseek_beat_anthropic_and_openai",
-      "source": "reddit.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-11-27T01:11:59Z"
-    },
-    {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
-      "highlights": [
-        "ID: p4PyTakV77G9",
-        "Website: www.openai.com",
-        "Headquarters: San Francisco, CA, United States"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-11-27T01:11:59Z"
-    },
-    {
-      "id": "f59b6e2fb369",
-      "title": "AI进化速递 | 腾讯混元发布最新一代3D大模型Hy3D 3.6_Kimi_智元_指法",
-      "summary": "①我国发布地球大模型引擎SUICE V0.1版； ②首个农耕文明领域大模型“天稷”发布； ③腾讯混元发布最新一代3D大模型Hy3D 3.6； ④月之暗面：Kimi科研支持计划开放申请； ⑤灵心巧手公布新专利，可用于机器人演奏钢琴的指法编排； ⑥智元精灵G2在龙旗科技产线承担喇叭BOX安装任务并实现并线生产； ⑦英伟达联手铠侠，突破仅靠HBM的容量限制。返回搜狐，查看更多",
-      "highlights": [
-        "①我国发布地球大模型引擎SUICE V0.1版； ②首个农耕文明领域大模型“天稷”发布； ③腾讯混元发布最新一代3D大模型Hy3D 3.6； ④月之暗面：Kimi科研支持计划开放申请； ⑤灵心巧手公布新专利，可用于机器人演奏钢琴的指法编排； ⑥智元精灵G2在龙旗科技产线承担喇叭BOX安装任务并实现并线生产； ⑦英伟达联手铠侠，突破仅靠HBM的容量限制"
-      ],
-      "url": "https://www.sohu.com/a/1107339625_114986?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "sohu.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-11-27T12:00:00Z"
-    },
-    {
-      "id": "68929d424ee2",
-      "title": "A Game-Changing Move Just Gave America the Edge Over China in AI - WSJ",
-      "summary": "SINGAPORE—While the world was transfixed by Jensen Huang’s fall and return to Nvidia, the U.S. government quietly took the upper hand in the artificial-intelligence race against China. It did so with ...",
-      "highlights": [
-        "SINGAPORE—While the world was transfixed by Jensen Huang’s fall and return to Nvidia, the U.S. government quietly took the upper hand in the artificial-intelligence race against China. It did so with an update to Washington’s export rules, closing a loophole that let Chinese companies legally tap as much as a quarter of their computing power by remotely accessing Nvidia chips in other countries, most notably Malaysia. Not only does the move choke off Chinese access to that overseas hardware, but those up-for-grabs chips could end up with American companies, which face logistical and political challenges in building more data centers at home. In other words, it is the geopolitical equivalent of an interception returned for a touchdown. Copyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. Continue reading your article with."
-      ],
-      "url": "https://www.wsj.com/tech/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-53492e2c",
-      "source": "wsj.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-11-26T12:12:00Z"
-    },
-    {
-      "id": "2f5db1565bab",
-      "title": "零成本体验AIAgent！一句话生成AI Agent，容智最新智能体来了",
-      "summary": "5月16日，在容智“100+To B智能体暨超级智能体开发平台”发布会上，容智信息正式发布Agent-100智能体平台和Hyper Agent智能体开发平台，为企业在AI Agent的落地应用打造了一",
-      "highlights": [
-        "5月16日，在容智“100+To B智能体暨超级智能体开发平台”发布会上，容智信息正式发布Agent-100智能体平台和Hyper Agent智能体开发平台，为企业在AI Agent的落地应用打造了一"
-      ],
-      "url": "https://www.ldyrlj.com/news/lijiang9902",
-      "source": "ldyrlj.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-11-26T15:00:00Z"
-    },
-    {
-      "id": "733fe08cc89d",
-      "title": "Israeli venture capital firm Team8 expands into AI infrastructure with new initiative at NYSE - Ynetnews",
-      "summary": "# Israeli venture capital firm Team8 expands into AI infrastructure with new initiative at NYSE. ## With more than $2 billion under management, Team8 launches Infra Village to connect enterprise techn...",
-      "highlights": [
-        "# Israeli venture capital firm Team8 expands into AI infrastructure with new initiative at NYSE. ## With more than $2 billion under management, Team8 launches Infra Village to connect enterprise technology executives with startups developing AI infrastructure; the New York event also recognized 20 emerging AI leaders from companies including Microsoft, Meta and Anthropic. Israeli venture capital firm Team8 has launched a new initiative focused on artificial intelligence and software infrastructure, expanding its investment and company-building activities as businesses increasingly move from experimenting with AI to deploying it across their operations. The expansion reflects a growing challenge for companies adopting AI: While developing and testing models has become increasingly accessible, operating them at scale requires substantial investment in computing infrastructure, data management, security and monitoring systems. Infra Village will use a similar approach, bringing together executives responsible for enterprise AI infrastructure to exchange information about technological challenges, infrastructure costs and emerging solutions. Alongside the launch, Team8 announced its Next AI Leaders of 2027, recognizing 20 technology executives involved in developing and deploying AI infrastructure."
-      ],
-      "url": "https://www.ynetnews.com/business/article/skqpg2h1xe",
-      "source": "ynetnews.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-11-27T01:07:16Z"
-    },
-    {
-      "id": "ed4fb042b72b",
-      "title": "独家｜瞄准提速50倍的推理芯片，两位95后博士带领百人团队，用AI改写智能底座",
-      "summary": "面对高成本且全球产能紧缺的 HBM 与先进封装，芯感未来依托系统级架构创新，选用成熟制程与封装，将行业内尚未被 AI 芯片充分调动的成熟产能转化为高带宽云端推理算力。按团队测算，同等模型、精度和吞吐下，完整的 GPU 加 HBU 异构系统在实现更低延迟的同时，总功耗仍与主流 GPU 集群处于同一量级。\n\n此外，对比海外主流商业模型以闭源为主的生态，国内以 DeepSeek 等为代表的开源大模型架构...",
-      "highlights": [
-        "面对高成本且全球产能紧缺的 HBM 与先进封装，芯感未来依托系统级架构创新，选用成熟制程与封装，将行业内尚未被 AI 芯片充分调动的成熟产能转化为高带宽云端推理算力",
-        "按团队测算，同等模型、精度和吞吐下，完整的 GPU 加 HBU 异构系统在实现更低延迟的同时，总功耗仍与主流 GPU 集群处于同一量级",
-        "此外，对比海外主流商业模型以闭源为主的生态，国内以 DeepSeek 等为代表的开源大模型架构高度透明，让芯片初创团队从设计首日就能紧贴真实负载做联合优化；这套异构方案对搭配 GPU 的改动门槛也很低，初期即可平滑对接主流 GPU 集群"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2109282962273588103",
-      "source": "zhuanlan.zhihu.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-11-26T07:00:00Z"
-    },
-    {
-      "id": "6a894cbfcb20",
-      "title": "从服务到产品化交付：LumeValley发布LumeGateway与LumeAgent，构建企业AI完整基座|调用|智能体|知识库|大模型_网易订阅",
-      "summary": "数商云旗下全栈式AI解决方案品牌LumeValley推出两大自研产品——LumeGateway资源管理平台与LumeAgent智能体管理平台，打通算力底座、智能体平台、场景应用与咨询规划的一体化链路，推动企业AI从定制化项目交付走向标准化、可复制、可治理的产品化交付新阶段。\n\n一、导语：服务沉淀走向产品化，企业AI迈入\"基座时代\"\n\n近日，数商云旗下AI服务品牌LumeValley正式对外发布两大...",
-      "highlights": [
-        "数商云旗下全栈式AI解决方案品牌LumeValley推出两大自研产品——LumeGateway资源管理平台与LumeAgent智能体管理平台，打通算力底座、智能体平台、场景应用与咨询规划的一体化链路，推动企业AI从定制化项目交付走向标准化、可复制、可治理的产品化交付新阶段",
-        "一、导语：服务沉淀走向产品化，企业AI迈入\"基座时代\"",
-        "近日，数商云旗下AI服务品牌LumeValley正式对外发布两大自研产品：LumeGateway资源管理平台与LumeAgent智能体管理平台"
-      ],
-      "url": "https://www.163.com/dy/article/LCLDK8PA0518TA2V.html",
-      "source": "163.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-11-26T01:59:17Z"
-    },
-    {
-      "id": "b1ff91bc87d2",
-      "title": "支付宝发布AI原生车载智能体 助力智能座舱从“对话智能”迈向“行动智能”_凤凰网",
-      "summary": "# 支付宝发布AI原生车载智能体 助力智能座舱从“对话智能”迈向“行动智能”\n\n独家抢先看\n\n11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。\n\n依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、...",
-      "highlights": [
-        "# 支付宝发布AI原生车载智能体 助力智能座舱从“对话智能”迈向“行动智能”",
-        "11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”",
-        "依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付，开口即办、开口即付”，全程无需掏手机，将座舱从功能入口变成智能生活服务入口"
-      ],
-      "url": "https://finance.ifeng.com/c/8yOkuoGMdlT",
-      "source": "finance.ifeng.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-11-27T10:23:56Z"
-    },
-    {
-      "id": "884c212c0dc1",
-      "title": "座舱里来了个会办事的AI助手：支付宝车载助手3.0发布_服务_智能_车主",
-      "summary": "北京商报讯（记者 刘四红）11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。\n\n依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付...",
-      "highlights": [
-        "北京商报讯（记者 刘四红）11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”",
-        "依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付，开口即办、开口即付”，全程无需掏手机，将座舱从功能入口变成智能生活服务入口",
-        "其中，车主意图体系结合出行与服务场景意图、服务偏好与授权记忆，听懂车主需求后能主动推荐服务"
-      ],
-      "url": "https://www.sohu.com/a/1107286796_115865?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "sohu.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-11-27T10:00:00Z"
-    },
-    {
-      "id": "9ebc04734236",
-      "title": "座舱里来了个会办事的AI助手：支付宝车载助手3.0发布",
-      "summary": "支付宝正式发布AI原生车载智能体(Agent)“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。 … 全程无需掏手机，将座舱从功能入口变成智能生活服务入口。",
-      "highlights": [
-        "支付宝正式发布AI原生车载智能体(Agent)“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”",
-        "… 全程无需掏手机，将座舱从功能入口变成智能生活服务入口"
-      ],
-      "url": "https://m.10jqka.com.cn/20261127/c682313309.shtml",
-      "source": "m.10jqka.com.cn",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-11-27T10:00:00Z"
     }
   ],
-  "today": [
-    {
-      "id": "80954c03b3a3",
-      "title": "Anthropic and OpenAI: If AI can help solve the Riemann Hypothesis, why can't we reinvent how AI uses memory?",
-      "summary": "Yesterday, an Anthropic researcher, Levent Alpöge, announced that he and Claude may have found a proof of the Riemann Hypothesis, one of the most",
-      "highlights": [
-        "Yesterday, an Anthropic researcher, Levent Alpöge, announced that he and Claude may have found a proof of the Riemann Hypothesis, one of the most"
-      ],
-      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1y21jlr/anthropic_and_openai_if_ai_can_help_solve_the",
-      "source": "reddit.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-11-28T00:44:47Z"
-    }
-  ],
-  "week": [
-    {
-      "id": "6cccf24add96",
-      "title": "物理AI走向完整智能体竞争，小鹏发布图灵具身智能架构 - 风口财经",
-      "summary": "作为这套架构的关键部分，第二代 VLA 已在量产车型中持续迭代。据小鹏披露，第二代 VLA 正式推送首月，辅助驾驶里程占比突破 50%。2026 年 7 月起，搭载第二代 VLA 的小鹏NGP先后在德国、荷兰、法国完成本地性泛化测试；11 月，小鹏 NGP 开启法国巴黎门店试驾，成为首家在欧洲开放高阶智驾面向公众体验的中国车企。从国内规模应用到海外道路验证，第二代 VLA 持续接受不同交通环境的检...",
-      "highlights": [
-        "作为这套架构的关键部分，第二代 VLA 已在量产车型中持续迭代",
-        "据小鹏披露，第二代 VLA 正式推送首月，辅助驾驶里程占比突破 50%",
-        "2026 年 7 月起，搭载第二代 VLA 的小鹏NGP先后在德国、荷兰、法国完成本地性泛化测试；11 月，小鹏 NGP 开启法国巴黎门店试驾，成为首家在欧洲开放高阶智驾面向公众体验的中国车企"
-      ],
-      "url": "https://www.fengkouapp.com/news.html?id=1323069352035225600&type=news",
-      "source": "fengkouapp.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-11-25T16:00:00Z"
-    },
-    {
-      "id": "92e572c57ffb",
-      "title": "从技术突破到规模应用 小鹏探索物理AI产业化新路径-经济参考网 _ 新华社《经济参考报》官方网站",
-      "summary": "11月25日，第八届小鹏科技日在广州举行。围绕物理AI从技术创新走向产业化，小鹏发布了贯通模型、控制与硬件的图灵具身智能架构，以及智能驾驶、Robotaxi、人形机器人IRON等业务的最新进展。\n\n与生成文字、图像的能力不同，当AI开始驾驶汽车、操控机器人、参与现实生产与服务，其竞争焦点不再只是模型能否理解和判断，还包括能否在复杂环境中安全、稳定地行动，以及能否以可控成本实现规模应用。对此，小鹏集...",
-      "highlights": [
-        "11月25日，第八届小鹏科技日在广州举行",
-        "围绕物理AI从技术创新走向产业化，小鹏发布了贯通模型、控制与硬件的图灵具身智能架构，以及智能驾驶、Robotaxi、人形机器人IRON等业务的最新进展",
-        "与生成文字、图像的能力不同，当AI开始驾驶汽车、操控机器人、参与现实生产与服务，其竞争焦点不再只是模型能否理解和判断，还包括能否在复杂环境中安全、稳定地行动，以及能否以可控成本实现规模应用"
-      ],
-      "url": "http://jjckb.xinhuanet.com/20261126/c807f760e28a4fd09f47af779b01e312/c.html",
-      "source": "jjckb.xinhuanet.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-11-26T00:00:00Z"
-    },
+  "month": [
     {
       "id": "2d4b07fd7a77",
       "title": "2026小鹏科技日发布图灵具身智能架构，人形机器人明年将进店“实习” _ 东方财富网",
@@ -499,21 +761,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-11-26T02:00:00Z"
-    },
-    {
-      "id": "425805e04fde",
-      "title": "OpenAI掀桌，GPT-6跨界蛋白质设计！不调用任何生物模型，96%准确率碾压专业工具",
-      "summary": "刚降维打击了具身智能行业后，OpenAI开始向着AI for Science的战场逼近了。\n\n近日，OpenAI发布最新论文预印本，展示了其前沿通用大模型GPT-6在蛋白质结构设计、氨基酸序列设计以及抗体改造的能力，并附带了湿实验室验证。\n\n结果显示，GPT-6在仅靠自有推理和代码设计，不调用任何专业生物学模型的情况下，完成了14项蛋白质设计与预测基准任务。\n\n在部分领域GPT甚至超越了垂类大模型...",
-      "highlights": [
-        "刚降维打击了具身智能行业后，OpenAI开始向着AI for Science的战场逼近了",
-        "近日，OpenAI发布最新论文预印本，展示了其前沿通用大模型GPT-6在蛋白质结构设计、氨基酸序列设计以及抗体改造的能力，并附带了湿实验室验证",
-        "结果显示，GPT-6在仅靠自有推理和代码设计，不调用任何专业生物学模型的情况下，完成了14项蛋白质设计与预测基准任务"
-      ],
-      "url": "https://www.phirda.com/artilce_44320.html?module=trackingCodeGenerator",
-      "source": "phirda.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-11-25T19:00:00Z"
     },
     {
       "id": "25778a7c49e2",
@@ -561,19 +808,6 @@
       "publishedAt": "2026-11-26T03:13:27Z"
     },
     {
-      "id": "78af20da024b",
-      "title": "What are AI chips, and what’s so special about Nvidia’s? | National News | U.S. News",
-      "summary": "These foundation models, exemplified by Google’s Gemini, Anthropic’s Claude Fable and OpenAI’s GPT Astra, are very large neural networks that can reason, write software code and analyze information in...",
-      "highlights": [
-        "These foundation models, exemplified by Google’s Gemini, Anthropic’s Claude Fable and OpenAI’s GPT Astra, are very large neural networks that can reason, write software code and analyze information in response to plain language instructions. The companies working on foundation model training are betting that the best models will automate much of the world’s information work and generate enormous economic returns. [...] The growth of these new transformer models has also led to the current boom of generative AI companies, including U.S.-based companies OpenAI, Anthropic, Meta, Google and xAI, as well as Chinese companies such as DeepSeek, Alibaba and Baidu. Each of these companies is actively focused on building large data centers composed of high-end GPUs to train next-generation foundation models. [...] Because Nvidia had spent years building CUDA and the software around it, it was positioned to benefit more than anyone. Competitors, including AMD, which also makes GPUs, and Google, which designs its own AI chips, called tensor processing units, have since built strong alternatives."
-      ],
-      "url": "https://www.usnews.com/news/national-news/articles/2026-11-26/what-are-ai-chips-and-whats-so-special-about-nvidias",
-      "source": "usnews.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-11-25T16:43:00Z"
-    },
-    {
       "id": "f60a979ca5b6",
       "title": "金融汪 on X: \"看我的Substack的文章https://jinrongwang.substack.com/p/aiai?r=93s8ia&utm_medium=ios 【英伟达面临的竞争态势及其扶持的AI生态规模…\"",
       "summary": "# 金融汪 on X: \"看我的Substack的文章 【英伟达面临的竞争态势及其扶持的AI生态规模…\"\n\n看我的Substack的文章\n【英伟达面临的竞争态势及其扶持的AI生态规模】\n“在已公布的、计划于 2026 年或之后部署的前沿实验室计算容量协议（共约 43.86 GW）中，英伟达 GPU 的占比骤降至 28%（12.11 GW），其余 72% 的市场已被竞争对手瓜分(加速芯片主要包含通用...",
@@ -604,21 +838,6 @@
       "publishedAt": "2026-11-26T20:56:40Z"
     },
     {
-      "id": "5f4657ec465a",
-      "title": "小鹏汽车发布IRON人形机器人 拟实现每2.5分钟下线一台 | AIFOD",
-      "summary": "背景：过去几年中，中国及全球的多家汽车制造商已逐步将具身智能机器人视为智能出行技术的自然延伸。汽车制造企业在自动驾驶感知算法、机器视觉、电池能源管理、规模化流水线制造以及电驱动总成方面积累了深厚的技术与供应链资源。包括特斯拉Optimus项目在内的行业实践表明，车企正试图复用其汽车产线工程能力来解决双足机器人的硬件落地瓶颈。\n\n背景：在推出IRON之前，小鹏汽车已通过自动驾驶技术研发和早期的机器马...",
-      "highlights": [
-        "背景：过去几年中，中国及全球的多家汽车制造商已逐步将具身智能机器人视为智能出行技术的自然延伸",
-        "汽车制造企业在自动驾驶感知算法、机器视觉、电池能源管理、规模化流水线制造以及电驱动总成方面积累了深厚的技术与供应链资源",
-        "包括特斯拉Optimus项目在内的行业实践表明，车企正试图复用其汽车产线工程能力来解决双足机器人的硬件落地瓶颈"
-      ],
-      "url": "https://af.net/zh/realtime/xpeng-unveils-iron-robot-with-2-5-minute-mass-production-goal",
-      "source": "af.net",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-11-25T20:00:00Z"
-    },
-    {
       "id": "de36fed3390c",
       "title": "2026 年度 AI 报告精选：从30 份研究，读懂这一年的技术、产业与治理",
       "summary": "Claude 在 Anthropic 受监督的模型研发中承担 26% 工作量；被评“AI 主导”的比例从 2026 年 2 月不足 1% 升至 8 月 26%。\n   64% 的情况下，研究者认为模型提出的下一研究方向优于人类研究员所选路线，显示前沿模型开始具备“研究品味”。\n   开源权重模型中，中国模型家族提及份额从 2024 年 9% 升至 31%，美国从 31% 降至 23%，Qwen 超...",
@@ -632,21 +851,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-11-26T01:00:00Z"
-    },
-    {
-      "id": "80a14c13a190",
-      "title": "Anthropic’s Chip Choices Could Change the Nvidia Story. Here’s How.",
-      "summary": "- Nvidia: Nvidia's GPUs provide up to 4.7 gigawatts (GW) of compute capacity for Anthropic, accounting for about 42% of the company's total capacity. The exact financial details haven't been disclosed...",
-      "highlights": [
-        "- Nvidia: Nvidia's GPUs provide up to 4.7 gigawatts (GW) of compute capacity for Anthropic, accounting for about 42% of the company's total capacity. The exact financial details haven't been disclosed.",
-        "- Alphabet: Anthropic has access to up to 1 million Google Tensor Processing Units (TPUs), co-designed by Google and Broadcom. Anthropic has agreed to pay between $125 billion and $150 billion through 2031 for Google's chips. [...] - Amazon: Anthropic already uses Amazon's Trainium 2 chips and has an agreement to purchase up to 5 GW of Trainium capacity. The current deal between the companies is worth at least $110 billion through 2036.",
-        "- AMD: Anthropic is already using AMD GPUs and will increase capacity to 2 GW beginning next year. AMD hardware spending could eventually exceed $20 billion. [...] Nvidia (NASDAQ:NVDA) is, unsurprisingly, a key supplier of chips to Anthropic, but so are Alphabet (NASDAQ:GOOGL) (NASDAQ:GOOG), Amazon (NASDAQ:AMZN), and Advanced Micro Devices (NASDAQ:AMD). Instead of tying itself to just one chip company, Anthropic has decided to spread out its chip vendors."
-      ],
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-chip-choices-could-change-205302369.html",
-      "source": "finance.yahoo.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-25T20:53:02Z"
     },
     {
       "id": "48944319af75",
@@ -677,156 +881,21 @@
       "category": "具身智能",
       "importance": 5,
       "publishedAt": "2026-11-26T12:24:00Z"
-    }
-  ],
-  "month": [
+    },
     {
-      "id": "6cccf24add96",
-      "title": "物理AI走向完整智能体竞争，小鹏发布图灵具身智能架构 - 风口财经",
-      "summary": "作为这套架构的关键部分，第二代 VLA 已在量产车型中持续迭代。据小鹏披露，第二代 VLA 正式推送首月，辅助驾驶里程占比突破 50%。2026 年 7 月起，搭载第二代 VLA 的小鹏NGP先后在德国、荷兰、法国完成本地性泛化测试；11 月，小鹏 NGP 开启法国巴黎门店试驾，成为首家在欧洲开放高阶智驾面向公众体验的中国车企。从国内规模应用到海外道路验证，第二代 VLA 持续接受不同交通环境的检...",
+      "id": "c51b6c94215c",
+      "title": "物理AI走向完整智能体竞争，小鹏发布图灵具身智能架构 - 潮新闻",
+      "summary": "作为这套架构的关键部分，第二代 VLA 已在量产车型中持续迭代。据小鹏披露，第二代VLA正式推送首月，辅助驾驶里程占比突破 50%。2026 年 7 月起，搭载第二代 VLA 的小鹏NGP先后在德国、荷兰、法国完成本地性泛化测试；11 月，小鹏 NGP 开启法国巴黎门店试驾，成为首家在欧洲开放高阶智驾面向公众体验的中国车企。从国内规模应用到海外道路验证，第二代 VLA 持续接受不同交通环境的检验，...",
       "highlights": [
         "作为这套架构的关键部分，第二代 VLA 已在量产车型中持续迭代",
-        "据小鹏披露，第二代 VLA 正式推送首月，辅助驾驶里程占比突破 50%",
+        "据小鹏披露，第二代VLA正式推送首月，辅助驾驶里程占比突破 50%",
         "2026 年 7 月起，搭载第二代 VLA 的小鹏NGP先后在德国、荷兰、法国完成本地性泛化测试；11 月，小鹏 NGP 开启法国巴黎门店试驾，成为首家在欧洲开放高阶智驾面向公众体验的中国车企"
       ],
-      "url": "https://www.fengkouapp.com/news.html?id=1323069352035225600&type=news",
-      "source": "fengkouapp.com",
+      "url": "https://tidenews.com.cn/news.html?id=3625293",
+      "source": "tidenews.com.cn",
       "category": "产品进展",
       "importance": 5,
-      "publishedAt": "2026-11-25T16:00:00Z"
-    },
-    {
-      "id": "92e572c57ffb",
-      "title": "从技术突破到规模应用 小鹏探索物理AI产业化新路径-经济参考网 _ 新华社《经济参考报》官方网站",
-      "summary": "11月25日，第八届小鹏科技日在广州举行。围绕物理AI从技术创新走向产业化，小鹏发布了贯通模型、控制与硬件的图灵具身智能架构，以及智能驾驶、Robotaxi、人形机器人IRON等业务的最新进展。\n\n与生成文字、图像的能力不同，当AI开始驾驶汽车、操控机器人、参与现实生产与服务，其竞争焦点不再只是模型能否理解和判断，还包括能否在复杂环境中安全、稳定地行动，以及能否以可控成本实现规模应用。对此，小鹏集...",
-      "highlights": [
-        "11月25日，第八届小鹏科技日在广州举行",
-        "围绕物理AI从技术创新走向产业化，小鹏发布了贯通模型、控制与硬件的图灵具身智能架构，以及智能驾驶、Robotaxi、人形机器人IRON等业务的最新进展",
-        "与生成文字、图像的能力不同，当AI开始驾驶汽车、操控机器人、参与现实生产与服务，其竞争焦点不再只是模型能否理解和判断，还包括能否在复杂环境中安全、稳定地行动，以及能否以可控成本实现规模应用"
-      ],
-      "url": "http://jjckb.xinhuanet.com/20261126/c807f760e28a4fd09f47af779b01e312/c.html",
-      "source": "jjckb.xinhuanet.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-11-26T00:00:00Z"
-    },
-    {
-      "id": "2d4b07fd7a77",
-      "title": "2026小鹏科技日发布图灵具身智能架构，人形机器人明年将进店“实习” _ 东方财富网",
-      "summary": "独立上岗还要解决一些日常问题。比如，电量不足时，机器人能否自行充电，再回到岗位？IRON支持自主补能、返岗和异常上报。为检验岗位能力，小鹏机器人数据工厂围绕250多个场景、15类岗位开展数据采集与训练验证。按照规划，IRON预计于2027年1月进入硬件量产阶段，第一季度进店实习，目标将在第二季度正式对外发布。\n\n从辅助驾驶到能量回收，技术升级延伸至存量车型\n\n在汽车上，这套架构带来的变化，可以从驾...",
-      "highlights": [
-        "独立上岗还要解决一些日常问题",
-        "比如，电量不足时，机器人能否自行充电，再回到岗位",
-        "IRON支持自主补能、返岗和异常上报"
-      ],
-      "url": "https://finance.eastmoney.com/a/202611263940426868.html",
-      "source": "finance.eastmoney.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-11-26T02:00:00Z"
-    },
-    {
-      "id": "425805e04fde",
-      "title": "OpenAI掀桌，GPT-6跨界蛋白质设计！不调用任何生物模型，96%准确率碾压专业工具",
-      "summary": "刚降维打击了具身智能行业后，OpenAI开始向着AI for Science的战场逼近了。\n\n近日，OpenAI发布最新论文预印本，展示了其前沿通用大模型GPT-6在蛋白质结构设计、氨基酸序列设计以及抗体改造的能力，并附带了湿实验室验证。\n\n结果显示，GPT-6在仅靠自有推理和代码设计，不调用任何专业生物学模型的情况下，完成了14项蛋白质设计与预测基准任务。\n\n在部分领域GPT甚至超越了垂类大模型...",
-      "highlights": [
-        "刚降维打击了具身智能行业后，OpenAI开始向着AI for Science的战场逼近了",
-        "近日，OpenAI发布最新论文预印本，展示了其前沿通用大模型GPT-6在蛋白质结构设计、氨基酸序列设计以及抗体改造的能力，并附带了湿实验室验证",
-        "结果显示，GPT-6在仅靠自有推理和代码设计，不调用任何专业生物学模型的情况下，完成了14项蛋白质设计与预测基准任务"
-      ],
-      "url": "https://www.phirda.com/artilce_44320.html?module=trackingCodeGenerator",
-      "source": "phirda.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-11-25T19:00:00Z"
-    },
-    {
-      "id": "25778a7c49e2",
-      "title": "AI发现物理学“大一统理论”？斯坦福学者联手GPT-6 Astra，提出量子引力新框架_搜狐网",
-      "summary": "## AI发现物理学“大一统理论”？斯坦福学者联手GPT-6 Astra，提出量子引力新框架\n\nAI正在从科研助手走向基础科学研究的深水区。一项由斯坦福大学物理学家与OpenAI GPT-6 Astra合作开展的量子引力研究，引发了科技与物理学界关注。不少网友将其称为“AI发现大一统理论”，认为这可能为统一广义相对论与量子力学带来新的突破。\n\n11月25日，斯坦福大学莱因韦伯理论物理研究所物理学家...",
-      "highlights": [
-        "## AI发现物理学“大一统理论”",
-        "斯坦福学者联手GPT-6 Astra，提出量子引力新框架",
-        "AI正在从科研助手走向基础科学研究的深水区"
-      ],
-      "url": "https://m.sohu.com/a/1106797555_130887?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-11-26T09:00:00Z"
-    },
-    {
-      "id": "7e1588a75269",
-      "title": "刚刚，谷歌甩出6篇数学大结果，整数分解算法迎来34年来新突破-36氪",
-      "summary": "# 刚刚，谷歌甩出6篇数学大结果，整数分解算法迎来34年来新突破\n\n这黎曼猜想，那千禧年难题的，大家先停一停。\n\n因为咱老谷歌一个猛子扎进数学圈，带着自家AI杀过来了！！！\n\n就在刚刚，谷歌集中公开了由Gemini 4驱动的数学研究Agent系统Cogentic自主完成的6项研究成果。\n\n从现代密码学的底层难题，到困扰数学界半个多世纪的经典猜想，这波Gemini 4专挑硬骨头啃：\n\n没啥体感是吧，...",
-      "highlights": [
-        "# 刚刚，谷歌甩出6篇数学大结果，整数分解算法迎来34年来新突破",
-        "这黎曼猜想，那千禧年难题的，大家先停一停",
-        "因为咱老谷歌一个猛子扎进数学圈，带着自家AI杀过来了"
-      ],
-      "url": "https://www.36kr.com/p/4085948825676164",
-      "source": "36kr.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-11-26T03:51:31Z"
-    },
-    {
-      "id": "adf9b95a37e2",
-      "title": "谷歌研究院发布6篇由AI完成的数学论文，包含数论、博弈论、图论_新浪财经",
-      "summary": "其中一篇改进了固定特征有限域上离散对数问题的严格时间上界，但这类小特征有限域早在 2014 年之后便已退出密码学实用范畴，并不涉及当前主流的素数域或椭圆曲线加密体系；另一篇面向通信复杂度中的对数秩猜想（Log-Rank conjecture），宣称首次“微幅”（甚至不是小幅）突破了困扰学界十余年的根号级壁垒，离彻底解决猜想还有很远。\n\n最后一篇则针对图论中 1964 年提出的弗兰克·哈拉里（Fra...",
-      "highlights": [
-        "其中一篇改进了固定特征有限域上离散对数问题的严格时间上界，但这类小特征有限域早在 2014 年之后便已退出密码学实用范畴，并不涉及当前主流的素数域或椭圆曲线加密体系；另一篇面向通信复杂度中的对数秩猜想（Log-Rank conjecture），宣称首次“微幅”（甚至不是小幅）突破了困扰学界十余年的根号级壁垒，离彻底解决猜想还有很远",
-        "最后一篇则针对图论中 1964 年提出的弗兰克·哈拉里（Frank Harary）边重构猜想（edge reconstruction conjecture），将猜想成立所需的图边密度条件从超线性放宽到了顶点数的线性倍数级别",
-        "4001102288 欢迎批评指正"
-      ],
-      "url": "https://t.cj.sina.cn/articles/view/1654203637/629924f5020018gcf",
-      "source": "t.cj.sina.cn",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-11-26T03:13:27Z"
-    },
-    {
-      "id": "78af20da024b",
-      "title": "What are AI chips, and what’s so special about Nvidia’s? | National News | U.S. News",
-      "summary": "These foundation models, exemplified by Google’s Gemini, Anthropic’s Claude Fable and OpenAI’s GPT Astra, are very large neural networks that can reason, write software code and analyze information in...",
-      "highlights": [
-        "These foundation models, exemplified by Google’s Gemini, Anthropic’s Claude Fable and OpenAI’s GPT Astra, are very large neural networks that can reason, write software code and analyze information in response to plain language instructions. The companies working on foundation model training are betting that the best models will automate much of the world’s information work and generate enormous economic returns. [...] The growth of these new transformer models has also led to the current boom of generative AI companies, including U.S.-based companies OpenAI, Anthropic, Meta, Google and xAI, as well as Chinese companies such as DeepSeek, Alibaba and Baidu. Each of these companies is actively focused on building large data centers composed of high-end GPUs to train next-generation foundation models. [...] Because Nvidia had spent years building CUDA and the software around it, it was positioned to benefit more than anyone. Competitors, including AMD, which also makes GPUs, and Google, which designs its own AI chips, called tensor processing units, have since built strong alternatives."
-      ],
-      "url": "https://www.usnews.com/news/national-news/articles/2026-11-26/what-are-ai-chips-and-whats-so-special-about-nvidias",
-      "source": "usnews.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-11-25T16:43:00Z"
-    },
-    {
-      "id": "f60a979ca5b6",
-      "title": "金融汪 on X: \"看我的Substack的文章https://jinrongwang.substack.com/p/aiai?r=93s8ia&utm_medium=ios 【英伟达面临的竞争态势及其扶持的AI生态规模…\"",
-      "summary": "# 金融汪 on X: \"看我的Substack的文章 【英伟达面临的竞争态势及其扶持的AI生态规模…\"\n\n看我的Substack的文章\n【英伟达面临的竞争态势及其扶持的AI生态规模】\n“在已公布的、计划于 2026 年或之后部署的前沿实验室计算容量协议（共约 43.86 GW）中，英伟达 GPU 的占比骤降至 28%（12.11 GW），其余 72% 的市场已被竞争对手瓜分(加速芯片主要包含通用...",
-      "highlights": [
-        "# 金融汪 on X: \"看我的Substack的文章 【英伟达面临的竞争态势及其扶持的AI生态规模…\"",
-        "看我的Substack的文章",
-        "【英伟达面临的竞争态势及其扶持的AI生态规模】"
-      ],
-      "url": "https://x.com/yuyy614893671/status/2125986195406786609",
-      "source": "x.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-26T16:13:02Z"
-    },
-    {
-      "id": "2e5efe4d513d",
-      "title": "人工智能(AI)数据中心业界因贷款和企业公开(IPO)市场的同时萎缩,资金筹措面临困难。 由于美国加强AI半导体出口管制,亚洲银行接连中断或重新讨论与中国大技术相关的数十亿美元规模的数据中心融资。 随.. - MK",
-      "summary": "上市市场也出现了异常现象。 《金融时报》(FT)当天报道说,NVIDIA投资的英国数据中心企业Nscale正在讨论推迟IPO,暂时维持非上市状态的方案。 Enscale首席执行官(CEO)乔希•佩恩在前一天的全体职员会议上表示:\"考虑到到目前为止确保的资金,短期内可能会成为非上市企业。\" 只是维持了尽快上市的目标。\n\n今年9月向纽约证券交易所(NYSE)申请上市的Nscale的目标企业价值为350...",
-      "highlights": [
-        "上市市场也出现了异常现象",
-        "《金融时报》(FT)当天报道说,NVIDIA投资的英国数据中心企业Nscale正在讨论推迟IPO,暂时维持非上市状态的方案",
-        "Enscale首席执行官(CEO)乔希•佩恩在前一天的全体职员会议上表示:\"考虑到到目前为止确保的资金,短期内可能会成为非上市企业"
-      ],
-      "url": "https://www.mk.co.kr/cn/it/12219809",
-      "source": "mk.co.kr",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-26T20:56:40Z"
+      "publishedAt": "2026-11-26T05:09:11Z"
     }
   ]
 }
