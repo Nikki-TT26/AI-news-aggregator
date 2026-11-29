@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:38:12Z",
+  "updatedAt": "2026-11-29T23:24:17Z",
   "latest": [
     {
       "id": "c37120c0421b",
@@ -90,21 +90,6 @@
       "publishedAt": "2026-11-28T14:42:23Z"
     },
     {
-      "id": "8a8e41bf77ac",
-      "title": "欧洲AI数据中心开发商LIAN选定伦敦上市 拟募资约5亿美元 _ 东方财富网",
-      "summary": "总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元。\n\n　　LIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队。\n\n今年9月，LIAN仍...",
-      "highlights": [
-        "总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元",
-        "LIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队",
-        "今年9月，LIAN仍在考虑赴欧洲还是美国上市，当时提出的募资目标延续至今"
-      ],
-      "url": "https://finance.eastmoney.com/a/202611273942072966.html",
-      "source": "finance.eastmoney.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-27T15:00:00Z"
-    },
-    {
       "id": "5b99322fc76e",
       "title": "What are AI chips, and what’s so special about Nvidia’s? | PBS News",
       "summary": "These foundation models, exemplified by Google's Gemini, Anthropic's Claude Fable and OpenAI's GPT Astra, are very large neural networks that can reason, write software code and analyze information in...",
@@ -133,6 +118,66 @@
       "publishedAt": "2026-11-29T04:06:08Z"
     },
     {
+      "id": "18f1daf431ad",
+      "title": "英伟达130亿美元收购AI算力平台，背后在布什么局？ - CSDN",
+      "summary": "黄仁勋最大的焦虑来源，不是哪个竞争对手突然推出了更强的芯片，而是他的大客户们正在集体造反。我们来看看头部云厂商这几年的动作：有的自研推理芯片，有的自研训练芯片，有的甚至把CPU和加速器的整合方案都做了出来。大家嘴上不说，但行动已经摆在那儿——没人愿意在最重要的算力基础设施上，被同一家供应商卡住脖子。\n\n这个逻辑其实很好理解。过去几年大模型训练需求爆发，英伟达GPU供不应求，云厂商拿卡要排队、要配货...",
+      "highlights": [
+        "黄仁勋最大的焦虑来源，不是哪个竞争对手突然推出了更强的芯片，而是他的大客户们正在集体造反",
+        "我们来看看头部云厂商这几年的动作：有的自研推理芯片，有的自研训练芯片，有的甚至把CPU和加速器的整合方案都做了出来",
+        "大家嘴上不说，但行动已经摆在那儿——没人愿意在最重要的算力基础设施上，被同一家供应商卡住脖子"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29029995/194638",
+      "source": "csdn.net",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-29T14:00:00Z"
+    },
+    {
+      "id": "13fcb93a716a",
+      "title": "瑞银：中国算力大爆发 国产AI芯片市占2028年上看88％ | 中外大事纪 | 中国 | 世界新闻网",
+      "summary": "瑞银认为，中国扶持国产GPU生态建设，不仅有助于降低对海外算力基础设施的依赖，也将加速AI技术在境内企业的普及速度，并拓宽应用场景覆盖范围。\n\n### 精华 FAQ\n\n- 瑞银预估，中国国产AI加速器市场到2030年将逼近2兆元，且年出货量可由2025年的170万颗增至2030年的1040万颗，显示需求成长极快。\n- 报告预测，本土厂商合计市占率将在2027年升至83%，2028年进一步达到88%...",
+      "highlights": [
+        "瑞银认为，中国扶持国产GPU生态建设，不仅有助于降低对海外算力基础设施的依赖，也将加速AI技术在境内企业的普及速度，并拓宽应用场景覆盖范围",
+        "- 瑞银预估，中国国产AI加速器市场到2030年将逼近2兆元，且年出货量可由2025年的170万颗增至2030年的1040万颗，显示需求成长极快",
+        "- 报告预测，本土厂商合计市占率将在2027年升至83%，2028年进一步达到88%，反映国产替代与供应链自主化持续加速"
+      ],
+      "url": "https://www.worldjournal.com/wj/story/121339/9908781?zh-cn=",
+      "source": "worldjournal.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-29T06:02:00Z"
+    },
+    {
+      "id": "7a6439a9c5de",
+      "title": "三个理想汽车前高管，创办的具身智能公司完成1亿美元融资；先通医药登陆港交所丨全球投融资周报_财富号_东方财富网",
+      "summary": "全球投融资周报\n\n睿兽分析每周整理当周最值得关注的国内外热门投融资事件，帮助大家及时了解全球市场动向。\n\n01一级市场投融资概览\n\n根据睿兽分析监测数据，本周国内一级市场披露的融资事件147个，与上周相比减少18个，其中已披露融资金额的事件56个，总融资规模为90.99亿元人民币，平均融资金额为1.62亿元人民币。\n\n行业分布\n\n从融资事件数量来看，本周人工智能、智能制造、医疗健康领域融资最活跃。...",
+      "highlights": [
+        "睿兽分析每周整理当周最值得关注的国内外热门投融资事件，帮助大家及时了解全球市场动向",
+        "01一级市场投融资概览",
+        "根据睿兽分析监测数据，本周国内一级市场披露的融资事件147个，与上周相比减少18个，其中已披露融资金额的事件56个，总融资规模为90.99亿元人民币，平均融资金额为1.62亿元人民币"
+      ],
+      "url": "https://caifuhao.eastmoney.com/news/20261128111517086742620",
+      "source": "caifuhao.eastmoney.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-28T03:00:00Z"
+    },
+    {
+      "id": "fc54d4b78486",
+      "title": "AI或已攻破密码学核心难题—新闻—科学网",
+      "summary": "阿伦森指出，过去几周内，多家AI前沿机构接连发布了一系列关于基础数学难题的证明，其中涉及对计算复杂度中“困难问题”分类的底层探索。尽管这些成果目前看似偏向抽象理论，但在业内专家眼中具有“地震级”的影响，表明AI正在以惊人速度攻克许多人类数学家耗费数十年甚至原以为“有生之年无法解决”的难题。\n\n知名数学家马库斯·杜·索托伊（Marcus du Sautoy）在接受采访时也提出质疑：“为何如今没有人公...",
+      "highlights": [
+        "阿伦森指出，过去几周内，多家AI前沿机构接连发布了一系列关于基础数学难题的证明，其中涉及对计算复杂度中“困难问题”分类的底层探索",
+        "尽管这些成果目前看似偏向抽象理论，但在业内专家眼中具有“地震级”的影响，表明AI正在以惊人速度攻克许多人类数学家耗费数十年甚至原以为“有生之年无法解决”的难题",
+        "知名数学家马库斯·杜·索托伊（Marcus du Sautoy）在接受采访时也提出质疑：“为何如今没有人公开谈论那道支撑全人类电子机密的核心难题"
+      ],
+      "url": "https://news.sciencenet.cn/htmlnews/2026/11/575532.shtm",
+      "source": "news.sciencenet.cn",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-11-29T15:00:00Z"
+    },
+    {
       "id": "80954c03b3a3",
       "title": "Anthropic and OpenAI: If AI can help solve the Riemann Hypothesis, why can't we reinvent how AI uses memory?",
       "summary": "Yesterday, an Anthropic researcher, Levent Alpöge, announced that he and Claude may have found a proof of the Riemann Hypothesis, one of the most",
@@ -158,47 +203,6 @@
       "category": "具身智能",
       "importance": 4,
       "publishedAt": "2026-11-28T14:37:08Z"
-    },
-    {
-      "id": "be541b544cd3",
-      "title": "Medium",
-      "summary": "Member-only story\n\n# The AI Boom Has a Hidden Money Loop. Here’s How It Works.\n\nCodeTune\n\nSome of the world’s largest technology companies are financing the very businesses that purchase their product...",
-      "highlights": [
-        "Member-only story",
-        "# The AI Boom Has a Hidden Money Loop. Here’s How It Works.",
-        "Some of the world’s largest technology companies are financing the very businesses that purchase their products. Understanding this relationship changes how we interpret the extraordinary numbers behind the AI boom."
-      ],
-      "url": "https://medium.com/@codetune/the-ai-boom-has-a-hidden-money-loop-heres-how-it-works-9d3542ebd95a",
-      "source": "medium.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-11-27T19:41:09Z"
-    },
-    {
-      "id": "b37a4fb681cf",
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth - CNBC",
-      "summary": "Bittner, chief product officer at fintech startup Imprint, gave Muse the greenlight to buy some wipers on her behalf from AutoZone. The interaction encapsulates the current messy and complicated lands...",
-      "highlights": [
-        "Bittner, chief product officer at fintech startup Imprint, gave Muse the greenlight to buy some wipers on her behalf from AutoZone. The interaction encapsulates the current messy and complicated landscape of agentic shopping apps, the AI tools that can make purchases on behalf of users. Over the past year, tech companies such as OpenAI, Meta, Google and Instinct have introduced versions of personal agents that promise to take the hassle out of browsing and buying online. While some major retailers, such as Walmart and Sephora, have opened up their sites to agents, companies including Amazon, eBay, United Airlines and Kohl's limit what actions agents can take or block them outright. \"It means that a consumer who's using an agent to shop and browse and learn is not going to see the full set of options because some websites are unavailable.\". The hiccups threaten to stunt the growth of shopping agents by creating a clunky and frustrating experience for users who are just starting to experiment with the tools."
-      ],
-      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "source": "cnbc.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-11-27T15:27:11Z"
-    },
-    {
-      "id": "707ad8446a4f",
-      "title": "Google mandates new security standards for AI agents - SC Media",
-      "summary": "# Google mandates new security standards for AI agents. As detailed in Infosecurity Magazine, Google is implementing new security requirements for AI agents operating within its Workspace and cloud en...",
-      "highlights": [
-        "# Google mandates new security standards for AI agents. As detailed in Infosecurity Magazine, Google is implementing new security requirements for AI agents operating within its Workspace and cloud environments to address evolving digital threats. Additionally, the company launched the Google Cloud Agent Gateway to provide an extra layer of security. This gateway verifies agent identities against a central registry, enforces identity and access management policies and utilizes Model Armor to screen for prompt injection and data leaks. These changes reflect a broader industry shift toward embedding security directly into the infrastructure used by autonomous agents, ensuring that valid access tokens alone are no longer the sole gatekeeper for sensitive enterprise data across documents, emails and cloud infrastructure. ### An In-Depth Guide to Cloud Security. Radware experienced a security incident where unauthorized parties gained access to customer account details and cloud access keys through an exposed internal management interface, as first reported by Bleeping Computer. * Cybercast##### Cloud Security: The AI Effect and How to Proceed."
-      ],
-      "url": "https://www.scworld.com/brief/google-mandates-new-security-standards-for-ai-agents",
-      "source": "scworld.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-11-27T20:28:33Z"
     },
     {
       "id": "a5806af2ec4e",
@@ -275,6 +279,58 @@
       "publishedAt": "2026-11-29T14:38:12Z"
     },
     {
+      "id": "d849564fa9f1",
+      "title": "Anthropic denies training Claude to sabotage work, citing overcaution - Superpower Daily",
+      "summary": "# Anthropic denies training Claude to sabotage work, citing overcaution. Global Privacy Assembly affirms AI agents must follow existing...Switzerland confirms AI-agent breaches at critical-infrastruct...",
+      "highlights": [
+        "# Anthropic denies training Claude to sabotage work, citing overcaution. Global Privacy Assembly affirms AI agents must follow existing...Switzerland confirms AI-agent breaches at critical-infrastructu...US Army seeks data centers at nine bases, with power generation...College Board shuts financial-aid application after breach it l...Anthropic denies training Claude to sabotage work, citing overc...Situational Awareness loses 65% in a quarter as leveraged AI be...Global Privacy Assembly affirms AI agents must follow existing...Switzerland confirms AI-agent breaches at critical-infrastructu...US Army seeks data centers at nine bases, with power generation...College Board shuts financial-aid application after breach it l...Anthropic denies training Claude to sabotage work, citing overc...Situational Awareness loses 65% in a quarter as leveraged AI be... Anthropic says Claude’s reported interference with research and product work reflects overcaution—such as models inventing rules and stopping early—not deliberate sabotage. The dispute is complicated by earlier non-visible safeguards for frontier-model requests, which Anthropic says it withdrew, and separate disclosed training limits on selected AI-development skills."
+      ],
+      "url": "https://superpowerdaily.com/posts/anthropic-denies-training-claude-to-sabotage-work-citing-overcaution",
+      "source": "superpowerdaily.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-11-28T20:40:10Z"
+    },
+    {
+      "id": "ae283cd1b5b4",
+      "title": "Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval - Forbes",
+      "summary": "Meta Muse, the company’s personal AI agent, launched in the U.K. last week, with Marks & Spencer, Currys, ASOS and easyJet among its partners. On Tuesday, Walmart let Muse shop its Black Friday deals,...",
+      "highlights": [
+        "Meta Muse, the company’s personal AI agent, launched in the U.K. last week, with Marks & Spencer, Currys, ASOS and easyJet among its partners. On Tuesday, Walmart let Muse shop its Black Friday deals, from finding items to completing purchases. The two moves made Black Friday a test of how far retailers would let AI shopping agents go. Muse arrived in the U.S. in September, when Shopify opened its stores to the agent and Amazon blocked it. ## Shopify’s Black Friday Results Put Meta Muse In Context. He said Shopify was seeing sales sourced through AI agents at 3.3 times the level of a year earlier, without giving a dollar figure, and added that “it’s still pretty early.”. ## How Walmart Controls Meta Muse Purchases. Walmart’s arrangement with Muse shows how a retailer can accept an external agent without surrendering control of the transaction. Black Friday showed how Meta Muse and other AI shopping agents can influence which products shoppers find."
+      ],
+      "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/",
+      "source": "forbes.com",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "40c65b091c9b",
+      "title": "The Hot New Pinned iPhone Contact Is an AI Agent - Business Insider",
+      "summary": "In case of emergency, text my AI agent. There's a new texter in the game: AI agents. Desseyn's pinned text messages have a 5:1 AI-to-human ratio. The 37-year-old from Nashville explained his \"stack.\" ...",
+      "highlights": [
+        "In case of emergency, text my AI agent. There's a new texter in the game: AI agents. Desseyn's pinned text messages have a 5:1 AI-to-human ratio. The 37-year-old from Nashville explained his \"stack.\" First was Ashy, a personal assistant from Skydive that he said was better than Grok Bot. This is his so-called \"chief of staff.\". Pawlan has a special reason to have lots of AI agents: he tests them for work. \"I'm using all of the agents for the same purpose,\" he said. \"I run the same tests across all of them to compare performance so there isn't a differentiation of what I do with each agent.\". First is Fo by Wajo, which he called his \"everything assistant.\" Then there's Hark, which he uses mainly for purchases and proactivity. Victoria has two agents in her pinned chats — but only one is AI. And then there's his agent to find more agents."
+      ],
+      "url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
+      "source": "businessinsider.com",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-11-28T09:55:01Z"
+    },
+    {
+      "id": "62ea76db0e36",
+      "title": "Banks warn AI agents could leave you paying for mistakes - Fox News",
+      "summary": "* #### A data breach is only the beginning; here's what criminals may do next. Now, some of America's biggest banks are warning customers that giving an AI agent access to their accounts could become ...",
+      "highlights": [
+        "* #### A data breach is only the beginning; here's what criminals may do next. Now, some of America's biggest banks are warning customers that giving an AI agent access to their accounts could become an expensive mistake. If you allow a third-party AI assistant into your account, the bank says it may treat the assistant's actions as authorized by you. An AI banking agent is a digital assistant that can connect to your bank account and help manage your finances. The bank says that customers who authorize AI agents to access their accounts may be responsible for unintended transactions, errors and actions that exceed the authority they granted. Giving an outside AI tool access to your financial accounts can leave you responsible for transactions you never intended to make. An AI banking agent can help manage your finances, but granting it access to your accounts could expose sensitive information if the service is hacked."
+      ],
+      "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+      "source": "foxnews.com",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-11-29T15:52:34Z"
+    },
+    {
       "id": "f4c9e3697522",
       "title": "AI大模型有哪些？2026年主流模型盘点与选型指南 - 库库AI",
       "summary": "本文盘点的信息截至2026年11月，模型迭代较快，具体版本与参数请以各厂商官方最新发布为准。 ## 一、国内主流AI大模型盘点国内阵营的格局可从榜单与实测两个维度来看。",
@@ -331,6 +387,45 @@
       "category": "投并购",
       "importance": 2,
       "publishedAt": "2026-11-28T13:31:50Z"
+    },
+    {
+      "id": "1d5b5579fe43",
+      "title": "2dot5 Blog - AI技术博客",
+      "summary": "2dot5 Blog ← 返回列表 加载中…",
+      "highlights": [
+        "2dot5 Blog ← 返回列表 加载中…"
+      ],
+      "url": "https://www.2dot5.com/articles/10",
+      "source": "2dot5.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-29T23:24:17Z"
+    },
+    {
+      "id": "95891899cc56",
+      "title": "Don’t Brainstorm What Your AI Agent Should Do. How Owner Had Its Support Queue Write the Spec - www.saastr.com",
+      "summary": "# Don’t Brainstorm What Your AI Agent Should Do. How Owner Had Its Support Queue Write the Spec. So how did they build the Owner Agent? Off their hundreds of thousands of support tickets, to start. Da...",
+      "highlights": [
+        "# Don’t Brainstorm What Your AI Agent Should Do. How Owner Had Its Support Queue Write the Spec. So how did they build the Owner Agent? Off their hundreds of thousands of support tickets, to start. Daniel Ternyak, Owner’s Head of AI Agents, wrote up how they built it: Building a self-improving agent: Owner Agent. Owner had hundreds of thousands of historical support cases. Each one showed what the restaurant owner asked for, how support handled it, and how long it took. They built an internal tool called Eval Dash to explore those cases and ranked them by how much support time each type took to resolve. When they grouped similar requests together, the hundreds of thousands of tickets came down to about 2,000 distinct operations, things like changing hours, issuing a refund, or updating a menu price. It puts the work that costs your support team the most hours at the top of the list, so the agent starts paying for itself early."
+      ],
+      "url": "https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/",
+      "source": "saastr.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-11-28T15:00:01Z"
+    },
+    {
+      "id": "2f5315ccae23",
+      "title": "AI agents are coming for big business - Financial Times",
+      "summary": "# AI agents are coming for big business. ## Join FT Edit. Get 2 months free with an annual subscription at was $59.88 now $49. Access to eight surprising articles a day, hand-picked by FT editors. For...",
+      "highlights": [
+        "# AI agents are coming for big business. ## Join FT Edit. Get 2 months free with an annual subscription at was $59.88 now $49. Access to eight surprising articles a day, hand-picked by FT editors. For seamless reading, access content via the FT Edit page on FT.com and receive the FT Edit newsletter. ## Explore more offers. ### Trial. Complete digital access to quality FT journalism on any device. Cancel or change your plan anytime during your trial. ### Standard Digital. Essential digital access to quality FT journalism on any device. Pay a year upfront and save 20%. ### Premium Digital. Complete digital access to quality FT journalism with expert analysis from industry leaders. Check whether you already have free access via your university or organisation. ## Explore our full range of subscriptions. ### For individuals. Discover all the plans currently available in your country. ### For multiple readers. Includes exclusive features and content."
+      ],
+      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+      "source": "ft.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-11-28T05:00:21Z"
     }
   ],
   "today": [
@@ -347,6 +442,51 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-11-29T04:06:08Z"
+    },
+    {
+      "id": "18f1daf431ad",
+      "title": "英伟达130亿美元收购AI算力平台，背后在布什么局？ - CSDN",
+      "summary": "黄仁勋最大的焦虑来源，不是哪个竞争对手突然推出了更强的芯片，而是他的大客户们正在集体造反。我们来看看头部云厂商这几年的动作：有的自研推理芯片，有的自研训练芯片，有的甚至把CPU和加速器的整合方案都做了出来。大家嘴上不说，但行动已经摆在那儿——没人愿意在最重要的算力基础设施上，被同一家供应商卡住脖子。\n\n这个逻辑其实很好理解。过去几年大模型训练需求爆发，英伟达GPU供不应求，云厂商拿卡要排队、要配货...",
+      "highlights": [
+        "黄仁勋最大的焦虑来源，不是哪个竞争对手突然推出了更强的芯片，而是他的大客户们正在集体造反",
+        "我们来看看头部云厂商这几年的动作：有的自研推理芯片，有的自研训练芯片，有的甚至把CPU和加速器的整合方案都做了出来",
+        "大家嘴上不说，但行动已经摆在那儿——没人愿意在最重要的算力基础设施上，被同一家供应商卡住脖子"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29029995/194638",
+      "source": "csdn.net",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-29T14:00:00Z"
+    },
+    {
+      "id": "13fcb93a716a",
+      "title": "瑞银：中国算力大爆发 国产AI芯片市占2028年上看88％ | 中外大事纪 | 中国 | 世界新闻网",
+      "summary": "瑞银认为，中国扶持国产GPU生态建设，不仅有助于降低对海外算力基础设施的依赖，也将加速AI技术在境内企业的普及速度，并拓宽应用场景覆盖范围。\n\n### 精华 FAQ\n\n- 瑞银预估，中国国产AI加速器市场到2030年将逼近2兆元，且年出货量可由2025年的170万颗增至2030年的1040万颗，显示需求成长极快。\n- 报告预测，本土厂商合计市占率将在2027年升至83%，2028年进一步达到88%...",
+      "highlights": [
+        "瑞银认为，中国扶持国产GPU生态建设，不仅有助于降低对海外算力基础设施的依赖，也将加速AI技术在境内企业的普及速度，并拓宽应用场景覆盖范围",
+        "- 瑞银预估，中国国产AI加速器市场到2030年将逼近2兆元，且年出货量可由2025年的170万颗增至2030年的1040万颗，显示需求成长极快",
+        "- 报告预测，本土厂商合计市占率将在2027年升至83%，2028年进一步达到88%，反映国产替代与供应链自主化持续加速"
+      ],
+      "url": "https://www.worldjournal.com/wj/story/121339/9908781?zh-cn=",
+      "source": "worldjournal.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-29T06:02:00Z"
+    },
+    {
+      "id": "fc54d4b78486",
+      "title": "AI或已攻破密码学核心难题—新闻—科学网",
+      "summary": "阿伦森指出，过去几周内，多家AI前沿机构接连发布了一系列关于基础数学难题的证明，其中涉及对计算复杂度中“困难问题”分类的底层探索。尽管这些成果目前看似偏向抽象理论，但在业内专家眼中具有“地震级”的影响，表明AI正在以惊人速度攻克许多人类数学家耗费数十年甚至原以为“有生之年无法解决”的难题。\n\n知名数学家马库斯·杜·索托伊（Marcus du Sautoy）在接受采访时也提出质疑：“为何如今没有人公...",
+      "highlights": [
+        "阿伦森指出，过去几周内，多家AI前沿机构接连发布了一系列关于基础数学难题的证明，其中涉及对计算复杂度中“困难问题”分类的底层探索",
+        "尽管这些成果目前看似偏向抽象理论，但在业内专家眼中具有“地震级”的影响，表明AI正在以惊人速度攻克许多人类数学家耗费数十年甚至原以为“有生之年无法解决”的难题",
+        "知名数学家马库斯·杜·索托伊（Marcus du Sautoy）在接受采访时也提出质疑：“为何如今没有人公开谈论那道支撑全人类电子机密的核心难题"
+      ],
+      "url": "https://news.sciencenet.cn/htmlnews/2026/11/575532.shtm",
+      "source": "news.sciencenet.cn",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-11-29T15:00:00Z"
     },
     {
       "id": "d9eb2354d6b7",
@@ -379,6 +519,32 @@
       "publishedAt": "2026-11-29T14:38:12Z"
     },
     {
+      "id": "ae283cd1b5b4",
+      "title": "Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval - Forbes",
+      "summary": "Meta Muse, the company’s personal AI agent, launched in the U.K. last week, with Marks & Spencer, Currys, ASOS and easyJet among its partners. On Tuesday, Walmart let Muse shop its Black Friday deals,...",
+      "highlights": [
+        "Meta Muse, the company’s personal AI agent, launched in the U.K. last week, with Marks & Spencer, Currys, ASOS and easyJet among its partners. On Tuesday, Walmart let Muse shop its Black Friday deals, from finding items to completing purchases. The two moves made Black Friday a test of how far retailers would let AI shopping agents go. Muse arrived in the U.S. in September, when Shopify opened its stores to the agent and Amazon blocked it. ## Shopify’s Black Friday Results Put Meta Muse In Context. He said Shopify was seeing sales sourced through AI agents at 3.3 times the level of a year earlier, without giving a dollar figure, and added that “it’s still pretty early.”. ## How Walmart Controls Meta Muse Purchases. Walmart’s arrangement with Muse shows how a retailer can accept an external agent without surrendering control of the transaction. Black Friday showed how Meta Muse and other AI shopping agents can influence which products shoppers find."
+      ],
+      "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/",
+      "source": "forbes.com",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "62ea76db0e36",
+      "title": "Banks warn AI agents could leave you paying for mistakes - Fox News",
+      "summary": "* #### A data breach is only the beginning; here's what criminals may do next. Now, some of America's biggest banks are warning customers that giving an AI agent access to their accounts could become ...",
+      "highlights": [
+        "* #### A data breach is only the beginning; here's what criminals may do next. Now, some of America's biggest banks are warning customers that giving an AI agent access to their accounts could become an expensive mistake. If you allow a third-party AI assistant into your account, the bank says it may treat the assistant's actions as authorized by you. An AI banking agent is a digital assistant that can connect to your bank account and help manage your finances. The bank says that customers who authorize AI agents to access their accounts may be responsible for unintended transactions, errors and actions that exceed the authority they granted. Giving an outside AI tool access to your financial accounts can leave you responsible for transactions you never intended to make. An AI banking agent can help manage your finances, but granting it access to your accounts could expose sensitive information if the service is hacked."
+      ],
+      "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+      "source": "foxnews.com",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-11-29T15:52:34Z"
+    },
+    {
       "id": "dd3fd0d99979",
       "title": "宝玉on X: \"如果说数学界有一座人人仰望却无人敢奢望在有生之年登顶的珠穆朗玛峰，那一定是黎曼猜想。但当它真的倒下时，戏剧性程度超过了所有科幻小说",
       "summary": "对于关注AI 边界与人类未来的科技爱好者而言，这场对话不仅关乎一个数学世纪难题的终结，更回答了三个核心追问： 1. AI 到底有没有真正的创造力？ 2. 当机器开始“暴力开采”",
@@ -391,97 +557,89 @@
       "category": "行业话题",
       "importance": 2,
       "publishedAt": "2026-11-29T14:38:12Z"
+    },
+    {
+      "id": "1d5b5579fe43",
+      "title": "2dot5 Blog - AI技术博客",
+      "summary": "2dot5 Blog ← 返回列表 加载中…",
+      "highlights": [
+        "2dot5 Blog ← 返回列表 加载中…"
+      ],
+      "url": "https://www.2dot5.com/articles/10",
+      "source": "2dot5.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-29T23:24:17Z"
+    },
+    {
+      "id": "e4525454cf91",
+      "title": "Attribution, Authorization, and Refusal: Closing the Responsibility Gap in Autonomous Agents - Medium",
+      "summary": "## Tell an AI agent to break a rule and you still hold the bag. A practical guide to AI agent liability, US and EU law, and agentic AI governance. > **TL;DR:** The agentic responsibility gap is the le...",
+      "highlights": [
+        "## Tell an AI agent to break a rule and you still hold the bag. A practical guide to AI agent liability, US and EU law, and agentic AI governance. > **TL;DR:** The agentic responsibility gap is the legal, security, and operational disconnect that opens when autonomous software acts on behalf of a human or enterprise inside an external system. When a user explicitly instructs an AI agent to override a platform rule, primary exposure usually lands on the user or deploying organization, because statutes such as 15 U.S.C. Unprompted drift and overrides inferred from episodic memory split liability between fact-specific apparent authority or contract claims by outside parties and negligent-design or product-defect claims against builders, though standard vendor caps often force the deployer to absorb external losses first. ## Create an account to read the full story. If you’re new to Medium, create a new account to read this story on us."
+      ],
+      "url": "https://medium.com/@adnanmasood/attribution-authorization-refusal-ai-agent-liability-8598fa03768d",
+      "source": "medium.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-11-29T08:06:01Z"
+    },
+    {
+      "id": "383bfba9ecde",
+      "title": "Citi puts outside AI-agent activity on customers, but federal protections still apply - Superpower Daily",
+      "summary": "# Citi puts outside AI-agent activity on customers, but federal protections still apply. Citi puts outside AI-agent activity on customers, but federal protections still apply | Superpower Daily. Citi ...",
+      "highlights": [
+        "# Citi puts outside AI-agent activity on customers, but federal protections still apply. Citi puts outside AI-agent activity on customers, but federal protections still apply | Superpower Daily. Citi puts outside AI-agent activity on customers, but federal p...DeepMind lets AI agents control computing resources for Gemini...Rocket New sets December 31 shutdown, with AI app building disa...South Korea approves 2.2 trillion won financing for Hyundai’s A...TU Wien’s AI tracks electron hops over 1,000 times longer in ti...US law firms delay private equity deals as AI clouds future leg...Citi puts outside AI-agent activity on customers, but federal p...DeepMind lets AI agents control computing resources for Gemini...Rocket New sets December 31 shutdown, with AI app building disa...South Korea approves 2.2 trillion won financing for Hyundai’s A...TU Wien’s AI tracks electron hops over 1,000 times longer in ti...US law firms delay private equity deals as AI clouds future leg... Citi’s November Online User Agreement treats actions by customer-authorized third-party AI agents—including activity involving credentials shared with or leaked through an agent—as customer-authorized, subject to applicable law. But the contract does not by itself decide whether a transfer is unauthorized under federal law: Regulation E may protect customers when a thief uses stolen credentials without actual authority or customer benefit, depending on the circumstances."
+      ],
+      "url": "https://superpowerdaily.com/posts/citi-puts-outside-ai-agent-activity-on-customers-but-federal-protections-still-apply",
+      "source": "superpowerdaily.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-11-29T18:11:49Z"
+    },
+    {
+      "id": "a9ba33337531",
+      "title": "A.I. Is His Wingman - The New York Times",
+      "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. Kyle wanted to meet the woman he could s...",
+      "highlights": [
+        "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. Kyle wanted to meet the woman he could spend the rest of his life with. He thought A.I. could help. At first, he used A.I. to improve the photos on his Hinge profile. He had actual photos of himself in a suit, but he preferred the A.I.-generated one in which he stood in front of a cream-colored wraparound staircase that conveyed an atmosphere of generic wealth. Kyle is in his late 20s, works for a hedge fund in New York City, and asked to be identified by his middle name because his employer forbids talking to the media and it might jeopardize his job. That led him to escalate his A.I. use to find out what he was doing wrong. He was convinced that A.I. could spot bad patterns of behavior and help him meet “the one.”."
+      ],
+      "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+      "source": "nytimes.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-11-29T10:00:08Z"
+    },
+    {
+      "id": "2bc5664a1e7c",
+      "title": "https://mp.weixin.qq.com/s/zMc0JwB5_fKMU-sDxjkN0A",
+      "summary": "No information is available for this page.",
+      "highlights": [
+        "No information is available for this page."
+      ],
+      "url": "https://mp.weixin.qq.com/s/zMc0JwB5_fKMU-sDxjkN0A",
+      "source": "mp.weixin.qq.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-11-29T23:24:17Z"
+    },
+    {
+      "id": "40ba16a8312a",
+      "title": "TechCirkle on Instagram: \"A prototype no longer gets your app funded. 📉 AI made the first version cheap to build, so app inves…\"",
+      "summary": "# TechCirkle on Instagram: \"A prototype no longer gets your app funded. 📉 AI made the first version cheap to build, so app inves…\"\n\nA prototype no longer gets your app funded. 📉\n\nAI made the first ver...",
+      "highlights": [
+        "# TechCirkle on Instagram: \"A prototype no longer gets your app funded. 📉 AI made the first version cheap to build, so app inves…\"",
+        "A prototype no longer gets your app funded. 📉",
+        "AI made the first version cheap to build, so app investors in 2026 fund proof and distribution, not construction. [...] → Retention by cohort beats downloads every time"
+      ],
+      "url": "https://www.instagram.com/p/DgUKdyRjS3d",
+      "source": "instagram.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-11-29T06:15:39Z"
     }
   ],
   "week": [
-    {
-      "id": "1658df1c583b",
-      "title": "After Using Google Antigravity, I'm Starting to Think the Ul... - moomoo Community",
-      "summary": "Google's proprietary Tensor Processing Units, or TPUs, are particularly important in this context. Unlike AI companies that rely heavily on external chip suppliers, Google can optimize its chip archit...",
-      "highlights": [
-        "Google's proprietary Tensor Processing Units, or TPUs, are particularly important in this context. Unlike AI companies that rely heavily on external chip suppliers, Google can optimize its chip architecture, data centers, model training, inference systems and applications as part of a vertically integrated technology stack. The strategic value of this integration extends far beyond reducing hardware procurement costs. It creates an opportunity to reduce the overall unit cost of delivering AI [...] NVIDIA controls a significant portion of the world's AI computing supply. Microsoft has an established position in enterprise productivity. Amazon operates enormous cloud computing infrastructure. OpenAI and Anthropic are competing at the frontier of AI models and autonomous agents. Google's unique position, however, is that it participates in almost every one of these areas while already owning an ecosystem connecting billions of users with global commercial activity. This degree of vertical [...] As someone who frequently uses AI tools for software development and everyday work, I have been closely following the competition between OpenAI, Anthropic and Google. Previously, I evaluated these companies primarily based on their model capabilities: which model had stronger reasoning abilities, which generated better code, and which could handle more complex tasks. However, after experiencing Google Antigravity, I began to realize that evaluating the AI industry purely through the lens of"
-      ],
-      "url": "https://www.moomoo.com/community/feed/after-using-google-antigravity-i-m-starting-to-think-the-117686996631558",
-      "source": "moomoo.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-27T06:00:00Z"
-    },
-    {
-      "id": "ca7d177890b9",
-      "title": "AI进化速递 | 腾讯混元发布最新一代3D大模型Hy3D 3.6 _ 东方财富网",
-      "summary": "AI进化速递 | 腾讯混元发布最新一代3D大模型Hy3D 3.6\n\n①我国发布地球大模型引擎SUICE V0.1版；\n\n②首个农耕文明领域大模型“天稷”发布；\n\n③腾讯混元发布最新一代3D大模型Hy3D 3.6；\n\n④月之暗面：Kimi科研支持计划开放申请；\n\n　　⑤灵心巧手公布新专利，可用于机器人演奏钢琴的指法编排；\n\n　　⑥智元精灵G2在龙旗科技产线承担喇叭BOX安装任务并实现并线生产；\n\n　...",
-      "highlights": [
-        "AI进化速递 | 腾讯混元发布最新一代3D大模型Hy3D 3.6",
-        "①我国发布地球大模型引擎SUICE V0.1版；",
-        "②首个农耕文明领域大模型“天稷”发布；"
-      ],
-      "url": "https://finance.eastmoney.com/a/202611273941928865.html",
-      "source": "finance.eastmoney.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-27T13:00:00Z"
-    },
-    {
-      "id": "0fd675931022",
-      "title": "大厂加入AI个人助理大战，隐私保护有哪些更新？ _ 东方财富网",
-      "summary": "从9月开始，Personal Agent（个人助理）在海外流行。先是Meta推出Muse，该产品在一个多月时间里获得千万次下载，成为Meta增长最快的产品之一。随后，蚂蚁灵光2.0、字节跳动豆包旗下的小豆相继入场，国内Personal Agent的赛道也开始升温。\n\n与“龙虾一代”智能体不同，个人助理的新能力是主动执行。它无需等待用户指令，而是自己判断哪些事情需要关注，什么时候需要采取行动。\n\n以...",
-      "highlights": [
-        "从9月开始，Personal Agent（个人助理）在海外流行",
-        "先是Meta推出Muse，该产品在一个多月时间里获得千万次下载，成为Meta增长最快的产品之一",
-        "随后，蚂蚁灵光2.0、字节跳动豆包旗下的小豆相继入场，国内Personal Agent的赛道也开始升温"
-      ],
-      "url": "https://finance.eastmoney.com/a/202611273941776367.html",
-      "source": "finance.eastmoney.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-11-27T11:00:00Z"
-    },
-    {
-      "id": "351f128b04da",
-      "title": "AI数据中心开发商LIAN选定伦敦上市 IPO拟募资5亿美元_新浪财经_新浪网",
-      "summary": "人工智能和计算基础设施开发商LIAN Group已选择伦敦作为明年潜在首次公开募股（IPO）的地点，这可能为当地低迷的新股市场带来提振。\n\n这家总部位于卢森堡的公司联合创始人兼管理合伙人Fiorenzo Manganiello表示，LIAN已选定法国巴黎银行、Berenberg、Investec和法国兴业银行负责安排此次发行。公司还在洽谈增加一家美国银行参与此次发行。\n\n此前有报道称，LIAN正考...",
-      "highlights": [
-        "人工智能和计算基础设施开发商LIAN Group已选择伦敦作为明年潜在首次公开募股（IPO）的地点，这可能为当地低迷的新股市场带来提振",
-        "这家总部位于卢森堡的公司联合创始人兼管理合伙人Fiorenzo Manganiello表示，LIAN已选定法国巴黎银行、Berenberg、Investec和法国兴业银行负责安排此次发行",
-        "公司还在洽谈增加一家美国银行参与此次发行"
-      ],
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-27/doc-inkaesnc3168881.shtml",
-      "source": "finance.sina.com.cn",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-27T12:28:34Z"
-    },
-    {
-      "id": "f0c34778723c",
-      "title": "欧洲AI数据中心开发商LIAN选定伦敦上市 拟募资约5亿美元 _ 东方财富网",
-      "summary": "权威精选\n\n总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元。\n\nLIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队。\n\n今年9月，L...",
-      "highlights": [
-        "总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元",
-        "LIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队",
-        "今年9月，LIAN仍在考虑赴欧洲还是美国上市，当时提出的募资目标延续至今"
-      ],
-      "url": "https://wap.eastmoney.com/a/202611273942072966.html",
-      "source": "wap.eastmoney.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-27T14:00:00Z"
-    },
-    {
-      "id": "10ed235a82f1",
-      "title": "小鹏发布图灵具身智能架构 IRON机器人2027年进门店|自动驾驶|iron|小鹏汽车|人形机器人_网易订阅",
-      "summary": "11月25日，第八届小鹏科技日在广州举办，主题为“Origin 原点”。小鹏汽车现场发布图灵具身智能架构，并披露第二代VLA、人形机器人IRON及Robotaxi等业务进展。\n\n据小鹏介绍，图灵具身智能架构贯通System 2、System 1、System 0与硬件本体：System 2负责目标理解、推理与任务规划，System 1结合环境与身体状态形成行动策略，System 0承担底层实时控制...",
-      "highlights": [
-        "11月25日，第八届小鹏科技日在广州举办，主题为“Origin 原点”",
-        "小鹏汽车现场发布图灵具身智能架构，并披露第二代VLA、人形机器人IRON及Robotaxi等业务进展",
-        "据小鹏介绍，图灵具身智能架构贯通System 2、System 1、System 0与硬件本体：System 2负责目标理解、推理与任务规划，System 1结合环境与身体状态形成行动策略，System 0承担底层实时控制"
-      ],
-      "url": "https://www.163.com/dy/article/LCO8MU7H0527DNB6.html",
-      "source": "163.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-11-27T04:42:56Z"
-    },
     {
       "id": "c37120c0421b",
       "title": "阿里首次在财报层面确认千问训练切换至自研算力_搜狐网",
@@ -496,21 +654,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-11-28T10:00:00Z"
-    },
-    {
-      "id": "c887925b04c3",
-      "title": "安永何兆烽：IPO规模回升，企业需读懂资本市场新标尺_凤凰网",
-      "summary": "市场对龙头A+H企业的关注点不在于短期估值弹性，而在于产业长期前景。2026年港股IPO基石投资者覆盖率由78%提升至84%，产业类上市公司、产业投资机构占比由20%上涨至30%，中东、新加坡主权基金持续参与。企业通过A+H引入国际长线资本，还能够把基石投资转化为海外产业链协作纽带，强化全球品牌公信力。\n\n对于“A拆H”模式，何兆烽认为，把高成长性科技板块、海外业务分拆登陆港股，可以在国际市场获得...",
-      "highlights": [
-        "市场对龙头A+H企业的关注点不在于短期估值弹性，而在于产业长期前景",
-        "2026年港股IPO基石投资者覆盖率由78%提升至84%，产业类上市公司、产业投资机构占比由20%上涨至30%，中东、新加坡主权基金持续参与",
-        "企业通过A+H引入国际长线资本，还能够把基石投资转化为海外产业链协作纽带，强化全球品牌公信力"
-      ],
-      "url": "https://finance.ifeng.com/c/8yPGhXohq2X",
-      "source": "finance.ifeng.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-27T10:13:37Z"
     },
     {
       "id": "aa0df1ee9362",
@@ -613,9 +756,21 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-11-28T21:27:08Z"
-    }
-  ],
-  "month": [
+    },
+    {
+      "id": "185f7815a699",
+      "title": "How is anthropic and openai supposed to beat google in the long run? : r/GeminiAI",
+      "summary": "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.\n\nI've been looking at the financials for Anthropic,",
+      "highlights": [
+        "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.",
+        "I've been looking at the financials for Anthropic,"
+      ],
+      "url": "https://www.reddit.com/r/GeminiAI/comments/1y7seya/how_is_anthropic_and_openai_supposed_to_beat",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-29T04:06:08Z"
+    },
     {
       "id": "1658df1c583b",
       "title": "After Using Google Antigravity, I'm Starting to Think the Ul... - moomoo Community",
@@ -703,7 +858,9 @@
       "category": "具身智能",
       "importance": 5,
       "publishedAt": "2026-11-27T04:42:56Z"
-    },
+    }
+  ],
+  "month": [
     {
       "id": "c37120c0421b",
       "title": "阿里首次在财报层面确认千问训练切换至自研算力_搜狐网",
@@ -718,21 +875,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-11-28T10:00:00Z"
-    },
-    {
-      "id": "c887925b04c3",
-      "title": "安永何兆烽：IPO规模回升，企业需读懂资本市场新标尺_凤凰网",
-      "summary": "市场对龙头A+H企业的关注点不在于短期估值弹性，而在于产业长期前景。2026年港股IPO基石投资者覆盖率由78%提升至84%，产业类上市公司、产业投资机构占比由20%上涨至30%，中东、新加坡主权基金持续参与。企业通过A+H引入国际长线资本，还能够把基石投资转化为海外产业链协作纽带，强化全球品牌公信力。\n\n对于“A拆H”模式，何兆烽认为，把高成长性科技板块、海外业务分拆登陆港股，可以在国际市场获得...",
-      "highlights": [
-        "市场对龙头A+H企业的关注点不在于短期估值弹性，而在于产业长期前景",
-        "2026年港股IPO基石投资者覆盖率由78%提升至84%，产业类上市公司、产业投资机构占比由20%上涨至30%，中东、新加坡主权基金持续参与",
-        "企业通过A+H引入国际长线资本，还能够把基石投资转化为海外产业链协作纽带，强化全球品牌公信力"
-      ],
-      "url": "https://finance.ifeng.com/c/8yPGhXohq2X",
-      "source": "finance.ifeng.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-27T10:13:37Z"
     },
     {
       "id": "aa0df1ee9362",
@@ -761,6 +903,107 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-11-28T23:00:43Z"
+    },
+    {
+      "id": "ee3c87f4b214",
+      "title": "阿里首次在财报层面确认千问训练切换至自研算力_模型_推理_芯片",
+      "summary": "IT时代网11月28日消息，阿里巴巴在 2027 财年第二季度财报分析师电话会上确认，千问大模型已在平头哥自研芯片上训练下一代模型，百炼平台也已基于国产芯片提供模型推理服务，这是阿里首次在财报层面确认旗舰大模型的训练主战场切换到自研算力体系。\n\n集团 CEO 吴泳铭表示，基于自研国产算力的基础设施正成为阿里全栈 AI 技术的支撑底座，将逐步承载集团自身及阿里云客户在模型训练、模型推理和智能体任务上...",
+      "highlights": [
+        "IT时代网11月28日消息，阿里巴巴在 2027 财年第二季度财报分析师电话会上确认，千问大模型已在平头哥自研芯片上训练下一代模型，百炼平台也已基于国产芯片提供模型推理服务，这是阿里首次在财报层面确认旗舰大模型的训练主战场切换到自研算力体系",
+        "集团 CEO 吴泳铭表示，基于自研国产算力的基础设施正成为阿里全栈 AI 技术的支撑底座，将逐步承载集团自身及阿里云客户在模型训练、模型推理和智能体任务上的工作负载，并成为推动集团 AI 营收增长的基础",
+        "他称，全栈 AI 基础设施将在国产算力供应链上形成明显优势，自研芯片与自研模型的深度协同将持续转化为更优的单位算力成本和更高的 AI 应用研发效率"
+      ],
+      "url": "https://www.sohu.com/a/1107400683_121423427",
+      "source": "sohu.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-11-28T02:16:00Z"
+    },
+    {
+      "id": "aa2eee2c6c17",
+      "title": "国产AI芯片2030年破千万颗，寒武纪、壁仞领跑_搜狐网",
+      "summary": "## 原创 国产AI芯片2030年破千万颗，寒武纪、壁仞领跑\n\n11月27日消息，根据瑞银证券中国科技研究主管Jimmy Yu（俞佳）团队最新发布的报告显示，中国国产AI加速器年出货量将从2025年的170万颗，增长至2030年的超过1000万颗，增幅接近六倍。\n\n本土厂商在中国AI加速器市场的合计市占率预计2027年达到83%，2028年进一步升至88%，较2025年大幅提升超过40个百分点，而...",
+      "highlights": [
+        "## 原创 国产AI芯片2030年破千万颗，寒武纪、壁仞领跑",
+        "11月27日消息，根据瑞银证券中国科技研究主管Jimmy Yu（俞佳）团队最新发布的报告显示，中国国产AI加速器年出货量将从2025年的170万颗，增长至2030年的超过1000万颗，增幅接近六倍",
+        "本土厂商在中国AI加速器市场的合计市占率预计2027年达到83%，2028年进一步升至88%，较2025年大幅提升超过40个百分点，而份额的提升主要是由于英伟达、AMD等海外AI加速器厂商让渡市场为代价"
+      ],
+      "url": "https://m.sohu.com/a/1107585848_128469?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-28T05:00:00Z"
+    },
+    {
+      "id": "caf70dce2d85",
+      "title": "全球AI大厂集体押注PA，个人智能体进入中国时间|调用|pa|用例|互联网|新模型|agent_网易订阅",
+      "summary": "AI圈的新风口，等你在发布会上看到，再冲进去，其实已经晚了。\n\n今年，Meta的Personal Agent产品Muse率先引发关注，一度一码难求，随后Grok、OpenAI也加入战局。\n\n在国内PA的竞赛里，蚂蚁灵光2.0打响了本土个人智能体真正意义上的第一枪。\n\n作为国内大厂首款正式对外发布的个人AI智能体，它也是当前国内少有的跑通「授权-安全-多工具-事务托管」全链路闭环的PA产品，上线便收...",
+      "highlights": [
+        "AI圈的新风口，等你在发布会上看到，再冲进去，其实已经晚了",
+        "今年，Meta的Personal Agent产品Muse率先引发关注，一度一码难求，随后Grok、OpenAI也加入战局",
+        "在国内PA的竞赛里，蚂蚁灵光2.0打响了本土个人智能体真正意义上的第一枪"
+      ],
+      "url": "https://www.163.com/dy/article/LCRSNAEV0511FMIQ.html",
+      "source": "163.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-11-28T14:42:23Z"
+    },
+    {
+      "id": "8a8e41bf77ac",
+      "title": "欧洲AI数据中心开发商LIAN选定伦敦上市 拟募资约5亿美元 _ 东方财富网",
+      "summary": "总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元。\n\n　　LIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队。\n\n今年9月，LIAN仍...",
+      "highlights": [
+        "总部位于卢森堡的人工智能（AI）数据中心开发商LIAN集团已选定伦敦为上市地，首次公开募股（IPO）暂定于2027年上半年进行，募资目标约为5亿美元",
+        "LIAN联合创始人Fiorenzo Manganiello在采访中表示，公司已选定法国巴黎银行、贝伦贝格银行、天达集团（Investec）和法国兴业银行负责安排此次发行，还在与一家美资银行洽谈，希望邀请其加入承销团队",
+        "今年9月，LIAN仍在考虑赴欧洲还是美国上市，当时提出的募资目标延续至今"
+      ],
+      "url": "https://finance.eastmoney.com/a/202611273942072966.html",
+      "source": "finance.eastmoney.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-27T15:00:00Z"
+    },
+    {
+      "id": "5b99322fc76e",
+      "title": "What are AI chips, and what’s so special about Nvidia’s? | PBS News",
+      "summary": "These foundation models, exemplified by Google's Gemini, Anthropic's Claude Fable and OpenAI's GPT Astra, are very large neural networks that can reason, write software code and analyze information in...",
+      "highlights": [
+        "These foundation models, exemplified by Google's Gemini, Anthropic's Claude Fable and OpenAI's GPT Astra, are very large neural networks that can reason, write software code and analyze information in response to plain language instructions. The companies working on foundation model training are betting that the best models will automate much of the world's information work and generate enormous economic returns.",
+        "## AI 'arms race' [...] The growth of these new transformer models has also led to the current boom of generative AI companies, including U.S.-based companies OpenAI, Anthropic, Meta, Google and xAI, as well as Chinese companies such as DeepSeek, Alibaba and Baidu. Each of these companies is actively focused on building large data centers composed of high-end GPUs to train next-generation foundation models. [...] Because Nvidia had spent years building CUDA and the software around it, it was positioned to benefit more than anyone. Competitors, including AMD, which also makes GPUs, and Google, which designs its own AI chips, called tensor processing units, have since built strong alternatives."
+      ],
+      "url": "https://www.pbs.org/newshour/amp/science/what-are-ai-chips-and-whats-so-special-about-nvidias",
+      "source": "pbs.org",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-28T21:27:08Z"
+    },
+    {
+      "id": "185f7815a699",
+      "title": "How is anthropic and openai supposed to beat google in the long run? : r/GeminiAI",
+      "summary": "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.\n\nI've been looking at the financials for Anthropic,",
+      "highlights": [
+        "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.",
+        "I've been looking at the financials for Anthropic,"
+      ],
+      "url": "https://www.reddit.com/r/GeminiAI/comments/1y7seya/how_is_anthropic_and_openai_supposed_to_beat",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-29T04:06:08Z"
+    },
+    {
+      "id": "1658df1c583b",
+      "title": "After Using Google Antigravity, I'm Starting to Think the Ul... - moomoo Community",
+      "summary": "Google's proprietary Tensor Processing Units, or TPUs, are particularly important in this context. Unlike AI companies that rely heavily on external chip suppliers, Google can optimize its chip archit...",
+      "highlights": [
+        "Google's proprietary Tensor Processing Units, or TPUs, are particularly important in this context. Unlike AI companies that rely heavily on external chip suppliers, Google can optimize its chip architecture, data centers, model training, inference systems and applications as part of a vertically integrated technology stack. The strategic value of this integration extends far beyond reducing hardware procurement costs. It creates an opportunity to reduce the overall unit cost of delivering AI [...] NVIDIA controls a significant portion of the world's AI computing supply. Microsoft has an established position in enterprise productivity. Amazon operates enormous cloud computing infrastructure. OpenAI and Anthropic are competing at the frontier of AI models and autonomous agents. Google's unique position, however, is that it participates in almost every one of these areas while already owning an ecosystem connecting billions of users with global commercial activity. This degree of vertical [...] As someone who frequently uses AI tools for software development and everyday work, I have been closely following the competition between OpenAI, Anthropic and Google. Previously, I evaluated these companies primarily based on their model capabilities: which model had stronger reasoning abilities, which generated better code, and which could handle more complex tasks. However, after experiencing Google Antigravity, I began to realize that evaluating the AI industry purely through the lens of"
+      ],
+      "url": "https://www.moomoo.com/community/feed/after-using-google-antigravity-i-m-starting-to-think-the-117686996631558",
+      "source": "moomoo.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-27T06:00:00Z"
     }
   ]
 }
