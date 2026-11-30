@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-11-30T04:40:06Z",
+  "updatedAt": "2026-11-30T17:31:25Z",
   "latest": [
-    {
-      "id": "c37120c0421b",
-      "title": "阿里首次在财报层面确认千问训练切换至自研算力_搜狐网",
-      "summary": "## 阿里首次在财报层面确认千问训练切换至自研算力\n\n人工智能日报网11月28日消息，阿里巴巴在 2027 财年第二季度财报分析师电话会上确认，千问大模型已在平头哥自研芯片上训练下一代模型，百炼平台也已基于国产芯片提供模型推理服务，这是阿里首次在财报层面确认旗舰大模型的训练主战场切换到自研算力体系。\n\n集团 CEO 吴泳铭表示，基于自研国产算力的基础设施正成为阿里全栈 AI 技术的支撑底座，将逐步...",
-      "highlights": [
-        "## 阿里首次在财报层面确认千问训练切换至自研算力",
-        "人工智能日报网11月28日消息，阿里巴巴在 2027 财年第二季度财报分析师电话会上确认，千问大模型已在平头哥自研芯片上训练下一代模型，百炼平台也已基于国产芯片提供模型推理服务，这是阿里首次在财报层面确认旗舰大模型的训练主战场切换到自研算力体系",
-        "集团 CEO 吴泳铭表示，基于自研国产算力的基础设施正成为阿里全栈 AI 技术的支撑底座，将逐步承载集团自身及阿里云客户在模型训练、模型推理和智能体任务上的工作负载，并成为推动集团 AI 营收增长的基础"
-      ],
-      "url": "https://m.sohu.com/a/1107683236_211762?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-11-28T10:00:00Z"
-    },
     {
       "id": "ee0b1fb2092a",
       "title": "OpenAI Takes 5 of Top 7 Spots on \"Humanity's First Exam\" as Claude Opus 5.5 Loses to Gemini 4 Hydrogen : r/singularity",
@@ -28,36 +13,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-11-28T23:00:43Z"
-    },
-    {
-      "id": "aa2eee2c6c17",
-      "title": "国产AI芯片2030年破千万颗，寒武纪、壁仞领跑_搜狐网",
-      "summary": "## 原创 国产AI芯片2030年破千万颗，寒武纪、壁仞领跑\n\n11月27日消息，根据瑞银证券中国科技研究主管Jimmy Yu（俞佳）团队最新发布的报告显示，中国国产AI加速器年出货量将从2025年的170万颗，增长至2030年的超过1000万颗，增幅接近六倍。\n\n本土厂商在中国AI加速器市场的合计市占率预计2027年达到83%，2028年进一步升至88%，较2025年大幅提升超过40个百分点，而...",
-      "highlights": [
-        "## 原创 国产AI芯片2030年破千万颗，寒武纪、壁仞领跑",
-        "11月27日消息，根据瑞银证券中国科技研究主管Jimmy Yu（俞佳）团队最新发布的报告显示，中国国产AI加速器年出货量将从2025年的170万颗，增长至2030年的超过1000万颗，增幅接近六倍",
-        "本土厂商在中国AI加速器市场的合计市占率预计2027年达到83%，2028年进一步升至88%，较2025年大幅提升超过40个百分点，而份额的提升主要是由于英伟达、AMD等海外AI加速器厂商让渡市场为代价"
-      ],
-      "url": "https://m.sohu.com/a/1107585848_128469?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-28T05:00:00Z"
-    },
-    {
-      "id": "caf70dce2d85",
-      "title": "全球AI大厂集体押注PA，个人智能体进入中国时间|调用|pa|用例|互联网|新模型|agent_网易订阅",
-      "summary": "AI圈的新风口，等你在发布会上看到，再冲进去，其实已经晚了。\n\n今年，Meta的Personal Agent产品Muse率先引发关注，一度一码难求，随后Grok、OpenAI也加入战局。\n\n在国内PA的竞赛里，蚂蚁灵光2.0打响了本土个人智能体真正意义上的第一枪。\n\n作为国内大厂首款正式对外发布的个人AI智能体，它也是当前国内少有的跑通「授权-安全-多工具-事务托管」全链路闭环的PA产品，上线便收...",
-      "highlights": [
-        "AI圈的新风口，等你在发布会上看到，再冲进去，其实已经晚了",
-        "今年，Meta的Personal Agent产品Muse率先引发关注，一度一码难求，随后Grok、OpenAI也加入战局",
-        "在国内PA的竞赛里，蚂蚁灵光2.0打响了本土个人智能体真正意义上的第一枪"
-      ],
-      "url": "https://www.163.com/dy/article/LCRSNAEV0511FMIQ.html",
-      "source": "163.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-11-28T14:42:23Z"
     },
     {
       "id": "5b99322fc76e",
@@ -252,32 +207,94 @@
       "publishedAt": "2026-11-30T04:40:29Z"
     },
     {
-      "id": "3948ec7ae268",
-      "title": "算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业，谁才能拿到下一个十年的超级船票。 难道说，老马会先做出来",
-      "summary": "人形机器人之间是共享的。 … 把自动驾驶沉淀下来的物理世界基座模型、算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业",
+      "id": "f2cb2bb4641f",
+      "title": "7周连发4款新模型，全网排队给“北美大豆包”道歉-36氪",
+      "summary": "Gemini 4现役主力大模型划分为左、中、右三大梯队：最右侧的Hydrogen主攻日常编程与Agent工作流，最左侧的Carbon专攻又难又长的深度研究。\n\nGemini 4全家桶的“番位表”\n\n而夹在中间的Gemini 4 Neon瞄准的，是整个大模型市场最肥美的“腰部战场”。\n\n估计对大多数人来说，日常工作有难有简单，没必要每次都上旗舰；但如果上了旗舰，也不想忍受漫长的等待和高昂的账单。\n\n...",
       "highlights": [
-        "人形机器人之间是共享的",
-        "… 把自动驾驶沉淀下来的物理世界基座模型、算力芯片和数据闭环，成功外溢到无方向盘的全球化Robotaxi 运营网络以及万亿级的具身智能/机器人产业"
+        "Gemini 4现役主力大模型划分为左、中、右三大梯队：最右侧的Hydrogen主攻日常编程与Agent工作流，最左侧的Carbon专攻又难又长的深度研究",
+        "Gemini 4全家桶的“番位表”",
+        "而夹在中间的Gemini 4 Neon瞄准的，是整个大模型市场最肥美的“腰部战场”"
       ],
-      "url": "https://x.com/python_xxt/status/2124436651221172541?lang=en",
-      "source": "x.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-11-28T14:37:08Z"
+      "url": "http://www.36kr.com/p/4091995064505984",
+      "source": "36kr.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T13:21:52Z"
     },
     {
-      "id": "a5806af2ec4e",
-      "title": "高盛与摩根士丹利是否在AI热潮中\"过度盈利\"？两者股价三个月内均下跌超20%",
-      "summary": "据《财富》杂志报道，高盛和摩根士丹利 各自因牵头Anthropic的IPO获得了约1.13亿美元的收入。Anthropic在11月24日和25日收盘时均低于其83美元的发行价，随后于11月27日反弹",
+      "id": "66700b4954b9",
+      "title": "AI大模型周榜：谷歌Gemini 4 Neon xHigh登综合榜第3_凤凰网",
+      "summary": "AI 生图榜\n\n生图榜本周迎来国产模型的亮眼首秀：字节跳动 Seedream 5.5 首次入榜即拿下第 11 名，ELO 1296 分，一举超越同厂 Seedream 5.0 Pro（第 19 名），成为该榜排名最高的国产模型。Seedream 5.5 于 11 月 9 日发布，主打更真实的图像质感、100 轮连续编辑的稳定性以及原生 RGBA 透明背景输出。榜单头部由 OpenAI 包揽，GPT...",
       "highlights": [
-        "据《财富》杂志报道，高盛和摩根士丹利 各自因牵头Anthropic的IPO获得了约1.13亿美元的收入",
-        "Anthropic在11月24日和25日收盘时均低于其83美元的发行价，随后于11月27日反弹"
+        "生图榜本周迎来国产模型的亮眼首秀：字节跳动 Seedream 5.5 首次入榜即拿下第 11 名，ELO 1296 分，一举超越同厂 Seedream 5.0 Pro（第 19 名），成为该榜排名最高的国产模型",
+        "Seedream 5.5 于 11 月 9 日发布，主打更真实的图像质感、100 轮连续编辑的稳定性以及原生 RGBA 透明背景输出",
+        "榜单头部由 OpenAI 包揽，GPT Image 2.5 Sunburst 以 1430 分蝉联第 1 名"
       ],
-      "url": "https://www.tikr.com/zh/blog/are-goldman-sachs-and-morgan-stanley-over-earning-on-the-ai-boom-both-fell-20-in-3-months",
-      "source": "tikr.com",
+      "url": "https://tech.ifeng.com/c/8yTaHMviv0w",
+      "source": "tech.ifeng.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:11:34Z"
+    },
+    {
+      "id": "043a49028ed2",
+      "title": "AI大模型周榜：谷歌Gemini4 Neon xHigh登综合榜第3_凤凰网",
+      "summary": "综合榜\n\n综合榜头部由谷歌包揽：Gemini 4 Carbon (High) 以 1527 分蝉联第 1 名，Gemini 4 Argon (High) 以 1520 分位居第 2 名。谷歌本周一口气有两款新档位入榜：Gemini 4 Neon (xHigh) 以 1512 分直接拿下第 3 名，与同期上榜的 Muse Wonder (Max) 第 4 名同为 1512 分，分差为 0，在误差范围...",
+      "highlights": [
+        "综合榜头部由谷歌包揽：Gemini 4 Carbon (High) 以 1527 分蝉联第 1 名，Gemini 4 Argon (High) 以 1520 分位居第 2 名",
+        "谷歌本周一口气有两款新档位入榜：Gemini 4 Neon (xHigh) 以 1512 分直接拿下第 3 名，与同期上榜的 Muse Wonder (Max) 第 4 名同为 1512 分，分差为 0，在误差范围内视为并列；Gemini 4 Hydrogen (xHigh) 以 1490 分入榜第 17 名",
+        "Anthropic 方面，Claude Opus 4.8 (High) 以 1482 分入榜第 30 名，该模型今年 5 月底已由 Anthropic 发布，主打智能体编程与多步骤推理"
+      ],
+      "url": "https://i.ifeng.com/c/8yTEmEGGEsJ",
+      "source": "i.ifeng.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:01:33Z"
+    },
+    {
+      "id": "ec355a64505c",
+      "title": "千卡TPU集群落地，国产专用算力走向大规模商用深水区 - 中国日报网",
+      "summary": "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向。GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线。\n\n在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本。中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。...",
+      "highlights": [
+        "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向",
+        "GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线",
+        "在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本"
+      ],
+      "url": "https://cn.chinadaily.com.cn/a/202611/30/WS6b0d27cce4b0e14252fce5eb.html",
+      "source": "cn.chinadaily.com.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-30T07:37:47Z"
+    },
+    {
+      "id": "6691eafa8a3d",
+      "title": "从狂热到冷静，AI硬件还在等待自己的“iPhone时刻”",
+      "summary": "©️深响原创 · 作者｜林之柏\n\n从\"被追捧\"到\"被嫌弃\"，AI硬件也体验了一把冰火两重天。\n\n去年，AI硬件还在资本市场炙手可热——从AI眼镜、智能戒指到AI玩具、无屏笔记本，各种新奇的硬件形态轮番登场，大额融资和并购交易接连发生。只要能够讲出一个关于下一代AI入口的故事，就不乏资本买单。\n\n但今年，风向急转直下——华尔街重金押注的AI戒指公司Oura，传出因“市场环境变化”暂停IPO计划；苹果...",
+      "highlights": [
+        "©️深响原创 · 作者｜林之柏",
+        "从\"被追捧\"到\"被嫌弃\"，AI硬件也体验了一把冰火两重天",
+        "去年，AI硬件还在资本市场炙手可热——从AI眼镜、智能戒指到AI玩具、无屏笔记本，各种新奇的硬件形态轮番登场，大额融资和并购交易接连发生"
+      ],
+      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405370941025943619?domain=digital",
+      "source": "weibo.com",
       "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-11-28T15:00:00Z"
+      "importance": 5,
+      "publishedAt": "2026-11-30T13:13:10Z"
+    },
+    {
+      "id": "f701a216a3fd",
+      "title": "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
+      "summary": "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价。前者一笔能到百亿美元，后者通常在10亿元量级。\n\n### 附录：本月独角兽大额融资榜TOP10\n\n## 二、IPO与退榜\n\n### 1.上市与挂牌：5家退榜，Anthropic创下史上最大IPO\n\n本月在榜独角兽因上市退榜5家：\n\nAnthropic是美股首家上市的...",
+      "highlights": [
+        "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价",
+        "前者一笔能到百亿美元，后者通常在10亿元量级",
+        "### 附录：本月独角兽大额融资榜TOP10"
+      ],
+      "url": "http://www.36kr.com/p/4091959515969924",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:54:41Z"
     },
     {
       "id": "d9eb2354d6b7",
@@ -293,21 +310,6 @@
       "category": "投并购",
       "importance": 4,
       "publishedAt": "2026-11-29T00:55:08Z"
-    },
-    {
-      "id": "ffc14d24c888",
-      "title": "AI几分钟生成论文，顶尖科学家竟沦为“翻译官”，2033科研图景刷屏了！_人类_建筑学_机器",
-      "summary": "今天凌晨2点，著名大模型平台Anthropic联合创始人Jack Clark在社交平台发了一篇关于AI的科幻短篇，瞬间引爆了科技圈。\n\n故事的灵感，来自一个让科研人员感到窒息的现实，如今AI生成前沿数学和科学论文的速度越来越快，可能只需几分钟就能推导出一个全新结论。\n\n而人类科学家却需要花上几十倍、甚至上百倍的时间，才能勉强看懂AI到底写了什么。\n\n当知识的创造权被AI彻底接管，人类在科学和职场中...",
-      "highlights": [
-        "今天凌晨2点，著名大模型平台Anthropic联合创始人Jack Clark在社交平台发了一篇关于AI的科幻短篇，瞬间引爆了科技圈",
-        "故事的灵感，来自一个让科研人员感到窒息的现实，如今AI生成前沿数学和科学论文的速度越来越快，可能只需几分钟就能推导出一个全新结论",
-        "而人类科学家却需要花上几十倍、甚至上百倍的时间，才能勉强看懂AI到底写了什么"
-      ],
-      "url": "https://www.sohu.com/a/1107592368_121123923",
-      "source": "sohu.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-11-28T06:44:00Z"
     },
     {
       "id": "1b4845e24fa3",
@@ -408,30 +410,33 @@
       "publishedAt": "2026-11-30T04:40:29Z"
     },
     {
-      "id": "ae283cd1b5b4",
-      "title": "Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval - Forbes",
-      "summary": "Meta Muse, the company’s personal AI agent, launched in the U.K. last week, with Marks & Spencer, Currys, ASOS and easyJet among its partners. On Tuesday, Walmart let Muse shop its Black Friday deals,...",
+      "id": "280eab00a3a3",
+      "title": "非GPU出货量反超GPU，国产AI算力进入多元架构新阶段",
+      "summary": "中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。2023年，其国内首款高性能TPU AI芯片“刹那”推出，在AI大模型计算场景中算力性能超越海外著名GPU",
       "highlights": [
-        "Meta Muse, the company’s personal AI agent, launched in the U.K. last week, with Marks & Spencer, Currys, ASOS and easyJet among its partners. On Tuesday, Walmart let Muse shop its Black Friday deals, from finding items to completing purchases. The two moves made Black Friday a test of how far retailers would let AI shopping agents go. Muse arrived in the U.S. in September, when Shopify opened its stores to the agent and Amazon blocked it. ## Shopify’s Black Friday Results Put Meta Muse In Context. He said Shopify was seeing sales sourced through AI agents at 3.3 times the level of a year earlier, without giving a dollar figure, and added that “it’s still pretty early.”. ## How Walmart Controls Meta Muse Purchases. Walmart’s arrangement with Muse shows how a retailer can accept an external agent without surrendering control of the transaction. Black Friday showed how Meta Muse and other AI shopping agents can influence which products shoppers find."
+        "中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商",
+        "2023年，其国内首款高性能TPU AI芯片“刹那”推出，在AI大模型计算场景中算力性能超越海外著名GPU"
       ],
-      "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/",
-      "source": "forbes.com",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-11-29T00:00:00Z"
+      "url": "https://m.sohu.com/a/1108278244_122135211",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-11-30T04:00:00Z"
     },
     {
-      "id": "40c65b091c9b",
-      "title": "The Hot New Pinned iPhone Contact Is an AI Agent - Business Insider",
-      "summary": "In case of emergency, text my AI agent. There's a new texter in the game: AI agents. Desseyn's pinned text messages have a 5:1 AI-to-human ratio. The 37-year-old from Nashville explained his \"stack.\" ...",
+      "id": "3cc56d78836a",
+      "title": "从零到全栈：AI Agent开发学习路线全解析 - CSDN",
+      "summary": "第一阶段打地基，目标是掌握Python编程、HTTP/API基础、命令行操作，以及最基本的数据库概念。这是1到2个月的内容，没有这个基础，后面学框架会非常痛苦。\n\n第二阶段学模型应用，目标是大模型API调用、Prompt Engineering、检索增强生成（RAG）、Function Calling/工具调用。这个阶段是Agent开发的核心，必须练到能熟练让模型按你的要求做结构化输出、调用外部工...",
       "highlights": [
-        "In case of emergency, text my AI agent. There's a new texter in the game: AI agents. Desseyn's pinned text messages have a 5:1 AI-to-human ratio. The 37-year-old from Nashville explained his \"stack.\" First was Ashy, a personal assistant from Skydive that he said was better than Grok Bot. This is his so-called \"chief of staff.\". Pawlan has a special reason to have lots of AI agents: he tests them for work. \"I'm using all of the agents for the same purpose,\" he said. \"I run the same tests across all of them to compare performance so there isn't a differentiation of what I do with each agent.\". First is Fo by Wajo, which he called his \"everything assistant.\" Then there's Hark, which he uses mainly for purchases and proactivity. Victoria has two agents in her pinned chats — but only one is AI. And then there's his agent to find more agents."
+        "第一阶段打地基，目标是掌握Python编程、HTTP/API基础、命令行操作，以及最基本的数据库概念",
+        "这是1到2个月的内容，没有这个基础，后面学框架会非常痛苦",
+        "第二阶段学模型应用，目标是大模型API调用、Prompt Engineering、检索增强生成（RAG）、Function Calling/工具调用"
       ],
-      "url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
-      "source": "businessinsider.com",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-11-28T09:55:01Z"
+      "url": "https://www.csdn.net/detail/weixin_29053067/194527",
+      "source": "csdn.net",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-11-29T14:00:00Z"
     }
   ],
   "today": [
@@ -510,6 +515,96 @@
       "publishedAt": "2026-11-30T04:40:29Z"
     },
     {
+      "id": "f2cb2bb4641f",
+      "title": "7周连发4款新模型，全网排队给“北美大豆包”道歉-36氪",
+      "summary": "Gemini 4现役主力大模型划分为左、中、右三大梯队：最右侧的Hydrogen主攻日常编程与Agent工作流，最左侧的Carbon专攻又难又长的深度研究。\n\nGemini 4全家桶的“番位表”\n\n而夹在中间的Gemini 4 Neon瞄准的，是整个大模型市场最肥美的“腰部战场”。\n\n估计对大多数人来说，日常工作有难有简单，没必要每次都上旗舰；但如果上了旗舰，也不想忍受漫长的等待和高昂的账单。\n\n...",
+      "highlights": [
+        "Gemini 4现役主力大模型划分为左、中、右三大梯队：最右侧的Hydrogen主攻日常编程与Agent工作流，最左侧的Carbon专攻又难又长的深度研究",
+        "Gemini 4全家桶的“番位表”",
+        "而夹在中间的Gemini 4 Neon瞄准的，是整个大模型市场最肥美的“腰部战场”"
+      ],
+      "url": "http://www.36kr.com/p/4091995064505984",
+      "source": "36kr.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T13:21:52Z"
+    },
+    {
+      "id": "66700b4954b9",
+      "title": "AI大模型周榜：谷歌Gemini 4 Neon xHigh登综合榜第3_凤凰网",
+      "summary": "AI 生图榜\n\n生图榜本周迎来国产模型的亮眼首秀：字节跳动 Seedream 5.5 首次入榜即拿下第 11 名，ELO 1296 分，一举超越同厂 Seedream 5.0 Pro（第 19 名），成为该榜排名最高的国产模型。Seedream 5.5 于 11 月 9 日发布，主打更真实的图像质感、100 轮连续编辑的稳定性以及原生 RGBA 透明背景输出。榜单头部由 OpenAI 包揽，GPT...",
+      "highlights": [
+        "生图榜本周迎来国产模型的亮眼首秀：字节跳动 Seedream 5.5 首次入榜即拿下第 11 名，ELO 1296 分，一举超越同厂 Seedream 5.0 Pro（第 19 名），成为该榜排名最高的国产模型",
+        "Seedream 5.5 于 11 月 9 日发布，主打更真实的图像质感、100 轮连续编辑的稳定性以及原生 RGBA 透明背景输出",
+        "榜单头部由 OpenAI 包揽，GPT Image 2.5 Sunburst 以 1430 分蝉联第 1 名"
+      ],
+      "url": "https://tech.ifeng.com/c/8yTaHMviv0w",
+      "source": "tech.ifeng.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:11:34Z"
+    },
+    {
+      "id": "043a49028ed2",
+      "title": "AI大模型周榜：谷歌Gemini4 Neon xHigh登综合榜第3_凤凰网",
+      "summary": "综合榜\n\n综合榜头部由谷歌包揽：Gemini 4 Carbon (High) 以 1527 分蝉联第 1 名，Gemini 4 Argon (High) 以 1520 分位居第 2 名。谷歌本周一口气有两款新档位入榜：Gemini 4 Neon (xHigh) 以 1512 分直接拿下第 3 名，与同期上榜的 Muse Wonder (Max) 第 4 名同为 1512 分，分差为 0，在误差范围...",
+      "highlights": [
+        "综合榜头部由谷歌包揽：Gemini 4 Carbon (High) 以 1527 分蝉联第 1 名，Gemini 4 Argon (High) 以 1520 分位居第 2 名",
+        "谷歌本周一口气有两款新档位入榜：Gemini 4 Neon (xHigh) 以 1512 分直接拿下第 3 名，与同期上榜的 Muse Wonder (Max) 第 4 名同为 1512 分，分差为 0，在误差范围内视为并列；Gemini 4 Hydrogen (xHigh) 以 1490 分入榜第 17 名",
+        "Anthropic 方面，Claude Opus 4.8 (High) 以 1482 分入榜第 30 名，该模型今年 5 月底已由 Anthropic 发布，主打智能体编程与多步骤推理"
+      ],
+      "url": "https://i.ifeng.com/c/8yTEmEGGEsJ",
+      "source": "i.ifeng.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:01:33Z"
+    },
+    {
+      "id": "ec355a64505c",
+      "title": "千卡TPU集群落地，国产专用算力走向大规模商用深水区 - 中国日报网",
+      "summary": "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向。GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线。\n\n在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本。中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。...",
+      "highlights": [
+        "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向",
+        "GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线",
+        "在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本"
+      ],
+      "url": "https://cn.chinadaily.com.cn/a/202611/30/WS6b0d27cce4b0e14252fce5eb.html",
+      "source": "cn.chinadaily.com.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-30T07:37:47Z"
+    },
+    {
+      "id": "6691eafa8a3d",
+      "title": "从狂热到冷静，AI硬件还在等待自己的“iPhone时刻”",
+      "summary": "©️深响原创 · 作者｜林之柏\n\n从\"被追捧\"到\"被嫌弃\"，AI硬件也体验了一把冰火两重天。\n\n去年，AI硬件还在资本市场炙手可热——从AI眼镜、智能戒指到AI玩具、无屏笔记本，各种新奇的硬件形态轮番登场，大额融资和并购交易接连发生。只要能够讲出一个关于下一代AI入口的故事，就不乏资本买单。\n\n但今年，风向急转直下——华尔街重金押注的AI戒指公司Oura，传出因“市场环境变化”暂停IPO计划；苹果...",
+      "highlights": [
+        "©️深响原创 · 作者｜林之柏",
+        "从\"被追捧\"到\"被嫌弃\"，AI硬件也体验了一把冰火两重天",
+        "去年，AI硬件还在资本市场炙手可热——从AI眼镜、智能戒指到AI玩具、无屏笔记本，各种新奇的硬件形态轮番登场，大额融资和并购交易接连发生"
+      ],
+      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405370941025943619?domain=digital",
+      "source": "weibo.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-30T13:13:10Z"
+    },
+    {
+      "id": "f701a216a3fd",
+      "title": "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
+      "summary": "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价。前者一笔能到百亿美元，后者通常在10亿元量级。\n\n### 附录：本月独角兽大额融资榜TOP10\n\n## 二、IPO与退榜\n\n### 1.上市与挂牌：5家退榜，Anthropic创下史上最大IPO\n\n本月在榜独角兽因上市退榜5家：\n\nAnthropic是美股首家上市的...",
+      "highlights": [
+        "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价",
+        "前者一笔能到百亿美元，后者通常在10亿元量级",
+        "### 附录：本月独角兽大额融资榜TOP10"
+      ],
+      "url": "http://www.36kr.com/p/4091959515969924",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:54:41Z"
+    },
+    {
       "id": "bfee3a2f4715",
       "title": "#aievals #aiagents #llmops #observability #ai #startups #venturecapital #theravitshow | Ravit Jain",
       "summary": "10 AI evals companies got acquired in the last 22 months. And 2 of the buyers were AI labs. I mapped 30 companies in AI evals and agent evals. Every disclosed raise and every acquisition from January ...",
@@ -523,6 +618,34 @@
       "publishedAt": "2026-11-30T04:40:29Z"
     },
     {
+      "id": "280eab00a3a3",
+      "title": "非GPU出货量反超GPU，国产AI算力进入多元架构新阶段",
+      "summary": "中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。2023年，其国内首款高性能TPU AI芯片“刹那”推出，在AI大模型计算场景中算力性能超越海外著名GPU",
+      "highlights": [
+        "中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商",
+        "2023年，其国内首款高性能TPU AI芯片“刹那”推出，在AI大模型计算场景中算力性能超越海外著名GPU"
+      ],
+      "url": "https://m.sohu.com/a/1108278244_122135211",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-11-30T04:00:00Z"
+    },
+    {
+      "id": "c6c0148b4445",
+      "title": "Chinese agent-OS startup Cosmic Dawn raises seed at $300M valuation | Dealroom News",
+      "summary": "What's the endgame? Cosmic Dawn plans to release the kernel by the end of 2026. It is meant to handle file access, memory management, and permissions for AI agents, coordinating large numbers of them ...",
+      "highlights": [
+        "What's the endgame? Cosmic Dawn plans to release the kernel by the end of 2026. It is meant to handle file access, memory management, and permissions for AI agents, coordinating large numbers of them while keeping each within its authorised functions — rather than relying on legacy systems like Windows or Linux. [...] # Chinese agent-OS startup Cosmic Dawn raises seed at $300M valuation",
+        "What's the deal? Cosmic Dawn, a Chinese AI startup founded by Baiont Quant's Feng Ji, has closed a seed round at a post-money valuation of roughly $300 million, backed mostly by Chinese investors. The company is building the kernel of an operating system designed for AI agents rather than humans. Feng said the financing closed before the team had even been assembled. [...] Who's involved? Yanyan Jiang, an operating systems scholar at Nanjing University, has joined to lead the engineering effort from the kernel up. Feng, who holds a doctorate in machine learning from Nanjing University, plans a second fundraising round in the first quarter of 2027."
+      ],
+      "url": "https://dealroom.co/news/177099-chinese-agent-os-startup-cosmic-dawn-raises-seed-at-300m-valuation",
+      "source": "dealroom.co",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-30T13:03:43Z"
+    },
+    {
       "id": "3b6142705ea2",
       "title": "OpenAI and Anthropic are so afraid of people moving over to local models, but they are practically asking for it at this point",
       "summary": "OpenAI and Anthropic have tried so hard to prevent local models to become mainstream, but the way they are behaving, they are practically asking for it. Yes,",
@@ -534,6 +657,46 @@
       "category": "模型发布",
       "importance": 3,
       "publishedAt": "2026-11-30T04:40:29Z"
+    },
+    {
+      "id": "a5725c9a7fac",
+      "title": "海外AI融资最值得警惕的，不是钱太多，而是钱可能在闭环里空转",
+      "summary": "CB Insights的数据显示，2025年全球AI公司共吸纳2260亿美元风险投资，占全年风投总额的48%，是历史最高占比。Crunchbase的口径略窄，但也给出了2110亿美元、同比增长85%的",
+      "highlights": [
+        "CB Insights的数据显示，2025年全球AI公司共吸纳2260亿美元风险投资，占全年风投总额的48%，是历史最高占比",
+        "Crunchbase的口径略窄，但也给出了2110亿美元、同比增长85%的"
+      ],
+      "url": "https://m.sohu.com/a/1108366629_115377",
+      "source": "m.sohu.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-11-30T07:00:00Z"
+    },
+    {
+      "id": "eafe89a28892",
+      "title": "AI Customer Support Startup Decagon Tests Investor Interest at $6 Billion Valuation, Acquisition Interest — The Information",
+      "summary": "AI Customer Support Startup Decagon Tests Investor Interest at $6 Billion Valuation, Acquisition InterestBy Stephanie Palazzolo Subscribe to unlock",
+      "highlights": [
+        "AI Customer Support Startup Decagon Tests Investor Interest at $6 Billion Valuation, Acquisition InterestBy Stephanie Palazzolo Subscribe to unlock"
+      ],
+      "url": "https://www.theinformation.com/articles/ai-customer-support-startup-decagon-tests-investor-interest-6-billion-valuation-acquisition-interest",
+      "source": "theinformation.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-11-30T15:01:20Z"
+    },
+    {
+      "id": "4c68c78d7989",
+      "title": "#growth #tech #merger #acquisition #ai | Henry James Morley",
+      "summary": "A “good exit” for a founder may not be a “good exit” for a VC, and vice versa. Let's say someone offers $150 million to acquire your startup.",
+      "highlights": [
+        "A “good exit” for a founder may not be a “good exit” for a VC, and vice versa. Let's say someone offers $150 million to acquire your startup."
+      ],
+      "url": "https://www.linkedin.com/posts/henrymorley_growth-tech-merger-activity-7533180939917598720-l3Pj",
+      "source": "linkedin.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-11-30T17:31:25Z"
     }
   ],
   "week": [
@@ -612,6 +775,96 @@
       "publishedAt": "2026-11-30T04:40:29Z"
     },
     {
+      "id": "f2cb2bb4641f",
+      "title": "7周连发4款新模型，全网排队给“北美大豆包”道歉-36氪",
+      "summary": "Gemini 4现役主力大模型划分为左、中、右三大梯队：最右侧的Hydrogen主攻日常编程与Agent工作流，最左侧的Carbon专攻又难又长的深度研究。\n\nGemini 4全家桶的“番位表”\n\n而夹在中间的Gemini 4 Neon瞄准的，是整个大模型市场最肥美的“腰部战场”。\n\n估计对大多数人来说，日常工作有难有简单，没必要每次都上旗舰；但如果上了旗舰，也不想忍受漫长的等待和高昂的账单。\n\n...",
+      "highlights": [
+        "Gemini 4现役主力大模型划分为左、中、右三大梯队：最右侧的Hydrogen主攻日常编程与Agent工作流，最左侧的Carbon专攻又难又长的深度研究",
+        "Gemini 4全家桶的“番位表”",
+        "而夹在中间的Gemini 4 Neon瞄准的，是整个大模型市场最肥美的“腰部战场”"
+      ],
+      "url": "http://www.36kr.com/p/4091995064505984",
+      "source": "36kr.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T13:21:52Z"
+    },
+    {
+      "id": "66700b4954b9",
+      "title": "AI大模型周榜：谷歌Gemini 4 Neon xHigh登综合榜第3_凤凰网",
+      "summary": "AI 生图榜\n\n生图榜本周迎来国产模型的亮眼首秀：字节跳动 Seedream 5.5 首次入榜即拿下第 11 名，ELO 1296 分，一举超越同厂 Seedream 5.0 Pro（第 19 名），成为该榜排名最高的国产模型。Seedream 5.5 于 11 月 9 日发布，主打更真实的图像质感、100 轮连续编辑的稳定性以及原生 RGBA 透明背景输出。榜单头部由 OpenAI 包揽，GPT...",
+      "highlights": [
+        "生图榜本周迎来国产模型的亮眼首秀：字节跳动 Seedream 5.5 首次入榜即拿下第 11 名，ELO 1296 分，一举超越同厂 Seedream 5.0 Pro（第 19 名），成为该榜排名最高的国产模型",
+        "Seedream 5.5 于 11 月 9 日发布，主打更真实的图像质感、100 轮连续编辑的稳定性以及原生 RGBA 透明背景输出",
+        "榜单头部由 OpenAI 包揽，GPT Image 2.5 Sunburst 以 1430 分蝉联第 1 名"
+      ],
+      "url": "https://tech.ifeng.com/c/8yTaHMviv0w",
+      "source": "tech.ifeng.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:11:34Z"
+    },
+    {
+      "id": "043a49028ed2",
+      "title": "AI大模型周榜：谷歌Gemini4 Neon xHigh登综合榜第3_凤凰网",
+      "summary": "综合榜\n\n综合榜头部由谷歌包揽：Gemini 4 Carbon (High) 以 1527 分蝉联第 1 名，Gemini 4 Argon (High) 以 1520 分位居第 2 名。谷歌本周一口气有两款新档位入榜：Gemini 4 Neon (xHigh) 以 1512 分直接拿下第 3 名，与同期上榜的 Muse Wonder (Max) 第 4 名同为 1512 分，分差为 0，在误差范围...",
+      "highlights": [
+        "综合榜头部由谷歌包揽：Gemini 4 Carbon (High) 以 1527 分蝉联第 1 名，Gemini 4 Argon (High) 以 1520 分位居第 2 名",
+        "谷歌本周一口气有两款新档位入榜：Gemini 4 Neon (xHigh) 以 1512 分直接拿下第 3 名，与同期上榜的 Muse Wonder (Max) 第 4 名同为 1512 分，分差为 0，在误差范围内视为并列；Gemini 4 Hydrogen (xHigh) 以 1490 分入榜第 17 名",
+        "Anthropic 方面，Claude Opus 4.8 (High) 以 1482 分入榜第 30 名，该模型今年 5 月底已由 Anthropic 发布，主打智能体编程与多步骤推理"
+      ],
+      "url": "https://i.ifeng.com/c/8yTEmEGGEsJ",
+      "source": "i.ifeng.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:01:33Z"
+    },
+    {
+      "id": "ec355a64505c",
+      "title": "千卡TPU集群落地，国产专用算力走向大规模商用深水区 - 中国日报网",
+      "summary": "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向。GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线。\n\n在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本。中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。...",
+      "highlights": [
+        "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向",
+        "GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线",
+        "在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本"
+      ],
+      "url": "https://cn.chinadaily.com.cn/a/202611/30/WS6b0d27cce4b0e14252fce5eb.html",
+      "source": "cn.chinadaily.com.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-30T07:37:47Z"
+    },
+    {
+      "id": "6691eafa8a3d",
+      "title": "从狂热到冷静，AI硬件还在等待自己的“iPhone时刻”",
+      "summary": "©️深响原创 · 作者｜林之柏\n\n从\"被追捧\"到\"被嫌弃\"，AI硬件也体验了一把冰火两重天。\n\n去年，AI硬件还在资本市场炙手可热——从AI眼镜、智能戒指到AI玩具、无屏笔记本，各种新奇的硬件形态轮番登场，大额融资和并购交易接连发生。只要能够讲出一个关于下一代AI入口的故事，就不乏资本买单。\n\n但今年，风向急转直下——华尔街重金押注的AI戒指公司Oura，传出因“市场环境变化”暂停IPO计划；苹果...",
+      "highlights": [
+        "©️深响原创 · 作者｜林之柏",
+        "从\"被追捧\"到\"被嫌弃\"，AI硬件也体验了一把冰火两重天",
+        "去年，AI硬件还在资本市场炙手可热——从AI眼镜、智能戒指到AI玩具、无屏笔记本，各种新奇的硬件形态轮番登场，大额融资和并购交易接连发生"
+      ],
+      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405370941025943619?domain=digital",
+      "source": "weibo.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-30T13:13:10Z"
+    },
+    {
+      "id": "f701a216a3fd",
+      "title": "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
+      "summary": "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价。前者一笔能到百亿美元，后者通常在10亿元量级。\n\n### 附录：本月独角兽大额融资榜TOP10\n\n## 二、IPO与退榜\n\n### 1.上市与挂牌：5家退榜，Anthropic创下史上最大IPO\n\n本月在榜独角兽因上市退榜5家：\n\nAnthropic是美股首家上市的...",
+      "highlights": [
+        "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价",
+        "前者一笔能到百亿美元，后者通常在10亿元量级",
+        "### 附录：本月独角兽大额融资榜TOP10"
+      ],
+      "url": "http://www.36kr.com/p/4091959515969924",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-30T08:54:41Z"
+    },
+    {
       "id": "bfee3a2f4715",
       "title": "#aievals #aiagents #llmops #observability #ai #startups #venturecapital #theravitshow | Ravit Jain",
       "summary": "10 AI evals companies got acquired in the last 22 months. And 2 of the buyers were AI labs. I mapped 30 companies in AI evals and agent evals. Every disclosed raise and every acquisition from January ...",
@@ -623,6 +876,34 @@
       "category": "产品进展",
       "importance": 4,
       "publishedAt": "2026-11-30T04:40:29Z"
+    },
+    {
+      "id": "280eab00a3a3",
+      "title": "非GPU出货量反超GPU，国产AI算力进入多元架构新阶段",
+      "summary": "中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。2023年，其国内首款高性能TPU AI芯片“刹那”推出，在AI大模型计算场景中算力性能超越海外著名GPU",
+      "highlights": [
+        "中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商",
+        "2023年，其国内首款高性能TPU AI芯片“刹那”推出，在AI大模型计算场景中算力性能超越海外著名GPU"
+      ],
+      "url": "https://m.sohu.com/a/1108278244_122135211",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-11-30T04:00:00Z"
+    },
+    {
+      "id": "c6c0148b4445",
+      "title": "Chinese agent-OS startup Cosmic Dawn raises seed at $300M valuation | Dealroom News",
+      "summary": "What's the endgame? Cosmic Dawn plans to release the kernel by the end of 2026. It is meant to handle file access, memory management, and permissions for AI agents, coordinating large numbers of them ...",
+      "highlights": [
+        "What's the endgame? Cosmic Dawn plans to release the kernel by the end of 2026. It is meant to handle file access, memory management, and permissions for AI agents, coordinating large numbers of them while keeping each within its authorised functions — rather than relying on legacy systems like Windows or Linux. [...] # Chinese agent-OS startup Cosmic Dawn raises seed at $300M valuation",
+        "What's the deal? Cosmic Dawn, a Chinese AI startup founded by Baiont Quant's Feng Ji, has closed a seed round at a post-money valuation of roughly $300 million, backed mostly by Chinese investors. The company is building the kernel of an operating system designed for AI agents rather than humans. Feng said the financing closed before the team had even been assembled. [...] Who's involved? Yanyan Jiang, an operating systems scholar at Nanjing University, has joined to lead the engineering effort from the kernel up. Feng, who holds a doctorate in machine learning from Nanjing University, plans a second fundraising round in the first quarter of 2027."
+      ],
+      "url": "https://dealroom.co/news/177099-chinese-agent-os-startup-cosmic-dawn-raises-seed-at-300m-valuation",
+      "source": "dealroom.co",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-11-30T13:03:43Z"
     },
     {
       "id": "3b6142705ea2",
@@ -655,21 +936,6 @@
       "publishedAt": "2026-11-28T10:00:00Z"
     },
     {
-      "id": "aa0df1ee9362",
-      "title": "三个理想汽车前高管，创办的具身智能公司完成1亿美元融资；先通医药登陆港交所，最新市值为21.65亿港元丨全球投融资周报11.21-11.27",
-      "summary": "Image 4\n\n全球投融资周报\n\n睿兽分析每周整理当周最值得关注的国内外热门投融资事件，帮助大家及时了解全球市场动向。\n\n## 01一级市场投融资概览\n\n根据睿兽分析监测数据，本周国内一级市场披露的融资事件147个，与上周相比减少18个，其中已披露融资金额的事件56个，总融资规模为90.99亿元人民币，平均融资金额为1.62亿元人民币。\n\nImage 5\n\n行业分布\n\n从融资事件数量来看，本周人...",
-      "highlights": [
-        "睿兽分析每周整理当周最值得关注的国内外热门投融资事件，帮助大家及时了解全球市场动向",
-        "## 01一级市场投融资概览",
-        "根据睿兽分析监测数据，本周国内一级市场披露的融资事件147个，与上周相比减少18个，其中已披露融资金额的事件56个，总融资规模为90.99亿元人民币，平均融资金额为1.62亿元人民币"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2109967912563897500",
-      "source": "zhuanlan.zhihu.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-28T03:00:00Z"
-    },
-    {
       "id": "ee0b1fb2092a",
       "title": "OpenAI Takes 5 of Top 7 Spots on \"Humanity's First Exam\" as Claude Opus 5.5 Loses to Gemini 4 Hydrogen : r/singularity",
       "summary": "Why are OpenAI and Anthropic aggressively using AI to solve complex math and computer science proofs, while Google (Gemini) and xAI (Grok) seem quiet on this?",
@@ -681,21 +947,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-11-28T23:00:43Z"
-    },
-    {
-      "id": "ee3c87f4b214",
-      "title": "阿里首次在财报层面确认千问训练切换至自研算力_模型_推理_芯片",
-      "summary": "IT时代网11月28日消息，阿里巴巴在 2027 财年第二季度财报分析师电话会上确认，千问大模型已在平头哥自研芯片上训练下一代模型，百炼平台也已基于国产芯片提供模型推理服务，这是阿里首次在财报层面确认旗舰大模型的训练主战场切换到自研算力体系。\n\n集团 CEO 吴泳铭表示，基于自研国产算力的基础设施正成为阿里全栈 AI 技术的支撑底座，将逐步承载集团自身及阿里云客户在模型训练、模型推理和智能体任务上...",
-      "highlights": [
-        "IT时代网11月28日消息，阿里巴巴在 2027 财年第二季度财报分析师电话会上确认，千问大模型已在平头哥自研芯片上训练下一代模型，百炼平台也已基于国产芯片提供模型推理服务，这是阿里首次在财报层面确认旗舰大模型的训练主战场切换到自研算力体系",
-        "集团 CEO 吴泳铭表示，基于自研国产算力的基础设施正成为阿里全栈 AI 技术的支撑底座，将逐步承载集团自身及阿里云客户在模型训练、模型推理和智能体任务上的工作负载，并成为推动集团 AI 营收增长的基础",
-        "他称，全栈 AI 基础设施将在国产算力供应链上形成明显优势，自研芯片与自研模型的深度协同将持续转化为更优的单位算力成本和更高的 AI 应用研发效率"
-      ],
-      "url": "https://www.sohu.com/a/1107400683_121423427",
-      "source": "sohu.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-11-28T02:16:00Z"
     },
     {
       "id": "aa2eee2c6c17",
@@ -784,6 +1035,36 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-11-29T06:02:00Z"
+    },
+    {
+      "id": "fc54d4b78486",
+      "title": "AI或已攻破密码学核心难题—新闻—科学网",
+      "summary": "阿伦森指出，过去几周内，多家AI前沿机构接连发布了一系列关于基础数学难题的证明，其中涉及对计算复杂度中“困难问题”分类的底层探索。尽管这些成果目前看似偏向抽象理论，但在业内专家眼中具有“地震级”的影响，表明AI正在以惊人速度攻克许多人类数学家耗费数十年甚至原以为“有生之年无法解决”的难题。\n\n知名数学家马库斯·杜·索托伊（Marcus du Sautoy）在接受采访时也提出质疑：“为何如今没有人公...",
+      "highlights": [
+        "阿伦森指出，过去几周内，多家AI前沿机构接连发布了一系列关于基础数学难题的证明，其中涉及对计算复杂度中“困难问题”分类的底层探索",
+        "尽管这些成果目前看似偏向抽象理论，但在业内专家眼中具有“地震级”的影响，表明AI正在以惊人速度攻克许多人类数学家耗费数十年甚至原以为“有生之年无法解决”的难题",
+        "知名数学家马库斯·杜·索托伊（Marcus du Sautoy）在接受采访时也提出质疑：“为何如今没有人公开谈论那道支撑全人类电子机密的核心难题"
+      ],
+      "url": "https://news.sciencenet.cn/htmlnews/2026/11/575532.shtm",
+      "source": "news.sciencenet.cn",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-11-29T15:00:00Z"
+    },
+    {
+      "id": "9d5711273de6",
+      "title": "十年磨一剑！亚马逊(AMZN.US)推进自研AI芯片外售 欲撼动英伟达霸主地位 提供者 智通财经",
+      "summary": "英伟达之所以能够主导AI芯片市场，很大程度上归功于其名为CUDA的软件。该软件能够让程序员将代码转换为英伟达图形处理器(GPU)可以快速执行的指令。\n\n过去几年里，学术界和企业研究实验室一直在CUDA基础上编写自己的代码，并发布其他人可以使用的开源改进版本。在芯片行业，这种围绕CUDA形成的开发者生态、以及根据客户需求定制GPU运行方式的能力，几乎被普遍视为英伟达最难以复制的竞争优势。\n\n对于亚马...",
+      "highlights": [
+        "英伟达之所以能够主导AI芯片市场，很大程度上归功于其名为CUDA的软件",
+        "该软件能够让程序员将代码转换为英伟达图形处理器(GPU)可以快速执行的指令",
+        "过去几年里，学术界和企业研究实验室一直在CUDA基础上编写自己的代码，并发布其他人可以使用的开源改进版本"
+      ],
+      "url": "https://cn.investing.com/news/stock-market-news/article-3690227",
+      "source": "cn.investing.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-11-29T23:59:11Z"
     }
   ]
 }
