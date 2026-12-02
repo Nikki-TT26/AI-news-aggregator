@@ -1,140 +1,6 @@
 {
-  "updatedAt": "2026-12-01T07:58:12Z",
+  "updatedAt": "2026-12-02T09:33:57Z",
   "latest": [
-    {
-      "id": "18f1daf431ad",
-      "title": "英伟达130亿美元收购AI算力平台，背后在布什么局？ - CSDN",
-      "summary": "黄仁勋最大的焦虑来源，不是哪个竞争对手突然推出了更强的芯片，而是他的大客户们正在集体造反。我们来看看头部云厂商这几年的动作：有的自研推理芯片，有的自研训练芯片，有的甚至把CPU和加速器的整合方案都做了出来。大家嘴上不说，但行动已经摆在那儿——没人愿意在最重要的算力基础设施上，被同一家供应商卡住脖子。\n\n这个逻辑其实很好理解。过去几年大模型训练需求爆发，英伟达GPU供不应求，云厂商拿卡要排队、要配货...",
-      "highlights": [
-        "黄仁勋最大的焦虑来源，不是哪个竞争对手突然推出了更强的芯片，而是他的大客户们正在集体造反",
-        "我们来看看头部云厂商这几年的动作：有的自研推理芯片，有的自研训练芯片，有的甚至把CPU和加速器的整合方案都做了出来",
-        "大家嘴上不说，但行动已经摆在那儿——没人愿意在最重要的算力基础设施上，被同一家供应商卡住脖子"
-      ],
-      "url": "https://www.csdn.net/detail/weixin_29029995/194638",
-      "source": "csdn.net",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-29T14:00:00Z"
-    },
-    {
-      "id": "fc54d4b78486",
-      "title": "AI或已攻破密码学核心难题—新闻—科学网",
-      "summary": "阿伦森指出，过去几周内，多家AI前沿机构接连发布了一系列关于基础数学难题的证明，其中涉及对计算复杂度中“困难问题”分类的底层探索。尽管这些成果目前看似偏向抽象理论，但在业内专家眼中具有“地震级”的影响，表明AI正在以惊人速度攻克许多人类数学家耗费数十年甚至原以为“有生之年无法解决”的难题。\n\n知名数学家马库斯·杜·索托伊（Marcus du Sautoy）在接受采访时也提出质疑：“为何如今没有人公...",
-      "highlights": [
-        "阿伦森指出，过去几周内，多家AI前沿机构接连发布了一系列关于基础数学难题的证明，其中涉及对计算复杂度中“困难问题”分类的底层探索",
-        "尽管这些成果目前看似偏向抽象理论，但在业内专家眼中具有“地震级”的影响，表明AI正在以惊人速度攻克许多人类数学家耗费数十年甚至原以为“有生之年无法解决”的难题",
-        "知名数学家马库斯·杜·索托伊（Marcus du Sautoy）在接受采访时也提出质疑：“为何如今没有人公开谈论那道支撑全人类电子机密的核心难题"
-      ],
-      "url": "https://news.sciencenet.cn/htmlnews/2026/11/575532.shtm",
-      "source": "news.sciencenet.cn",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-11-29T15:00:00Z"
-    },
-    {
-      "id": "9d5711273de6",
-      "title": "十年磨一剑！亚马逊(AMZN.US)推进自研AI芯片外售 欲撼动英伟达霸主地位 提供者 智通财经",
-      "summary": "英伟达之所以能够主导AI芯片市场，很大程度上归功于其名为CUDA的软件。该软件能够让程序员将代码转换为英伟达图形处理器(GPU)可以快速执行的指令。\n\n过去几年里，学术界和企业研究实验室一直在CUDA基础上编写自己的代码，并发布其他人可以使用的开源改进版本。在芯片行业，这种围绕CUDA形成的开发者生态、以及根据客户需求定制GPU运行方式的能力，几乎被普遍视为英伟达最难以复制的竞争优势。\n\n对于亚马...",
-      "highlights": [
-        "英伟达之所以能够主导AI芯片市场，很大程度上归功于其名为CUDA的软件",
-        "该软件能够让程序员将代码转换为英伟达图形处理器(GPU)可以快速执行的指令",
-        "过去几年里，学术界和企业研究实验室一直在CUDA基础上编写自己的代码，并发布其他人可以使用的开源改进版本"
-      ],
-      "url": "https://cn.investing.com/news/stock-market-news/article-3690227",
-      "source": "cn.investing.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-29T23:59:11Z"
-    },
-    {
-      "id": "0e2fc767b655",
-      "title": "Anthropic联创发文：2033年人类沦为AI翻译官，马斯克：奇点已经来了-36氪",
-      "summary": "# Anthropic联创发文：2033年人类沦为AI翻译官，马斯克：奇点已经来了\n\n最近，Anthropic联创Jack Clark发文预测：奇点已经到来！\n\n2033年，人类将沦为AI的翻译，一门「机器诠释学」即将诞生。\n\n如今，AI做科学发现的速度已经远超人类理解速度。今年机器生成的数学论文，人类可能要花数十甚至数百倍时间才能读懂\n\n当机器诠释学诞生后，人类的最高成就，将从「自己发现」变成「...",
-      "highlights": [
-        "# Anthropic联创发文：2033年人类沦为AI翻译官，马斯克：奇点已经来了",
-        "最近，Anthropic联创Jack Clark发文预测：奇点已经到来",
-        "2033年，人类将沦为AI的翻译，一门「机器诠释学」即将诞生"
-      ],
-      "url": "https://www.36kr.com/p/4090736398449030",
-      "source": "36kr.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-11-30T01:38:50Z"
-    },
-    {
-      "id": "98ce2c5e55de",
-      "title": "Anthropic否认“投毒AI研究”：恩…Claude会犯错 - 安全内参 | 决策者的网络安全知识库",
-      "summary": "但这属于公开透明的「能力上限锁定」，在模型发布之初就已经写进了公告里，绝不是在推理过程中搞暗中破坏。\n\n德克萨斯大学达拉斯分校教授Xinya Du的一项最新实验，也从侧面印证了「蓄意摆烂」可能并不存在。\n\n他原本发帖称，当告诉Claude Code「你写的代码将用于训练新模型且没有人类审查」时，模型耗时增加了42%，且跑赢PyTorch的内核数量大幅下降了25%。\n\n但随后有学者指出Xinya忽略...",
-      "highlights": [
-        "但这属于公开透明的「能力上限锁定」，在模型发布之初就已经写进了公告里，绝不是在推理过程中搞暗中破坏",
-        "德克萨斯大学达拉斯分校教授Xinya Du的一项最新实验，也从侧面印证了「蓄意摆烂」可能并不存在",
-        "他原本发帖称，当告诉Claude Code「你写的代码将用于训练新模型且没有人类审查」时，模型耗时增加了42%，且跑赢PyTorch的内核数量大幅下降了25%"
-      ],
-      "url": "https://www.secrss.com/articles/96091",
-      "source": "secrss.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-11-30T03:00:00Z"
-    },
-    {
-      "id": "b97667a529df",
-      "title": "OpenAI Tests Private Inference: During Model Computation, Data Is Locked Inside Chip-Isolated Enclaves That Even Employees Can't Enter — BigGo Finance",
-      "summary": "On the competitive front, Apple's Private Cloud Compute, released in June 2024, has already established an external verification mechanism with public binaries and a researcher virtual environment; Go...",
-      "highlights": [
-        "On the competitive front, Apple's Private Cloud Compute, released in June 2024, has already established an external verification mechanism with public binaries and a researcher virtual environment; Google launched Private AI Compute in November 2025; and Microsoft also offers a confidential inference preview on Azure for Azure OpenAI's Whisper model. By contrast, the specific procedures for OpenAI's claimed \"strict and verifiable controls\"—its remote attestation—and whether there is third-party [...] OpenAI is turning \"can't see it\" from a promise into a verifiable hardware mechanism. On November 25 (US time), the company's CEO Sam Altman announced on social media that it had launched a private beta of \"Private Inference\" for a small group of enterprise customers, with the goal of keeping data in an encrypted, isolated state even while the model reads prompts and generates responses during computation—so that even OpenAI's own operations staff cannot read it. [...] When reposting the beta news, OpenAI President Greg Brockman summed up the technical approach in one sentence: confidential computing, plus strict controls over prompts and responses during processing, currently in testing.",
-        "Data center analogy: only programs are recognized, not people"
-      ],
-      "url": "https://finance.biggo.com/news/fe6755dd-a2bd-4b27-9b58-08000085cb20",
-      "source": "finance.biggo.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-11-30T02:25:40Z"
-    },
-    {
-      "id": "9f8b1fa4d812",
-      "title": "加美财经caus.com on X: \"科技企业融资难度加大，华尔街重新青睐认股权证和SPAC上市 #美股 据科技媒体The Information报道，人工智能投资热潮消耗了资本市场大量资金，加上科技股剧烈波动，传统IPO市场面临压力。急…\"",
-      "summary": "# 加美财经caus.com on X: \"科技企业融资难度加大，华尔街重新青睐认股权证和SPAC上市 #美股 据科技媒体The Information报道，人工智能投资热潮消耗了资本市场大量资金，加上科技股剧烈波动，传统IPO市场面临压力。急…\"\n\n科技企业融资难度加大，华尔街重新青睐认股权证和SPAC上市   #美股\n\n据科技媒体The Information报道，人工智能投资热潮消耗了资本市...",
-      "highlights": [
-        "# 加美财经caus.com on X: \"科技企业融资难度加大，华尔街重新青睐认股权证和SPAC上市 #美股 据科技媒体The Information报道，人工智能投资热潮消耗了资本市场大量资金，加上科技股剧烈波动，传统IPO市场面临压力",
-        "科技企业融资难度加大，华尔街重新青睐认股权证和SPAC上市   #美股",
-        "据科技媒体The Information报道，人工智能投资热潮消耗了资本市场大量资金，加上科技股剧烈波动，传统IPO市场面临压力"
-      ],
-      "url": "https://x.com/CausMoney/status/2127156932184093092",
-      "source": "x.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-29T21:45:07Z"
-    },
-    {
-      "id": "98c35519e5b7",
-      "title": "AI奇点已经到来？马斯克：Yes-36氪",
-      "summary": "到了 8 月，OpenAI 又一次性公布了 10 项数学和理论计算机科学研究成果。这些成果由内部版本的 Astra 模型生成，覆盖高维几何、编码理论、代数电路复杂度、群论、量子复杂性和密码学等多个领域。\n\nAnthropic 的 Claude 也在今年取得了多项数学进展。\n\n7 月，Anthropic 研究员 Levent Alpöge 借助 Claude Fable 5，找到了雅可比猜想（Jac...",
-      "highlights": [
-        "到了 8 月，OpenAI 又一次性公布了 10 项数学和理论计算机科学研究成果",
-        "这些成果由内部版本的 Astra 模型生成，覆盖高维几何、编码理论、代数电路复杂度、群论、量子复杂性和密码学等多个领域",
-        "Anthropic 的 Claude 也在今年取得了多项数学进展"
-      ],
-      "url": "http://www.36kr.com/p/4090585763543681",
-      "source": "36kr.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-11-30T00:18:46Z"
-    },
-    {
-      "id": "0e2708b7b12a",
-      "title": "AI: Anthropic & OpenAI Use AI to Design AI Chips. AI-RTZ #1268",
-      "summary": "Google, the most vertically integrated of them all, with its TPU chips and its Gemini models. As I wrote on Tuesday in ‘Google Specializes Its TPUs as Nvidia Wobbles’ (AI-RTZ #1266), its TPU teams get...",
-      "highlights": [
-        "Google, the most vertically integrated of them all, with its TPU chips and its Gemini models. As I wrote on Tuesday in ‘Google Specializes Its TPUs as Nvidia Wobbles’ (AI-RTZ #1266), its TPU teams get early access to the latest Gemini models to design and debug the chips.",
-        "Amazon, with its Trainium chips and its own Nova models. Anthropic is one of Trainium’s biggest customers, as I discussed in ‘Amazon AI chips traction with key customers & partners’ (AI-RTZ #1094). [...] Now that same Anthropic is using Claude to design chips of its own. Every custom chip of Anthropic’s that works could mean fewer Trainium chips rented from Amazon, or fewer TPUs from Google, over time. Its biggest backers are also its chip suppliers, and soon perhaps its chip competitors.",
-        "If Anthropic or OpenAI end up with AI models far better at chip design than anyone else’s, they could keep the most cutting-edge versions to themselves, at least at first. [...] OpenAI is already there with its ‘Jalapeño’ chip, designed with help from its own frontier AI models. Meanwhile, the companies building the backup chips to Nvidia, Google, Amazon, Microsoft and Meta, are all building their own AI models. The frontier AI labs are crossing over into chips, and the chipmakers into models. It’s one of the more intriguing ‘Frenemies’ storylines in the AI Tech Wave, and it ties directly to the hottest topic in AI research right now: Recursive Self-Improvement, or"
-      ],
-      "url": "https://michaelparekh.substack.com/p/ai-anthropic-and-openai-use-ai-to",
-      "source": "michaelparekh.substack.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-30T04:40:29Z"
-    },
     {
       "id": "f2cb2bb4641f",
       "title": "7周连发4款新模型，全网排队给“北美大豆包”道歉-36氪",
@@ -149,51 +15,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-11-30T13:21:52Z"
-    },
-    {
-      "id": "66700b4954b9",
-      "title": "AI大模型周榜：谷歌Gemini 4 Neon xHigh登综合榜第3_凤凰网",
-      "summary": "AI 生图榜\n\n生图榜本周迎来国产模型的亮眼首秀：字节跳动 Seedream 5.5 首次入榜即拿下第 11 名，ELO 1296 分，一举超越同厂 Seedream 5.0 Pro（第 19 名），成为该榜排名最高的国产模型。Seedream 5.5 于 11 月 9 日发布，主打更真实的图像质感、100 轮连续编辑的稳定性以及原生 RGBA 透明背景输出。榜单头部由 OpenAI 包揽，GPT...",
-      "highlights": [
-        "生图榜本周迎来国产模型的亮眼首秀：字节跳动 Seedream 5.5 首次入榜即拿下第 11 名，ELO 1296 分，一举超越同厂 Seedream 5.0 Pro（第 19 名），成为该榜排名最高的国产模型",
-        "Seedream 5.5 于 11 月 9 日发布，主打更真实的图像质感、100 轮连续编辑的稳定性以及原生 RGBA 透明背景输出",
-        "榜单头部由 OpenAI 包揽，GPT Image 2.5 Sunburst 以 1430 分蝉联第 1 名"
-      ],
-      "url": "https://tech.ifeng.com/c/8yTaHMviv0w",
-      "source": "tech.ifeng.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-11-30T08:11:34Z"
-    },
-    {
-      "id": "043a49028ed2",
-      "title": "AI大模型周榜：谷歌Gemini4 Neon xHigh登综合榜第3_凤凰网",
-      "summary": "综合榜\n\n综合榜头部由谷歌包揽：Gemini 4 Carbon (High) 以 1527 分蝉联第 1 名，Gemini 4 Argon (High) 以 1520 分位居第 2 名。谷歌本周一口气有两款新档位入榜：Gemini 4 Neon (xHigh) 以 1512 分直接拿下第 3 名，与同期上榜的 Muse Wonder (Max) 第 4 名同为 1512 分，分差为 0，在误差范围...",
-      "highlights": [
-        "综合榜头部由谷歌包揽：Gemini 4 Carbon (High) 以 1527 分蝉联第 1 名，Gemini 4 Argon (High) 以 1520 分位居第 2 名",
-        "谷歌本周一口气有两款新档位入榜：Gemini 4 Neon (xHigh) 以 1512 分直接拿下第 3 名，与同期上榜的 Muse Wonder (Max) 第 4 名同为 1512 分，分差为 0，在误差范围内视为并列；Gemini 4 Hydrogen (xHigh) 以 1490 分入榜第 17 名",
-        "Anthropic 方面，Claude Opus 4.8 (High) 以 1482 分入榜第 30 名，该模型今年 5 月底已由 Anthropic 发布，主打智能体编程与多步骤推理"
-      ],
-      "url": "https://i.ifeng.com/c/8yTEmEGGEsJ",
-      "source": "i.ifeng.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-11-30T08:01:33Z"
-    },
-    {
-      "id": "ec355a64505c",
-      "title": "千卡TPU集群落地，国产专用算力走向大规模商用深水区 - 中国日报网",
-      "summary": "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向。GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线。\n\n在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本。中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。...",
-      "highlights": [
-        "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向",
-        "GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线",
-        "在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本"
-      ],
-      "url": "https://cn.chinadaily.com.cn/a/202611/30/WS6b0d27cce4b0e14252fce5eb.html",
-      "source": "cn.chinadaily.com.cn",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-30T07:37:47Z"
     },
     {
       "id": "6691eafa8a3d",
@@ -211,36 +32,6 @@
       "publishedAt": "2026-11-30T13:13:10Z"
     },
     {
-      "id": "f701a216a3fd",
-      "title": "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
-      "summary": "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价。前者一笔能到百亿美元，后者通常在10亿元量级。\n\n### 附录：本月独角兽大额融资榜TOP10\n\n## 二、IPO与退榜\n\n### 1.上市与挂牌：5家退榜，Anthropic创下史上最大IPO\n\n本月在榜独角兽因上市退榜5家：\n\nAnthropic是美股首家上市的...",
-      "highlights": [
-        "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价",
-        "前者一笔能到百亿美元，后者通常在10亿元量级",
-        "### 附录：本月独角兽大额融资榜TOP10"
-      ],
-      "url": "http://www.36kr.com/p/4091959515969924",
-      "source": "36kr.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-11-30T08:54:41Z"
-    },
-    {
-      "id": "a4664ba240b2",
-      "title": "让AI自己研发下一代AI！谷歌49天连发四款Gemini 新掌门揭秘逆袭底牌_大风号_凤凰网",
-      "summary": "谷歌DeepMind新任掌舵人Koray Kavukcuoglu最新表示，引领AI前沿依然是该公司的“头号要务”，而在推出一系列新模型重塑其在AI竞赛中的地位后，率先实现AGI仍是这家科技巨头的“北极星”(终极目标)。\n\n在历经此前AI模型严重落后于Anthropic与OpenAI的低谷期后，Kavukcuoglu的此番表态无疑展现出该公司正重获“底气与雄心”。今年8月，在一场管理层调整中，Kor...",
-      "highlights": [
-        "谷歌DeepMind新任掌舵人Koray Kavukcuoglu最新表示，引领AI前沿依然是该公司的“头号要务”，而在推出一系列新模型重塑其在AI竞赛中的地位后，率先实现AGI仍是这家科技巨头的“北极星”(终极目标)",
-        "在历经此前AI模型严重落后于Anthropic与OpenAI的低谷期后，Kavukcuoglu的此番表态无疑展现出该公司正重获“底气与雄心”",
-        "今年8月，在一场管理层调整中，Koray Kavukcuoglu接替了DeepMind联合创始人Demis Hassabis，出任了Alphabet旗下该AI实验室的负责人"
-      ],
-      "url": "https://feng.ifeng.com/c/8yTcUJQ5gTJ",
-      "source": "feng.ifeng.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-11-30T08:28:12Z"
-    },
-    {
       "id": "4db5e8ff766b",
       "title": "Anthropic推迟AI模型发布 OpenAI警告超级智能失控风险 | 联合早报",
       "summary": "他呼吁赋予美国政府以安全为由暂时叫停先进AI系统开发的权力，并敦促国会要求AI开发商在60至90天内不使用最新模型训练未来版本。这一等待期旨在应对有关AI可能开始自我改进并脱离人类控制的担忧。\n\n竞争对手OpenAI近期也采取了类似的推迟措施。OpenAI首席执行官奥尔特曼和联合创始人布罗克曼（Greg Brockman）星期一也在一篇文章中主张，应当“限制超级智能相对于人类的能力发展程度，即使我...",
@@ -254,21 +45,6 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-01T00:02:26Z"
-    },
-    {
-      "id": "c9a6635f0d12",
-      "title": "非GPU出货量反超GPU，国产AI算力进入多元架构新阶段_凤凰网",
-      "summary": "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向。GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线。\n\n在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本。中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。...",
-      "highlights": [
-        "很多人对TPU和GPU的认知，停留在“都是AI加速芯片”的层面，但二者从设计之初，就走向了不同的方向",
-        "GPU的原生设计面向图形渲染，凭借并行计算能力被引入AI场景；TPU则围绕大模型深度学习的张量运算需求定制硬件逻辑，是算力芯片中的一条差异化路线",
-        "在这一轮专用化探索中，扎根杭州的TPU厂商中昊芯英是一个值得观察的样本"
-      ],
-      "url": "https://finance.ifeng.com/c/8yTFRj4RuVw",
-      "source": "finance.ifeng.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-11-30T04:37:14Z"
     },
     {
       "id": "0b05cf947aa5",
@@ -316,90 +92,226 @@
       "publishedAt": "2026-12-01T03:00:00Z"
     },
     {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
+      "id": "804602c1a600",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了 – 量子位",
+      "summary": "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra。\n\n而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名。\n\n不过相比于榜单成绩，Ergo的另一个数据则更加吸睛——\n\n推理...",
       "highlights": [
-        "ID: p4PyTakV77G9",
-        "Website: www.openai.com",
-        "Headquarters: San Francisco, CA, United States"
+        "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra",
+        "而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名",
+        "不过相比于榜单成绩，Ergo的另一个数据则更加吸睛——"
       ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "source": "qbitai.com",
       "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-11-29T14:38:12Z"
+      "importance": 5,
+      "publishedAt": "2026-12-02T06:00:00Z"
     },
     {
-      "id": "eeadf3c3ff50",
-      "title": "拆解万亿“具身智能”：工业机器人扛大头，人形机器人仅占5%",
-      "summary": "广义的具身智能定义——\"任何能实现感知-决策-行动闭环的物理智能体\"——可以把自动驾驶汽车、无人机、机械臂全部装进去。装进去，盘子更大；不装进去，盘子缩水。报告没有",
+      "id": "6b64151d1db4",
+      "title": "亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌-36氪",
+      "summary": "直播 \n   视频 \n   专题 \n   活动 \n\n   广东\n   浙江\n   四川\n   安徽\n   江苏\n\n搜索\n\n项目推荐\n\n我要入驻\n\n城市合作\n\n# 亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌\n\n智东西_·_ 2026年12月01日 18:23\n\n新开源模型秒掉Opus 5.5，奥尔特曼大谈AI未来。\n\n智东西拉斯维加斯12月1日报道，刚刚，在年度云计算盛会AWS ...",
       "highlights": [
-        "广义的具身智能定义——\"任何能实现感知-决策-行动闭环的物理智能体\"——可以把自动驾驶汽车、无人机、机械臂全部装进去",
-        "装进去，盘子更大；不装进去，盘子缩水"
+        "# 亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌",
+        "智东西_·_ 2026年12月01日 18:23",
+        "新开源模型秒掉Opus 5.5，奥尔特曼大谈AI未来"
       ],
-      "url": "https://robotsj.cn/chanyelian/2785.html",
-      "source": "robotsj.cn",
+      "url": "https://m.36kr.com/p/4094282029515267",
+      "source": "m.36kr.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "128ecbb7d197",
+      "title": "国产GPU新进展！摩尔线程花港架构全功能GPU年内落地--快科技--科技改变未来",
+      "summary": "三是图形与AI深度融合：内置AI生成式渲染架构，增强硬件光线追踪加速引擎，完整支持DirectX 12 Ultimate，实现图形渲染与智能计算的高度协同。四是全栈自研、安全可信。\n\n张建中在本次大会上表示，未来，公司将基于该架构推出高性能AI训推一体“华山”芯片与专攻高性能图形渲染的“庐山”芯片。\n\n在本次大会上，摩尔线程还发布了夸娥万卡智算集群。据介绍，该集群具备全精度、全功能通用计算能力，在...",
+      "highlights": [
+        "三是图形与AI深度融合：内置AI生成式渲染架构，增强硬件光线追踪加速引擎，完整支持DirectX 12 Ultimate，实现图形渲染与智能计算的高度协同",
+        "四是全栈自研、安全可信",
+        "张建中在本次大会上表示，未来，公司将基于该架构推出高性能AI训推一体“华山”芯片与专攻高性能图形渲染的“庐山”芯片"
+      ],
+      "url": "https://news.mydrivers.com/1/1170/1170014.htm",
+      "source": "news.mydrivers.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-01T09:00:00Z"
+    },
+    {
+      "id": "ce4dc01f36b1",
+      "title": "2026国产GPU芯片龙头盘点：从华为昇腾到四小龙，一文看懂产业格局",
+      "summary": "**壁仞科技**专攻高端GPGPU，BR100系列基于自研架构，采用7nm Chiplet技术，单芯片峰值算力达每秒千万亿次（PFLOPS），16位浮点算力超1000T，支持异构GPU协同训练。2026年1",
+      "highlights": [
+        "**壁仞科技**专攻高端GPGPU，BR100系列基于自研架构，采用7nm Chiplet技术，单芯片峰值算力达每秒千万亿次（PFLOPS），16位浮点算力超1000T，支持异构GPU协同训练"
+      ],
+      "url": "https://kuku.baidu.com/landing/tscp_doc/523ecfeb4f53f7718e545ce492fad590",
+      "source": "kuku.baidu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-02T04:00:00Z"
+    },
+    {
+      "id": "5b5660dd4415",
+      "title": "DeepSeek开源生产级代码，挑战英伟达基石-36氪",
+      "summary": "主流的大模型大多都是写在CUDA上的。换一种GPU芯片，就意味着要重写算子、重调性能，而且CUDA的工具完整，也便于AI开发者在上面编程。\n\n梁文锋2024年接受《暗涌》采访时称，英伟达的显卡“理论上没有任何技术秘密”，“但重新组织团队以及追赶下一代技术都需要时间，所以实际的护城河还是很宽”。随后他表示，很多国产芯片发展不起来，也是因为“缺乏配套的技术社区，只有第二手消息”。\n\nDeepInfer...",
+      "highlights": [
+        "主流的大模型大多都是写在CUDA上的",
+        "换一种GPU芯片，就意味着要重写算子、重调性能，而且CUDA的工具完整，也便于AI开发者在上面编程",
+        "梁文锋2024年接受《暗涌》采访时称，英伟达的显卡“理论上没有任何技术秘密”，“但重新组织团队以及追赶下一代技术都需要时间，所以实际的护城河还是很宽”"
+      ],
+      "url": "https://www.36kr.com/p/4094509067900544",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-02T05:46:23Z"
+    },
+    {
+      "id": "807082b44b7b",
+      "title": "腾讯阿里字节，又在新赛道卷打起来了-虎嗅网",
+      "summary": "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥\n\nAI办公还没普及呢，AI大厂们又开始卷Personal Agent了？？？\n\n11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0。\n\n今天，阿里旗下AI编程产品Qoder又推出了一个新的AI助理「QBot」。\n\n短短...",
+      "highlights": [
+        "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥",
+        "AI办公还没普及呢，AI大厂们又开始卷Personal Agent了",
+        "11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0"
+      ],
+      "url": "https://www.huxiu.com/article/4910184.html",
+      "source": "huxiu.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-02T04:50:45Z"
+    },
+    {
+      "id": "0e323cfa65ad",
+      "title": "亚马逊重磅发布智能体全家桶：全新模型与芯片亮相，五大中国模型同步登场",
+      "summary": "1、推全新Bedrock Gateway，按需限定模型用量\n\n首先是全新的Bedrock Gateway。Bedrock Gateway直接内置在Bedrock里面，不用额外再部署任何资源。\n\n该Gateway可以让企业限定不同团队能使用哪些模型，还能给每个用户、用户组或者应用设置美元额度。相关请求发出之前，会先校验预算再发送给模型。\n\n此外，开发者可以在Bedrock中进行推理时，按模型、模型提...",
+      "highlights": [
+        "1、推全新Bedrock Gateway，按需限定模型用量",
+        "首先是全新的Bedrock Gateway",
+        "Bedrock Gateway直接内置在Bedrock里面，不用额外再部署任何资源"
+      ],
+      "url": "https://eu.36kr.com/zh/p/4094282029515267",
+      "source": "eu.36kr.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "30fc3be4cd12",
+      "title": "Anthropic上市那天，OpenAI的融资故事开始失效了-36氪",
+      "summary": "Eisman的描述揭示了这条产业链的脆弱结构：英伟达的收入依赖云厂商的资本开支，云厂商的资本开支依赖AI实验室的算力订单，AI实验室的算力订单依赖融资。融资是整条链条上最上游的那块多米诺骨牌。 OpenAI的200亿美元轮子如果最终以低于1.25万亿的估值、依赖老股东兜底的方式勉强完成，受损的不只是OpenAI的账面估值，而是整条链条上每一个环节对“下一笔钱从哪里来”的预期。\n\n这也是为什么Ope...",
+      "highlights": [
+        "Eisman的描述揭示了这条产业链的脆弱结构：英伟达的收入依赖云厂商的资本开支，云厂商的资本开支依赖AI实验室的算力订单，AI实验室的算力订单依赖融资",
+        "融资是整条链条上最上游的那块多米诺骨牌",
+        "OpenAI的200亿美元轮子如果最终以低于1.25万亿的估值、依赖老股东兜底的方式勉强完成，受损的不只是OpenAI的账面估值，而是整条链条上每一个环节对“下一笔钱从哪里来”的预期"
+      ],
+      "url": "https://www.36kr.com/p/4093501823009540",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-01T11:52:55Z"
+    },
+    {
+      "id": "509a30a312cf",
+      "title": "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
+      "summary": "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价。前者一笔能到百亿美元，后者通常在10亿元量级。\n\n### 附录：本月独角兽大额融资榜TOP10\n\n## 二、IPO与退榜\n\n### 1.上市与挂牌：5家退榜，Anthropic创下史上最大IPO\n\n本月在榜独角兽因上市退榜5家：\n\nAnthropic是美股首家上市的...",
+      "highlights": [
+        "两边的差异可以归结为定价对象不同：海外在给“已经形成调用规模的基础设施”定价，国内在给“还需要建产线、做流片、拿定点”的供给能力定价",
+        "前者一笔能到百亿美元，后者通常在10亿元量级",
+        "### 附录：本月独角兽大额融资榜TOP10"
+      ],
+      "url": "https://www.36kr.com/p/4091959515969924",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-11-30T09:43:11Z"
+    },
+    {
+      "id": "e980be7c8701",
+      "title": "【OpenAI】投資者據報對OpenAI估值及集資能力日益擔憂 200億美元融資遇阻",
+      "summary": "市場對AI支出與回報的普遍焦慮，令OpenAI深受其害。這股情緒不僅拖累Google、Meta和英偉達等科技股，亦對Anthropic的重磅 IPO造成壓力。Anthropic最初預期以2萬億美元估值上市，最終定價為1.5萬億美元，目前市值約為1.4萬億美元。一位投資者表示：「泡沫裡的空氣已洩掉。即使你的業務有所進展，但現在整個市場都在下跌。」\n\n多名同時投資這兩家公司的人士指出，與頭號競爭對手相...",
+      "highlights": [
+        "市場對AI支出與回報的普遍焦慮，令OpenAI深受其害",
+        "這股情緒不僅拖累Google、Meta和英偉達等科技股，亦對Anthropic的重磅 IPO造成壓力",
+        "Anthropic最初預期以2萬億美元估值上市，最終定價為1.5萬億美元，目前市值約為1.4萬億美元"
+      ],
+      "url": "https://inews.hket.com/article/4233841/openai-valuation-cut-fundraising-struggles-anthropic-ipo",
+      "source": "inews.hket.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-01T05:42:38Z"
+    },
+    {
+      "id": "5e00121c3f9a",
+      "title": "具身智能落地新趋势：从轮式机器人起步 | 36氪2026 WISE商业之王大会深度解读",
+      "summary": "邓堃：物流行业里使用的芯片，它相当于是算力的底座，有了芯片以后，可以使得人形机器人也好，无人物流车也好它能动起来，完成工作、完成任务。\n\n黑芝麻智能认为物流行业对芯片的需求是相对标准化的，不会是针对物流行业开发和定制一款芯片，而是依赖于已经有的车规芯片，针对无人物流行业来做它需求的分层解耦、分层开发。\n\n第一个好处是，车规芯片天然满足了无人物流行业从人形机器人到无人物流车，多悬臂机器人控制器开发的...",
+      "highlights": [
+        "邓堃：物流行业里使用的芯片，它相当于是算力的底座，有了芯片以后，可以使得人形机器人也好，无人物流车也好它能动起来，完成工作、完成任务",
+        "黑芝麻智能认为物流行业对芯片的需求是相对标准化的，不会是针对物流行业开发和定制一款芯片，而是依赖于已经有的车规芯片，针对无人物流行业来做它需求的分层解耦、分层开发",
+        "第一个好处是，车规芯片天然满足了无人物流行业从人形机器人到无人物流车，多悬臂机器人控制器开发的需求，它是高可靠耐用的芯片"
+      ],
+      "url": "https://eu.36kr.com/zh/p/4093524118422281",
+      "source": "eu.36kr.com",
       "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-11-29T14:00:00Z"
+      "importance": 5,
+      "publishedAt": "2026-12-01T00:00:00Z"
     },
     {
-      "id": "fc30b96c468e",
-      "title": "AI奇点已经到来？马斯克：Yes",
-      "summary": "两天解决 909 个开放数学问题？\n\n按照视频所展示，2026 年尚未结束，被标记为解决的数学开放问题就已经达到了 149 个，接近整张图表累计数量的一半。\n\n而在今年，这种数学研究加速的迹象确实频繁出现。\n\n5 月，OpenAI 公布了一项更加引人关注的成果。其内部模型在评估过程中，成功构造出反例，证伪了著名数学家 Paul Erdős 于 1946 年提出的单位距离猜想，而这个问题已经困扰数学...",
+      "id": "8ff23ec10c33",
+      "title": "Anthropic重大密码学突破正式公开，下一代密码体系迎来挑战",
+      "summary": "11 月 25 日，美国得克萨斯大学奥斯汀分校教授、理论计算机科学家斯科特·阿伦森（Scott Aaronson）在个人博客上透露，他从多个可靠信源得知，头部 AI 实验室可能掌握了尚未公开的重大密码分析成果。外界一度猜测，AI 已经找到了高效分解大整数的新算法，甚至可能攻破现代互联网广泛使用的 RSA 加密算法。\n\n与此同时，来自斯坦福大学、麻省理工学院等机构的 21 位密码学家联合成立了独立的...",
       "highlights": [
-        "两天解决 909 个开放数学问题",
-        "按照视频所展示，2026 年尚未结束，被标记为解决的数学开放问题就已经达到了 149 个，接近整张图表累计数量的一半",
-        "而在今年，这种数学研究加速的迹象确实频繁出现"
+        "11 月 25 日，美国得克萨斯大学奥斯汀分校教授、理论计算机科学家斯科特·阿伦森（Scott Aaronson）在个人博客上透露，他从多个可靠信源得知，头部 AI 实验室可能掌握了尚未公开的重大密码分析成果",
+        "外界一度猜测，AI 已经找到了高效分解大整数的新算法，甚至可能攻破现代互联网广泛使用的 RSA 加密算法",
+        "与此同时，来自斯坦福大学、麻省理工学院等机构的 21 位密码学家联合成立了独立的密码学事件审查小组（Cryptography Incident Review Group，CIRG），进一步引发了外界对这项神秘研究的猜测"
       ],
-      "url": "https://zhuanlan.zhihu.com/p/2110455265409684716",
+      "url": "https://zhuanlan.zhihu.com/p/2111059488295874876",
       "source": "zhuanlan.zhihu.com",
       "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-11-29T11:00:00Z"
+      "importance": 5,
+      "publishedAt": "2026-12-01T03:00:00Z"
     },
     {
-      "id": "bfee3a2f4715",
-      "title": "#aievals #aiagents #llmops #observability #ai #startups #venturecapital #theravitshow | Ravit Jain",
-      "summary": "10 AI evals companies got acquired in the last 22 months. And 2 of the buyers were AI labs. I mapped 30 companies in AI evals and agent evals. Every disclosed raise and every acquisition from January ...",
+      "id": "0126a98cb179",
+      "title": "AI已“攻破”密码学？专家：不应道听途说，但需正视大模型正在加速冲击密码学的根基—新闻—科学网",
+      "summary": "上海人工智能实验室青年科学家张乔生的观点与谷大武类似。他认为，在理论层面发现厉害的攻击算法可能是大概率事件，但从发现攻击算法到真正能在极短时间内破解系统，还是非常困难的，属于小概率事件。在张乔生看来，此次事件对密码学界和全社会最现实的意义，在于“会显著加速密码方案的替代”。\n\n从数学到密码学\n\n美国当地时间11月30日，Anthropic发布了四篇关于格密码学的论文，研究结果由尚未公开发布的Cla...",
       "highlights": [
-        "10 AI evals companies got acquired in the last 22 months. And 2 of the buyers were AI labs. I mapped 30 companies in AI evals and agent evals. Every disclosed raise and every acquisition from January 2025 to October 2026. Together they raised about $1B. The biggest raises: 1. Arena (LMArena): $250M, valued at $1.7B 2. LangChain: $125M at $1.25B 3. Snorkel AI: $100M at $1.3B 4. Braintrust: $80M at $800M 5. Arize AI: $70M 6. Patronus AI: $50M 7. Raindrop: $50M The buyers tell the bigger story: - [...] they touch real systems. Where the data is biased: - Only disclosed 2025 and 2026 rounds are counted - Most acquisition prices were never made public - Category lines are blurry. Many of these overlap with observability and AI security My take: agents are reaching production faster than teams can prove they work. Whoever owns that proof owns a very valuable layer. Which of the 20 independents gets bought next? #aievals #aiagents #llmops #observability #ai #startups #venturecapital #theravitshow [...] the bigger story: - CoreWeave bought Weights & Biases for about $1.7B - Cisco (Jeetu Patel) bought Galileo, now part of Cisco (Yash Sheth) - ClickHouse bought Langfuse - ServiceNow bought Traceloop from ServiceNow - Check Point Software bought Lakera, now part of Check Point and Deepchecks (now Check Point) - Snyk bought Invariant Labs - Mintlify bought Helicone (YC W23) And then the labs: - OpenAI bought Promptfoo. - Anthropic bought Humanloop. When the companies building the models start"
+        "上海人工智能实验室青年科学家张乔生的观点与谷大武类似",
+        "他认为，在理论层面发现厉害的攻击算法可能是大概率事件，但从发现攻击算法到真正能在极短时间内破解系统，还是非常困难的，属于小概率事件",
+        "在张乔生看来，此次事件对密码学界和全社会最现实的意义，在于“会显著加速密码方案的替代”"
       ],
-      "url": "https://www.linkedin.com/posts/ravitjain_aievals-aiagents-llmops-activity-7525226006677340160-fdF8",
-      "source": "linkedin.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-11-30T04:40:29Z"
+      "url": "https://news.sciencenet.cn/htmlnews/2026/12/575664.shtm",
+      "source": "news.sciencenet.cn",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-01T12:00:00Z"
     },
     {
-      "id": "280eab00a3a3",
-      "title": "非GPU出货量反超GPU，国产AI算力进入多元架构新阶段",
-      "summary": "中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商。2023年，其国内首款高性能TPU AI芯片“刹那”推出，在AI大模型计算场景中算力性能超越海外著名GPU",
+      "id": "808205f406d0",
+      "title": "Neil Fin on Facebook: \"OpenAI suspected its model was being distilled. So did Anthropic. So did Google. After six months of…\"",
+      "summary": "# Neil Fin on Facebook: \"OpenAI suspected its model was being distilled. So did Anthropic. So did Google. After six months of…\"\n\nOpenAI suspected its model was being distilled.\n\nSo did Anthropic.\n\nSo ...",
       "highlights": [
-        "中昊芯英是国内唯一实现全自研高性能TPU架构AI专用算力芯片量产交付的厂商",
-        "2023年，其国内首款高性能TPU AI芯片“刹那”推出，在AI大模型计算场景中算力性能超越海外著名GPU"
+        "# Neil Fin on Facebook: \"OpenAI suspected its model was being distilled. So did Anthropic. So did Google. After six months of…\"",
+        "OpenAI suspected its model was being distilled.",
+        "So did Anthropic."
       ],
-      "url": "https://m.sohu.com/a/1108278244_122135211",
-      "source": "m.sohu.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-11-30T04:00:00Z"
+      "url": "https://www.facebook.com/groups/claudeaicommunity/posts/1453539603479869",
+      "source": "facebook.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-11-30T15:41:07Z"
     },
     {
-      "id": "3cc56d78836a",
-      "title": "从零到全栈：AI Agent开发学习路线全解析 - CSDN",
-      "summary": "第一阶段打地基，目标是掌握Python编程、HTTP/API基础、命令行操作，以及最基本的数据库概念。这是1到2个月的内容，没有这个基础，后面学框架会非常痛苦。\n\n第二阶段学模型应用，目标是大模型API调用、Prompt Engineering、检索增强生成（RAG）、Function Calling/工具调用。这个阶段是Agent开发的核心，必须练到能熟练让模型按你的要求做结构化输出、调用外部工...",
+      "id": "185f7815a699",
+      "title": "How is anthropic and openai supposed to beat google in the long ...",
+      "summary": "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.\n\nI've been looking at the financials for Anthropic,",
       "highlights": [
-        "第一阶段打地基，目标是掌握Python编程、HTTP/API基础、命令行操作，以及最基本的数据库概念",
-        "这是1到2个月的内容，没有这个基础，后面学框架会非常痛苦",
-        "第二阶段学模型应用，目标是大模型API调用、Prompt Engineering、检索增强生成（RAG）、Function Calling/工具调用"
+        "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.",
+        "I've been looking at the financials for Anthropic,"
       ],
-      "url": "https://www.csdn.net/detail/weixin_29053067/194527",
-      "source": "csdn.net",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-11-29T14:00:00Z"
+      "url": "https://www.reddit.com/r/GeminiAI/comments/1y7seya/how_is_anthropic_and_openai_supposed_to_beat",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-02T09:33:57Z"
     },
     {
       "id": "c6c0148b4445",
@@ -414,98 +326,6 @@
       "category": "模型发布",
       "importance": 4,
       "publishedAt": "2026-11-30T13:03:43Z"
-    },
-    {
-      "id": "487959f55d21",
-      "title": "Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告-虎嗅网",
-      "summary": "本文来自微信公众号： 机器之心 ，作者：关注AI的\n\nAnthropic终于公开他们的密码学研究进展了。\n\n前几天，「某家前沿AI实验室破解了RSA-2048」的消息传得沸沸扬扬。在各种猜测中，Anthropic终于在今天公开了四篇密码学论文。\n\n- \n\n只不过，这次研究的并不是传言中的RSA，而是格密码学（lattice cryptography），也就是目前抵御未来量子计算机攻击的主要技术路线...",
-      "highlights": [
-        "本文来自微信公众号： 机器之心 ，作者：关注AI的",
-        "Anthropic终于公开他们的密码学研究进展了",
-        "前几天，「某家前沿AI实验室破解了RSA-2048」的消息传得沸沸扬扬"
-      ],
-      "url": "https://www.huxiu.com/article/4909826.html",
-      "source": "huxiu.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-01T03:45:34Z"
-    },
-    {
-      "id": "64f6aac8b518",
-      "title": "AI破解加密潜力与安全风险受关注，OpenAI、Anthropic同日发声_10%公司_澎湃新闻-The Paper",
-      "summary": "OpenAI此前已公开展示模型参与数学研究的进展。今年8月1日，公司公布十项数学和理论计算机科学研究成果，涉及高维几何、编码理论、格密码等领域，其中包括与后量子密码相关的格问题。公司称，这些成果由内部版本的Astra模型取得，随后由研究人员与模型共同整理成论文，模型还对证明进行了形式化验证。\n\nOpenAI当时表示，能够参与数学研究的系统正在出现，由此引发的问题需要数学界共同参与讨论，并希望研究者...",
-      "highlights": [
-        "OpenAI此前已公开展示模型参与数学研究的进展",
-        "今年8月1日，公司公布十项数学和理论计算机科学研究成果，涉及高维几何、编码理论、格密码等领域，其中包括与后量子密码相关的格问题",
-        "公司称，这些成果由内部版本的Astra模型取得，随后由研究人员与模型共同整理成论文，模型还对证明进行了形式化验证"
-      ],
-      "url": "https://www.thepaper.cn/newsDetail_forward_34598456",
-      "source": "thepaper.cn",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-01T03:07:10Z"
-    }
-  ],
-  "today": [
-    {
-      "id": "4db5e8ff766b",
-      "title": "Anthropic推迟AI模型发布 OpenAI警告超级智能失控风险 | 联合早报",
-      "summary": "他呼吁赋予美国政府以安全为由暂时叫停先进AI系统开发的权力，并敦促国会要求AI开发商在60至90天内不使用最新模型训练未来版本。这一等待期旨在应对有关AI可能开始自我改进并脱离人类控制的担忧。\n\n竞争对手OpenAI近期也采取了类似的推迟措施。OpenAI首席执行官奥尔特曼和联合创始人布罗克曼（Greg Brockman）星期一也在一篇文章中主张，应当“限制超级智能相对于人类的能力发展程度，即使我...",
-      "highlights": [
-        "他呼吁赋予美国政府以安全为由暂时叫停先进AI系统开发的权力，并敦促国会要求AI开发商在60至90天内不使用最新模型训练未来版本",
-        "这一等待期旨在应对有关AI可能开始自我改进并脱离人类控制的担忧",
-        "竞争对手OpenAI近期也采取了类似的推迟措施"
-      ],
-      "url": "https://www.zaobao.com.sg/news/world/story20261201-10083987",
-      "source": "zaobao.com.sg",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-01T00:02:26Z"
-    },
-    {
-      "id": "0b05cf947aa5",
-      "title": "亚马逊加码自研AI芯片：2027年底对外销售，剑指英伟达！_搜狐网",
-      "summary": "近年来，英伟达凭借GPU硬件性能、CUDA软件生态以及NVLink高速互联技术，在AI训练和推理市场占据主导地位。但随着大模型应用从训练阶段逐步走向规模化推理，客户对于算力的需求已经不再只是追求峰值性能，单位成本能够处理多少Token、能效以及整体部署成本，同样成为重要考量。\n\n尤其是随着AI Agent兴起，模型需要不断进行推理、调用工具、执行任务和多轮交互，推理计算量持续增长。如何在保证响应速...",
-      "highlights": [
-        "近年来，英伟达凭借GPU硬件性能、CUDA软件生态以及NVLink高速互联技术，在AI训练和推理市场占据主导地位",
-        "但随着大模型应用从训练阶段逐步走向规模化推理，客户对于算力的需求已经不再只是追求峰值性能，单位成本能够处理多少Token、能效以及整体部署成本，同样成为重要考量",
-        "尤其是随着AI Agent兴起，模型需要不断进行推理、调用工具、执行任务和多轮交互，推理计算量持续增长"
-      ],
-      "url": "https://m.sohu.com/a/1108677007_128469?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-01T02:00:00Z"
-    },
-    {
-      "id": "f73039b30495",
-      "title": "突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时 | 爱范儿",
-      "summary": "# 突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时\n\n密码学不存在了？\n\n当 AI 开始具备解决前沿数学难题的能力，我们今天依赖的互联网安全体系还能维持多久？\n\n过去两天，整个科技圈都在担心一件事：AI 是不是已经破解了互联网的加密系统？就连马斯克都在线吃瓜，在爆料帖子下面留言评论「我从几个人那里听说过这件事。」\n\nImage\n\n从银行转账、手机支付，到我们每天发送的私人消...",
-      "highlights": [
-        "Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时",
-        "当 AI 开始具备解决前沿数学难题的能力，我们今天依赖的互联网安全体系还能维持多久",
-        "过去两天，整个科技圈都在担心一件事：AI 是不是已经破解了互联网的加密系统"
-      ],
-      "url": "https://www.ifanr.com/1696846",
-      "source": "ifanr.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-01T03:22:39Z"
-    },
-    {
-      "id": "0765f453add1",
-      "title": "从黎曼猜想证明到密码安全风险，AI距终极解密有多远—新闻—科学网",
-      "summary": "|  |\n\n|  |\n\n作者：刘栋 来源：澎湃新闻 发布时间：2026/12/1 11:05:23\n\n选择字号：小 中 大\n\n过去几周，全球数学界与密码学界被一系列真假难辨的消息搅动。\n\n11月中下旬，Anthropic和OpenAI接连发布宣称由形式化验证工具Lean认证的重大数学突破，涉及黎曼猜想、代数复杂性领域VP≠VNP的证明。这些成果本身已足够震撼，但更令外界不安的，是多名国际顶尖数学家...",
-      "highlights": [
-        "作者：刘栋 来源：澎湃新闻 发布时间：2026/12/1 11:05:23",
-        "过去几周，全球数学界与密码学界被一系列真假难辨的消息搅动",
-        "11月中下旬，Anthropic和OpenAI接连发布宣称由形式化验证工具Lean认证的重大数学突破，涉及黎曼猜想、代数复杂性领域VP≠VNP的证明"
-      ],
-      "url": "https://news.sciencenet.cn/htmlnews/2026/12/575631.shtm",
-      "source": "news.sciencenet.cn",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-01T03:00:00Z"
     },
     {
       "id": "487959f55d21",
@@ -551,46 +371,306 @@
       "publishedAt": "2026-12-01T07:58:12Z"
     },
     {
-      "id": "d090ff1ef7aa",
-      "title": "https://mp.weixin.qq.com/s/LtmQPVMNymdPz4zJxRsh1A",
-      "summary": "至此，「科辉智药」累计融资额近4亿元，充分体现了资本市场对公司平台和创新药管线的竞争力及长期成长潜力的高度认可，助力其实现长期战略目标。\n\n科辉智药创始人、董事长朱振东博士和联合创始人、CEO牛德强博士共同表示：“科辉依靠扎实的AI平台及全球领先的研发管线完成A轮融资，非常感谢投资人对科辉智药的认可和支持。本轮融资将加速我们的核心管线推进和国际化布局。”\n\nScan to Follow\n\n微信扫一...",
+      "id": "4bdca7c4d7b3",
+      "title": "阶跃星辰发布新一代旗舰模型Step 5并正式开放使用_Token_评测_任务",
+      "summary": "上证报中国证券网讯（记者 宋薇萍）12月1日，阶跃星辰正式发布新一代旗舰基座模型Step 5，面向AI编程、软件工程及专业知识工作等智能体应用场景，实现综合智能与任务执行效率的双重提升。\n\n在全球权威榜单Artificial Analysis最新综合智能指数评测中，Step 5得分达到40分，在已知参数规模低于万亿的参评模型中位居全球第一。同时，Step 5完成整套评测所需的输出Token总量较P...",
       "highlights": [
-        "至此，「科辉智药」累计融资额近4亿元，充分体现了资本市场对公司平台和创新药管线的竞争力及长期成长潜力的高度认可，助力其实现长期战略目标",
-        "科辉智药创始人、董事长朱振东博士和联合创始人、CEO牛德强博士共同表示：“科辉依靠扎实的AI平台及全球领先的研发管线完成A轮融资，非常感谢投资人对科辉智药的认可和支持",
-        "本轮融资将加速我们的核心管线推进和国际化布局"
+        "上证报中国证券网讯（记者 宋薇萍）12月1日，阶跃星辰正式发布新一代旗舰基座模型Step 5，面向AI编程、软件工程及专业知识工作等智能体应用场景，实现综合智能与任务执行效率的双重提升",
+        "在全球权威榜单Artificial Analysis最新综合智能指数评测中，Step 5得分达到40分，在已知参数规模低于万亿的参评模型中位居全球第一",
+        "同时，Step 5完成整套评测所需的输出Token总量较Preview减少约38%，单任务加权平均输出Token用量减少53%，Token Usage表现位居国产模型第一；单任务加权平均API成本降低36%"
       ],
-      "url": "https://mp.weixin.qq.com/s/LtmQPVMNymdPz4zJxRsh1A",
-      "source": "mp.weixin.qq.com",
+      "url": "https://www.sohu.com/a/1108915828_120988576",
+      "source": "sohu.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-01T09:00:00Z"
+    },
+    {
+      "id": "8004bfd25a14",
+      "title": "亚马逊拟采购200万枚英伟达芯片，自研芯片同步加速",
+      "summary": "买英伟达的GPU（图形处理器），同时自研AI（人工智能）芯片。两条腿走路，这是今天亚马逊、谷歌、阿里等主要云计算厂商的共同选择。 美国西部时间12月1日",
+      "highlights": [
+        "买英伟达的GPU（图形处理器），同时自研AI（人工智能）芯片",
+        "两条腿走路，这是今天亚马逊、谷歌、阿里等主要云计算厂商的共同选择",
+        "美国西部时间12月1日"
+      ],
+      "url": "https://m.sohu.com/a/1109234707_115571?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-02T02:00:00Z"
+    },
+    {
+      "id": "fa9827a2ea66",
+      "title": "阿里旗下智能体编程平台Qoder发布QBot：一支7×24小时在线的AI团队",
+      "summary": "发布，Agent 可以结合代码变更、测试结果和用户反馈，主动找出还需要补做的验证，在约定范围内执行，再向团队汇报结果。",
+      "highlights": [
+        "发布，Agent 可以结合代码变更、测试结果和用户反馈，主动找出还需要补做的验证，在约定范围内执行，再向团队汇报结果"
+      ],
+      "url": "https://m.sohu.com/a/1109248560_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-02T03:00:00Z"
+    },
+    {
+      "id": "10cc72930e7c",
+      "title": "AI 越不会想得越用力？五篇新论文，把硬核技术讲成生活故事|大模型|AI|论文_新浪新闻",
+      "summary": "\\[人人能懂AI前沿] 从柏拉图映射、考场回放到边界止损  \n今天我们要拆解的五篇最新论文，个个都在挑战常规直觉：先看AI如何仅靠十张“翻译小抄”和闭眼想象，让懂脑电波的“哑巴大师”开口说话；再看大模型训练如何调转枪头，不再伺候实验室里的理想版本，而是专心打磨真正上考场的“降配版”自己。接着，我们还会走进虚拟厨房，看机器人如何凭“配方造物”和人类唯一一遍示范，就学会应付上百种真实日用品；也会揭开A...",
+      "highlights": [
+        "\\[人人能懂AI前沿] 从柏拉图映射、考场回放到边界止损",
+        "今天我们要拆解的五篇最新论文，个个都在挑战常规直觉：先看AI如何仅靠十张“翻译小抄”和闭眼想象，让懂脑电波的“哑巴大师”开口说话；再看大模型训练如何调转枪头，不再伺候实验室里的理想版本，而是专心打磨真正上考场的“降配版”自己",
+        "接着，我们还会走进虚拟厨房，看机器人如何凭“配方造物”和人类唯一一遍示范，就学会应付上百种真实日用品；也会揭开AI“越不会、想得越用力”的无效思考真相，顺手给它装上一道看清知识边界的门禁"
+      ],
+      "url": "https://www.sina.cn/news/detail/5371565757957216.html",
+      "source": "sina.cn",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-01T22:00:00Z"
+    },
+    {
+      "id": "17c5e9cc72ef",
+      "title": "AI破解重要加密算法传闻搅动密码学界-新华网",
+      "summary": "最近，一则传闻吸引了国际密码学界和舆论场的广泛关注——AI大模型或已破解了应用广泛的加密算法。顶尖专家的不断爆料、AI企业的持续缄默及一个“神秘”密码学组织的突然成立，让这个传闻看起来并非空穴来风。\n\n11月30日，Anthropic公司终于公布多篇密码学研究论文，看似给这场风波画上了一个句号，但围绕AI对密码安全冲击的讨论，却并未终结，也不应终结。\n\n  权威专家连续爆料\n\n据英国《卫报》报道，...",
+      "highlights": [
+        "最近，一则传闻吸引了国际密码学界和舆论场的广泛关注——AI大模型或已破解了应用广泛的加密算法",
+        "顶尖专家的不断爆料、AI企业的持续缄默及一个“神秘”密码学组织的突然成立，让这个传闻看起来并非空穴来风",
+        "11月30日，Anthropic公司终于公布多篇密码学研究论文，看似给这场风波画上了一个句号，但围绕AI对密码安全冲击的讨论，却并未终结，也不应终结"
+      ],
+      "url": "https://www.news.cn/liangzi/20261202/dad8a678a6e944419da38c01fa8ddd85/c.html",
+      "source": "news.cn",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-02T00:00:00Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "804602c1a600",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了 – 量子位",
+      "summary": "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra。\n\n而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名。\n\n不过相比于榜单成绩，Ergo的另一个数据则更加吸睛——\n\n推理...",
+      "highlights": [
+        "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra",
+        "而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名",
+        "不过相比于榜单成绩，Ergo的另一个数据则更加吸睛——"
+      ],
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "source": "qbitai.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-02T06:00:00Z"
+    },
+    {
+      "id": "ce4dc01f36b1",
+      "title": "2026国产GPU芯片龙头盘点：从华为昇腾到四小龙，一文看懂产业格局",
+      "summary": "**壁仞科技**专攻高端GPGPU，BR100系列基于自研架构，采用7nm Chiplet技术，单芯片峰值算力达每秒千万亿次（PFLOPS），16位浮点算力超1000T，支持异构GPU协同训练。2026年1",
+      "highlights": [
+        "**壁仞科技**专攻高端GPGPU，BR100系列基于自研架构，采用7nm Chiplet技术，单芯片峰值算力达每秒千万亿次（PFLOPS），16位浮点算力超1000T，支持异构GPU协同训练"
+      ],
+      "url": "https://kuku.baidu.com/landing/tscp_doc/523ecfeb4f53f7718e545ce492fad590",
+      "source": "kuku.baidu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-02T04:00:00Z"
+    },
+    {
+      "id": "5b5660dd4415",
+      "title": "DeepSeek开源生产级代码，挑战英伟达基石-36氪",
+      "summary": "主流的大模型大多都是写在CUDA上的。换一种GPU芯片，就意味着要重写算子、重调性能，而且CUDA的工具完整，也便于AI开发者在上面编程。\n\n梁文锋2024年接受《暗涌》采访时称，英伟达的显卡“理论上没有任何技术秘密”，“但重新组织团队以及追赶下一代技术都需要时间，所以实际的护城河还是很宽”。随后他表示，很多国产芯片发展不起来，也是因为“缺乏配套的技术社区，只有第二手消息”。\n\nDeepInfer...",
+      "highlights": [
+        "主流的大模型大多都是写在CUDA上的",
+        "换一种GPU芯片，就意味着要重写算子、重调性能，而且CUDA的工具完整，也便于AI开发者在上面编程",
+        "梁文锋2024年接受《暗涌》采访时称，英伟达的显卡“理论上没有任何技术秘密”，“但重新组织团队以及追赶下一代技术都需要时间，所以实际的护城河还是很宽”"
+      ],
+      "url": "https://www.36kr.com/p/4094509067900544",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-02T05:46:23Z"
+    },
+    {
+      "id": "807082b44b7b",
+      "title": "腾讯阿里字节，又在新赛道卷打起来了-虎嗅网",
+      "summary": "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥\n\nAI办公还没普及呢，AI大厂们又开始卷Personal Agent了？？？\n\n11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0。\n\n今天，阿里旗下AI编程产品Qoder又推出了一个新的AI助理「QBot」。\n\n短短...",
+      "highlights": [
+        "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥",
+        "AI办公还没普及呢，AI大厂们又开始卷Personal Agent了",
+        "11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0"
+      ],
+      "url": "https://www.huxiu.com/article/4910184.html",
+      "source": "huxiu.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-02T04:50:45Z"
+    },
+    {
+      "id": "185f7815a699",
+      "title": "How is anthropic and openai supposed to beat google in the long ...",
+      "summary": "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.\n\nI've been looking at the financials for Anthropic,",
+      "highlights": [
+        "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.",
+        "I've been looking at the financials for Anthropic,"
+      ],
+      "url": "https://www.reddit.com/r/GeminiAI/comments/1y7seya/how_is_anthropic_and_openai_supposed_to_beat",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-02T09:33:57Z"
+    },
+    {
+      "id": "8004bfd25a14",
+      "title": "亚马逊拟采购200万枚英伟达芯片，自研芯片同步加速",
+      "summary": "买英伟达的GPU（图形处理器），同时自研AI（人工智能）芯片。两条腿走路，这是今天亚马逊、谷歌、阿里等主要云计算厂商的共同选择。 美国西部时间12月1日",
+      "highlights": [
+        "买英伟达的GPU（图形处理器），同时自研AI（人工智能）芯片",
+        "两条腿走路，这是今天亚马逊、谷歌、阿里等主要云计算厂商的共同选择",
+        "美国西部时间12月1日"
+      ],
+      "url": "https://m.sohu.com/a/1109234707_115571?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-02T02:00:00Z"
+    },
+    {
+      "id": "fa9827a2ea66",
+      "title": "阿里旗下智能体编程平台Qoder发布QBot：一支7×24小时在线的AI团队",
+      "summary": "发布，Agent 可以结合代码变更、测试结果和用户反馈，主动找出还需要补做的验证，在约定范围内执行，再向团队汇报结果。",
+      "highlights": [
+        "发布，Agent 可以结合代码变更、测试结果和用户反馈，主动找出还需要补做的验证，在约定范围内执行，再向团队汇报结果"
+      ],
+      "url": "https://m.sohu.com/a/1109248560_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-02T03:00:00Z"
+    },
+    {
+      "id": "17c5e9cc72ef",
+      "title": "AI破解重要加密算法传闻搅动密码学界-新华网",
+      "summary": "最近，一则传闻吸引了国际密码学界和舆论场的广泛关注——AI大模型或已破解了应用广泛的加密算法。顶尖专家的不断爆料、AI企业的持续缄默及一个“神秘”密码学组织的突然成立，让这个传闻看起来并非空穴来风。\n\n11月30日，Anthropic公司终于公布多篇密码学研究论文，看似给这场风波画上了一个句号，但围绕AI对密码安全冲击的讨论，却并未终结，也不应终结。\n\n  权威专家连续爆料\n\n据英国《卫报》报道，...",
+      "highlights": [
+        "最近，一则传闻吸引了国际密码学界和舆论场的广泛关注——AI大模型或已破解了应用广泛的加密算法",
+        "顶尖专家的不断爆料、AI企业的持续缄默及一个“神秘”密码学组织的突然成立，让这个传闻看起来并非空穴来风",
+        "11月30日，Anthropic公司终于公布多篇密码学研究论文，看似给这场风波画上了一个句号，但围绕AI对密码安全冲击的讨论，却并未终结，也不应终结"
+      ],
+      "url": "https://www.news.cn/liangzi/20261202/dad8a678a6e944419da38c01fa8ddd85/c.html",
+      "source": "news.cn",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-02T00:00:00Z"
+    },
+    {
+      "id": "10f68120a316",
+      "title": "比黎曼猜想更轰动！OpenAI 86页论文神作炸场，AI首次跳出人类“凸包”",
+      "summary": "就在今天，OpenAI一篇一周前发布的论文，忽然火遍全网！ 这篇86页论文，来自OpenAI的未发布模型，被公认为神作。 斯坦福大学数学助理教授Jared Duker Lichtman公开",
+      "highlights": [
+        "就在今天，OpenAI一篇一周前发布的论文，忽然火遍全网",
+        "这篇86页论文，来自OpenAI的未发布模型，被公认为神作",
+        "斯坦福大学数学助理教授Jared Duker Lichtman公开"
+      ],
+      "url": "https://i.ifeng.com/c/8yWX4QEuQLm",
+      "source": "i.ifeng.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-02T01:00:00Z"
+    },
+    {
+      "id": "1db2107ed9b0",
+      "title": "AI: Anthropic vs OpenAI, the Frontier Scoreboard. AI-RTZ #1282 (Part 2)",
+      "summary": "## AI: Anthropic vs OpenAI, the Frontier Scoreboard. AI-RTZ #1282 (Part 2)\n\n…a Thanksgiving scoreboard, four years after ChatGPT: model scores, revenue, valuations and the IPOs.\n\nPublishes on November...",
+      "highlights": [
+        "## AI: Anthropic vs OpenAI, the Frontier Scoreboard. AI-RTZ #1282 (Part 2)",
+        "…a Thanksgiving scoreboard, four years after ChatGPT: model scores, revenue, valuations and the IPOs.",
+        "Publishes on November 26th, 6:02am.Subscribe now and receive the post in your inbox when it’s live"
+      ],
+      "url": "https://michaelparekh.substack.com/p/ai-anthropic-vs-openai-the-frontier",
+      "source": "michaelparekh.substack.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-02T09:33:57Z"
+    },
+    {
+      "id": "be660a312c8b",
+      "title": "阿里云Qoder发布QBot主动式AI智能体打造可自主协同的云端AI团队",
+      "summary": "该产品定位为零门槛配置、7×24小时在线、能够自主闭环完成任务的AI团队，标志着AI智能体从传统交互式模式，向主动自治式范式演进。 据介绍，用户仅需一句话输入目标",
+      "highlights": [
+        "该产品定位为零门槛配置、7×24小时在线、能够自主闭环完成任务的AI团队，标志着AI智能体从传统交互式模式，向主动自治式范式演进",
+        "据介绍，用户仅需一句话输入目标"
+      ],
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bj7fq.html",
+      "source": "k.sina.com.cn",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-02T08:00:00Z"
+    },
+    {
+      "id": "bd37f1c0cfc0",
+      "title": "一级市场风向变了：2026年募投双升，AI与硬科技成吸金主力",
+      "summary": "与二级市场不同，一级市场的交易对象是新证券——IPO打新、新债发行、私募股权融资都属此列，资金从投资者直接流向发行方，用于扩大生产、研发或还债。二者相互依存：一级",
+      "highlights": [
+        "与二级市场不同，一级市场的交易对象是新证券——IPO打新、新债发行、私募股权融资都属此列，资金从投资者直接流向发行方，用于扩大生产、研发或还债"
+      ],
+      "url": "https://kuku.baidu.com/landing/tscp_doc/ca206f16bd2ac77ddc6a37bfc5f6e78c",
+      "source": "kuku.baidu.com",
       "category": "投并购",
       "importance": 3,
-      "publishedAt": "2026-12-01T07:58:12Z"
+      "publishedAt": "2026-12-02T01:00:00Z"
     },
     {
-      "id": "8c76f0b7424a",
-      "title": "https://mp.weixin.qq.com/s?__biz=MzAxNzcxMzc5MQ==&...",
-      "summary": "Parameter error : ， ， ， ， ， ， ， ， ， ， ， ， . Video Mini Program Like ，轻点两下取消赞 Boost ，轻点两下取消推荐 Share Comment Favorite 听过",
+      "id": "eff7b4afac55",
+      "title": "37岁投资人Sarah Guo：硅谷谁人不识君 - WSJ",
+      "summary": "Sarah Guo常邀请顶尖AI研究员共进晚餐、参加聚会和打扑克牌。曾做客她播客节目的嘉宾包括Meta首席执行官马克·扎克伯格(Mark Zuckerberg)和微软(Microsoft)的萨提亚·纳德拉(Satya Nadella)。她身着一袭由金属链编成、重45磅的礼服，出席了今年的大都会艺术博物馆慈善晚宴。\n\n她经常与英伟达(Nvidia)首席执行官黄仁勋交流想法。在他最近辞职后、复职前的那...",
       "highlights": [
-        "Parameter error : ， ， ， ， ， ， ， ， ， ， ， ， . Video Mini Program Like ，轻点两下取消赞 Boost ，轻点两下取消推荐 Share Comment Favorite 听过"
+        "Sarah Guo常邀请顶尖AI研究员共进晚餐、参加聚会和打扑克牌",
+        "曾做客她播客节目的嘉宾包括Meta首席执行官马克·扎克伯格(Mark Zuckerberg)和微软(Microsoft)的萨提亚·纳德拉(Satya Nadella)",
+        "她身着一袭由金属链编成、重45磅的礼服，出席了今年的大都会艺术博物馆慈善晚宴"
       ],
-      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNzcxMzc5MQ%3D%3D&amp%3Bmid=2247736938&amp%3Bidx=5&amp%3Bsn=524dc9bbbb352953fc0a5849231299da&amp%3Bchksm=9a825fb61c920f6dfbedaf6c081600db4662fb308e404569eb53f7b67cf546bda9c3c9f2d218",
-      "source": "mp.weixin.qq.com",
+      "url": "https://cn.wsj.com/articles/sarah-guo-conviction-ai-startups-vc-db3fd85e",
+      "source": "cn.wsj.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-02T03:43:00Z"
+    },
+    {
+      "id": "8d2992237f03",
+      "title": "Document",
+      "summary": "&lt;div&gt;请启用 JavaScript&lt;/div&gt;",
+      "highlights": [
+        "&lt;div&gt;请启用 JavaScript&lt;/div&gt;"
+      ],
+      "url": "https://news.futunn.com/post/1006170999/november-observations-tightening-chip-restrictions-new-model-releases-and-ai",
+      "source": "news.futunn.com",
       "category": "行业话题",
       "importance": 2,
-      "publishedAt": "2026-12-01T07:58:12Z"
+      "publishedAt": "2026-12-02T00:00:00Z"
     },
     {
-      "id": "161167ac5efa",
-      "title": "AI突破底层数学假设，我们的密码还安全吗？-36氪",
-      "summary": "近期，关于AI突破密码学底层数学假设的讨论持续发酵，在密码学界、网络安全等行业掀起剧烈震荡。很多人不禁担忧，银行交易、政务通信、企业机密、个人隐私所依托的加密",
+      "id": "c71718cdde21",
+      "title": "亚马逊AI布局全面提速：Ergo模型、Trainium3SR重磅亮相",
+      "summary": "除当前一代产品外，亚马逊还披露了下一代AI芯片Trainium4的最新研发进展。根据公司公布的信息，与Trainium3相比，Trainium4的计算能力有望提升10倍，内存带宽提升5倍，内存",
       "highlights": [
-        "近期，关于AI突破密码学底层数学假设的讨论持续发酵，在密码学界、网络安全等行业掀起剧烈震荡",
-        "很多人不禁担忧，银行交易、政务通信、企业机密、个人隐私所依托的加密"
+        "除当前一代产品外，亚马逊还披露了下一代AI芯片Trainium4的最新研发进展",
+        "根据公司公布的信息，与Trainium3相比，Trainium4的计算能力有望提升10倍，内存带宽提升5倍，内存"
       ],
-      "url": "http://www.36kr.com/p/4093317419041289",
-      "source": "36kr.com",
-      "category": "前沿理论",
+      "url": "https://news.futunn.com/post/1006190817/amazon-s-ai-strategy-is-accelerating-across-the-board-the",
+      "source": "news.futunn.com",
+      "category": "芯片硬件",
       "importance": 2,
-      "publishedAt": "2026-12-01T07:00:00Z"
+      "publishedAt": "2026-12-02T03:00:00Z"
+    },
+    {
+      "id": "9770dc6b64c9",
+      "title": "Stripe acquires another AI startup, ArchAstro. Less than a year after its founders left Stripe to launch the company.. Founded in January 2026 by former Stripe executives Vivek… | Marcel van Oost",
+      "summary": "Founded in January 2026 by former Stripe executives Vivek Sharma and Calvin Grunewald, the Seattle-based AI startup raised $6.2 million in pre-seed funding in",
+      "highlights": [
+        "Founded in January 2026 by former Stripe executives Vivek Sharma and Calvin Grunewald, the Seattle-based AI startup raised $6.2 million in pre-seed funding in"
+      ],
+      "url": "https://www.linkedin.com/posts/marcelvanoost_%F0%9D%97%9D%F0%9D%97%A8%F0%9D%97%A6%F0%9D%97%A7-%F0%9D%97%9C%F0%9D%97%A1-stripe-acquires-another-activity-7533603076688191489-Msxw",
+      "source": "linkedin.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-02T09:33:57Z"
     }
   ],
   "week": [
@@ -881,89 +961,92 @@
       "publishedAt": "2026-12-01T03:00:00Z"
     },
     {
-      "id": "487959f55d21",
-      "title": "Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告-虎嗅网",
-      "summary": "本文来自微信公众号： 机器之心 ，作者：关注AI的\n\nAnthropic终于公开他们的密码学研究进展了。\n\n前几天，「某家前沿AI实验室破解了RSA-2048」的消息传得沸沸扬扬。在各种猜测中，Anthropic终于在今天公开了四篇密码学论文。\n\n- \n\n只不过，这次研究的并不是传言中的RSA，而是格密码学（lattice cryptography），也就是目前抵御未来量子计算机攻击的主要技术路线...",
+      "id": "804602c1a600",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了 – 量子位",
+      "summary": "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra。\n\n而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名。\n\n不过相比于榜单成绩，Ergo的另一个数据则更加吸睛——\n\n推理...",
       "highlights": [
-        "本文来自微信公众号： 机器之心 ，作者：关注AI的",
-        "Anthropic终于公开他们的密码学研究进展了",
-        "前几天，「某家前沿AI实验室破解了RSA-2048」的消息传得沸沸扬扬"
+        "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra",
+        "而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名",
+        "不过相比于榜单成绩，Ergo的另一个数据则更加吸睛——"
       ],
-      "url": "https://www.huxiu.com/article/4909826.html",
-      "source": "huxiu.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-01T03:45:34Z"
-    },
-    {
-      "id": "64f6aac8b518",
-      "title": "AI破解加密潜力与安全风险受关注，OpenAI、Anthropic同日发声_10%公司_澎湃新闻-The Paper",
-      "summary": "OpenAI此前已公开展示模型参与数学研究的进展。今年8月1日，公司公布十项数学和理论计算机科学研究成果，涉及高维几何、编码理论、格密码等领域，其中包括与后量子密码相关的格问题。公司称，这些成果由内部版本的Astra模型取得，随后由研究人员与模型共同整理成论文，模型还对证明进行了形式化验证。\n\nOpenAI当时表示，能够参与数学研究的系统正在出现，由此引发的问题需要数学界共同参与讨论，并希望研究者...",
-      "highlights": [
-        "OpenAI此前已公开展示模型参与数学研究的进展",
-        "今年8月1日，公司公布十项数学和理论计算机科学研究成果，涉及高维几何、编码理论、格密码等领域，其中包括与后量子密码相关的格问题",
-        "公司称，这些成果由内部版本的Astra模型取得，随后由研究人员与模型共同整理成论文，模型还对证明进行了形式化验证"
-      ],
-      "url": "https://www.thepaper.cn/newsDetail_forward_34598456",
-      "source": "thepaper.cn",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-01T03:07:10Z"
-    },
-    {
-      "id": "a9532871e958",
-      "title": "November LLM Landscape Review: Google Rejoins the Top Tier, US Open-Weight Models Could Emerge",
-      "summary": "Gemini 4 Neon puts Google back alongside OpenAI and Anthropic at a mid-tier price, while Nvidia's renewed backing could help one or two US open-weight",
-      "highlights": [
-        "Gemini 4 Neon puts Google back alongside OpenAI and Anthropic at a mid-tier price, while Nvidia's renewed backing could help one or two US open-weight"
-      ],
-      "url": "https://fundaai.substack.com/p/deepllm-november-llm-landscape-review",
-      "source": "fundaai.substack.com",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "source": "qbitai.com",
       "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-01T07:58:12Z"
+      "importance": 5,
+      "publishedAt": "2026-12-02T06:00:00Z"
     },
     {
-      "id": "d090ff1ef7aa",
-      "title": "https://mp.weixin.qq.com/s/LtmQPVMNymdPz4zJxRsh1A",
-      "summary": "至此，「科辉智药」累计融资额近4亿元，充分体现了资本市场对公司平台和创新药管线的竞争力及长期成长潜力的高度认可，助力其实现长期战略目标。\n\n科辉智药创始人、董事长朱振东博士和联合创始人、CEO牛德强博士共同表示：“科辉依靠扎实的AI平台及全球领先的研发管线完成A轮融资，非常感谢投资人对科辉智药的认可和支持。本轮融资将加速我们的核心管线推进和国际化布局。”\n\nScan to Follow\n\n微信扫一...",
+      "id": "6b64151d1db4",
+      "title": "亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌-36氪",
+      "summary": "直播 \n   视频 \n   专题 \n   活动 \n\n   广东\n   浙江\n   四川\n   安徽\n   江苏\n\n搜索\n\n项目推荐\n\n我要入驻\n\n城市合作\n\n# 亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌\n\n智东西_·_ 2026年12月01日 18:23\n\n新开源模型秒掉Opus 5.5，奥尔特曼大谈AI未来。\n\n智东西拉斯维加斯12月1日报道，刚刚，在年度云计算盛会AWS ...",
       "highlights": [
-        "至此，「科辉智药」累计融资额近4亿元，充分体现了资本市场对公司平台和创新药管线的竞争力及长期成长潜力的高度认可，助力其实现长期战略目标",
-        "科辉智药创始人、董事长朱振东博士和联合创始人、CEO牛德强博士共同表示：“科辉依靠扎实的AI平台及全球领先的研发管线完成A轮融资，非常感谢投资人对科辉智药的认可和支持",
-        "本轮融资将加速我们的核心管线推进和国际化布局"
+        "# 亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌",
+        "智东西_·_ 2026年12月01日 18:23",
+        "新开源模型秒掉Opus 5.5，奥尔特曼大谈AI未来"
       ],
-      "url": "https://mp.weixin.qq.com/s/LtmQPVMNymdPz4zJxRsh1A",
-      "source": "mp.weixin.qq.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-01T07:58:12Z"
+      "url": "https://m.36kr.com/p/4094282029515267",
+      "source": "m.36kr.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-01T08:00:00Z"
     },
     {
-      "id": "8c76f0b7424a",
-      "title": "https://mp.weixin.qq.com/s?__biz=MzAxNzcxMzc5MQ==&...",
-      "summary": "Parameter error : ， ， ， ， ， ， ， ， ， ， ， ， . Video Mini Program Like ，轻点两下取消赞 Boost ，轻点两下取消推荐 Share Comment Favorite 听过",
+      "id": "128ecbb7d197",
+      "title": "国产GPU新进展！摩尔线程花港架构全功能GPU年内落地--快科技--科技改变未来",
+      "summary": "三是图形与AI深度融合：内置AI生成式渲染架构，增强硬件光线追踪加速引擎，完整支持DirectX 12 Ultimate，实现图形渲染与智能计算的高度协同。四是全栈自研、安全可信。\n\n张建中在本次大会上表示，未来，公司将基于该架构推出高性能AI训推一体“华山”芯片与专攻高性能图形渲染的“庐山”芯片。\n\n在本次大会上，摩尔线程还发布了夸娥万卡智算集群。据介绍，该集群具备全精度、全功能通用计算能力，在...",
       "highlights": [
-        "Parameter error : ， ， ， ， ， ， ， ， ， ， ， ， . Video Mini Program Like ，轻点两下取消赞 Boost ，轻点两下取消推荐 Share Comment Favorite 听过"
+        "三是图形与AI深度融合：内置AI生成式渲染架构，增强硬件光线追踪加速引擎，完整支持DirectX 12 Ultimate，实现图形渲染与智能计算的高度协同",
+        "四是全栈自研、安全可信",
+        "张建中在本次大会上表示，未来，公司将基于该架构推出高性能AI训推一体“华山”芯片与专攻高性能图形渲染的“庐山”芯片"
       ],
-      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNzcxMzc5MQ%3D%3D&amp%3Bmid=2247736938&amp%3Bidx=5&amp%3Bsn=524dc9bbbb352953fc0a5849231299da&amp%3Bchksm=9a825fb61c920f6dfbedaf6c081600db4662fb308e404569eb53f7b67cf546bda9c3c9f2d218",
-      "source": "mp.weixin.qq.com",
-      "category": "行业话题",
-      "importance": 2,
-      "publishedAt": "2026-12-01T07:58:12Z"
+      "url": "https://news.mydrivers.com/1/1170/1170014.htm",
+      "source": "news.mydrivers.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-01T09:00:00Z"
     },
     {
-      "id": "161167ac5efa",
-      "title": "AI突破底层数学假设，我们的密码还安全吗？-36氪",
-      "summary": "近期，关于AI突破密码学底层数学假设的讨论持续发酵，在密码学界、网络安全等行业掀起剧烈震荡。很多人不禁担忧，银行交易、政务通信、企业机密、个人隐私所依托的加密",
+      "id": "ce4dc01f36b1",
+      "title": "2026国产GPU芯片龙头盘点：从华为昇腾到四小龙，一文看懂产业格局",
+      "summary": "**壁仞科技**专攻高端GPGPU，BR100系列基于自研架构，采用7nm Chiplet技术，单芯片峰值算力达每秒千万亿次（PFLOPS），16位浮点算力超1000T，支持异构GPU协同训练。2026年1",
       "highlights": [
-        "近期，关于AI突破密码学底层数学假设的讨论持续发酵，在密码学界、网络安全等行业掀起剧烈震荡",
-        "很多人不禁担忧，银行交易、政务通信、企业机密、个人隐私所依托的加密"
+        "**壁仞科技**专攻高端GPGPU，BR100系列基于自研架构，采用7nm Chiplet技术，单芯片峰值算力达每秒千万亿次（PFLOPS），16位浮点算力超1000T，支持异构GPU协同训练"
       ],
-      "url": "http://www.36kr.com/p/4093317419041289",
+      "url": "https://kuku.baidu.com/landing/tscp_doc/523ecfeb4f53f7718e545ce492fad590",
+      "source": "kuku.baidu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-02T04:00:00Z"
+    },
+    {
+      "id": "5b5660dd4415",
+      "title": "DeepSeek开源生产级代码，挑战英伟达基石-36氪",
+      "summary": "主流的大模型大多都是写在CUDA上的。换一种GPU芯片，就意味着要重写算子、重调性能，而且CUDA的工具完整，也便于AI开发者在上面编程。\n\n梁文锋2024年接受《暗涌》采访时称，英伟达的显卡“理论上没有任何技术秘密”，“但重新组织团队以及追赶下一代技术都需要时间，所以实际的护城河还是很宽”。随后他表示，很多国产芯片发展不起来，也是因为“缺乏配套的技术社区，只有第二手消息”。\n\nDeepInfer...",
+      "highlights": [
+        "主流的大模型大多都是写在CUDA上的",
+        "换一种GPU芯片，就意味着要重写算子、重调性能，而且CUDA的工具完整，也便于AI开发者在上面编程",
+        "梁文锋2024年接受《暗涌》采访时称，英伟达的显卡“理论上没有任何技术秘密”，“但重新组织团队以及追赶下一代技术都需要时间，所以实际的护城河还是很宽”"
+      ],
+      "url": "https://www.36kr.com/p/4094509067900544",
       "source": "36kr.com",
-      "category": "前沿理论",
-      "importance": 2,
-      "publishedAt": "2026-12-01T07:00:00Z"
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-02T05:46:23Z"
+    },
+    {
+      "id": "807082b44b7b",
+      "title": "腾讯阿里字节，又在新赛道卷打起来了-虎嗅网",
+      "summary": "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥\n\nAI办公还没普及呢，AI大厂们又开始卷Personal Agent了？？？\n\n11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0。\n\n今天，阿里旗下AI编程产品Qoder又推出了一个新的AI助理「QBot」。\n\n短短...",
+      "highlights": [
+        "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥",
+        "AI办公还没普及呢，AI大厂们又开始卷Personal Agent了",
+        "11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0"
+      ],
+      "url": "https://www.huxiu.com/article/4910184.html",
+      "source": "huxiu.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-02T04:50:45Z"
     }
   ]
 }
