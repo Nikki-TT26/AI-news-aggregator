@@ -1,35 +1,6 @@
 {
-  "updatedAt": "2026-12-04T09:20:09Z",
+  "updatedAt": "2026-12-04T19:57:15Z",
   "latest": [
-    {
-      "id": "185f7815a699",
-      "title": "How is anthropic and openai supposed to beat google in the long ...",
-      "summary": "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.\n\nI've been looking at the financials for Anthropic,",
-      "highlights": [
-        "I'm a die-hard claude user, but i've just started using Neon yesterday and it's got me thinking.",
-        "I've been looking at the financials for Anthropic,"
-      ],
-      "url": "https://www.reddit.com/r/GeminiAI/comments/1y7seya/how_is_anthropic_and_openai_supposed_to_beat",
-      "source": "reddit.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-02T09:33:57Z"
-    },
-    {
-      "id": "0f302773c996",
-      "title": "AI大模型领域新进展：新一代模型发布与开源生态突破",
-      "summary": "# AI大模型领域新进展：新一代模型发布与开源生态突破\n\n本文聚焦AI大模型领域近期两大技术突破：某领先团队发布新一代多版本模型，以及某研究机构开源多模态视觉语言模型。通过对比分析模型架构、应用场景及开源生态价值，为开发者提供技术选型参考，并探讨大模型在产业智能化中的落地路径。\n\n### 引言：AI大模型进入“多模态+场景化”新阶段\n\n近期，AI大模型领域迎来两项里程碑式进展：某领先团队发布新一代...",
-      "highlights": [
-        "# AI大模型领域新进展：新一代模型发布与开源生态突破",
-        "本文聚焦AI大模型领域近期两大技术突破：某领先团队发布新一代多版本模型，以及某研究机构开源多模态视觉语言模型",
-        "通过对比分析模型架构、应用场景及开源生态价值，为开发者提供技术选型参考，并探讨大模型在产业智能化中的落地路径"
-      ],
-      "url": "https://intl.cloud.baidu.com/zh/article/8744389",
-      "source": "intl.cloud.baidu.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-02T18:00:00Z"
-    },
     {
       "id": "391a80c52608",
       "title": "https://mp.weixin.qq.com/s/elGlGo9fL8WDa5yMX3Hc6w",
@@ -44,21 +15,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-03T13:56:53Z"
-    },
-    {
-      "id": "a5f80579d1ec",
-      "title": "每经热评 | 立于科创引领的潮头，探寻价值共生的答案",
-      "summary": "在制度安排上，上市、再融资、并购的通道在主动向未盈利硬科技和AI行业前移。科创板第五套上市标准扩大至人工智能领域，同步支持量子科技、生物制造、具身智能等。上交所发布《发行上市审核规则适用指引第10号》，专门明确人工智能大模型企业适用科创板第五套上市标准，资本市场的入口向“尚未盈利、但技术已经验证”的企业系统性敞开，技术优势本身成为可定价的资产。\n\n在市场结构上，科技资产已经成为A股头部资产的主体。...",
-      "highlights": [
-        "在制度安排上，上市、再融资、并购的通道在主动向未盈利硬科技和AI行业前移",
-        "科创板第五套上市标准扩大至人工智能领域，同步支持量子科技、生物制造、具身智能等",
-        "上交所发布《发行上市审核规则适用指引第10号》，专门明确人工智能大模型企业适用科创板第五套上市标准，资本市场的入口向“尚未盈利、但技术已经验证”的企业系统性敞开，技术优势本身成为可定价的资产"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2111415647880091007",
-      "source": "zhuanlan.zhihu.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-02T13:00:00Z"
     },
     {
       "id": "00dfe528c23b",
@@ -151,19 +107,77 @@
       "publishedAt": "2026-12-03T14:45:05Z"
     },
     {
-      "id": "1db2107ed9b0",
-      "title": "AI: Anthropic vs OpenAI, the Frontier Scoreboard. AI-RTZ #1282 (Part 2)",
-      "summary": "## AI: Anthropic vs OpenAI, the Frontier Scoreboard. AI-RTZ #1282 (Part 2)\n\n…a Thanksgiving scoreboard, four years after ChatGPT: model scores, revenue, valuations and the IPOs.\n\nPublishes on November...",
+      "id": "674bb7bccd14",
+      "title": "GPT周报｜MiniMax 3万亿级大参数模型终发布；DeepSeek开源华为昇腾平台生产级推理代码；Anthropic以“安全建设”为由暂停新模型训练至少六周_公司频道_财新网",
+      "summary": "【财新网】\n\nMiniMax 2.74万亿大参数模型终发布 股价一度大涨48%\n\n据财新网，12月3日晚间，MiniMax（ 00100.HK ）发布最新旗舰模型MiniMax M4。据MiniMax，该模型是一个参数量2.74万亿、单Token（词元）激活660亿参数、支持百万Token上下文的原生多模态模型。根据MiniMax释出的模型测评得分，MiniMax M4在包括智能体编程、科学研究与...",
       "highlights": [
-        "## AI: Anthropic vs OpenAI, the Frontier Scoreboard. AI-RTZ #1282 (Part 2)",
-        "…a Thanksgiving scoreboard, four years after ChatGPT: model scores, revenue, valuations and the IPOs.",
-        "Publishes on November 26th, 6:02am.Subscribe now and receive the post in your inbox when it’s live"
+        "MiniMax 2.74万亿大参数模型终发布 股价一度大涨48%",
+        "据财新网，12月3日晚间，MiniMax（ 00100.HK ）发布最新旗舰模型MiniMax M4",
+        "据MiniMax，该模型是一个参数量2.74万亿、单Token（词元）激活660亿参数、支持百万Token上下文的原生多模态模型"
       ],
-      "url": "https://michaelparekh.substack.com/p/ai-anthropic-vs-openai-the-frontier",
-      "source": "michaelparekh.substack.com",
+      "url": "https://companies.caixin.com/2026-12-04/102511893.html",
+      "source": "companies.caixin.com",
       "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-02T09:33:57Z"
+      "importance": 5,
+      "publishedAt": "2026-12-04T12:00:00Z"
+    },
+    {
+      "id": "db648acec231",
+      "title": "星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用_搜狐网",
+      "summary": "## 星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用\n\n12月4日，中国电信正式发布星辰大模型系列新成员Xing4.1-Preview。作为一款全栈自主可控的新一代基础大模型，其采用MoE混合专家架构，基于国产芯片和国产框架完成训练，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发。模型重点面向代码编程、长程复杂智能体（Agent）任务等场景，...",
+      "highlights": [
+        "## 星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用",
+        "12月4日，中国电信正式发布星辰大模型系列新成员Xing4.1-Preview",
+        "作为一款全栈自主可控的新一代基础大模型，其采用MoE混合专家架构，基于国产芯片和国产框架完成训练，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发"
+      ],
+      "url": "https://m.sohu.com/a/1110476603_610727?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-04T11:00:00Z"
+    },
+    {
+      "id": "aa270a485f68",
+      "title": "世界模型：AI通向物理现实的钥匙-新华网",
+      "summary": "近两年，随着人工智能技术的突飞猛进，“世界模型”迅速走热。做视频生成的、做机器人的、做游戏引擎的，不约而同把它写进各自的技术路线图，因为不同赛道面临同一项任务——让AI理解并预测真实世界的运行规律。\n\n机器人看一段人类操作视频，不用重新训练、不靠交互历史，就能按照视频步骤尝试新任务。\n\n让机器人做到这一切的，是11月25日北京生数科技股份有限公司（以下简称“生数科技”）发布的Motubrain 2...",
+      "highlights": [
+        "近两年，随着人工智能技术的突飞猛进，“世界模型”迅速走热",
+        "做视频生成的、做机器人的、做游戏引擎的，不约而同把它写进各自的技术路线图，因为不同赛道面临同一项任务——让AI理解并预测真实世界的运行规律",
+        "机器人看一段人类操作视频，不用重新训练、不靠交互历史，就能按照视频步骤尝试新任务"
+      ],
+      "url": "https://www.news.cn/tech/20261203/533e2baf70ce4cd6a9e5d0ed885dafe8/c.html",
+      "source": "news.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-03T00:00:00Z"
+    },
+    {
+      "id": "d4b65efc220a",
+      "title": "Ora raises $75 million to rebuild the internet for AI agents - Ynetnews",
+      "summary": "## Backed by Sequoia, Index Ventures and Bessemer, Ora is working with Google, Anthropic and OpenAI to help businesses adapt to a future in which AI assistants handle online purchases, bookings and ot...",
+      "highlights": [
+        "## Backed by Sequoia, Index Ventures and Bessemer, Ora is working with Google, Anthropic and OpenAI to help businesses adapt to a future in which AI assistants handle online purchases, bookings and other everyday tasks on behalf of users. Ora, an artificial intelligence research lab developing infrastructure to help AI agents navigate the internet and complete tasks on behalf of users, announced it has raised $75 million in funding as it emerged from stealth mode. The company is already working with Google, Anthropic and OpenAI, alongside partnerships with Vercel, MongoDB, Auth0 and Stripe, to develop technology that enables AI assistants to interact with businesses, access online services and complete transactions. Ora is betting on a fundamental shift in how people use the internet, with consumers increasingly delegating tasks such as purchasing products, booking services and managing schedules to personal AI assistants rather than navigating websites themselves. As agents take on more tasks for us, businesses will need infrastructure that allows those agents to use their services."
+      ],
+      "url": "https://www.ynetnews.com/business/article/ryimksakqg",
+      "source": "ynetnews.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-03T02:16:00Z"
+    },
+    {
+      "id": "3e861b383dd5",
+      "title": "一级市场回归理性 资本转向挖掘“非共识红利”_搜狐网",
+      "summary": "## 一级市场回归理性 资本转向挖掘“非共识红利”\n\n◎记者 张雪\n\n12月2日至3日，第二十六届中国股权投资年度大会在北京举行。\n\n在AI与机器人投资狂飙、市场情绪剧烈起伏一年之后，“理性”成为会场内外的高频词汇。与会投资人形成一个共识：一级市场正在告别“怕错过”的集体焦虑，褪去追风口、抢份额的冲动。当资金高度集中于少数明星项目、投资逻辑趋于同质，真正的超额收益正转向那些需要独立判断与深度产业理...",
+      "highlights": [
+        "## 一级市场回归理性 资本转向挖掘“非共识红利”",
+        "12月2日至3日，第二十六届中国股权投资年度大会在北京举行",
+        "在AI与机器人投资狂飙、市场情绪剧烈起伏一年之后，“理性”成为会场内外的高频词汇"
+      ],
+      "url": "https://m.sohu.com/a/1110100248_120988576?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-03T23:00:00Z"
     },
     {
       "id": "00feaa8671dd",
@@ -209,35 +223,6 @@
       "category": "芯片硬件",
       "importance": 4,
       "publishedAt": "2026-12-03T02:28:36Z"
-    },
-    {
-      "id": "54a39386dbb6",
-      "title": "速递｜AI应用融资分化加剧，AI客服创企Decagon寻求60亿美元估值融资，同时探索出售可能_搜狐网",
-      "summary": "## 速递｜AI应用融资分化加剧，AI客服创企Decagon寻求60亿美元估值融资，同时探索出售可能\n\n来源：Z Potentials\n\n图片来源：Decagon\n\n热门AI初创公司的融资热潮仍未降温，但对于一些年化收入尚未达到数亿美元、营收增速也不够惊人的初创公司而言，获得高溢价融资正变得越来越困难。\n\n因此，一些公司开始采取所谓的“双轨策略”（Dual-track Process），即同时探索...",
-      "highlights": [
-        "## 速递｜AI应用融资分化加剧，AI客服创企Decagon寻求60亿美元估值融资，同时探索出售可能",
-        "来源：Z Potentials",
-        "图片来源：Decagon"
-      ],
-      "url": "https://m.sohu.com/a/1109218273_122014422",
-      "source": "m.sohu.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-02T10:33:36Z"
-    },
-    {
-      "id": "5571850046ce",
-      "title": "消费领域投融资日报（6月27日）：合隆被Platinum Equity并购",
-      "summary": "国外消费领域共有1家企业上市，1家企业被并购，2家企业获投，融资总额约5.14亿元。 · 1.Yoshiharu Global上市，该公司总部位于美国，是一家美国日本餐厅运营商； · 2.Tour",
-      "highlights": [
-        "国外消费领域共有1家企业上市，1家企业被并购，2家企业获投，融资总额约5.14亿元",
-        "· 1.Yoshiharu Global上市，该公司总部位于美国，是一家美国日本餐厅运营商； · 2.Tour"
-      ],
-      "url": "https://www.iyiou.com/news/000000001032757",
-      "source": "iyiou.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-02T13:00:00Z"
     },
     {
       "id": "6733edb1f869",
@@ -414,30 +399,47 @@
       "publishedAt": "2026-12-03T21:43:28Z"
     },
     {
-      "id": "1fae24a86467",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents - TechCrunch",
-      "summary": "Ora, a San Francisco-based startup, has emerged from stealth with $75 million in funding from marquee investors including Sequoia Capital, Index Ventures, and Bessemer Venture Partners to address that...",
+      "id": "aa02b083d475",
+      "title": "千问开源新一代大模型，AI算力硬件或迎产业新拐点_凤凰网",
+      "summary": "# 千问开源新一代大模型，AI算力硬件或迎产业新拐点\n\n独家抢先看\n\n截至14时00分，创业板人工智能ETF华安（159279）跟踪指数下跌3.95%。相关个股方面，润和软件上涨5.69%，太辰光上涨5.53%，先进数通上涨3.79%，长亮科技上涨1.48%，新易盛下跌6.20%，中际旭创下跌6.79%，天孚通信下跌9.16%。\n\n消息面上，千问大模型宣布正式开源Qwen4-35B-A3B。据介绍...",
       "highlights": [
-        "Ora, a San Francisco-based startup, has emerged from stealth with $75 million in funding from marquee investors including Sequoia Capital, Index Ventures, and Bessemer Venture Partners to address that challenge. Ora hopes to encourage businesses to address this problem by deploying AI agents on their websites to identify where they struggle to access information or complete tasks. Businesses can enter their website address into Ora’s online tool to get a score based on how well AI agents can use their services, along with feedback on areas that need improvement. Ora is also working with Google, Anthropic, and OpenAI on research and standards for how AI agents interact with online services, Elovic said. For now, though, Elovic sees Ora’s role as complementary to that of companies such as Profound, which help businesses get discovered by AI, since Ora is focused on what happens after an agent reaches a business’s website."
+        "# 千问开源新一代大模型，AI算力硬件或迎产业新拐点",
+        "截至14时00分，创业板人工智能ETF华安（159279）跟踪指数下跌3.95%",
+        "相关个股方面，润和软件上涨5.69%，太辰光上涨5.53%，先进数通上涨3.79%，长亮科技上涨1.48%，新易盛下跌6.20%，中际旭创下跌6.79%，天孚通信下跌9.16%"
       ],
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "techcrunch.com",
-      "category": "产品进展",
+      "url": "https://news.ifeng.com/c/8ya66ZHFiOS",
+      "source": "news.ifeng.com",
+      "category": "模型发布",
       "importance": 4,
-      "publishedAt": "2026-12-02T13:00:00Z"
+      "publishedAt": "2026-12-04T06:24:40Z"
     },
     {
-      "id": "d7f65807814e",
-      "title": "Goldman Sachs raises $6.2B growth fund as AI competition heats up - PitchBook",
-      "summary": "Goldman Sachs has raised $6.2 billion to invest in AI-native startups at a time when competition for exposure to these companies has never been higher. The firm’s more than $23 billion growth equity b...",
+      "id": "c4a72a3b1fcf",
+      "title": "谷歌AI眼镜低调预告，两款Gemini 4新模型登场，能看能聊能同传-36氪",
+      "summary": "9月30日，谷歌发布Gemini 4 Argon；10月28日，发布旗舰模型Gemini 4 Carbon；11月12日，发布轻量快速模型Gemini 4 Hydrogen；11月18日，发布兼顾推理能力与执行效率的Gemini 4 Neon。\n\n如今，随着Gemini 4 Live和Gemini 4 Live Translate的到来，谷歌在短短两个多月内已接连推出六款Gemini 4系列模型。...",
       "highlights": [
-        "Goldman Sachs has raised $6.2 billion to invest in AI-native startups at a time when competition for exposure to these companies has never been higher. The firm’s more than $23 billion growth equity business is betting on its access to promising startups, diversification across sectors and geographies and an explosion of AI use cases. On Wednesday, Goldman Sachs announced the final close of its West Street Growth Equity Partners II, which typically invests $50 million to $500 million or more for minority stakes in rapidly growing businesses across enterprise, financial and healthcare technology as well as what Christian Resch, global co-head of growth equity at Goldman Sachs Alternatives, calls physical AI—frontier technology like chips, defense, robotics, advanced computing, energy and AI-enabled biotech. At the same time, mid- and late-stage companies are more selective about the investors on their cap tables than they were a couple of years ago, particularly on the secondary market, where Goldman Sachs intends to source some of its deals, Resch said."
+        "9月30日，谷歌发布Gemini 4 Argon；10月28日，发布旗舰模型Gemini 4 Carbon；11月12日，发布轻量快速模型Gemini 4 Hydrogen；11月18日，发布兼顾推理能力与执行效率的Gemini 4 Neon",
+        "如今，随着Gemini 4 Live和Gemini 4 Live Translate的到来，谷歌在短短两个多月内已接连推出六款Gemini 4系列模型",
+        "在通用推理、编程和Agent任务上重返多个评测榜单前列后，谷歌正进一步将Gemini 4系列的能力延伸至实时语音、视觉交互及跨语言沟通场景"
       ],
-      "url": "https://pitchbook.com/news/articles/goldman-sachs-raises-6-2b-growth-fund-as-ai-competition-heats-up",
-      "source": "pitchbook.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-02T21:48:50Z"
+      "url": "https://www.36kr.com/p/4095866956710656",
+      "source": "36kr.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-03T03:31:01Z"
+    },
+    {
+      "id": "9b57c35f00ba",
+      "title": "Emergent adds an AI agent to run Google Ads for its website-building customers - Superpower Daily",
+      "summary": "Emergent adds an AI agent to run Google Ads for its website-building customers | Superpower Daily. # Emergent adds an AI agent to run Google Ads for its website-building customers. Emergent launched a...",
+      "highlights": [
+        "Emergent adds an AI agent to run Google Ads for its website-building customers | Superpower Daily. # Emergent adds an AI agent to run Google Ads for its website-building customers. Emergent launched an AI agent for Google Ads on December third, TechCrunch reported. Its website-building customers can now run campaigns on the same platform. Emergent plans to charge for campaigns and the tokens its agents use. He expects the agents to become a significant share of future revenue, fitting his ambition to make Emergent an operating system for small businesses. Pricing is still being tested, and Emergent will initially keep all campaign revenue rather than share it with Google. Emergent scans sites and apps for phishing, impersonation and policy violations before launch, but Jha did not explain how those checks would prevent its ad tools from promoting spammy sites. The rollout also raises a quality-control question: Emergent checks sites for phishing, impersonation and policy violations, but has not explained how it will keep its ad tools from promoting spammy sites."
+      ],
+      "url": "https://superpowerdaily.com/posts/emergent-adds-an-ai-agent-to-run-google-ads-for-its-website-building-customers",
+      "source": "superpowerdaily.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-03T22:41:59Z"
     }
   ],
   "today": [
@@ -455,6 +457,36 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-04T05:00:00Z"
+    },
+    {
+      "id": "674bb7bccd14",
+      "title": "GPT周报｜MiniMax 3万亿级大参数模型终发布；DeepSeek开源华为昇腾平台生产级推理代码；Anthropic以“安全建设”为由暂停新模型训练至少六周_公司频道_财新网",
+      "summary": "【财新网】\n\nMiniMax 2.74万亿大参数模型终发布 股价一度大涨48%\n\n据财新网，12月3日晚间，MiniMax（ 00100.HK ）发布最新旗舰模型MiniMax M4。据MiniMax，该模型是一个参数量2.74万亿、单Token（词元）激活660亿参数、支持百万Token上下文的原生多模态模型。根据MiniMax释出的模型测评得分，MiniMax M4在包括智能体编程、科学研究与...",
+      "highlights": [
+        "MiniMax 2.74万亿大参数模型终发布 股价一度大涨48%",
+        "据财新网，12月3日晚间，MiniMax（ 00100.HK ）发布最新旗舰模型MiniMax M4",
+        "据MiniMax，该模型是一个参数量2.74万亿、单Token（词元）激活660亿参数、支持百万Token上下文的原生多模态模型"
+      ],
+      "url": "https://companies.caixin.com/2026-12-04/102511893.html",
+      "source": "companies.caixin.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-04T12:00:00Z"
+    },
+    {
+      "id": "db648acec231",
+      "title": "星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用_搜狐网",
+      "summary": "## 星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用\n\n12月4日，中国电信正式发布星辰大模型系列新成员Xing4.1-Preview。作为一款全栈自主可控的新一代基础大模型，其采用MoE混合专家架构，基于国产芯片和国产框架完成训练，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发。模型重点面向代码编程、长程复杂智能体（Agent）任务等场景，...",
+      "highlights": [
+        "## 星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用",
+        "12月4日，中国电信正式发布星辰大模型系列新成员Xing4.1-Preview",
+        "作为一款全栈自主可控的新一代基础大模型，其采用MoE混合专家架构，基于国产芯片和国产框架完成训练，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发"
+      ],
+      "url": "https://m.sohu.com/a/1110476603_610727?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-04T11:00:00Z"
     },
     {
       "id": "94e53839b845",
@@ -512,67 +544,119 @@
       "category": "模型发布",
       "importance": 4,
       "publishedAt": "2026-12-04T09:20:09Z"
+    },
+    {
+      "id": "aa02b083d475",
+      "title": "千问开源新一代大模型，AI算力硬件或迎产业新拐点_凤凰网",
+      "summary": "# 千问开源新一代大模型，AI算力硬件或迎产业新拐点\n\n独家抢先看\n\n截至14时00分，创业板人工智能ETF华安（159279）跟踪指数下跌3.95%。相关个股方面，润和软件上涨5.69%，太辰光上涨5.53%，先进数通上涨3.79%，长亮科技上涨1.48%，新易盛下跌6.20%，中际旭创下跌6.79%，天孚通信下跌9.16%。\n\n消息面上，千问大模型宣布正式开源Qwen4-35B-A3B。据介绍...",
+      "highlights": [
+        "# 千问开源新一代大模型，AI算力硬件或迎产业新拐点",
+        "截至14时00分，创业板人工智能ETF华安（159279）跟踪指数下跌3.95%",
+        "相关个股方面，润和软件上涨5.69%，太辰光上涨5.53%，先进数通上涨3.79%，长亮科技上涨1.48%，新易盛下跌6.20%，中际旭创下跌6.79%，天孚通信下跌9.16%"
+      ],
+      "url": "https://news.ifeng.com/c/8ya66ZHFiOS",
+      "source": "news.ifeng.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-04T06:24:40Z"
+    },
+    {
+      "id": "216fc0ff9b43",
+      "title": "AI coding startup Cognition now worth $78 billion - Axios",
+      "summary": "# AI coding startup Cognition now worth $78 billion. Add Axios as your preferred source to. AI coding startup Cognition said it has raised over $3 billion at a $78 billion post-money valuation. **Why ...",
+      "highlights": [
+        "# AI coding startup Cognition now worth $78 billion. Add Axios as your preferred source to. AI coding startup Cognition said it has raised over $3 billion at a $78 billion post-money valuation. **Why it matters:** The valuation growth is dizzying. * This is Cognition's third funding round of 2026, including at a $26 billion post-money valuation in May and a $48 billion mark in September. * In between those two prior rounds, SpaceX bought AI coding rival Cursor for $60 billion. * San Francisco-based Cognition says its revenue run rate is $1.4 billion, up from $900 million in September — rising fast, but not as fast as its valuation. **Zoom in:** Investors include Avenir, Founders Fund, General Catalyst, Khosla Ventures, and Lightspeed. **The bottom line:** Cognition's Devin coding software was recently augmented by an AI agent rollout called Devin Bots, and the company says that around 20% of Devin sessions now involve security work. ##### What to read next."
+      ],
+      "url": "https://www.axios.com/2026/12/04/cognition-ai-coding-valuation",
+      "source": "axios.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-04T15:31:51Z"
+    },
+    {
+      "id": "9709b06aa7a3",
+      "title": "自研TPU架构攻坚算力瓶颈中昊芯英打造国产大模型专用算力底座",
+      "summary": "中昊芯英专注国产全自研高性能TPU架构AI专用算力芯片与计算集群研发，率先开辟并验证了国产专用TPU算力的产业化路径，是国内少数实现盈利的AI算力芯片企业。截至2026年",
+      "highlights": [
+        "中昊芯英专注国产全自研高性能TPU架构AI专用算力芯片与计算集群研发，率先开辟并验证了国产专用TPU算力的产业化路径，是国内少数实现盈利的AI算力芯片企业"
+      ],
+      "url": "https://m.sohu.com/a/1110507891_166680?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-04T13:00:00Z"
+    },
+    {
+      "id": "3f2c0d29e125",
+      "title": "谷歌和亚马逊近期迭代了高性能自研芯片, 中长期正在重塑AI 算力格局。",
+      "summary": "谷歌和亚马逊近期迭代了高性能自研芯片, 中长期正在重塑AI 算力格局。 … 针对特定AI 负载优化，能大幅压低算力成本。",
+      "highlights": [
+        "谷歌和亚马逊近期迭代了高性能自研芯片, 中长期正在重塑AI 算力格局",
+        "… 针对特定AI 负载优化，能大幅压低算力成本"
+      ],
+      "url": "https://bbs.wenxuecity.com/cfzh/128572.html",
+      "source": "bbs.wenxuecity.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-04T07:00:00Z"
+    },
+    {
+      "id": "d869864ede2a",
+      "title": "Could Meta Muse Revive the Facebook Phone? - CNET",
+      "summary": "Meta's thinking about bigger hardware for its new AI agent. Katelyn is a reporter with CNET covering artificial intelligence, including chatbots, image and video generators.… Read full bio. Meta has b...",
+      "highlights": [
+        "Meta's thinking about bigger hardware for its new AI agent. Katelyn is a reporter with CNET covering artificial intelligence, including chatbots, image and video generators.… Read full bio. Meta has built a “constellation of devices” for its AI agent, Muse, including some already out now, like the Muse Charm, and others planned for the future. And yes, even a Meta-made phone isn’t out of the realm of possibility. The new platform at the center of all these devices is Muse, Meta’s AI agent that took off this fall. And if we’re talking about Meta hardware flops, we have to consider the doomed HTC First, dubbed the Facebook phone, because it drew you into your Facebook feed when you opened it. Bosworth didn’t rule out the possibility of a Meta-made phone, or at least a bigger, rectangular device with a screen, similar to the usual glass candybar-shaped smartphone. Katelyn is a reporter with CNET covering artificial intelligence, including chatbots, image and video generators."
+      ],
+      "url": "https://www.cnet.com/tech/services-and-software/meta-muse-ai-hardware-facebook-phone/",
+      "source": "cnet.com",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-12-04T18:19:08Z"
+    },
+    {
+      "id": "00250c309154",
+      "title": "Kioxia研发出兼具高精度与可解释性的视觉AI技术",
+      "summary": "该论文计划于当地时间2026年12月8日在澳大利亚悉尼正式发表。 近年来，在视觉AI领域，除了不断提升视觉识别准确率之外，对AI决策的可解释性——即理解",
+      "highlights": [
+        "该论文计划于当地时间2026年12月8日在澳大利亚悉尼正式发表",
+        "近年来，在视觉AI领域，除了不断提升视觉识别准确率之外，对AI决策的可解释性——即理解"
+      ],
+      "url": "https://www.businesswire.com/news/home/20261202910521/zh-CN",
+      "source": "businesswire.com",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-04T09:00:00Z"
+    },
+    {
+      "id": "2719b78175f6",
+      "title": "A small-business funder that runs its underwriting with AI agents just raised its Series A - and it says it has already funded more than $300 million. Spring announced on December 1 that General Cata",
+      "summary": "A small-business funder that runs its underwriting with AI agents just raised its Series A - and it says it has already funded more than $300 million.",
+      "highlights": [
+        "A small-business funder that runs its underwriting with AI agents just raised its Series A - and it says it has already funded more than $300 million."
+      ],
+      "url": "https://www.instagram.com/p/DghzRUvEb9i",
+      "source": "instagram.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-04T19:57:15Z"
+    },
+    {
+      "id": "41493338f4eb",
+      "title": "Just a moment...",
+      "summary": "# Just a moment...\n\nImage 1: Icon for news.crunchbase.com\n# news.crunchbase.com\n\n## Performing security verification\n\nThis website uses a security service to protect against malicious bots. This page ...",
+      "highlights": [
+        "# Just a moment...",
+        "Image 1: Icon for news.crunchbase.com",
+        "# news.crunchbase.com"
+      ],
+      "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data",
+      "source": "news.crunchbase.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-04T11:00:00Z"
     }
   ],
   "week": [
-    {
-      "id": "804602c1a600",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了 – 量子位",
-      "summary": "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra。\n\n而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名。\n\n不过相比于榜单成绩，Ergo的另一个数据则更加吸睛——\n\n推理...",
-      "highlights": [
-        "至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra",
-        "而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名",
-        "不过相比于榜单成绩，Ergo的另一个数据则更加吸睛——"
-      ],
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "source": "qbitai.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-02T06:00:00Z"
-    },
-    {
-      "id": "ce4dc01f36b1",
-      "title": "2026国产GPU芯片龙头盘点：从华为昇腾到四小龙，一文看懂产业格局",
-      "summary": "**壁仞科技**专攻高端GPGPU，BR100系列基于自研架构，采用7nm Chiplet技术，单芯片峰值算力达每秒千万亿次（PFLOPS），16位浮点算力超1000T，支持异构GPU协同训练。2026年1",
-      "highlights": [
-        "**壁仞科技**专攻高端GPGPU，BR100系列基于自研架构，采用7nm Chiplet技术，单芯片峰值算力达每秒千万亿次（PFLOPS），16位浮点算力超1000T，支持异构GPU协同训练"
-      ],
-      "url": "https://kuku.baidu.com/landing/tscp_doc/523ecfeb4f53f7718e545ce492fad590",
-      "source": "kuku.baidu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-02T04:00:00Z"
-    },
-    {
-      "id": "5b5660dd4415",
-      "title": "DeepSeek开源生产级代码，挑战英伟达基石-36氪",
-      "summary": "主流的大模型大多都是写在CUDA上的。换一种GPU芯片，就意味着要重写算子、重调性能，而且CUDA的工具完整，也便于AI开发者在上面编程。\n\n梁文锋2024年接受《暗涌》采访时称，英伟达的显卡“理论上没有任何技术秘密”，“但重新组织团队以及追赶下一代技术都需要时间，所以实际的护城河还是很宽”。随后他表示，很多国产芯片发展不起来，也是因为“缺乏配套的技术社区，只有第二手消息”。\n\nDeepInfer...",
-      "highlights": [
-        "主流的大模型大多都是写在CUDA上的",
-        "换一种GPU芯片，就意味着要重写算子、重调性能，而且CUDA的工具完整，也便于AI开发者在上面编程",
-        "梁文锋2024年接受《暗涌》采访时称，英伟达的显卡“理论上没有任何技术秘密”，“但重新组织团队以及追赶下一代技术都需要时间，所以实际的护城河还是很宽”"
-      ],
-      "url": "https://www.36kr.com/p/4094509067900544",
-      "source": "36kr.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-02T05:46:23Z"
-    },
-    {
-      "id": "807082b44b7b",
-      "title": "腾讯阿里字节，又在新赛道卷打起来了-虎嗅网",
-      "summary": "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥\n\nAI办公还没普及呢，AI大厂们又开始卷Personal Agent了？？？\n\n11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0。\n\n今天，阿里旗下AI编程产品Qoder又推出了一个新的AI助理「QBot」。\n\n短短...",
-      "highlights": [
-        "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥",
-        "AI办公还没普及呢，AI大厂们又开始卷Personal Agent了",
-        "11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0"
-      ],
-      "url": "https://www.huxiu.com/article/4910184.html",
-      "source": "huxiu.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-02T04:50:45Z"
-    },
     {
       "id": "185f7815a699",
       "title": "How is anthropic and openai supposed to beat google in the long ...",
@@ -633,21 +717,6 @@
       "publishedAt": "2026-12-02T13:00:00Z"
     },
     {
-      "id": "52830be9aa8b",
-      "title": "物理AI进入完整智能体竞争：小鹏把汽车和机器人放进同一套系统|图灵|大模型|自动驾驶_网易订阅",
-      "summary": "第二代VLA实现Agent自主闭环训练，训练速度提升10至12倍小鹏图灵具身智能架构：一套基础设施，两类产品人形机器人IRON全身76个自由度，核心区域触觉覆盖率超过80%小鹏Robotaxi从道路测试到L4示范运营的推进节奏\n\n人形机器人，距离走进我们的家庭生活，真的越来越近了？\n\n11月25日，以Origin原点为主题的第八届小鹏科技日在广州举行，小鹏发布图灵具身智能架构。比又发了一项新技术更...",
-      "highlights": [
-        "第二代VLA实现Agent自主闭环训练，训练速度提升10至12倍小鹏图灵具身智能架构：一套基础设施，两类产品人形机器人IRON全身76个自由度，核心区域触觉覆盖率超过80%小鹏Robotaxi从道路测试到L4示范运营的推进节奏",
-        "人形机器人，距离走进我们的家庭生活，真的越来越近了",
-        "11月25日，以Origin原点为主题的第八届小鹏科技日在广州举行，小鹏发布图灵具身智能架构"
-      ],
-      "url": "https://www.163.com/dy/article/LD4VLMB90511A502.html",
-      "source": "163.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-02T03:30:28Z"
-    },
-    {
       "id": "00dfe528c23b",
       "title": "一年暴增15倍，机器人加强数据采集，只为给自己谋一个成熟大脑-36氪",
       "summary": "同样属于具身智能的自动驾驶汽车，可从支持智能辅助驾驶的车辆上获取数据。比亚迪曾表示，截至10月底，辅助驾驶车型保有量超过419万辆，天神之眼辅助驾驶每天生成的数据超过2.6亿公里。\n\n每一台支持智能辅助驾驶的车辆，都可以为智驾模型训练提供真机数据。机器人领域则不同，目前产品出货量较少，采集的真机数据不够多，仿真数据又缺失物理细节，对于力觉、触觉的仿真精度不足，场景也偏向理想化，而且物体资产和域随机...",
@@ -663,21 +732,6 @@
       "publishedAt": "2026-12-03T03:01:07Z"
     },
     {
-      "id": "5f29ae51d3a4",
-      "title": "比黎曼猜想更轰动？OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」-36氪",
-      "summary": "这一次彻底反过来了，AI自己造出了一把人类从未画过的新尺子，再顺手量穿了6座数学大山。\n\n## 86页「母论文」炸场\n\n## AI突破人类知识「凸包」\n\n11月24日，OpenAI一口气放出了9篇、总计533页的数学手稿。\n\n当时，外界的目光几乎全盯着那篇《矩阵乘法指数等于9/4》，压根没人细翻排在第一位的这篇长文。\n\n直到整整七天后，一批数学家和理论计算机学者啃完这86页，才猛然意识到——真正充...",
-      "highlights": [
-        "这一次彻底反过来了，AI自己造出了一把人类从未画过的新尺子，再顺手量穿了6座数学大山",
-        "## 86页「母论文」炸场",
-        "## AI突破人类知识「凸包」"
-      ],
-      "url": "https://www.36kr.com/p/4094426831880965",
-      "source": "36kr.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-02T06:29:14Z"
-    },
-    {
       "id": "9914f4b169a7",
       "title": "Max For AI on X: \"卧槽，这他妈到底出啥事了？ 刚刚，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 八家科技巨头发布联合声明，呼吁加速向后量子密码学（PQC）迁移。 …\"",
       "summary": "结合过去十几天发生的事情，就很有意思了。\n11 月下旬，AI 圈开始流传某家前沿 AI 实验室在整数分解问题上取得重大突破的消息，后来马斯克也表示自己从几个人那里听说了这件事。\n11 月 30 日，Anthropic 公开了四篇密码学相关论文，其中包含尚未发布的 Claude 模型在格密码学领域取得的理论突破。\n12 月 1 日，Cloudflare 和英国国家网络安全中心相继发文，强调目前的研究...",
@@ -691,19 +745,6 @@
       "category": "前沿理论",
       "importance": 5,
       "publishedAt": "2026-12-03T03:36:54Z"
-    },
-    {
-      "id": "af7c71c6685f",
-      "title": "Google Just Knocked Out OpenAI And Anthropic's Next.",
-      "summary": "created what's known as RSI. They've achieved self-improving models. But their advantage goes well beyond that because they're the only company that has the single most vertically integrated stack for...",
-      "highlights": [
-        "created what's known as RSI. They've achieved self-improving models. But their advantage goes well beyond that because they're the only company that has the single most vertically integrated stack for any AI lab that's out there. You see, they design and build their own TPUs, which means that they aren't tied to the Nvidia mode and they can serve up the cheapest cost per unit intelligence. But they also have so much distribution across all their different apps and services wherever you interact [...] TPUs equivalent offering, that comes just over half the cost. Okay, but then what about Nvidia's competitors? You would think that the likes of AMD or Intel would be able to create cheaper versions, right? Nope. They're even more expensive. And then when you compare it to the likes of OpenAI, this is an AI lab that's trying to design and build its own chip. It's codenamed Jalapeno, it costs around $7 million. So the point I want to make here isn't about the numbers. It's that Google because of [...] training their own models. And now with Sergey Brin at the helm, they've been able to rip that out and do a much better job, which has resulted in much better models. Now, if you want to understand how this actually weighs up against the competitors, Nvidia is probably the creme de creme, right? And if you take one of their latest Nvidia GPU stacks, it costs around, I don't know, $5 million. And then their cheapest version is around $4 million. If you compare that to Google's TPUs equivalent"
-      ],
-      "url": "https://www.youtube.com/watch?v=0ON9xETSdz4",
-      "source": "youtube.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-02T00:00:00Z"
     },
     {
       "id": "6dff14c88c28",
@@ -734,9 +775,37 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-02T20:00:00Z"
-    }
-  ],
-  "month": [
+    },
+    {
+      "id": "50c435d48469",
+      "title": "新紫光集团成立前沿科技公司 含集成电路芯片及AI业务",
+      "summary": "企查查上线智能体数据平台 实现“Token”消耗显著下降 企查查正式推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台。该平台针对AI Agent企业级应用面临的模型幻觉、上下文溢出、合规风险三大痛点，依托覆盖全球6亿市场主体、日均更新超千万条的数据基座，通过脱水引擎使词元（Token）消耗较传统API显著降低，推理...",
+      "highlights": [
+        "企查查上线智能体数据平台 实现“Token”消耗显著下降 企查查正式推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台",
+        "该平台针对AI Agent企业级应用面临的模型幻觉、上下文溢出、合规风险三大痛点，依托覆盖全球6亿市场主体、日均更新超千万条的数据基座，通过脱水引擎使词元（Token）消耗较传统API显著降低，推理成本大幅下降",
+        "此次推出的MCP平台，是企查查依托自身数据优势切入AI Agent底层数据服务领域的重要布局，也是其从数据查询工具向企业级数据服务商转型的关键一 江苏 智能体数据平台 证券时报网 2026-03-30 08:34 [...] 企查查上线智能体数据平台 让AI读懂中国企业 3月30日，企查查推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台，通过“高质量商查数据”助力实体经济高效发展"
+      ],
+      "url": "https://www.stcn.com/article/detail/4366558.html",
+      "source": "stcn.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-04T05:00:00Z"
+    },
+    {
+      "id": "3483a4460959",
+      "title": "The Information on X: \"Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI …\"",
+      "summary": "# The Information on X: \"Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI …\"\n\nExclusive: Chinese AI developers are turning to Google's Gemini 4 model...",
+      "highlights": [
+        "# The Information on X: \"Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI …\"",
+        "Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI moved to block distillation of Claude and GPT.",
+        "With a U.S. rule already throttling their access to Nvidia chips, Gemini may be the last American model left to piggyback on."
+      ],
+      "url": "https://x.com/theinformation/status/2128500776112619576",
+      "source": "x.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-03T14:45:05Z"
+    },
     {
       "id": "804602c1a600",
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了 – 量子位",
@@ -795,6 +864,23 @@
       "importance": 5,
       "publishedAt": "2026-12-02T04:50:45Z"
     },
+    {
+      "id": "52830be9aa8b",
+      "title": "物理AI进入完整智能体竞争：小鹏把汽车和机器人放进同一套系统|图灵|大模型|自动驾驶_网易订阅",
+      "summary": "第二代VLA实现Agent自主闭环训练，训练速度提升10至12倍小鹏图灵具身智能架构：一套基础设施，两类产品人形机器人IRON全身76个自由度，核心区域触觉覆盖率超过80%小鹏Robotaxi从道路测试到L4示范运营的推进节奏\n\n人形机器人，距离走进我们的家庭生活，真的越来越近了？\n\n11月25日，以Origin原点为主题的第八届小鹏科技日在广州举行，小鹏发布图灵具身智能架构。比又发了一项新技术更...",
+      "highlights": [
+        "第二代VLA实现Agent自主闭环训练，训练速度提升10至12倍小鹏图灵具身智能架构：一套基础设施，两类产品人形机器人IRON全身76个自由度，核心区域触觉覆盖率超过80%小鹏Robotaxi从道路测试到L4示范运营的推进节奏",
+        "人形机器人，距离走进我们的家庭生活，真的越来越近了",
+        "11月25日，以Origin原点为主题的第八届小鹏科技日在广州举行，小鹏发布图灵具身智能架构"
+      ],
+      "url": "https://www.163.com/dy/article/LD4VLMB90511A502.html",
+      "source": "163.com",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-12-02T03:30:28Z"
+    }
+  ],
+  "month": [
     {
       "id": "185f7815a699",
       "title": "How is anthropic and openai supposed to beat google in the long ...",
@@ -855,21 +941,6 @@
       "publishedAt": "2026-12-02T13:00:00Z"
     },
     {
-      "id": "52830be9aa8b",
-      "title": "物理AI进入完整智能体竞争：小鹏把汽车和机器人放进同一套系统|图灵|大模型|自动驾驶_网易订阅",
-      "summary": "第二代VLA实现Agent自主闭环训练，训练速度提升10至12倍小鹏图灵具身智能架构：一套基础设施，两类产品人形机器人IRON全身76个自由度，核心区域触觉覆盖率超过80%小鹏Robotaxi从道路测试到L4示范运营的推进节奏\n\n人形机器人，距离走进我们的家庭生活，真的越来越近了？\n\n11月25日，以Origin原点为主题的第八届小鹏科技日在广州举行，小鹏发布图灵具身智能架构。比又发了一项新技术更...",
-      "highlights": [
-        "第二代VLA实现Agent自主闭环训练，训练速度提升10至12倍小鹏图灵具身智能架构：一套基础设施，两类产品人形机器人IRON全身76个自由度，核心区域触觉覆盖率超过80%小鹏Robotaxi从道路测试到L4示范运营的推进节奏",
-        "人形机器人，距离走进我们的家庭生活，真的越来越近了",
-        "11月25日，以Origin原点为主题的第八届小鹏科技日在广州举行，小鹏发布图灵具身智能架构"
-      ],
-      "url": "https://www.163.com/dy/article/LD4VLMB90511A502.html",
-      "source": "163.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-02T03:30:28Z"
-    },
-    {
       "id": "00dfe528c23b",
       "title": "一年暴增15倍，机器人加强数据采集，只为给自己谋一个成熟大脑-36氪",
       "summary": "同样属于具身智能的自动驾驶汽车，可从支持智能辅助驾驶的车辆上获取数据。比亚迪曾表示，截至10月底，辅助驾驶车型保有量超过419万辆，天神之眼辅助驾驶每天生成的数据超过2.6亿公里。\n\n每一台支持智能辅助驾驶的车辆，都可以为智驾模型训练提供真机数据。机器人领域则不同，目前产品出货量较少，采集的真机数据不够多，仿真数据又缺失物理细节，对于力觉、触觉的仿真精度不足，场景也偏向理想化，而且物体资产和域随机...",
@@ -883,6 +954,81 @@
       "category": "具身智能",
       "importance": 5,
       "publishedAt": "2026-12-03T03:01:07Z"
+    },
+    {
+      "id": "9914f4b169a7",
+      "title": "Max For AI on X: \"卧槽，这他妈到底出啥事了？ 刚刚，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 八家科技巨头发布联合声明，呼吁加速向后量子密码学（PQC）迁移。 …\"",
+      "summary": "结合过去十几天发生的事情，就很有意思了。\n11 月下旬，AI 圈开始流传某家前沿 AI 实验室在整数分解问题上取得重大突破的消息，后来马斯克也表示自己从几个人那里听说了这件事。\n11 月 30 日，Anthropic 公开了四篇密码学相关论文，其中包含尚未发布的 Claude 模型在格密码学领域取得的理论突破。\n12 月 1 日，Cloudflare 和英国国家网络安全中心相继发文，强调目前的研究...",
+      "highlights": [
+        "结合过去十几天发生的事情，就很有意思了",
+        "11 月下旬，AI 圈开始流传某家前沿 AI 实验室在整数分解问题上取得重大突破的消息，后来马斯克也表示自己从几个人那里听说了这件事",
+        "11 月 30 日，Anthropic 公开了四篇密码学相关论文，其中包含尚未发布的 Claude 模型在格密码学领域取得的理论突破"
+      ],
+      "url": "https://x.com/MaxForAI/status/2128332622153847121",
+      "source": "x.com",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-03T03:36:54Z"
+    },
+    {
+      "id": "6dff14c88c28",
+      "title": "Google Overtook Anthropic in AI Model Spending on OpenRouter “for the First Time in 2026.” That’s Great News for Alphabet | TIKR.com",
+      "summary": "- On Sunday, Google’s models took 51.5% of what OpenRouter users spent on Google and Anthropic models, passing Anthropic there for the first time this year.\n- Google runs Gemini on TPUs it designs wit...",
+      "highlights": [
+        "- On Sunday, Google’s models took 51.5% of what OpenRouter users spent on Google and Anthropic models, passing Anthropic there for the first time this year.",
+        "- Google runs Gemini on TPUs it designs with Broadcom, so it can charge less and still widen its Cloud margin.",
+        "- Cheaper tokens hurt AI labs that rent their chips and raise a question for Microsoft’s Azure."
+      ],
+      "url": "https://www.tikr.com/blog/google-overtook-anthropic-in-ai-model-spending-on-openrouter-for-the-first-time-in-2026-thats-great-news-for-alphabet",
+      "source": "tikr.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-02T20:16:16Z"
+    },
+    {
+      "id": "3b7e643a3091",
+      "title": "Anthropic and OpenAI should release their secret internal models | Hacker News",
+      "summary": "|  |  |  |\n---\n|  |  | By the way, asking if anyone knows : what evidence do we have that the big labs have super advanced secret models? For instance, we know that the papers that Google recently rel...",
+      "highlights": [
+        "|  |  | By the way, asking if anyone knows : what evidence do we have that the big labs have super advanced secret models? For instance, we know that the papers that Google recently released were done with a publicly available version of Gemini |",
+        "A recent epoch ai (I think?) report had datapoints on various charts of a ‘model 3’ and ‘model 4’ they evaled for Anthropic. [...] Also OpenAI released a similar chart for their pretraining perplexity trends - it also had an internal model on it",
+        "|  |  | Google isn't a major lab, they're an also-ran. | [...] I don't understand this argument. The reason they're not releasing them is probably a mix of two things:"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50735572",
+      "source": "news.ycombinator.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-02T20:00:00Z"
+    },
+    {
+      "id": "50c435d48469",
+      "title": "新紫光集团成立前沿科技公司 含集成电路芯片及AI业务",
+      "summary": "企查查上线智能体数据平台 实现“Token”消耗显著下降 企查查正式推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台。该平台针对AI Agent企业级应用面临的模型幻觉、上下文溢出、合规风险三大痛点，依托覆盖全球6亿市场主体、日均更新超千万条的数据基座，通过脱水引擎使词元（Token）消耗较传统API显著降低，推理...",
+      "highlights": [
+        "企查查上线智能体数据平台 实现“Token”消耗显著下降 企查查正式推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台",
+        "该平台针对AI Agent企业级应用面临的模型幻觉、上下文溢出、合规风险三大痛点，依托覆盖全球6亿市场主体、日均更新超千万条的数据基座，通过脱水引擎使词元（Token）消耗较传统API显著降低，推理成本大幅下降",
+        "此次推出的MCP平台，是企查查依托自身数据优势切入AI Agent底层数据服务领域的重要布局，也是其从数据查询工具向企业级数据服务商转型的关键一 江苏 智能体数据平台 证券时报网 2026-03-30 08:34 [...] 企查查上线智能体数据平台 让AI读懂中国企业 3月30日，企查查推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台，通过“高质量商查数据”助力实体经济高效发展"
+      ],
+      "url": "https://www.stcn.com/article/detail/4366558.html",
+      "source": "stcn.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-04T05:00:00Z"
+    },
+    {
+      "id": "3483a4460959",
+      "title": "The Information on X: \"Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI …\"",
+      "summary": "# The Information on X: \"Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI …\"\n\nExclusive: Chinese AI developers are turning to Google's Gemini 4 model...",
+      "highlights": [
+        "# The Information on X: \"Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI …\"",
+        "Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI moved to block distillation of Claude and GPT.",
+        "With a U.S. rule already throttling their access to Nvidia chips, Gemini may be the last American model left to piggyback on."
+      ],
+      "url": "https://x.com/theinformation/status/2128500776112619576",
+      "source": "x.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-03T14:45:05Z"
     }
   ]
 }
