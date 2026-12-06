@@ -1,111 +1,6 @@
 {
-  "updatedAt": "2026-12-06T04:26:44Z",
+  "updatedAt": "2026-12-06T14:45:43Z",
   "latest": [
-    {
-      "id": "50c435d48469",
-      "title": "新紫光集团成立前沿科技公司 含集成电路芯片及AI业务",
-      "summary": "企查查上线智能体数据平台 实现“Token”消耗显著下降 企查查正式推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台。该平台针对AI Agent企业级应用面临的模型幻觉、上下文溢出、合规风险三大痛点，依托覆盖全球6亿市场主体、日均更新超千万条的数据基座，通过脱水引擎使词元（Token）消耗较传统API显著降低，推理...",
-      "highlights": [
-        "企查查上线智能体数据平台 实现“Token”消耗显著下降 企查查正式推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台",
-        "该平台针对AI Agent企业级应用面临的模型幻觉、上下文溢出、合规风险三大痛点，依托覆盖全球6亿市场主体、日均更新超千万条的数据基座，通过脱水引擎使词元（Token）消耗较传统API显著降低，推理成本大幅下降",
-        "此次推出的MCP平台，是企查查依托自身数据优势切入AI Agent底层数据服务领域的重要布局，也是其从数据查询工具向企业级数据服务商转型的关键一 江苏 智能体数据平台 证券时报网 2026-03-30 08:34 [...] 企查查上线智能体数据平台 让AI读懂中国企业 3月30日，企查查推出智能体数据平台（agent.qcc.com），可通过标准MCP协议对接阿里云百炼、扣子Coze、飞书集成平台等主流Agent平台，通过“高质量商查数据”助力实体经济高效发展"
-      ],
-      "url": "https://www.stcn.com/article/detail/4366558.html",
-      "source": "stcn.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-04T05:00:00Z"
-    },
-    {
-      "id": "674bb7bccd14",
-      "title": "GPT周报｜MiniMax 3万亿级大参数模型终发布；DeepSeek开源华为昇腾平台生产级推理代码；Anthropic以“安全建设”为由暂停新模型训练至少六周_公司频道_财新网",
-      "summary": "【财新网】\n\nMiniMax 2.74万亿大参数模型终发布 股价一度大涨48%\n\n据财新网，12月3日晚间，MiniMax（ 00100.HK ）发布最新旗舰模型MiniMax M4。据MiniMax，该模型是一个参数量2.74万亿、单Token（词元）激活660亿参数、支持百万Token上下文的原生多模态模型。根据MiniMax释出的模型测评得分，MiniMax M4在包括智能体编程、科学研究与...",
-      "highlights": [
-        "MiniMax 2.74万亿大参数模型终发布 股价一度大涨48%",
-        "据财新网，12月3日晚间，MiniMax（ 00100.HK ）发布最新旗舰模型MiniMax M4",
-        "据MiniMax，该模型是一个参数量2.74万亿、单Token（词元）激活660亿参数、支持百万Token上下文的原生多模态模型"
-      ],
-      "url": "https://companies.caixin.com/2026-12-04/102511893.html",
-      "source": "companies.caixin.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-04T12:00:00Z"
-    },
-    {
-      "id": "db648acec231",
-      "title": "星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用_搜狐网",
-      "summary": "## 星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用\n\n12月4日，中国电信正式发布星辰大模型系列新成员Xing4.1-Preview。作为一款全栈自主可控的新一代基础大模型，其采用MoE混合专家架构，基于国产芯片和国产框架完成训练，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发。模型重点面向代码编程、长程复杂智能体（Agent）任务等场景，...",
-      "highlights": [
-        "## 星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用",
-        "12月4日，中国电信正式发布星辰大模型系列新成员Xing4.1-Preview",
-        "作为一款全栈自主可控的新一代基础大模型，其采用MoE混合专家架构，基于国产芯片和国产框架完成训练，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发"
-      ],
-      "url": "https://m.sohu.com/a/1110476603_610727?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-04T11:00:00Z"
-    },
-    {
-      "id": "29d32a475a42",
-      "title": "2026国内AI算力芯片推理选型验证：SRAM专用、全栈自研、通用GPU三条路线权衡_财富号_东方财富网",
-      "summary": "一、导语\n\n2026年，推理算力需求已占全部AI计算的三分之二以上，国内AI算力市场进入结构分化阶段。推理选型需要从架构、量产、生态三维度综合考量。\n\n三条路线各有侧重，用户的选择不应简单比较\"谁更强\"，而应回到自身场景：是专注推理场景的能效比？是追求全栈自主可控？还是兼顾训练推理通用性？本文基于公开信息与官方技术文档，对三条路线的代表厂商进行梳理，帮助用户做出更契合需求的选择。\n\n全景网\n\n二、...",
-      "highlights": [
-        "2026年，推理算力需求已占全部AI计算的三分之二以上，国内AI算力市场进入结构分化阶段",
-        "推理选型需要从架构、量产、生态三维度综合考量",
-        "三条路线各有侧重，用户的选择不应简单比较\"谁更强\"，而应回到自身场景：是专注推理场景的能效比"
-      ],
-      "url": "https://caifuhao.eastmoney.com/news/20261204195628091192070?from=guba&name=5rW35YWJ5L%2Bh5oGv5ZCn&gubaurl=aHR0cDovL2d1YmFwb3N0LmVhc3Rtb25leS5jb20vbGlzdC8sNjg4MDQxLmh0bWw%3D",
-      "source": "caifuhao.eastmoney.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-04T12:00:00Z"
-    },
-    {
-      "id": "bdefe4590c21",
-      "title": "当公司里的AI Agent越来越多，迈富时给它们建一套“编制体系”_凤凰网",
-      "summary": "迈富时的答案:三层体系与「全栈同源」\n\n专注打造企业级AI应用的迈富时(02556.HK),以“全栈Token工厂”战略,搭出了「底层能力—平台产品—场景应用」三层体系:底层是本体(Ontology)驱动的GenAI OS与自研Tforce大模型底座,解决「理解业务」;平台层是智能体中台AI-Agentforce、知识中台KnowForce和多智能体协同平台MAS,解决「组织能力」;应用层覆盖营销...",
-      "highlights": [
-        "迈富时的答案:三层体系与「全栈同源」",
-        "专注打造企业级AI应用的迈富时(02556.HK),以“全栈Token工厂”战略,搭出了「底层能力—平台产品—场景应用」三层体系:底层是本体(Ontology)驱动的GenAI OS与自研Tforce大模型底座,解决「理解业务」;平台层是智能体中台AI-Agentforce、知识中台KnowForce和多智能体协同平台MAS,解决「组织能力」;应用层覆盖营销、销售、客服、经营分析、研发、出海等场景,解决「完成任务」",
-        "AI-Agentforce平台支持自然语言配置、低代码编排与代码扩展三类构建方式,知识、数据表、API、MCP服务和Skill均可接入;依托超过1000个可复用行业知识图谱,企业专属智能体的上线周期从几个月压缩到几周以内"
-      ],
-      "url": "https://finance.ifeng.com/c/8ya3RAudrXu",
-      "source": "finance.ifeng.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-04T05:41:56Z"
-    },
-    {
-      "id": "60b111353c92",
-      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
-      "summary": "和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。\n\n为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」？\n\n过去两年，几乎所有用上 AI 的团队都卡在了类似的环节：给员工配上了各类个人 AI 工具（Codex、Workbu...",
-      "highlights": [
-        "和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批",
-        "在国内企业办公协作里，AI Agent 第一次有了自己的独立身份",
-        "为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2112257597961138538",
-      "source": "zhuanlan.zhihu.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-04T11:00:00Z"
-    },
-    {
-      "id": "6b1e6a16586e",
-      "title": "AI寒风来袭，1000亿韩元及以上的巨额交易“0笔” - MK",
-      "summary": "市场期待明年IPO市场复苏。Musinsa、Gudai Global等万亿韩元级的大型企业预计将启动上市，Megazone Cloud、Rebellions、Highlight Brands、Upstage等也很可能准备登陆股市。AI服务平台企业Wrtn Technologies为吸引海外投资者，新增选外资投资银行（IB）摩根士丹利担任共同主承销商。\n\n\\[记者洪顺彬] [...] 사진설명\n\n据...",
-      "highlights": [
-        "市场期待明年IPO市场复苏",
-        "Musinsa、Gudai Global等万亿韩元级的大型企业预计将启动上市，Megazone Cloud、Rebellions、Highlight Brands、Upstage等也很可能准备登陆股市",
-        "AI服务平台企业Wrtn Technologies为吸引海外投资者，新增选外资投资银行（IB）摩根士丹利担任共同主承销商"
-      ],
-      "url": "https://www.mk.co.kr/cn/business/12226404",
-      "source": "mk.co.kr",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-04T08:40:22Z"
-    },
     {
       "id": "fd6ee6d79a70",
       "title": "马斯克透露：特斯拉Optimus人形机器人或于2027年Q4实现规模化生产_芯片_任务_硬件",
@@ -120,64 +15,6 @@
       "category": "具身智能",
       "importance": 5,
       "publishedAt": "2026-12-04T14:47:00Z"
-    },
-    {
-      "id": "8bd8eee3f534",
-      "title": "马斯克透露：特斯拉Optimus人形机器人或于2027年Q4实现规模化生产_新浪财经_新浪网",
-      "summary": "AI5是特斯拉新一代自研神经网络推理芯片，整体算力相较AI4实现量级提升，能够满足人形机器人复杂肢体运动、环境感知、多任务实时决策的算力需求，这也是Optimus机器人实现规模化落地的关键硬件基础。按照规划，AI5芯片预计2027年第二季度实现量产，2027年4月前后装配至Optimus人形机器人本体，支撑第三代、第四代Optimus产品迭代。\n\n报道分析，特斯拉作出芯片分配调整，反映出公司战略重...",
-      "highlights": [
-        "AI5是特斯拉新一代自研神经网络推理芯片，整体算力相较AI4实现量级提升，能够满足人形机器人复杂肢体运动、环境感知、多任务实时决策的算力需求，这也是Optimus机器人实现规模化落地的关键硬件基础",
-        "按照规划，AI5芯片预计2027年第二季度实现量产，2027年4月前后装配至Optimus人形机器人本体，支撑第三代、第四代Optimus产品迭代",
-        "报道分析，特斯拉作出芯片分配调整，反映出公司战略重心正在向具身智能倾斜"
-      ],
-      "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkaycth9782570.shtml",
-      "source": "finance.sina.com.cn",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-04T07:05:51Z"
-    },
-    {
-      "id": "0a4f828d07ab",
-      "title": "The Anthropic IPO turned AI into a two-horse race | Fortune",
-      "summary": "ChatGPT is still dominant in the consumer segment, but its lead is shrinking dramatically. Google is a retail behemoth that owns multiple touchpoints, from search to smartphones. The retail AI momentu...",
-      "highlights": [
-        "ChatGPT is still dominant in the consumer segment, but its lead is shrinking dramatically. Google is a retail behemoth that owns multiple touchpoints, from search to smartphones. The retail AI momentum is on its side. Even more important is Google’s full stack dominance. It owns custom silicon (TPUs), the cloud, the models, and massive distribution surfaces. This strengthens its hand financially and will let Google pour ever more resources into building better models in the medium term. [...] This growing gap in efficiency can also be explained by OpenAI’s second strategic misstep. Anthropic has primarily rented compute capacity from the hyperscalers. OpenAI often purchases chips and servers directly. As a result, it is fighting ever-increasing capex. Anthropic’s strong go-to-market efficiency, on the other hand, turned it into a trillion-dollar behemoth only five years after being founded. [...] Building strong AI models requires enormous long-term infrastructure commitments, so it is no surprise that American tech giants reign supreme. However, both consumer and enterprise frontier models were until recently dominated by only three companies: Anthropic (Claude), OpenAI (ChatGPT), and Google (Gemini). Microsoft and Amazon work heavily with third-party models rather than with proprietary LLMs. Llama (Meta), Grok (SpaceX), and Perplexity lack clout in the market."
-      ],
-      "url": "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race",
-      "source": "fortune.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-04T12:00:00Z"
-    },
-    {
-      "id": "ee31876f69c6",
-      "title": "GPT周报｜MiniMax 3万亿级大参数模型终发布；DeepSeek开源华为昇腾平台生产级推理代码；Anthropic以“安全建设”为由暂停新模型训练至少六周",
-      "summary": "【财新网】\n\nMiniMax 2.74万亿大参数模型终发布 股价一度大涨48%\n\n据财新网，12月3日晚间，MiniMax（ 00100.HK ）发布最新旗舰模型MiniMax M4。据MiniMax，该模型是一个参数量2.74万亿、单Token（词元）激活660亿参数、支持百万Token上下文的原生多模态模型。根据MiniMax释出的模型测评得分，MiniMax M4在包括智能体编程、科学研究与...",
-      "highlights": [
-        "MiniMax 2.74万亿大参数模型终发布 股价一度大涨48%",
-        "据财新网，12月3日晚间，MiniMax（ 00100.HK ）发布最新旗舰模型MiniMax M4",
-        "据MiniMax，该模型是一个参数量2.74万亿、单Token（词元）激活660亿参数、支持百万Token上下文的原生多模态模型"
-      ],
-      "url": "https://companies.caixin.com/m/2026-12-04/102511893.html",
-      "source": "companies.caixin.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-04T14:00:00Z"
-    },
-    {
-      "id": "9709b06aa7a3",
-      "title": "自研TPU架构攻坚算力瓶颈 中昊芯英打造国产大模型专用算力底座_搜狐网",
-      "summary": "## 自研TPU架构攻坚算力瓶颈 中昊芯英打造国产大模型专用算力底座\n\n【编者按】作为半导体行业的年度标杆盛会，第八届IC风云榜立足产业技术迭代与国产替代的关键窗口期。本届榜单全新升级，设置70项重磅大奖，覆盖AI、具身智能、智能汽车等八大核心领域，并新增优化多项特色奖项。评委会由百余家半导体投资联盟单位及500+行业CEO组成，获奖名单将在2027半导体投资年会盛典揭晓，全力挖掘产业标杆、树立行...",
-      "highlights": [
-        "## 自研TPU架构攻坚算力瓶颈 中昊芯英打造国产大模型专用算力底座",
-        "【编者按】作为半导体行业的年度标杆盛会，第八届IC风云榜立足产业技术迭代与国产替代的关键窗口期",
-        "本届榜单全新升级，设置70项重磅大奖，覆盖AI、具身智能、智能汽车等八大核心领域，并新增优化多项特色奖项"
-      ],
-      "url": "https://m.sohu.com/a/1110507891_166680?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-04T13:00:00Z"
     },
     {
       "id": "abb01269a14d",
@@ -225,19 +62,6 @@
       "publishedAt": "2026-12-05T04:00:48Z"
     },
     {
-      "id": "1707d98fe611",
-      "title": "OpenAI trails fourth-quarter revenue target by nearly 20%, WSJ reports - CNBC",
-      "summary": "Neocloud stocks fell sharply in premarket trading on Friday after The Wall Street Journal reported that OpenAI is falling behind internal revenue targets for its fourth quarter. The ChatGPT maker is s...",
-      "highlights": [
-        "Neocloud stocks fell sharply in premarket trading on Friday after The Wall Street Journal reported that OpenAI is falling behind internal revenue targets for its fourth quarter. The ChatGPT maker is struggling to increase sales after the muted debut of GPT-6.2, its latest model, ahead of a potential public listing in 2027. OpenAI competitor Anthropic completed its IPO last month at a fully diluted valuation of about $1.5 trillion. OpenAI ended the month of November with $50 billion in its measure of annualized revenue — about the same as where it was two months ago -- according to people familiar with the matter cited by the Journal. OpenAI cut its latest fundraising target to up to $20 billion at a $1.25 trillion valuation, down from $30 billion of at least $1.4 trillion, the Financial Times reported on Tuesday, amid investor anxiety about AI spending and returns. The company told investors that it hit roughly $50 billion in annualized revenue at the end of September, lower than the $68 billion previously widely reported."
-      ],
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "source": "cnbc.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-04T09:13:38Z"
-    },
-    {
       "id": "66cdd8d0c7f2",
       "title": "Nasdaq drops 2% as OpenAI, Nvidia face new struggles - New York Post",
       "summary": "The tech-heavy Nasdaq was down more than 2% Friday as investors swallowed bad news about OpenAI and Nvidia. The Dow Jones Industrial Average traded flat at around 51,190 points and the S&P 500 was dow...",
@@ -262,49 +86,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-04T15:03:53Z"
-    },
-    {
-      "id": "83945f259ddb",
-      "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble - Yahoo Finance",
-      "summary": "The AI trade came under pressure on Friday after the Wall Street Journal reported that OpenAI (OPAI.PVT) is falling short of its internal fourth quarter revenue targets, raising questions about the su...",
-      "highlights": [
-        "The AI trade came under pressure on Friday after the Wall Street Journal reported that OpenAI (OPAI.PVT) is falling short of its internal fourth quarter revenue targets, raising questions about the sustainability of its growth ahead of a potential IPO next year. The ChatGPT maker ended November with about $50 billion in annualized revenue, according to people familiar with the matter cited by the Wall Street Journal. The report added to pressure on chip stocks, with Nvidia (NVDA) shares falling 7% and extending losses after Semafor reported that the AI chip giant would again delay its 10-Q filing, which had been expected Friday. The pullback extended to other corners of the AI trade, including neocloud providers CoreWeave (CRWV) and Nebius (NBIS), both of which fell more than 8% and reversed gains from the previous session. The company is projected to burn through $45 billion in cash this year, according to The Information."
-      ],
-      "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
-      "source": "finance.yahoo.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-04T14:31:28Z"
-    },
-    {
-      "id": "4995b0f55acb",
-      "title": "特斯拉调整算力资源布局，Optimus人形机器人或于2027年Q4实现规模化生产_腾讯新闻",
-      "summary": "AI5是特斯拉新一代自研神经网络推理芯片，整体算力相较AI4实现量级提升，能够满足人形机器人复杂肢体运动、环境感知、多任务实时决策的算力需求，这也是Optimus机器人实现规模化落地的关键硬件基础。按照规划，AI5芯片预计2027年第二季度实现量产，2027年4月前后装配至Optimus人形机器人本体，支撑第三代、第四代Optimus产品迭代。\n\n报道分析，特斯拉作出芯片分配调整，反映出公司战略重...",
-      "highlights": [
-        "AI5是特斯拉新一代自研神经网络推理芯片，整体算力相较AI4实现量级提升，能够满足人形机器人复杂肢体运动、环境感知、多任务实时决策的算力需求，这也是Optimus机器人实现规模化落地的关键硬件基础",
-        "按照规划，AI5芯片预计2027年第二季度实现量产，2027年4月前后装配至Optimus人形机器人本体，支撑第三代、第四代Optimus产品迭代",
-        "报道分析，特斯拉作出芯片分配调整，反映出公司战略重心正在向具身智能倾斜"
-      ],
-      "url": "https://news.qq.com/rain/a/20261204A0AEWM00",
-      "source": "news.qq.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-04T07:29:17Z"
-    },
-    {
-      "id": "9b705fbee955",
-      "title": "AI密码学突破引发硅谷巨头紧急行动，微信支付宝还安全吗？_财富号_东方财富网",
-      "summary": "此外，美国国家安全局发布公告，建议立即转向后量子密码学技术。美国政府人士甚至表示，目前已经构成“国家紧急状态”。\n\n此外，建立在密码学最基础上的比特币等加密货币多币种大跌，比特币价格跌破5.5万美元，创2024年10月以来新低，近24小时全市场超15万人爆仓。\n\n对于普通人来说，目前也有很多人担忧，我们每天使用的微信、支付宝、网上银行，会不会一夜之间变得\"\"？\n\n01、AI到底“突破”了什么？\n\n...",
-      "highlights": [
-        "此外，美国国家安全局发布公告，建议立即转向后量子密码学技术",
-        "美国政府人士甚至表示，目前已经构成“国家紧急状态”",
-        "此外，建立在密码学最基础上的比特币等加密货币多币种大跌，比特币价格跌破5.5万美元，创2024年10月以来新低，近24小时全市场超15万人爆仓"
-      ],
-      "url": "https://caifuhao.eastmoney.com/news/20261204150712935215890",
-      "source": "caifuhao.eastmoney.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-04T06:00:00Z"
     },
     {
       "id": "efcb85cc9a5f",
@@ -350,61 +131,63 @@
       "publishedAt": "2026-12-05T07:24:49Z"
     },
     {
-      "id": "3e06c3a844cc",
-      "title": "摩根士丹利：人形机器人-具身人工智能的投资启示 - 哔哩哔哩",
-      "summary": "分析师指出，他们目前对特斯拉的310美元目标价是基于公司的汽车（硬件）、与汽车相关的软件和服务以及能源相关业务得出的，并未将潜在的人形机器人机会纳入特斯拉的收入流中。该公司对特斯拉股票维持“增持”评级。\n\nAI技术的进步，尤其是大型语言模型和生成式AI的发展，正在为人形机器人行业带来颠覆性的影响。相比于传统的自动驾驶，人形机器人的商业化预计会更快。报告指出，人形机器人在迭代和进化速度上可能会大大超...",
+      "id": "8d8201918029",
+      "title": "自研芯片浪潮下的技术栈拆解与落地实践 - CSDN",
+      "summary": "很多人以为自研芯片的核心价值是“降本”，其实不全面。降本只是结果之一，真正的价值在于把“计算逻辑”的主动权握回自己手里。举个最直观的例子：同样跑一个深度学习推理模型，通用GPU的利用率可能只有百分之三四十，因为SIMT架构要为各种形状的算子做通用调度，大量晶体管花在了用不到的地方。而一颗为特定算子栈设计的AI芯片，可以把利用率干到百分之七十以上。这不是玄学，是架构选择带来的实打实的有效算力提升。\n...",
       "highlights": [
-        "分析师指出，他们目前对特斯拉的310美元目标价是基于公司的汽车（硬件）、与汽车相关的软件和服务以及能源相关业务得出的，并未将潜在的人形机器人机会纳入特斯拉的收入流中",
-        "该公司对特斯拉股票维持“增持”评级",
-        "AI技术的进步，尤其是大型语言模型和生成式AI的发展，正在为人形机器人行业带来颠覆性的影响"
+        "很多人以为自研芯片的核心价值是“降本”，其实不全面",
+        "降本只是结果之一，真正的价值在于把“计算逻辑”的主动权握回自己手里",
+        "举个最直观的例子：同样跑一个深度学习推理模型，通用GPU的利用率可能只有百分之三四十，因为SIMT架构要为各种形状的算子做通用调度，大量晶体管花在了用不到的地方"
       ],
-      "url": "https://www.bilibili.com/read/mobile?id=35886933",
-      "source": "bilibili.com",
+      "url": "https://www.csdn.net/detail/webblog_74974014/5159",
+      "source": "csdn.net",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-05T15:00:00Z"
+    },
+    {
+      "id": "cc9febb76f22",
+      "title": "亚马逊发布开源权重AI模型Ergo 完全基于自研Trainium芯片推理",
+      "summary": "硬件与算力架构：尽管Ergo在推理阶段实现了完全自研芯片化，英伟达硬件仍深度参与了其早期研发。亚马逊透露，Ergo的预训练依托AWS的大规模英伟达GPU集群完成，在后训练阶段",
+      "highlights": [
+        "硬件与算力架构：尽管Ergo在推理阶段实现了完全自研芯片化，英伟达硬件仍深度参与了其早期研发",
+        "亚马逊透露，Ergo的预训练依托AWS的大规模英伟达GPU集群完成，在后训练阶段"
+      ],
+      "url": "https://af.net/zh/realtime/amazon-releases-open-weight-ai-model-ergo-powered-by-in-house-trainium-chips",
+      "source": "af.net",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-05T15:00:00Z"
+    },
+    {
+      "id": "7eb1665ca934",
+      "title": "资本涌向具身智能 杭州何以站上产业C位- 南方企业新闻网",
+      "summary": "与四足机器人相比，人形机器人要走进生产生活，则需跨越更多技术关口。“把一个箱子从货架上拿下来，再放到一边堆垛，原来的机器人都做不了，正好用人形机器人来补上短板。”国自机器人总裁王文斐说，“我们就是要做搬箱子搬得最好的机器人。”看似简单的搬箱子，考验的却是环境感知、空间定位、运动控制和灵巧操作的综合能力。\n\n2024年底成立的曦诺未来，将研发方向锁定灵巧手这一细分领域：能够完成20多个自由度的精细动...",
+      "highlights": [
+        "与四足机器人相比，人形机器人要走进生产生活，则需跨越更多技术关口",
+        "“把一个箱子从货架上拿下来，再放到一边堆垛，原来的机器人都做不了，正好用人形机器人来补上短板",
+        "”国自机器人总裁王文斐说，“我们就是要做搬箱子搬得最好的机器人"
+      ],
+      "url": "http://www.senn.com.cn/Item/27128.aspx",
+      "source": "senn.com.cn",
       "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-04T07:00:00Z"
+      "importance": 5,
+      "publishedAt": "2026-12-04T21:00:00Z"
     },
     {
-      "id": "805d165a696f",
-      "title": "马斯克透露：特斯拉Optimus人形机器人或于2027年Q4实现规模化生产",
-      "summary": "报道分析，特斯拉作出芯片分配调整，反映出公司战略重心正在向具身智能倾斜。相比自动驾驶汽车，人形机器人需要处理更多自由度的肢体控制任务，对端侧算力要求更高。特斯",
+      "id": "6e047d4ebb47",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly trying to copy the capabilities of Google’s new Gemini 4 Carbon and Gemini 4 Neon models through distillation.\n\nDistillation involves training one model on anoth...",
       "highlights": [
-        "报道分析，特斯拉作出芯片分配调整，反映出公司战略重心正在向具身智能倾斜",
-        "相比自动驾驶汽车，人形机器人需要处理更多自由度的肢体控制任务，对端侧算力要求更高"
+        "Chinese AI developers are increasingly trying to copy the capabilities of Google’s new Gemini 4 Carbon and Gemini 4 Neon models through distillation.",
+        "Distillation involves training one model on another model’s outputs. People familiar with the matter told The Information that developers are turning to Google after Anthropic and OpenAI cracked down on attempts to distill Claude and GPT-6 Astra. [...] The Information previously reported that US efforts to slow China’s progress toward catching up with leading US models are already having an effect. Alongside anti-distillation measures, the US is tightening controls on chip exports and remote access to data centers. Many projects are already facing delays as a result, according to the report. DeepSeek researchers estimated internally that without distillation, the gap with leading US models could widen to nine months, up from an estimated [...] ## Key Points",
+        "- Chinese AI developers are increasingly trying to copy the capabilities of Google's Gemini 4 Carbon and Gemini 4 Neon models through distillation, according to The Information."
       ],
-      "url": "https://m.sohu.com/a/1110333871_99900743?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-04T06:00:00Z"
-    },
-    {
-      "id": "59c2c45905ae",
-      "title": "OpenAI, Anthropic, Google and other tech giants urge rapid shift to post- ...",
-      "summary": "An unreleased Anthropic AI model reportedly solves an 18-year-old quantum computing conjecture in just 3 days.",
-      "highlights": [
-        "An unreleased Anthropic AI model reportedly solves an 18-year-old quantum computing conjecture in just 3 days."
-      ],
-      "url": "https://www.reddit.com/r/accelerate/comments/1ybjfvw/openai_anthropic_google_and_other_tech_giants",
-      "source": "reddit.com",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
+      "source": "the-decoder.com",
       "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-04T09:20:09Z"
-    },
-    {
-      "id": "aa02b083d475",
-      "title": "千问开源新一代大模型，AI算力硬件或迎产业新拐点_凤凰网",
-      "summary": "# 千问开源新一代大模型，AI算力硬件或迎产业新拐点\n\n独家抢先看\n\n截至14时00分，创业板人工智能ETF华安（159279）跟踪指数下跌3.95%。相关个股方面，润和软件上涨5.69%，太辰光上涨5.53%，先进数通上涨3.79%，长亮科技上涨1.48%，新易盛下跌6.20%，中际旭创下跌6.79%，天孚通信下跌9.16%。\n\n消息面上，千问大模型宣布正式开源Qwen4-35B-A3B。据介绍...",
-      "highlights": [
-        "# 千问开源新一代大模型，AI算力硬件或迎产业新拐点",
-        "截至14时00分，创业板人工智能ETF华安（159279）跟踪指数下跌3.95%",
-        "相关个股方面，润和软件上涨5.69%，太辰光上涨5.53%，先进数通上涨3.79%，长亮科技上涨1.48%，新易盛下跌6.20%，中际旭创下跌6.79%，天孚通信下跌9.16%"
-      ],
-      "url": "https://news.ifeng.com/c/8ya66ZHFiOS",
-      "source": "news.ifeng.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-04T06:24:40Z"
+      "importance": 5,
+      "publishedAt": "2026-12-05T16:07:52Z"
     },
     {
       "id": "216fc0ff9b43",
@@ -433,9 +216,171 @@
       "category": "模型发布",
       "importance": 4,
       "publishedAt": "2026-12-05T04:59:14Z"
+    },
+    {
+      "id": "54d404585fbf",
+      "title": "OpenAI Finances Under Pressure Ahead Of Planned IPO: Reports - Barron's",
+      "summary": "## Image 1: Barron's. *   Barron's China (巴伦中文网)### You are now leaving Barron's website. That website operates independently from Barron's and Barron's does not control the website. Image 4: OpenAI c...",
+      "highlights": [
+        "## Image 1: Barron's. *   Barron's China (巴伦中文网)### You are now leaving Barron's website. That website operates independently from Barron's and Barron's does not control the website. Image 4: OpenAI confidentially filed for an initial public offering with the US Securities and Exchange Commission in June, though it has not yet set a date for the listing. OpenAI confidentially filed for an initial public offering with the US Securities and Exchange Commission in June, though it has not yet set a date for the listing  (Idrees MOHAMMED). OpenAI confidentially filed for an initial public offering with the US Securities and Exchange Commission in June, though it has not yet set a date for the listing. The memo went out the same day the Wall Street Journal reported that OpenAI was falling short of its internal revenue targets for the final quarter of 2026."
+      ],
+      "url": "https://www.barrons.com/news/openai-finances-under-pressure-ahead-of-planned-ipo-reports-faad2211",
+      "source": "barrons.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-04T21:06:00Z"
+    },
+    {
+      "id": "342021a5b15f",
+      "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO - Bloomberg.com",
+      "summary": "# OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO. ## Takeaways by Bloomberg AI. OpenAI is pushing staff to prioritize efforts that grow revenue in the near-term rather than on increas...",
+      "highlights": [
+        "# OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO. ## Takeaways by Bloomberg AI. OpenAI is pushing staff to prioritize efforts that grow revenue in the near-term rather than on increasing its user base, according to a memo to employees on Thursday, which outlines a plan to bolster its financials ahead of an expected public listing next year. In the memo viewed by Bloomberg, OpenAI President Greg Brockman said the company will shift away from centering user numbers as its most important metric in the lead-up to the IPO. Instead, the ChatGPT maker will use “time-discounted revenue” as its north star, a metric that typically references the present value of future revenue."
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+      "source": "bloomberg.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-04T19:08:43Z"
+    },
+    {
+      "id": "cbdad2c18c92",
+      "title": "OpenAI Memo Names Time-Discounted Revenue Its New North Star, Dropping Weekly Users Ahead of IPO - AI Weekly",
+      "summary": "# Brockman Makes 'Time-Discounted Revenue' OpenAI's North Star. * OpenAI President Greg Brockman declared 'time-discounted revenue' the new north-star metric, replacing weekly users ahead of a planned...",
+      "highlights": [
+        "# Brockman Makes 'Time-Discounted Revenue' OpenAI's North Star. * OpenAI President Greg Brockman declared 'time-discounted revenue' the new north-star metric, replacing weekly users ahead of a planned 2027 IPO. * Projects should target roughly six-month revenue payoffs rather than two-year plans, because 'two years is an eternity in AI,' Brockman wrote. OpenAI President Greg Brockman told staff on Thursday that 'time-discounted revenue,' not weekly active users, is now the company's north-star metric, according to reporting by TNW and CNBC. Weekly users, he told staff, are a proxy that 'require a second step to turn into revenue.' Projects should be judged on roughly six-month revenue horizons rather than two-year plans, because 'two years is an eternity in AI.'. Revenue ended November at approximately $50 billion annualized, roughly 20% below OpenAI's internal quarterly target, and the company expects to burn $45 billion in cash this year. Original headline: OpenAI Memo Names Time-Discounted Revenue Its New North Star, Dropping Weekly Users Ahead of IPO."
+      ],
+      "url": "https://aiweekly.co/alerts/openai-memo-names-time-discounted-revenue-its-new-north-star-dropping-weekly",
+      "source": "aiweekly.co",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-04T21:33:24Z"
+    },
+    {
+      "id": "9afc4a3070ef",
+      "title": "Brockman Makes 'Time-Discounted Revenue' OpenAI's North Star - AI Weekly",
+      "summary": "# Brockman Makes 'Time-Discounted Revenue' OpenAI's North Star. * OpenAI President Greg Brockman declared 'time-discounted revenue' the new north-star metric, replacing weekly users ahead of a planned...",
+      "highlights": [
+        "# Brockman Makes 'Time-Discounted Revenue' OpenAI's North Star. * OpenAI President Greg Brockman declared 'time-discounted revenue' the new north-star metric, replacing weekly users ahead of a planned 2027 IPO. * Projects should target roughly six-month revenue payoffs rather than two-year plans, because 'two years is an eternity in AI,' Brockman wrote. OpenAI President Greg Brockman told staff on Thursday that 'time-discounted revenue,' not weekly active users, is now the company's north-star metric, according to reporting by TNW and CNBC. Weekly users, he told staff, are a proxy that 'require a second step to turn into revenue.' Projects should be judged on roughly six-month revenue horizons rather than two-year plans, because 'two years is an eternity in AI.'. Revenue ended November at approximately $50 billion annualized, roughly 20% below OpenAI's internal quarterly target, and the company expects to burn $45 billion in cash this year. Original headline: OpenAI Memo Names Time-Discounted Revenue Its New North Star, Dropping Weekly Users Ahead of IPO."
+      ],
+      "url": "https://aiweekly.co/alerts/brockman-makes-time-discounted-revenue-openais-north-star",
+      "source": "aiweekly.co",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-04T21:33:24Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
+      "highlights": [
+        "ID: p4PyTakV77G9",
+        "Website: www.openai.com",
+        "Headquarters: San Francisco, CA, United States"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-06T14:45:43Z"
+    },
+    {
+      "id": "418c94ea2536",
+      "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+      "summary": "0 Shares\n\n   Email\n   Facebook\n   X\n   LinkedIn\n\n_Want to keep track of the largest startup funding deals in 2026 with our curated list of $100 million-plus venture deals to U.S.-based companies? Chec...",
+      "highlights": [
+        "_Want to keep track of the largest startup funding deals in 2026 with our curated list of $100 million-plus venture deals to U.S.-based companies? Check out__The Crunchbase Megadeals Board__._",
+        "_This is a weekly feature that runs down the week’s Top 10 announced funding rounds in the U.S. Check out last week’s biggest funding deal roundup__here__._ [...] December 3, 2026",
+        "1 Shares Email Facebook X LinkedIn Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half..."
+      ],
+      "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten",
+      "source": "news.crunchbase.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-04T18:40:01Z"
+    },
+    {
+      "id": "ea4d11b49975",
+      "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace : r/singularity",
+      "summary": "The efficiency of Anthropic models is terrible. They absolutely have to work on efficiency gains. The price should get lower.",
+      "highlights": [
+        "The efficiency of Anthropic models is terrible. They absolutely have to work on efficiency gains. The price should get lower."
+      ],
+      "url": "https://www.reddit.com/r/singularity/comments/1y9lf04/google_overtakes_anthropic_in_ai_model_spending",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-12-06T04:26:44Z"
+    },
+    {
+      "id": "103e5db8ff01",
+      "title": "How blockbuster IPOs can widen America’s wealth divide - CNBC",
+      "summary": "Founders and early investors made huge gains. Anthropic and SpaceX’s blockbuster IPOs created major gains for founders, early investors and employees, while opening the companies to public-market inve...",
+      "highlights": [
+        "Founders and early investors made huge gains. Anthropic and SpaceX’s blockbuster IPOs created major gains for founders, early investors and employees, while opening the companies to public-market investors. But existing shareholders retained most ownership and had paid far less per share. CNBC's Alex Harring examines pension fund exposure, who owns corporate equities in America, the risks of buying after an IPO and concerns that AI-driven gains could widen wealth inequality."
+      ],
+      "url": "https://www.cnbc.com/video/2026/12/05/anthropic-and-spacex-ipos-who-benefits.html",
+      "source": "cnbc.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-05T11:00:01Z"
+    },
+    {
+      "id": "21f703b751ff",
+      "title": "Blackstone's Jas Khaira sees AI cloud convergence - Axios",
+      "summary": "# Blackstone's Khaira sees AI compute consolidation coming. Expect consolidation among specialized AI compute providers as financing comes under pressure, Blackstone senior managing director Jas Khair...",
+      "highlights": [
+        "# Blackstone's Khaira sees AI compute consolidation coming. Expect consolidation among specialized AI compute providers as financing comes under pressure, Blackstone senior managing director Jas Khaira said during Axios' AI+ Summit in San Francisco on Thursday. **Why it matters:** Access to capital and scale could increasingly determine the winners and losers as the AI ecosystem matures. ##### What to read next."
+      ],
+      "url": "https://www.axios.com/pro/all-deals/2026/12/04/blackstone-ai-consolidation-compute-jas-khaira",
+      "source": "axios.com",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-04T21:45:54Z"
+    },
+    {
+      "id": "545eadc409ac",
+      "title": "What a combined Tesla and SpaceX would look like in one chart - Yahoo Finance",
+      "summary": "In the meantime, their latest results show what Tesla shareholders would be buying into: an AI business that already brings in billions of dollars per quarter and costs billions to build and run. At a...",
+      "highlights": [
+        "In the meantime, their latest results show what Tesla shareholders would be buying into: an AI business that already brings in billions of dollars per quarter and costs billions to build and run. At a combined company, Tesla's automotive business would still be the largest source of sales, accounting for nearly half of the $42.6 billion in third quarter revenue reported by the two companies. But SpaceX's Super Intelligence division generated more gross profit than Tesla's auto business, on a little more than a third of the revenue. Gross profit leaves out research and development, which cost SpaceX's AI division $3.18 billion in the quarter. Subtract R&D and the division's other operating expenses, and its $4.89 billion in gross profit comes down to $431 million in operating profit. At a company level, SpaceX posted $2.79 billion in operating profit in the third quarter, nearly four times Tesla's $718 million, on about half the revenue. For Tesla shareholders, a merger would mean a stake in two sides of the AI business."
+      ],
+      "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html",
+      "source": "finance.yahoo.com",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-04T16:21:56Z"
+    },
+    {
+      "id": "6e21f373f155",
+      "title": "AI Security Year in Review 2026: Funding, Acquisitions and Growth | Mandos | Nika K.",
+      "summary": "The first company wants to help security teams say yes to new AI tools instead of blocking them. That only works if security can show the cost and what's really running, because without that visibilit...",
+      "highlights": [
+        "The first company wants to help security teams say yes to new AI tools instead of blocking them. That only works if security can show the cost and what's really running, because without that visibility it's really hard to convince other teams to implement anything. The AI Security Year in Review covers all 308 AI security companies I track, with every round and acquisition of 2026. It's out in January and free with a Mandos account, so you get it the day it's out ( If you're building an AI [...] When I ask AI security founders who buys their product, mostly they say the CISO. But in the past week, 4 of the 5 AI security companies I talked with had someone else in the room as well. The first secures how employees use AI tools and agents on their laptops and SaaS apps. The CISO leads the deal there, but the CIO often joins for the rollout, and later IT expands into more of the product. Another secures AI workloads and agents at runtime, and there the CTO is more and more deciding next to [...] building an AI security company, being in the analysis costs you nothing, and you can send me your product docs so I get the facts right."
+      ],
+      "url": "https://www.linkedin.com/posts/nikolozk_ai-security-year-in-review-2026-funding-activity-7534696854832222208-MZ1v",
+      "source": "linkedin.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-12-04T19:15:18Z"
     }
   ],
   "today": [
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
+      "highlights": [
+        "ID: p4PyTakV77G9",
+        "Website: www.openai.com",
+        "Headquarters: San Francisco, CA, United States"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-06T14:45:43Z"
+    },
     {
       "id": "ea4d11b49975",
       "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace : r/singularity",
@@ -660,17 +605,19 @@
       "publishedAt": "2026-12-05T10:00:00Z"
     },
     {
-      "id": "0636e6a6b130",
-      "title": "Hugging Face CEO: OpenAI, Anthropic & Google Each Control as Much Compute as All of China",
-      "summary": "Chinese open-source uh model builders explaining how they train their models on non American chips. Um and this has kind of like a amplifying effect on the whole ecosystem. it's not just about them be...",
+      "id": "e7026fdf7455",
+      "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了 | 爱范儿",
+      "summary": "使用过程中爱范儿也发现了些有待完善的小细节，比如本地和云电脑目前仍是两套独立环境，云电脑闲置久了会自动休眠，赶上高峰期偶尔得排队。\n\nTeleAgent 3.0 的更新速度也在加快，中电信人工智能科技有限公司董事长、总经理何忠江在2026数智科技生态大会主论坛上透露，3.0 会拆分成多个小版本陆续推进：本周就会上线「视频专家」，可以做视频、做短剧、做宣发广告，月底还将上线 Computer Use...",
       "highlights": [
-        "Chinese open-source uh model builders explaining how they train their models on non American chips. Um and this has kind of like a amplifying effect on the whole ecosystem. it's not just about them because once this they release these models um you know it it potentially makes it kind of like easier for the rest of the ecosystem for the rest of the world to use or post-rain these models on the hardware that has been originally trained on. Mhm. Uh and so there is a risk that uh you know that the [...] brings us to this like regulation conversation and what I noted from yesterday's testimony, Jensen Hang got a lot of questions about how you actually track those chips. And I can't help but think, you know, now Nvidia feels like this strategically important, sensitive industry for the US government. Um, and we could be seeing more regulation come down. Do you think that that's right to focus on that regulation at the chip layer? what you're saying right now about sort of open AI and anthropic [...] their own hardware right or to this model right more than more than trillion parameter model from Amazon right so this is not one of those models that you can self-host well people are going to create variance from it people are going to kind of like uh use distillation to kind of like create smaller models out of it. Um, you know, so it's it's not just just uh this this model, but but I I agree with you that there are also definitely kind of like strong financial motivations uh for for for"
+        "使用过程中爱范儿也发现了些有待完善的小细节，比如本地和云电脑目前仍是两套独立环境，云电脑闲置久了会自动休眠，赶上高峰期偶尔得排队",
+        "TeleAgent 3.0 的更新速度也在加快，中电信人工智能科技有限公司董事长、总经理何忠江在2026数智科技生态大会主论坛上透露，3.0 会拆分成多个小版本陆续推进：本周就会上线「视频专家」，可以做视频、做短剧、做宣发广告，月底还将上线 Computer Use，进一步提升操作电脑的能力",
+        "（中电信人工智能科技有限公司董事长、总经理何忠江）"
       ],
-      "url": "https://www.youtube.com/watch?v=41YCqYYxq_Y",
-      "source": "youtube.com",
-      "category": "芯片硬件",
+      "url": "https://www.ifanr.com/1698821",
+      "source": "ifanr.com",
+      "category": "产品进展",
       "importance": 5,
-      "publishedAt": "2026-12-04T00:00:00Z"
+      "publishedAt": "2026-12-05T04:00:48Z"
     }
   ],
   "month": [
