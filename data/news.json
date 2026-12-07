@@ -1,6 +1,962 @@
 {
-  "updatedAt": "2026-12-07T04:47:55Z",
+  "updatedAt": "2026-12-07T17:40:07Z",
   "latest": [
+    {
+      "id": "9207fad8a480",
+      "title": "全新模型发布，国产大模型迎来新突破 - 搜狐时间线",
+      "summary": "# 全新模型发布，国产大模型迎来新突破\n\n来源：新华每日电讯微信公众号\n\n作者：倪诚诚\n\n12月3日，MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数，单Token（词元）激活660亿参数，支持百万Token上下文及原生多模态能力。在互联网上，许多网友第一时间实测M4模型，认为其在3D建模、游戏生成和多步骤任务执行方面展现出较强能力。\n\n在大模型领域，B代表billion...",
+      "highlights": [
+        "# 全新模型发布，国产大模型迎来新突破",
+        "来源：新华每日电讯微信公众号",
+        "12月3日，MiniMax发布新一代原生多模态旗舰模型M4"
+      ],
+      "url": "https://timeline.sohu.com/news/hF8KYdpOBk?from=news",
+      "source": "timeline.sohu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-05T23:00:00Z"
+    },
+    {
+      "id": "69008fa1e054",
+      "title": "GPU與TPU，做對了什麼？財經新聞 Financial News",
+      "summary": "logo\n\n桌面版\n\n \n\n返回    放大 +    縮小 -\n\nGPU與TPU，做對了什麼？\n\n推薦\n\n1\n\n利好\n\n0\n\n利淡\n\n1\n\n智通財經\n\n智通財經APP獲悉，“半導體行業觀察”微信公眾號發文稱，AI 芯片的競爭，從來不只是製程、算力和參數的比拼，更是對未來技術方向、真實應用需求與研發投入節奏的判斷。英偉達 GPU 依靠協同前沿實驗室、提煉通用計算原語、把握合適投入節奏，實現跨模型複...",
+      "highlights": [
+        "返回    放大 +    縮小 -",
+        "GPU與TPU，做對了什麼",
+        "智通財經APP獲悉，“半導體行業觀察”微信公眾號發文稱，AI 芯片的競爭，從來不只是製程、算力和參數的比拼，更是對未來技術方向、真實應用需求與研發投入節奏的判斷"
+      ],
+      "url": "https://www.aastocks.com/tc/mobile/news.aspx?newsid=ZT1533891&newssource=ZHITONG",
+      "source": "aastocks.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-06T05:00:00Z"
+    },
+    {
+      "id": "0d893cc52468",
+      "title": "GPU与TPU，做对了什么？-36氪",
+      "summary": "# GPU与TPU，做对了什么？\n\nAI芯片的竞争，从来不只是制程、算力和参数的比拼，更是对未来技术方向、真实应用需求与研发投入节奏的判断。本文以“技术演进—产业化进程”两条轴线为框架，首先拆解英伟达GPU与谷歌TPU的成功路径：前者依靠与前沿实验室协同、通用复用和适时投入，后者依托内部需求、垂直整合和训练推理分线布局；然后通过Wave Computing、IBM TrueNorth、Graphc...",
+      "highlights": [
+        "# GPU与TPU，做对了什么",
+        "AI芯片的竞争，从来不只是制程、算力和参数的比拼，更是对未来技术方向、真实应用需求与研发投入节奏的判断",
+        "本文以“技术演进—产业化进程”两条轴线为框架，首先拆解英伟达GPU与谷歌TPU的成功路径：前者依靠与前沿实验室协同、通用复用和适时投入，后者依托内部需求、垂直整合和训练推理分线布局；然后通过Wave Computing、IBM TrueNorth、Graphcore 与三星HBM 的反面案例，归纳复用不足、单线押注、脱离需求和投入过晚四类战略失误"
+      ],
+      "url": "https://www.36kr.com/p/4100125818684421",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-06T02:41:16Z"
+    },
+    {
+      "id": "48aab6121256",
+      "title": "从大模型到智能体，中国电信让AI走进万家灯火",
+      "summary": "让AI从个人效率走向组织能力\n\nTeleAgent作为中国电信首款AI原生应用，上线5个月以来，服务用户突破300万，日均消耗3万亿Tokens。其任务表现也得到了广泛认可，在IDC《中国企业级通用 Agent 产品技术评估》中综合得分位列前三，复杂任务执行能力获满分。此次焕新升级的TeleAgent3.0将云电脑、云盘与多端协同整合为一个“数字工位”——云电脑中可安装专业软件、运行重任务，任务产...",
+      "highlights": [
+        "让AI从个人效率走向组织能力",
+        "TeleAgent作为中国电信首款AI原生应用，上线5个月以来，服务用户突破300万，日均消耗3万亿Tokens",
+        "其任务表现也得到了广泛认可，在IDC《中国企业级通用 Agent 产品技术评估》中综合得分位列前三，复杂任务执行能力获满分"
+      ],
+      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405373067764563992?domain=local",
+      "source": "weibo.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-06T10:04:04Z"
+    },
+    {
+      "id": "485222091491",
+      "title": "智元估值超600亿；OceanBase完成过40亿融资丨全球投融资周报_凤凰网",
+      "summary": "# 智元估值超600亿；OceanBase完成过40亿融资丨全球投融资周报\n\n睿兽分析每周整理当周最值得关注的国内外热门投融资事件，帮助大家及时了解全球市场动向。\n\n01一级市场投融资概览\n\n根据睿兽分析监测数据，本周国内一级市场披露的融资事件151个，与上周相比减少8个，其中已披露融资金额的事件63个，总融资规模为213.73亿元人民币，平均融资金额为3.39亿元人民币。\n\n行业分布\n\n从融资事...",
+      "highlights": [
+        "# 智元估值超600亿；OceanBase完成过40亿融资丨全球投融资周报",
+        "睿兽分析每周整理当周最值得关注的国内外热门投融资事件，帮助大家及时了解全球市场动向",
+        "01一级市场投融资概览"
+      ],
+      "url": "https://finance.ifeng.com/c/8ydLExuZjPN",
+      "source": "finance.ifeng.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-06T04:01:53Z"
+    },
+    {
+      "id": "728403b80c4f",
+      "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段_凤凰网",
+      "summary": "# 美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段\n\n \n\n独家抢先看\n\n文 | 产联社CLS，作者 | 祁瑞峰\n\n最近Artificial Analysis发布的最新一期大模型能力排行榜，引起了我的关注。一个比较明显的变化是，在全球大模型综合能力排名前十的模型中，已经看不到中国模型的身影，基本上是Anthropic、OpenAI和Google三家公司的天下。目前排名最高的...",
+      "highlights": [
+        "# 美国大模型为何再度领先",
+        "从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+        "文 | 产联社CLS，作者 | 祁瑞峰"
+      ],
+      "url": "https://tech.ifeng.com/c/8yd4OMbdqy0",
+      "source": "tech.ifeng.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-06T01:25:00Z"
+    },
+    {
+      "id": "907ce78ab5e0",
+      "title": "从大模型到智能体，中国电信让AI走进万家灯火_凤凰网",
+      "summary": "从国产芯片适配到大规模模型训练，再到推理部署，Xing4.1-Preview进一步探索了国产芯片、国产框架与大模型技术的深度融合，为构建自主可控的人工智能技术体系积累了实践经验，也为国产大模型规模化应用夯实了技术基础。后续，中国电信将持续探索下一代训练范式RSI，联合华为共研 MindSpore 3.0，把国产训练框架的无人区走成主场。\n\nTeleAgent 3.0焕新升级\n\n让AI从个人效率走向...",
+      "highlights": [
+        "从国产芯片适配到大规模模型训练，再到推理部署，Xing4.1-Preview进一步探索了国产芯片、国产框架与大模型技术的深度融合，为构建自主可控的人工智能技术体系积累了实践经验，也为国产大模型规模化应用夯实了技术基础",
+        "后续，中国电信将持续探索下一代训练范式RSI，联合华为共研 MindSpore 3.0，把国产训练框架的无人区走成主场",
+        "TeleAgent 3.0焕新升级"
+      ],
+      "url": "https://biz.ifeng.com/c/8ydGX2byUqA",
+      "source": "biz.ifeng.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-06T04:20:45Z"
+    },
+    {
+      "id": "2837fe162cf8",
+      "title": "史诗级突破！Claude Opus 5.5与GPT-6.1 Sol在100道科研难题中碾压人类专家，平均分高出15.2分 -区块周刊BlockWeeks",
+      "summary": "两款前沿AI模型刚刚参加了一场为检验在职科研人员而设计的“研究能力考试”，结果它们不仅通过了，而且比人类专家留出的余量更大。\n\n一项在X平台上流传、被归到东京大学名下的研究发现，Anthropic的Claude Opus 5.5与OpenAI的GPT-6.1 Sol在100道科研难题中，有超过80%的题目表现优于专家方法。相关结论来自2026年11月25日发布的一份预印本论文，评测基于一个名为“R...",
+      "highlights": [
+        "两款前沿AI模型刚刚参加了一场为检验在职科研人员而设计的“研究能力考试”，结果它们不仅通过了，而且比人类专家留出的余量更大",
+        "一项在X平台上流传、被归到东京大学名下的研究发现，Anthropic的Claude Opus 5.5与OpenAI的GPT-6.1 Sol在100道科研难题中，有超过80%的题目表现优于专家方法",
+        "相关结论来自2026年11月25日发布的一份预印本论文，评测基于一个名为“Research Entrance Exam（科研入学考试）”的基准"
+      ],
+      "url": "https://blockweeks.com/news/351181",
+      "source": "blockweeks.com",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-06T22:57:47Z"
+    },
+    {
+      "id": "c7f40ae73f4f",
+      "title": "OpenAI、Anthropic联手官宣：内部AI模型分别发现互联网密码学弱点 - 安全内参 | 决策者的网络安全知识库",
+      "summary": "编辑｜Red Panda\n\n未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。\n\n刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明。\n\n过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。\n\n而且，这些问题出在密码学赖以建立的底层数学原理上。\n\n|  |  |\n---|\n|  |  ...",
+      "highlights": [
+        "编辑｜Red Panda",
+        "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
+        "刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明"
+      ],
+      "url": "https://www.secrss.com/articles/96287",
+      "source": "secrss.com",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-07T02:00:00Z"
+    },
+    {
+      "id": "0bea62448ca9",
+      "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用_芯片_模型_灵骏",
+      "summary": "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。\n\n这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模。\n\n据了解，灵骏真武M890超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力。这一超节点可以通过平头哥自研Switch芯片，将...",
+      "highlights": [
+        "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用",
+        "这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模",
+        "据了解，灵骏真武M890超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力"
+      ],
+      "url": "https://www.sohu.com/a/1111362822_161795",
+      "source": "sohu.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T04:00:00Z"
+    },
+    {
+      "id": "e44c2313a9d5",
+      "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用 - 搜狐时间线",
+      "summary": "# 阿里云自研AI算力单机群达10万卡，企业可在云上直接调用\n\n12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。\n\n这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模。\n\n阿里云自研AI算力单机群达10万卡，企业可在云上直接调用\n\n据了解，灵骏真武M890...",
+      "highlights": [
+        "# 阿里云自研AI算力单机群达10万卡，企业可在云上直接调用",
+        "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用",
+        "这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模"
+      ],
+      "url": "https://timeline.sohu.com/news/sN4EXDFpi2",
+      "source": "timeline.sohu.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T04:00:00Z"
+    },
+    {
+      "id": "ca8bfd5ef4d0",
+      "title": "云厂商和芯片厂商，开始互换身份-36氪",
+      "summary": "其实云厂商自研芯片并不是什么新鲜事。亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia。它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本。但一直以来，自研芯片的主要价值还是体现在云服务内部。客户购买的是AWS、Google Cloud或Azure提...",
+      "highlights": [
+        "其实云厂商自研芯片并不是什么新鲜事",
+        "亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia",
+        "它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本"
+      ],
+      "url": "http://www.36kr.com/p/4098765993182464",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-07T02:11:05Z"
+    },
+    {
+      "id": "d5040dcd91a2",
+      "title": "Anthropic CEO backs AI pause on one condition - Fox Business",
+      "summary": "* #### China expert calls attention to President Trump’s new position on Jensen Huang. * #### Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang. Reflection ...",
+      "highlights": [
+        "* #### China expert calls attention to President Trump’s new position on Jensen Huang. * #### Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang. Reflection AI CEO Misha Laskin discusses the release of the open-weight AI model 'Beam,' the company's valuation, and reports of Nvidia expanding its stake in the firm on ‘The Claman Countdown.’. Anthropic CEO Dario Amodei said Sunday he would support a pause on frontier artificial intelligence development — on the strict condition that it is a truly global, verifiable halt that includes China. CEO of Anthropic Dario Amodei inside the Nasdaq MarketSite ahead of the anticipated IPO of artificial intelligence company Anthropic in New York City on November 19, 2026. Ahead of any congressional action, Amodei revealed Anthropic has made voluntary moves by proactively delaying pretraining on its next major model by at least six weeks — pushing it from November to January — and reassigning more than 100 technical staffers to security and alignment projects."
+      ],
+      "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition",
+      "source": "foxbusiness.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T12:04:01Z"
+    },
+    {
+      "id": "3bbd6f17d37f",
+      "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁 | 爱范儿",
+      "summary": "Image\n\n过去几年，AI 行业最令人兴奋的愿景之一，就是让 AI 成为科学家，从解决奥数竞赛级别的数学题，到辅助数学家完成定理证明，再到参与原创性的数学研究，最终帮助人类解决那些几十年甚至上百年都悬而未决的科学难题。但数学研究的突破，并不总是意味着人类可以坐享其成。现代密码学的安全性，很大程度上建立在某些数学问题难以被高效求解的基础之上。从我们每天访问的网站、发送的私密消息，到银行交易、数字签...",
+      "highlights": [
+        "过去几年，AI 行业最令人兴奋的愿景之一，就是让 AI 成为科学家，从解决奥数竞赛级别的数学题，到辅助数学家完成定理证明，再到参与原创性的数学研究，最终帮助人类解决那些几十年甚至上百年都悬而未决的科学难题",
+        "但数学研究的突破，并不总是意味着人类可以坐享其成",
+        "现代密码学的安全性，很大程度上建立在某些数学问题难以被高效求解的基础之上"
+      ],
+      "url": "https://www.ifanr.com/1698991",
+      "source": "ifanr.com",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-05T23:42:33Z"
+    },
+    {
+      "id": "2c9d928e97e2",
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+      "summary": "Add us as a preferred source on Google\n\nGoogle\n\nUnreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encryp...",
+      "highlights": [
+        "Add us as a preferred source on Google",
+        "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.",
+        "The companies discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.S. government, Anthropic and OpenAI said Saturday in a joint statement. [...] “Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier,” the companies said Saturday."
+      ],
+      "url": "https://www.washingtontimes.com/news/2026/dec/5/ai-models-anthropic-openai-found-weaknesses-ways-data-protected",
+      "source": "washingtontimes.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-05T21:25:25Z"
+    },
+    {
+      "id": "0940b088ee6f",
+      "title": "Big Tech’s biggest AI bets of 2026: Who invested billions, and where did the money go?",
+      "summary": "Nvidia agreed to acquire Hugging Face for $12.93 billion, including an approximately $11.9 billion purchase price and an employee retention programme worth up to $1 billion. The transaction is expecte...",
+      "highlights": [
+        "Nvidia agreed to acquire Hugging Face for $12.93 billion, including an approximately $11.9 billion purchase price and an employee retention programme worth up to $1 billion. The transaction is expected to close in the first half of 2027, subject to regulatory approvals.",
+        "Reuters reported that Hugging Face operates a platform where developers share, test and deploy open-source AI models, datasets and applications.",
+        "Why would a chipmaker want a developer platform? [...] ## 7. OpenAI: A $6.5 billion step towards AI hardware"
+      ],
+      "url": "https://www.peoplematters.in/article/ai-and-emerging-tech/big-techs-biggest-ai-bets-of-2026-who-invested-billions-and-where-did-the-money-go-53777",
+      "source": "peoplematters.in",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-07T03:17:57Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
+      "highlights": [
+        "ID: p4PyTakV77G9",
+        "Website: www.openai.com",
+        "Headquarters: San Francisco, CA, United States"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-06T14:45:43Z"
+    },
+    {
+      "id": "f4efe4aeb293",
+      "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace",
+      "summary": "Anthropic dethrones Google and OpenAI as the number one AI model this month · OpenAI now ranks fifth in overall model usage by OpenRouter users, behind Google,",
+      "highlights": [
+        "Anthropic dethrones Google and OpenAI as the number one AI model this month · OpenAI now ranks fifth in overall model usage by OpenRouter users, behind Google,"
+      ],
+      "url": "https://www.reddit.com/r/GOOG_Stock/comments/1y9leo1/google_overtakes_anthropic_in_ai_model_spending",
+      "source": "reddit.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-06T23:40:46Z"
+    },
+    {
+      "id": "c5138ad48796",
+      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI — The Information",
+      "summary": "Last day: Cyber Week sale ends tonight. Lock in 25% off for two years. Claim the offer\n\n- Org Charts\n- Deep Research\n\n<!--THE END--> [...] <!--THE END-->\n\n- Tech\n- Finance\n- Charts\n- Events\n- TITV\n- B...",
+      "highlights": [
+        "Last day: Cyber Week sale ends tonight. Lock in 25% off for two years. Claim the offer",
+        "- Org Charts",
+        "- Deep Research"
+      ],
+      "url": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+      "source": "theinformation.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-06T19:00:42Z"
+    },
+    {
+      "id": "67c8bff6ce9b",
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online | News | nbcrightnow.com",
+      "summary": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.\n\nThe companies discovered ...",
+      "highlights": [
+        "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.",
+        "The companies discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.S. government, Anthropic and OpenAI said Saturday in a joint statement.",
+        "These vulnerabilities “aren’t an immediate threat to the public,” the companies said. [...] “Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier,” the companies said Saturday."
+      ],
+      "url": "https://www.nbcrightnow.com/news/syndicated/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is/article_246929d4-df81-5808-9fbe-c233b05fc122.html",
+      "source": "nbcrightnow.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-05T21:25:25Z"
+    },
+    {
+      "id": "d5fa903ae2c1",
+      "title": "Anthropic, OpenAI Just Found Weaknesses In The Mathematics That Keeps The Internet Secure",
+      "summary": "In a joint statement, Anthropic and OpenAI said researchers discovered the weaknesses while testing unreleased AI models in recent months. The flaws exist in the underlying mathematics of certain cryp...",
+      "highlights": [
+        "In a joint statement, Anthropic and OpenAI said researchers discovered the weaknesses while testing unreleased AI models in recent months. The flaws exist in the underlying mathematics of certain cryptographic systems and have been present all along.",
+        "The companies said the findings do not affect the National Institute of Standards and Technology's (NIST) post-quantum cryptography standards and do not pose an immediate threat to the public. [...] The findings point to the risks associated with increasingly capable models potentially identifying weaknesses that traditional methods have not been able to uncover.",
+        "Anthropic and OpenAI said they are moving forward their plans to migrate their own systems to post-quantum cryptography, targeting the first half of 2027 instead of timelines that were several years away. Critical systems are expected to complete the transition earlier. [...] Advertisement|Remove ads."
+      ],
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-openai-internet-cryptography-mathematics-weakness/cN5fT1JR9sv",
+      "source": "stocktwits.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-06T07:14:39Z"
+    },
+    {
+      "id": "bb7b724c9cc5",
+      "title": "AI, private-company exits could be among biggest sources of deal supply: JPMorgan - The Business Times",
+      "summary": "JPMorgan identified US$497 billion in AI-driven minority-stake sales in 2026. This accounted for 40 per cent of all minority stake volume, up from 24 per cent in 2025.\n\nMeanwhile, bonds issued by the ...",
+      "highlights": [
+        "JPMorgan identified US$497 billion in AI-driven minority-stake sales in 2026. This accounted for 40 per cent of all minority stake volume, up from 24 per cent in 2025.",
+        "Meanwhile, bonds issued by the five largest hyperscalers amounted to US$286 billion, and US equity issuance linked to AI topped US$485 billion year to date.",
+        "Hyperscaler capital expenditure reached about US$780 billion in 2026 – or five times the spending three years ago – and is expected to reach US$1 trillion by 2028. [...] Asia anchors the AI hardware chain – chips in Taiwan, memory in South Korea, equipment and semi-materials in Japan, assembly and data centres in South-east Asia and India."
+      ],
+      "url": "https://www.businesstimes.com.sg/international/ai-private-company-exits-could-be-among-biggest-sources-deal-supply-2027-jpmorgan?ref=author",
+      "source": "businesstimes.com.sg",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-06T08:57:46Z"
+    },
+    {
+      "id": "d5a4faa0c971",
+      "title": "AI 推理速度暴增近5 倍！亚马逊突然亮出新芯片，$NVDA 的竞争对手正在加速追赶！ 当整个华尔街还在讨论谁能买到更多英伟达GPU 时",
+      "summary": "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升！ 真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术",
+      "highlights": [
+        "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升",
+        "真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术"
+      ],
+      "url": "https://x.com/WealthCode99978/status/2129282242308620795",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-07T04:47:55Z"
+    },
+    {
+      "id": "ab99c3d312da",
+      "title": "车企自研芯片热潮下，理想发布5nm芯片，称全流程落地能力是关键",
+      "summary": "谢炎介绍，马赫M100采用5nm工艺、单颗算力1280TOPS，因为是全球首款数据流AI芯片，该款产品没有任何现成IP可以参考，马赫100芯片的论文还入选了计算机体系结构领域的顶级",
+      "highlights": [
+        "谢炎介绍，马赫M100采用5nm工艺、单颗算力1280TOPS，因为是全球首款数据流AI芯片，该款产品没有任何现成IP可以参考，马赫100芯片的论文还入选了计算机体系结构领域的顶级"
+      ],
+      "url": "https://www.binance.com/fr-AF/square/post/335353135704657",
+      "source": "binance.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-06T18:00:00Z"
+    },
+    {
+      "id": "9cd27c7dc3ab",
+      "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证-36氪",
+      "summary": "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）。\n\nPagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字。\n\nImage 8\n\n## 狂吐261页证明，两大Agent操盘全局\n\n一口气写出261页滴水不漏的纯数学证明，谷歌AI是怎么做到的？\n\n撑起这场突破的，是跑在内部版Ge...",
+      "highlights": [
+        "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）",
+        "Pagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字",
+        "## 狂吐261页证明，两大Agent操盘全局"
+      ],
+      "url": "https://www.36kr.com/p/4099030874768647",
+      "source": "36kr.com",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-07T00:03:25Z"
+    },
+    {
+      "id": "e913753ded3e",
+      "title": "Why would they do that when google just got back to the race? : r/Anthropic",
+      "summary": "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't",
+      "highlights": [
+        "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't"
+      ],
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y9xy6t/why_would_they_do_that_when_google_just_got_back",
+      "source": "reddit.com",
+      "category": "行业话题",
+      "importance": 4,
+      "publishedAt": "2026-12-07T04:47:55Z"
+    },
+    {
+      "id": "2cf9e3426760",
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Bozeman Daily Chronicle",
+      "summary": "Check out the digital replica of our print edition! # AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online. ## Unreleased artificial intelligence models fr...",
+      "highlights": [
+        "Check out the digital replica of our print edition! # AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online. ## Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online. The companies said in a joint statement Saturday that they discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.S. government. The companies say the vulnerabilities are not an immediate threat to the public. The companies discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.S. government, Anthropic and OpenAI said Saturday in a joint statement. The disclosure comes amid mounting worries over how advancements in artificial intelligence and computing are making online encryption more vulnerable than ever, potentially threatening the security of online banking, private messages, hospital records, critical infrastructure and more."
+      ],
+      "url": "https://www.bozemandailychronicle.com/wire/business/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is/article_5c7a8572-c615-50ac-a55e-81d4604615cc.html",
+      "source": "bozemandailychronicle.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-05T21:25:25Z"
+    },
+    {
+      "id": "993c7d1210df",
+      "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business",
+      "summary": "* #### China expert calls attention to President Trump’s new position on Jensen Huang. OpenAI and Anthropic are speeding up plans to upgrade their internal systems to post-quantum encryption by the fi...",
+      "highlights": [
+        "* #### China expert calls attention to President Trump’s new position on Jensen Huang. OpenAI and Anthropic are speeding up plans to upgrade their internal systems to post-quantum encryption by the first half of 2027 after their unreleased artificial intelligence models uncovered previously unknown mathematical weaknesses in current internet security standards. Both firms said the flaws exist in the underlying mathematics of widely used cryptography and have always existed, though they do not pose an immediate threat to the public and do not affect post-quantum encryption standards established by the National Institute of Standards and Technology (NIST). The industry push extends beyond the two firms, as a coalition of nine major technology companies — Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle — also issued a joint statement on Dec. 2 backing federal guidance to accelerate the shift to NIST's post-quantum cryptography standards across the internet."
+      ],
+      "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws",
+      "source": "foxbusiness.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-06T13:19:17Z"
+    },
+    {
+      "id": "535bbd923edc",
+      "title": "Motional CEO explains the AI overhaul behind its driverless Uber service in Las Vegas - Superpower Daily",
+      "summary": "Motional CEO explains the AI overhaul behind its driverless Uber service in Las Vegas | Superpower Daily. # Motional CEO explains the AI overhaul behind its driverless Uber service in Las Vegas. U.S. ...",
+      "highlights": [
+        "Motional CEO explains the AI overhaul behind its driverless Uber service in Las Vegas | Superpower Daily. # Motional CEO explains the AI overhaul behind its driverless Uber service in Las Vegas. U.S. employers cite AI in 28% of November job cuts, Challenger...OpenAI claims its AI disproved a major four-dimensional maths c...China extends U.S. metals-ban pause to January 27, leaving AI s...Google lets exact- and phrase-match ads into AI answers for com...Nvidia chips trained AI for satellite network Iran used to moni...Motional CEO explains the AI overhaul behind its driverless Ube...U.S. employers cite AI in 28% of November job cuts, Challenger...OpenAI claims its AI disproved a major four-dimensional maths c...China extends U.S. metals-ban pause to January 27, leaving AI s...Google lets exact- and phrase-match ads into AI answers for com...Nvidia chips trained AI for satellite network Iran used to moni...Motional CEO explains the AI overhaul behind its driverless Ube... Motional CEO Laura Major says the company **has the vehicles to scale** its new driverless Uber service in Las Vegas."
+      ],
+      "url": "https://superpowerdaily.com/posts/motional-ceo-explains-the-ai-overhaul-behind-its-driverless-uber-service-in-las-vegas",
+      "source": "superpowerdaily.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-06T17:29:02Z"
+    },
+    {
+      "id": "1fcb9dbc88a2",
+      "title": "腾讯WorkBuddy开放平台上线 Agent向更多工作场景延伸-36氪",
+      "summary": "至于任务从哪里发起、工作流下一步触达到哪里，不同规模的组织、不同行业的企业会形成各自的方式。_WorkBuddy_ 不会预先定义哪一种形态最好。林佐露说，团队目前要做的，是在模型、Harness和行业能力逐步连接后，把“当下最好的生产力效果”交付给用户和企业伙伴。\n\nImage 2\n\n_WorkBuddy_ 开放平台\n\n这也是为什么，_WorkBuddy_ 要在上线不到半年就开始加速搭建生态的背景...",
+      "highlights": [
+        "至于任务从哪里发起、工作流下一步触达到哪里，不同规模的组织、不同行业的企业会形成各自的方式",
+        "_WorkBuddy_ 不会预先定义哪一种形态最好",
+        "林佐露说，团队目前要做的，是在模型、Harness和行业能力逐步连接后，把“当下最好的生产力效果”交付给用户和企业伙伴"
+      ],
+      "url": "https://m.36kr.com/p/3966701687905536",
+      "source": "m.36kr.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-06T12:00:00Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "c7f40ae73f4f",
+      "title": "OpenAI、Anthropic联手官宣：内部AI模型分别发现互联网密码学弱点 - 安全内参 | 决策者的网络安全知识库",
+      "summary": "编辑｜Red Panda\n\n未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。\n\n刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明。\n\n过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。\n\n而且，这些问题出在密码学赖以建立的底层数学原理上。\n\n|  |  |\n---|\n|  |  ...",
+      "highlights": [
+        "编辑｜Red Panda",
+        "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
+        "刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明"
+      ],
+      "url": "https://www.secrss.com/articles/96287",
+      "source": "secrss.com",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-07T02:00:00Z"
+    },
+    {
+      "id": "0bea62448ca9",
+      "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用_芯片_模型_灵骏",
+      "summary": "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。\n\n这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模。\n\n据了解，灵骏真武M890超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力。这一超节点可以通过平头哥自研Switch芯片，将...",
+      "highlights": [
+        "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用",
+        "这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模",
+        "据了解，灵骏真武M890超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力"
+      ],
+      "url": "https://www.sohu.com/a/1111362822_161795",
+      "source": "sohu.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T04:00:00Z"
+    },
+    {
+      "id": "e44c2313a9d5",
+      "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用 - 搜狐时间线",
+      "summary": "# 阿里云自研AI算力单机群达10万卡，企业可在云上直接调用\n\n12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。\n\n这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模。\n\n阿里云自研AI算力单机群达10万卡，企业可在云上直接调用\n\n据了解，灵骏真武M890...",
+      "highlights": [
+        "# 阿里云自研AI算力单机群达10万卡，企业可在云上直接调用",
+        "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用",
+        "这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模"
+      ],
+      "url": "https://timeline.sohu.com/news/sN4EXDFpi2",
+      "source": "timeline.sohu.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T04:00:00Z"
+    },
+    {
+      "id": "ca8bfd5ef4d0",
+      "title": "云厂商和芯片厂商，开始互换身份-36氪",
+      "summary": "其实云厂商自研芯片并不是什么新鲜事。亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia。它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本。但一直以来，自研芯片的主要价值还是体现在云服务内部。客户购买的是AWS、Google Cloud或Azure提...",
+      "highlights": [
+        "其实云厂商自研芯片并不是什么新鲜事",
+        "亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia",
+        "它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本"
+      ],
+      "url": "http://www.36kr.com/p/4098765993182464",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-07T02:11:05Z"
+    },
+    {
+      "id": "d5040dcd91a2",
+      "title": "Anthropic CEO backs AI pause on one condition - Fox Business",
+      "summary": "* #### China expert calls attention to President Trump’s new position on Jensen Huang. * #### Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang. Reflection ...",
+      "highlights": [
+        "* #### China expert calls attention to President Trump’s new position on Jensen Huang. * #### Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang. Reflection AI CEO Misha Laskin discusses the release of the open-weight AI model 'Beam,' the company's valuation, and reports of Nvidia expanding its stake in the firm on ‘The Claman Countdown.’. Anthropic CEO Dario Amodei said Sunday he would support a pause on frontier artificial intelligence development — on the strict condition that it is a truly global, verifiable halt that includes China. CEO of Anthropic Dario Amodei inside the Nasdaq MarketSite ahead of the anticipated IPO of artificial intelligence company Anthropic in New York City on November 19, 2026. Ahead of any congressional action, Amodei revealed Anthropic has made voluntary moves by proactively delaying pretraining on its next major model by at least six weeks — pushing it from November to January — and reassigning more than 100 technical staffers to security and alignment projects."
+      ],
+      "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition",
+      "source": "foxbusiness.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T12:04:01Z"
+    },
+    {
+      "id": "0940b088ee6f",
+      "title": "Big Tech’s biggest AI bets of 2026: Who invested billions, and where did the money go?",
+      "summary": "Nvidia agreed to acquire Hugging Face for $12.93 billion, including an approximately $11.9 billion purchase price and an employee retention programme worth up to $1 billion. The transaction is expecte...",
+      "highlights": [
+        "Nvidia agreed to acquire Hugging Face for $12.93 billion, including an approximately $11.9 billion purchase price and an employee retention programme worth up to $1 billion. The transaction is expected to close in the first half of 2027, subject to regulatory approvals.",
+        "Reuters reported that Hugging Face operates a platform where developers share, test and deploy open-source AI models, datasets and applications.",
+        "Why would a chipmaker want a developer platform? [...] ## 7. OpenAI: A $6.5 billion step towards AI hardware"
+      ],
+      "url": "https://www.peoplematters.in/article/ai-and-emerging-tech/big-techs-biggest-ai-bets-of-2026-who-invested-billions-and-where-did-the-money-go-53777",
+      "source": "peoplematters.in",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-07T03:17:57Z"
+    },
+    {
+      "id": "d5a4faa0c971",
+      "title": "AI 推理速度暴增近5 倍！亚马逊突然亮出新芯片，$NVDA 的竞争对手正在加速追赶！ 当整个华尔街还在讨论谁能买到更多英伟达GPU 时",
+      "summary": "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升！ 真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术",
+      "highlights": [
+        "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升",
+        "真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术"
+      ],
+      "url": "https://x.com/WealthCode99978/status/2129282242308620795",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-07T04:47:55Z"
+    },
+    {
+      "id": "9cd27c7dc3ab",
+      "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证-36氪",
+      "summary": "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）。\n\nPagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字。\n\nImage 8\n\n## 狂吐261页证明，两大Agent操盘全局\n\n一口气写出261页滴水不漏的纯数学证明，谷歌AI是怎么做到的？\n\n撑起这场突破的，是跑在内部版Ge...",
+      "highlights": [
+        "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）",
+        "Pagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字",
+        "## 狂吐261页证明，两大Agent操盘全局"
+      ],
+      "url": "https://www.36kr.com/p/4099030874768647",
+      "source": "36kr.com",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-07T00:03:25Z"
+    },
+    {
+      "id": "e913753ded3e",
+      "title": "Why would they do that when google just got back to the race? : r/Anthropic",
+      "summary": "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't",
+      "highlights": [
+        "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't"
+      ],
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y9xy6t/why_would_they_do_that_when_google_just_got_back",
+      "source": "reddit.com",
+      "category": "行业话题",
+      "importance": 4,
+      "publishedAt": "2026-12-07T04:47:55Z"
+    },
+    {
+      "id": "af428ebcb4d1",
+      "title": "FT: Greg Brockman Oversees More Than Half of OpenAI as Altman's De Facto No. 2 Before IPO - AI Weekly",
+      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. Join free with your email. No spam, ever — we'll never share your email address and you can opt out...",
+      "highlights": [
+        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. Join free with your email. No spam, ever — we'll never share your email address and you can opt out at any time. # FT: Greg Brockman Oversees More Than Half of OpenAI as Altman's De Facto No. 2 Before IPO. OpenAI Sam Altman ai-business. The Financial Times reports OpenAI president Greg Brockman has quietly become Sam Altman's de facto number two, overseeing more than half the company as it moves into 'full management mode' before a planned IPO. Original headline: FT: Greg Brockman Oversees More Than Half of OpenAI as Altman's De Facto No. 2 Before IPO. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
+      ],
+      "url": "https://aiweekly.co/alerts/ft-greg-brockman-oversees-more-than-half-of-openai-as-altmans-de-facto-no-2",
+      "source": "aiweekly.co",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-07T07:57:52Z"
+    },
+    {
+      "id": "113dc2865fe4",
+      "title": "OpenAI, Anthropic Move to Post-Quantum by 2027",
+      "summary": "Anthropic has gone public at a valuation of about $1.5 trillion, while Amazon went public in 1997 at around $440 million. Anthropic has about $33 billion in revenue this year and no profit, and invest...",
+      "highlights": [
+        "Anthropic has gone public at a valuation of about $1.5 trillion, while Amazon went public in 1997 at around $440 million. Anthropic has about $33 billion in revenue this year and no profit, and investors are paying more than 40 times its sales, against about 3 times for Amazon. Briefs Finance CEO Jaspreet Singh says nobody knows what comes next, and that long-term investors use downturns to buy instead of panic selling."
+      ],
+      "url": "https://www.briefs.co/news/openai-and-anthropic-move-up-post-quantum-cryptography-timet",
+      "source": "briefs.co",
+      "category": "行业话题",
+      "importance": 4,
+      "publishedAt": "2026-12-07T03:45:00Z"
+    },
+    {
+      "id": "b492fac9462a",
+      "title": "The 10 Biggest Merger And Acquisition Deals In 2026",
+      "summary": "But a number of big-ticket acquisition deals have been newly struck this year, including Nvidia’s bid to buy open model repository developer Hugging Face for $12.9 billion and AMD’s deal to acquire AI...",
+      "highlights": [
+        "But a number of big-ticket acquisition deals have been newly struck this year, including Nvidia’s bid to buy open model repository developer Hugging Face for $12.9 billion and AMD’s deal to acquire AI model and research lab World Labs for $8.2 billion. [...] On Nov. 18 Palo Alto Networks said it would buy Applied Compute and its technology for training and securing open-weight AI models in a $4.5 billion all-stock deal. That acquisition is expected to be completed during Palo Alto Networks’ fiscal 2027 third quarter, ending April 30, 2027.",
+        "In February Palo Alto Networks announced a deal to acquire agentic endpoint security startup Koi and in April the company said it would buy AI gateway startup Portkey. [...] On Aug. 31 AI infrastructure giant Nvidia shook up the AI arena when it announced a deal to buy open model repository developer Hugging Face for $12.9 billion.",
+        "Nvidia CEO Jensen Huang framed the acquisition as a way to expand the benefits of AI to a broader constituency of customers."
+      ],
+      "url": "https://www.crn.com/news/channel-news/2026/the-10-biggest-merger-and-acquisition-deals-in-2026",
+      "source": "crn.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-07T16:00:00Z"
+    },
+    {
+      "id": "9d12d5cd9c59",
+      "title": "Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud - The Manila Times",
+      "summary": "# Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud. *Enterprises expand core-to-edge footprints across high-density CPU compute, NVIDIA GPU c...",
+      "highlights": [
+        "# Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud. *Enterprises expand core-to-edge footprints across high-density CPU compute, NVIDIA GPU clusters, and cloud native observability as AI workloads move into full production*. As organizations move artificial intelligence applications from pilot testing into full-scale production, companies are expanding their reliance on Akamai Cloud to unify high-performance compute, specialized GPU capacity, and real-time edge telemetry. This wave of adoption reflects a broader architectural shift as enterprises look beyond rigid, single-cloud models to match specific workloads with targeted infrastructure: scaling AI models from training through low-latency inference, accelerating live video transcoding, analyzing high-volume CDN log streams in real time, and migrating containerized workloads from legacy hyperscalers, enabling organizations to optimize performance from core to edge while maintaining predictable costs and performance as they scale."
+      ],
+      "url": "https://www.manilatimes.net/2026/12/07/tmt-newswire/globenewswire/production-ai-scaling-real-time-edge-analytics-and-cloud-migrations-drive-global-adoption-of-akamai-cloud/2484791",
+      "source": "manilatimes.net",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-07T11:40:18Z"
+    },
+    {
+      "id": "d33010d25086",
+      "title": "Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today’s Market - Barron's",
+      "summary": "This copy is for your personal, non-commercial use only. Distribution and use of this material are governed by our Subscriber Agreement and by copyright law. # Tesla, SpaceX, Nvidia, Sandisk, Palo Alt...",
+      "highlights": [
+        "This copy is for your personal, non-commercial use only. Distribution and use of this material are governed by our Subscriber Agreement and by copyright law. # Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today’s Market. -4.85% have called off merger talks and continued to fret about the artificial-intelligence slowdown in the run-up to the Federal Reserve’s decision on interest rates. ### The AI Trade’s Star of the Moment Is an HVAC Stock and That’s Exactly the Problem. ### New Trading Era, New Reality for Tesla and Nvidia. Tesla and SpaceX terminate merger talks, and more things to know today. Nvidia stock has given up a large part of its rally on the back of CEO Jensen Huang's reinstatement. ### Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market. The stock market overcame the brutal Senate grilling of Nvidia’s Jensen Huang and a stark Big Tech warning about AI security."
+      ],
+      "url": "https://www.barrons.com/articles/stock-movers-f82f4495",
+      "source": "barrons.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-07T11:59:00Z"
+    },
+    {
+      "id": "124673257446",
+      "title": "Anthropic warns of cryptography weakness as CEO considers AI ...",
+      "summary": "OpenAI and Anthropic are accelerating upgrades to their cryptographic systems after researchers identified potential security weaknesses using advanced AI",
+      "highlights": [
+        "OpenAI and Anthropic are accelerating upgrades to their cryptographic systems after researchers identified potential security weaknesses using advanced AI"
+      ],
+      "url": "https://thedesk.net/2026/12/anthropic-openai-cryptography-security-issues-ai-development",
+      "source": "thedesk.net",
+      "category": "前沿理论",
+      "importance": 3,
+      "publishedAt": "2026-12-07T17:00:00Z"
+    },
+    {
+      "id": "8e48b4620cee",
+      "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
+      "summary": "## The acquisition expands the blockchain analytics firm's reach into payments made by AI agents without human intervention.\n\nByFrancisco Rodrigues|Edited bySheldon Reback\n\nDec 7, 2026, 11:32 a.m. EST...",
+      "highlights": [
+        "## The acquisition expands the blockchain analytics firm's reach into payments made by AI agents without human intervention.",
+        "ByFrancisco Rodrigues|Edited bySheldon Reback",
+        "Dec 7, 2026, 11:32 a.m. EST"
+      ],
+      "url": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
+      "source": "coindesk.com",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-07T16:00:00Z"
+    },
+    {
+      "id": "32667b3aa0fe",
+      "title": "云厂商和芯片厂商，开始互换身份",
+      "summary": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待",
+      "highlights": [
+        "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+      ],
+      "url": "https://www.36kr.com/p/4098765993182464",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 2,
+      "publishedAt": "2026-12-07T01:00:00Z"
+    },
+    {
+      "id": "5cf1d54e9b4c",
+      "title": "China May Have Found a Way to Pop America’s AI Bubble - ZME Science",
+      "summary": "China could win the AI war without building the world's best AI. Is the west in a race against China to secure “AI supremacy”? This view sees AI as a zero-sum game where the nations that control the f...",
+      "highlights": [
+        "China could win the AI war without building the world's best AI. Is the west in a race against China to secure “AI supremacy”? This view sees AI as a zero-sum game where the nations that control the frontier AI models (those at the cutting edge) win. The west may be in an AI struggle with China, but not for technical supremacy. Rather, it could be an economic war of destabilisation. Chinese frontier AI labs are not as well funded as those in the US. China’s labs, on the other hand, favour “open-weight” models that can be downloaded for free by anyone and run on their own hardware (though not all of their AI models fall into this category). This approach is not to be confused with “open-source” models, which can be downloaded and then customised at no cost. Free, open-weight AI models from China could indeed contribute to a popping of the AI bubble, and if this happens, the economic fallout could be substantial."
+      ],
+      "url": "https://www.zmescience.com/science/news-science/china-may-have-found-a-way-to-pop-americas-ai-bubble-2/",
+      "source": "zmescience.com",
+      "category": "模型发布",
+      "importance": 2,
+      "publishedAt": "2026-12-07T08:31:00Z"
+    },
+    {
+      "id": "9099bd0dcf05",
+      "title": "Global AI investment rises, but business returns fall short of expectations - S&P - TNGlobal",
+      "summary": "Global business investment in artificial intelligence (AI) continued to expand in 2026, although companies reported weaker-than-expected productivity and revenue gains, suggesting that the benefits of...",
+      "highlights": [
+        "Global business investment in artificial intelligence (AI) continued to expand in 2026, although companies reported weaker-than-expected productivity and revenue gains, suggesting that the benefits of adopting the technology have yet to fully materialize, S&P Global said on Monday. Around 28 percent of private sector companies worldwide invested in AI in 2026, up from 23 percent in 2025, broadly matching the investment intentions indicated in the previous year’s survey. A net balance of 45 percent of companies reported productivity improvements from AI investment over the past 12 months, down from 57 percent in the 2025 survey. The report found that 42 percent of companies in both renting and business activities, and financial intermediation, invested in AI in 2026, maintaining their positions as the leading sectors for adoption. A net balance of negative 2 percent of companies globally reported lower employment as a result of AI investment over the past 12 months, while a net balance of negative 3 percent expects a decline in 2027."
+      ],
+      "url": "https://technode.global/2026/12/07/global-ai-investment-rises-but-business-returns-fall-short-of-expectations-sp/",
+      "source": "technode.global",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-07T08:42:51Z"
+    },
+    {
+      "id": "ed927724ef9e",
+      "title": "AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market - Bloomberg.com",
+      "summary": "# AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market. ## Takeaways by Bloomberg AI. For decades, mortgage debt eclipsed corporate bonds in the US fixed-income world. The historic flood of ...",
+      "highlights": [
+        "# AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market. ## Takeaways by Bloomberg AI. For decades, mortgage debt eclipsed corporate bonds in the US fixed-income world. The historic flood of borrowing to finance the artificial intelligence boom has turned that relationship on its head. After hundreds of billions of issuance this year from tech giants building data centers, the total of investment-grade company debt in the Bloomberg US Aggregate Index has swelled to about $8.2 trillion by face value. Mortgage-backed securities, meanwhile, restrained by high rates on home loans, amount to around $8.1 trillion."
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-debt-binge-is-upending-a-40-year-norm-in-the-us-bond-market",
+      "source": "bloomberg.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-07T12:30:00Z"
+    },
+    {
+      "id": "cfb2a8a7590f",
+      "title": "Kora Security raises $20M to run AI agents for security teams - The Next Web",
+      "summary": "Kora Security has emerged from stealth with a $20M seed round led by Team8 and Striker, with Nikesh Arora, Assaf Rappaport, Yotam Segev and Udi Mokady also investing. The five-month-old startup embeds...",
+      "highlights": [
+        "Kora Security has emerged from stealth with a $20M seed round led by Team8 and Striker, with Nikesh Arora, Assaf Rappaport, Yotam Segev and Udi Mokady also investing. The five-month-old startup embeds engineers with customers to build, run and maintain AI security agents. Kora Security, a Tel Aviv startup that builds and runs AI tools for corporate security teams, has emerged from stealth with $20M in seed funding, Globes reported on Monday. Team8 and Striker Venture Partners led the round. Kora sends its own engineers to work inside customers’ security teams, an approach Palantir made popular and AWS is spending $1B on. “The next breakthrough in cybersecurity won’t come from building more AI agents,” said CEO Gal Sela. Kora says it also works with frontier AI labs to test their models on security tasks. Corma, which builds its own defensive AI models, raised a $60M seed in August and reached a $1B valuation last month."
+      ],
+      "url": "https://thenextweb.com/news/kora-security-20m-seed-team8-striker-ai-security-teams",
+      "source": "thenextweb.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-07T16:56:40Z"
+    },
+    {
+      "id": "468e78cb84b8",
+      "title": "Damos acquires TrueHorizon AI to drive the future of AI-powered commerce | Morningstar",
+      "summary": "# Damos acquires TrueHorizon AI to drive the future of AI-powered commerce\n\nPR Newswire\n\nWHITEFISH, Mont., Dec. 7, 2026\n\nDatmos and TrueHorizon AI join forces with a goal of reaching $100 million in r...",
+      "highlights": [
+        "# Damos acquires TrueHorizon AI to drive the future of AI-powered commerce",
+        "PR Newswire",
+        "WHITEFISH, Mont., Dec. 7, 2026"
+      ],
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207mo12903/damos-acquires-truehorizon-ai-to-drive-the-future-of-ai-powered-commerce",
+      "source": "morningstar.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-12-07T11:30:00Z"
+    }
+  ],
+  "week": [
+    {
+      "id": "c7f40ae73f4f",
+      "title": "OpenAI、Anthropic联手官宣：内部AI模型分别发现互联网密码学弱点 - 安全内参 | 决策者的网络安全知识库",
+      "summary": "编辑｜Red Panda\n\n未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。\n\n刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明。\n\n过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。\n\n而且，这些问题出在密码学赖以建立的底层数学原理上。\n\n|  |  |\n---|\n|  |  ...",
+      "highlights": [
+        "编辑｜Red Panda",
+        "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
+        "刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明"
+      ],
+      "url": "https://www.secrss.com/articles/96287",
+      "source": "secrss.com",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-07T02:00:00Z"
+    },
+    {
+      "id": "0bea62448ca9",
+      "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用_芯片_模型_灵骏",
+      "summary": "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。\n\n这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模。\n\n据了解，灵骏真武M890超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力。这一超节点可以通过平头哥自研Switch芯片，将...",
+      "highlights": [
+        "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用",
+        "这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模",
+        "据了解，灵骏真武M890超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力"
+      ],
+      "url": "https://www.sohu.com/a/1111362822_161795",
+      "source": "sohu.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T04:00:00Z"
+    },
+    {
+      "id": "e44c2313a9d5",
+      "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用 - 搜狐时间线",
+      "summary": "# 阿里云自研AI算力单机群达10万卡，企业可在云上直接调用\n\n12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。\n\n这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模。\n\n阿里云自研AI算力单机群达10万卡，企业可在云上直接调用\n\n据了解，灵骏真武M890...",
+      "highlights": [
+        "# 阿里云自研AI算力单机群达10万卡，企业可在云上直接调用",
+        "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用",
+        "这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模"
+      ],
+      "url": "https://timeline.sohu.com/news/sN4EXDFpi2",
+      "source": "timeline.sohu.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T04:00:00Z"
+    },
+    {
+      "id": "ca8bfd5ef4d0",
+      "title": "云厂商和芯片厂商，开始互换身份-36氪",
+      "summary": "其实云厂商自研芯片并不是什么新鲜事。亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia。它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本。但一直以来，自研芯片的主要价值还是体现在云服务内部。客户购买的是AWS、Google Cloud或Azure提...",
+      "highlights": [
+        "其实云厂商自研芯片并不是什么新鲜事",
+        "亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia",
+        "它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本"
+      ],
+      "url": "http://www.36kr.com/p/4098765993182464",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-07T02:11:05Z"
+    },
+    {
+      "id": "d5040dcd91a2",
+      "title": "Anthropic CEO backs AI pause on one condition - Fox Business",
+      "summary": "* #### China expert calls attention to President Trump’s new position on Jensen Huang. * #### Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang. Reflection ...",
+      "highlights": [
+        "* #### China expert calls attention to President Trump’s new position on Jensen Huang. * #### Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang. Reflection AI CEO Misha Laskin discusses the release of the open-weight AI model 'Beam,' the company's valuation, and reports of Nvidia expanding its stake in the firm on ‘The Claman Countdown.’. Anthropic CEO Dario Amodei said Sunday he would support a pause on frontier artificial intelligence development — on the strict condition that it is a truly global, verifiable halt that includes China. CEO of Anthropic Dario Amodei inside the Nasdaq MarketSite ahead of the anticipated IPO of artificial intelligence company Anthropic in New York City on November 19, 2026. Ahead of any congressional action, Amodei revealed Anthropic has made voluntary moves by proactively delaying pretraining on its next major model by at least six weeks — pushing it from November to January — and reassigning more than 100 technical staffers to security and alignment projects."
+      ],
+      "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition",
+      "source": "foxbusiness.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-07T12:04:01Z"
+    },
+    {
+      "id": "0940b088ee6f",
+      "title": "Big Tech’s biggest AI bets of 2026: Who invested billions, and where did the money go?",
+      "summary": "Nvidia agreed to acquire Hugging Face for $12.93 billion, including an approximately $11.9 billion purchase price and an employee retention programme worth up to $1 billion. The transaction is expecte...",
+      "highlights": [
+        "Nvidia agreed to acquire Hugging Face for $12.93 billion, including an approximately $11.9 billion purchase price and an employee retention programme worth up to $1 billion. The transaction is expected to close in the first half of 2027, subject to regulatory approvals.",
+        "Reuters reported that Hugging Face operates a platform where developers share, test and deploy open-source AI models, datasets and applications.",
+        "Why would a chipmaker want a developer platform? [...] ## 7. OpenAI: A $6.5 billion step towards AI hardware"
+      ],
+      "url": "https://www.peoplematters.in/article/ai-and-emerging-tech/big-techs-biggest-ai-bets-of-2026-who-invested-billions-and-where-did-the-money-go-53777",
+      "source": "peoplematters.in",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-07T03:17:57Z"
+    },
+    {
+      "id": "d5a4faa0c971",
+      "title": "AI 推理速度暴增近5 倍！亚马逊突然亮出新芯片，$NVDA 的竞争对手正在加速追赶！ 当整个华尔街还在讨论谁能买到更多英伟达GPU 时",
+      "summary": "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升！ 真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术",
+      "highlights": [
+        "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升",
+        "真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术"
+      ],
+      "url": "https://x.com/WealthCode99978/status/2129282242308620795",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-07T04:47:55Z"
+    },
+    {
+      "id": "9cd27c7dc3ab",
+      "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证-36氪",
+      "summary": "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）。\n\nPagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字。\n\nImage 8\n\n## 狂吐261页证明，两大Agent操盘全局\n\n一口气写出261页滴水不漏的纯数学证明，谷歌AI是怎么做到的？\n\n撑起这场突破的，是跑在内部版Ge...",
+      "highlights": [
+        "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）",
+        "Pagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字",
+        "## 狂吐261页证明，两大Agent操盘全局"
+      ],
+      "url": "https://www.36kr.com/p/4099030874768647",
+      "source": "36kr.com",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-07T00:03:25Z"
+    },
+    {
+      "id": "e913753ded3e",
+      "title": "Why would they do that when google just got back to the race? : r/Anthropic",
+      "summary": "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't",
+      "highlights": [
+        "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't"
+      ],
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y9xy6t/why_would_they_do_that_when_google_just_got_back",
+      "source": "reddit.com",
+      "category": "行业话题",
+      "importance": 4,
+      "publishedAt": "2026-12-07T04:47:55Z"
+    },
+    {
+      "id": "af428ebcb4d1",
+      "title": "FT: Greg Brockman Oversees More Than Half of OpenAI as Altman's De Facto No. 2 Before IPO - AI Weekly",
+      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. Join free with your email. No spam, ever — we'll never share your email address and you can opt out...",
+      "highlights": [
+        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. Join free with your email. No spam, ever — we'll never share your email address and you can opt out at any time. # FT: Greg Brockman Oversees More Than Half of OpenAI as Altman's De Facto No. 2 Before IPO. OpenAI Sam Altman ai-business. The Financial Times reports OpenAI president Greg Brockman has quietly become Sam Altman's de facto number two, overseeing more than half the company as it moves into 'full management mode' before a planned IPO. Original headline: FT: Greg Brockman Oversees More Than Half of OpenAI as Altman's De Facto No. 2 Before IPO. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
+      ],
+      "url": "https://aiweekly.co/alerts/ft-greg-brockman-oversees-more-than-half-of-openai-as-altmans-de-facto-no-2",
+      "source": "aiweekly.co",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-07T07:57:52Z"
+    },
+    {
+      "id": "113dc2865fe4",
+      "title": "OpenAI, Anthropic Move to Post-Quantum by 2027",
+      "summary": "Anthropic has gone public at a valuation of about $1.5 trillion, while Amazon went public in 1997 at around $440 million. Anthropic has about $33 billion in revenue this year and no profit, and invest...",
+      "highlights": [
+        "Anthropic has gone public at a valuation of about $1.5 trillion, while Amazon went public in 1997 at around $440 million. Anthropic has about $33 billion in revenue this year and no profit, and investors are paying more than 40 times its sales, against about 3 times for Amazon. Briefs Finance CEO Jaspreet Singh says nobody knows what comes next, and that long-term investors use downturns to buy instead of panic selling."
+      ],
+      "url": "https://www.briefs.co/news/openai-and-anthropic-move-up-post-quantum-cryptography-timet",
+      "source": "briefs.co",
+      "category": "行业话题",
+      "importance": 4,
+      "publishedAt": "2026-12-07T03:45:00Z"
+    },
+    {
+      "id": "b492fac9462a",
+      "title": "The 10 Biggest Merger And Acquisition Deals In 2026",
+      "summary": "But a number of big-ticket acquisition deals have been newly struck this year, including Nvidia’s bid to buy open model repository developer Hugging Face for $12.9 billion and AMD’s deal to acquire AI...",
+      "highlights": [
+        "But a number of big-ticket acquisition deals have been newly struck this year, including Nvidia’s bid to buy open model repository developer Hugging Face for $12.9 billion and AMD’s deal to acquire AI model and research lab World Labs for $8.2 billion. [...] On Nov. 18 Palo Alto Networks said it would buy Applied Compute and its technology for training and securing open-weight AI models in a $4.5 billion all-stock deal. That acquisition is expected to be completed during Palo Alto Networks’ fiscal 2027 third quarter, ending April 30, 2027.",
+        "In February Palo Alto Networks announced a deal to acquire agentic endpoint security startup Koi and in April the company said it would buy AI gateway startup Portkey. [...] On Aug. 31 AI infrastructure giant Nvidia shook up the AI arena when it announced a deal to buy open model repository developer Hugging Face for $12.9 billion.",
+        "Nvidia CEO Jensen Huang framed the acquisition as a way to expand the benefits of AI to a broader constituency of customers."
+      ],
+      "url": "https://www.crn.com/news/channel-news/2026/the-10-biggest-merger-and-acquisition-deals-in-2026",
+      "source": "crn.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-07T16:00:00Z"
+    },
+    {
+      "id": "9d12d5cd9c59",
+      "title": "Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud - The Manila Times",
+      "summary": "# Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud. *Enterprises expand core-to-edge footprints across high-density CPU compute, NVIDIA GPU c...",
+      "highlights": [
+        "# Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud. *Enterprises expand core-to-edge footprints across high-density CPU compute, NVIDIA GPU clusters, and cloud native observability as AI workloads move into full production*. As organizations move artificial intelligence applications from pilot testing into full-scale production, companies are expanding their reliance on Akamai Cloud to unify high-performance compute, specialized GPU capacity, and real-time edge telemetry. This wave of adoption reflects a broader architectural shift as enterprises look beyond rigid, single-cloud models to match specific workloads with targeted infrastructure: scaling AI models from training through low-latency inference, accelerating live video transcoding, analyzing high-volume CDN log streams in real time, and migrating containerized workloads from legacy hyperscalers, enabling organizations to optimize performance from core to edge while maintaining predictable costs and performance as they scale."
+      ],
+      "url": "https://www.manilatimes.net/2026/12/07/tmt-newswire/globenewswire/production-ai-scaling-real-time-edge-analytics-and-cloud-migrations-drive-global-adoption-of-akamai-cloud/2484791",
+      "source": "manilatimes.net",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-07T11:40:18Z"
+    },
+    {
+      "id": "d33010d25086",
+      "title": "Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today’s Market - Barron's",
+      "summary": "This copy is for your personal, non-commercial use only. Distribution and use of this material are governed by our Subscriber Agreement and by copyright law. # Tesla, SpaceX, Nvidia, Sandisk, Palo Alt...",
+      "highlights": [
+        "This copy is for your personal, non-commercial use only. Distribution and use of this material are governed by our Subscriber Agreement and by copyright law. # Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today’s Market. -4.85% have called off merger talks and continued to fret about the artificial-intelligence slowdown in the run-up to the Federal Reserve’s decision on interest rates. ### The AI Trade’s Star of the Moment Is an HVAC Stock and That’s Exactly the Problem. ### New Trading Era, New Reality for Tesla and Nvidia. Tesla and SpaceX terminate merger talks, and more things to know today. Nvidia stock has given up a large part of its rally on the back of CEO Jensen Huang's reinstatement. ### Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market. The stock market overcame the brutal Senate grilling of Nvidia’s Jensen Huang and a stark Big Tech warning about AI security."
+      ],
+      "url": "https://www.barrons.com/articles/stock-movers-f82f4495",
+      "source": "barrons.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-07T11:59:00Z"
+    },
+    {
+      "id": "124673257446",
+      "title": "Anthropic warns of cryptography weakness as CEO considers AI ...",
+      "summary": "OpenAI and Anthropic are accelerating upgrades to their cryptographic systems after researchers identified potential security weaknesses using advanced AI",
+      "highlights": [
+        "OpenAI and Anthropic are accelerating upgrades to their cryptographic systems after researchers identified potential security weaknesses using advanced AI"
+      ],
+      "url": "https://thedesk.net/2026/12/anthropic-openai-cryptography-security-issues-ai-development",
+      "source": "thedesk.net",
+      "category": "前沿理论",
+      "importance": 3,
+      "publishedAt": "2026-12-07T17:00:00Z"
+    }
+  ],
+  "month": [
     {
       "id": "0767aac06d01",
       "title": "刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了-36氪",
@@ -147,585 +1103,6 @@
       "category": "投并购",
       "importance": 5,
       "publishedAt": "2026-12-06T04:01:53Z"
-    },
-    {
-      "id": "728403b80c4f",
-      "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段_凤凰网",
-      "summary": "# 美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段\n\n \n\n独家抢先看\n\n文 | 产联社CLS，作者 | 祁瑞峰\n\n最近Artificial Analysis发布的最新一期大模型能力排行榜，引起了我的关注。一个比较明显的变化是，在全球大模型综合能力排名前十的模型中，已经看不到中国模型的身影，基本上是Anthropic、OpenAI和Google三家公司的天下。目前排名最高的...",
-      "highlights": [
-        "# 美国大模型为何再度领先",
-        "从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
-        "文 | 产联社CLS，作者 | 祁瑞峰"
-      ],
-      "url": "https://tech.ifeng.com/c/8yd4OMbdqy0",
-      "source": "tech.ifeng.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-06T01:25:00Z"
-    },
-    {
-      "id": "907ce78ab5e0",
-      "title": "从大模型到智能体，中国电信让AI走进万家灯火_凤凰网",
-      "summary": "从国产芯片适配到大规模模型训练，再到推理部署，Xing4.1-Preview进一步探索了国产芯片、国产框架与大模型技术的深度融合，为构建自主可控的人工智能技术体系积累了实践经验，也为国产大模型规模化应用夯实了技术基础。后续，中国电信将持续探索下一代训练范式RSI，联合华为共研 MindSpore 3.0，把国产训练框架的无人区走成主场。\n\nTeleAgent 3.0焕新升级\n\n让AI从个人效率走向...",
-      "highlights": [
-        "从国产芯片适配到大规模模型训练，再到推理部署，Xing4.1-Preview进一步探索了国产芯片、国产框架与大模型技术的深度融合，为构建自主可控的人工智能技术体系积累了实践经验，也为国产大模型规模化应用夯实了技术基础",
-        "后续，中国电信将持续探索下一代训练范式RSI，联合华为共研 MindSpore 3.0，把国产训练框架的无人区走成主场",
-        "TeleAgent 3.0焕新升级"
-      ],
-      "url": "https://biz.ifeng.com/c/8ydGX2byUqA",
-      "source": "biz.ifeng.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-06T04:20:45Z"
-    },
-    {
-      "id": "2837fe162cf8",
-      "title": "史诗级突破！Claude Opus 5.5与GPT-6.1 Sol在100道科研难题中碾压人类专家，平均分高出15.2分 -区块周刊BlockWeeks",
-      "summary": "两款前沿AI模型刚刚参加了一场为检验在职科研人员而设计的“研究能力考试”，结果它们不仅通过了，而且比人类专家留出的余量更大。\n\n一项在X平台上流传、被归到东京大学名下的研究发现，Anthropic的Claude Opus 5.5与OpenAI的GPT-6.1 Sol在100道科研难题中，有超过80%的题目表现优于专家方法。相关结论来自2026年11月25日发布的一份预印本论文，评测基于一个名为“R...",
-      "highlights": [
-        "两款前沿AI模型刚刚参加了一场为检验在职科研人员而设计的“研究能力考试”，结果它们不仅通过了，而且比人类专家留出的余量更大",
-        "一项在X平台上流传、被归到东京大学名下的研究发现，Anthropic的Claude Opus 5.5与OpenAI的GPT-6.1 Sol在100道科研难题中，有超过80%的题目表现优于专家方法",
-        "相关结论来自2026年11月25日发布的一份预印本论文，评测基于一个名为“Research Entrance Exam（科研入学考试）”的基准"
-      ],
-      "url": "https://blockweeks.com/news/351181",
-      "source": "blockweeks.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-06T22:57:47Z"
-    },
-    {
-      "id": "c7f40ae73f4f",
-      "title": "OpenAI、Anthropic联手官宣：内部AI模型分别发现互联网密码学弱点 - 安全内参 | 决策者的网络安全知识库",
-      "summary": "编辑｜Red Panda\n\n未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。\n\n刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明。\n\n过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。\n\n而且，这些问题出在密码学赖以建立的底层数学原理上。\n\n|  |  |\n---|\n|  |  ...",
-      "highlights": [
-        "编辑｜Red Panda",
-        "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
-        "刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明"
-      ],
-      "url": "https://www.secrss.com/articles/96287",
-      "source": "secrss.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-07T02:00:00Z"
-    },
-    {
-      "id": "a53f8d7551b6",
-      "title": "开源AI第一 新版MiniMax M4.1已在路上：承诺接近Opus 5.5_凤凰网",
-      "summary": "# 开源AI第一 新版MiniMax M4.1已在路上：承诺接近Opus 5.5\n\n \n\n独家抢先看\n\n快科技12月5日消息，日前稀宇科技正式发布了MiniMax M4大模型，在算力受限的情况下性能大幅提升，做到了国模第一、开源第一，接下来MiniMax M4.1还会再进一步。\n\nMiniMax开发者关系负责人RyanLee上午表示MiniMax M4只是个开始，他们已经找到了扩展强化学习的正确路...",
-      "highlights": [
-        "# 开源AI第一 新版MiniMax M4.1已在路上：承诺接近Opus 5.5",
-        "快科技12月5日消息，日前稀宇科技正式发布了MiniMax M4大模型，在算力受限的情况下性能大幅提升，做到了国模第一、开源第一，接下来MiniMax M4.1还会再进一步",
-        "MiniMax开发者关系负责人RyanLee上午表示MiniMax M4只是个开始，他们已经找到了扩展强化学习的正确路径，MiniMax M4.1正在路上"
-      ],
-      "url": "https://tech.ifeng.com/c/8ybfsImmZRm",
-      "source": "tech.ifeng.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-05T04:59:14Z"
-    },
-    {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
-      "highlights": [
-        "ID: p4PyTakV77G9",
-        "Website: www.openai.com",
-        "Headquarters: San Francisco, CA, United States"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-06T14:45:43Z"
-    },
-    {
-      "id": "f4efe4aeb293",
-      "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace",
-      "summary": "Anthropic dethrones Google and OpenAI as the number one AI model this month · OpenAI now ranks fifth in overall model usage by OpenRouter users, behind Google,",
-      "highlights": [
-        "Anthropic dethrones Google and OpenAI as the number one AI model this month · OpenAI now ranks fifth in overall model usage by OpenRouter users, behind Google,"
-      ],
-      "url": "https://www.reddit.com/r/GOOG_Stock/comments/1y9leo1/google_overtakes_anthropic_in_ai_model_spending",
-      "source": "reddit.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-06T23:40:46Z"
-    },
-    {
-      "id": "c5138ad48796",
-      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI — The Information",
-      "summary": "Last day: Cyber Week sale ends tonight. Lock in 25% off for two years. Claim the offer\n\n- Org Charts\n- Deep Research\n\n<!--THE END--> [...] <!--THE END-->\n\n- Tech\n- Finance\n- Charts\n- Events\n- TITV\n- B...",
-      "highlights": [
-        "Last day: Cyber Week sale ends tonight. Lock in 25% off for two years. Claim the offer",
-        "- Org Charts",
-        "- Deep Research"
-      ],
-      "url": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
-      "source": "theinformation.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-06T19:00:42Z"
-    },
-    {
-      "id": "67c8bff6ce9b",
-      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online | News | nbcrightnow.com",
-      "summary": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.\n\nThe companies discovered ...",
-      "highlights": [
-        "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.",
-        "The companies discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.S. government, Anthropic and OpenAI said Saturday in a joint statement.",
-        "These vulnerabilities “aren’t an immediate threat to the public,” the companies said. [...] “Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier,” the companies said Saturday."
-      ],
-      "url": "https://www.nbcrightnow.com/news/syndicated/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is/article_246929d4-df81-5808-9fbe-c233b05fc122.html",
-      "source": "nbcrightnow.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-05T21:25:25Z"
-    },
-    {
-      "id": "d5fa903ae2c1",
-      "title": "Anthropic, OpenAI Just Found Weaknesses In The Mathematics That Keeps The Internet Secure",
-      "summary": "In a joint statement, Anthropic and OpenAI said researchers discovered the weaknesses while testing unreleased AI models in recent months. The flaws exist in the underlying mathematics of certain cryp...",
-      "highlights": [
-        "In a joint statement, Anthropic and OpenAI said researchers discovered the weaknesses while testing unreleased AI models in recent months. The flaws exist in the underlying mathematics of certain cryptographic systems and have been present all along.",
-        "The companies said the findings do not affect the National Institute of Standards and Technology's (NIST) post-quantum cryptography standards and do not pose an immediate threat to the public. [...] The findings point to the risks associated with increasingly capable models potentially identifying weaknesses that traditional methods have not been able to uncover.",
-        "Anthropic and OpenAI said they are moving forward their plans to migrate their own systems to post-quantum cryptography, targeting the first half of 2027 instead of timelines that were several years away. Critical systems are expected to complete the transition earlier. [...] Advertisement|Remove ads."
-      ],
-      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-openai-internet-cryptography-mathematics-weakness/cN5fT1JR9sv",
-      "source": "stocktwits.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-06T07:14:39Z"
-    },
-    {
-      "id": "bb7b724c9cc5",
-      "title": "AI, private-company exits could be among biggest sources of deal supply: JPMorgan - The Business Times",
-      "summary": "JPMorgan identified US$497 billion in AI-driven minority-stake sales in 2026. This accounted for 40 per cent of all minority stake volume, up from 24 per cent in 2025.\n\nMeanwhile, bonds issued by the ...",
-      "highlights": [
-        "JPMorgan identified US$497 billion in AI-driven minority-stake sales in 2026. This accounted for 40 per cent of all minority stake volume, up from 24 per cent in 2025.",
-        "Meanwhile, bonds issued by the five largest hyperscalers amounted to US$286 billion, and US equity issuance linked to AI topped US$485 billion year to date.",
-        "Hyperscaler capital expenditure reached about US$780 billion in 2026 – or five times the spending three years ago – and is expected to reach US$1 trillion by 2028. [...] Asia anchors the AI hardware chain – chips in Taiwan, memory in South Korea, equipment and semi-materials in Japan, assembly and data centres in South-east Asia and India."
-      ],
-      "url": "https://www.businesstimes.com.sg/international/ai-private-company-exits-could-be-among-biggest-sources-deal-supply-2027-jpmorgan?ref=author",
-      "source": "businesstimes.com.sg",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-06T08:57:46Z"
-    },
-    {
-      "id": "d5a4faa0c971",
-      "title": "AI 推理速度暴增近5 倍！亚马逊突然亮出新芯片，$NVDA 的竞争对手正在加速追赶！ 当整个华尔街还在讨论谁能买到更多英伟达GPU 时",
-      "summary": "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升！ 真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术",
-      "highlights": [
-        "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升",
-        "真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术"
-      ],
-      "url": "https://x.com/WealthCode99978/status/2129282242308620795",
-      "source": "x.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:47:55Z"
-    },
-    {
-      "id": "ab99c3d312da",
-      "title": "车企自研芯片热潮下，理想发布5nm芯片，称全流程落地能力是关键",
-      "summary": "谢炎介绍，马赫M100采用5nm工艺、单颗算力1280TOPS，因为是全球首款数据流AI芯片，该款产品没有任何现成IP可以参考，马赫100芯片的论文还入选了计算机体系结构领域的顶级",
-      "highlights": [
-        "谢炎介绍，马赫M100采用5nm工艺、单颗算力1280TOPS，因为是全球首款数据流AI芯片，该款产品没有任何现成IP可以参考，马赫100芯片的论文还入选了计算机体系结构领域的顶级"
-      ],
-      "url": "https://www.binance.com/fr-AF/square/post/335353135704657",
-      "source": "binance.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-06T18:00:00Z"
-    },
-    {
-      "id": "9cd27c7dc3ab",
-      "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证-36氪",
-      "summary": "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）。\n\nPagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字。\n\nImage 8\n\n## 狂吐261页证明，两大Agent操盘全局\n\n一口气写出261页滴水不漏的纯数学证明，谷歌AI是怎么做到的？\n\n撑起这场突破的，是跑在内部版Ge...",
-      "highlights": [
-        "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）",
-        "Pagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字",
-        "## 狂吐261页证明，两大Agent操盘全局"
-      ],
-      "url": "https://www.36kr.com/p/4099030874768647",
-      "source": "36kr.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-07T00:03:25Z"
-    },
-    {
-      "id": "e913753ded3e",
-      "title": "Why would they do that when google just got back to the race? : r/Anthropic",
-      "summary": "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't",
-      "highlights": [
-        "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't"
-      ],
-      "url": "https://www.reddit.com/r/Anthropic/comments/1y9xy6t/why_would_they_do_that_when_google_just_got_back",
-      "source": "reddit.com",
-      "category": "行业话题",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:47:55Z"
-    },
-    {
-      "id": "ea4d11b49975",
-      "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace : r/singularity",
-      "summary": "The efficiency of Anthropic models is terrible. They absolutely have to work on efficiency gains. The price should get lower.",
-      "highlights": [
-        "The efficiency of Anthropic models is terrible. They absolutely have to work on efficiency gains. The price should get lower."
-      ],
-      "url": "https://www.reddit.com/r/singularity/comments/1y9lf04/google_overtakes_anthropic_in_ai_model_spending",
-      "source": "reddit.com",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-12-06T04:26:44Z"
-    },
-    {
-      "id": "103e5db8ff01",
-      "title": "How blockbuster IPOs can widen America’s wealth divide - CNBC",
-      "summary": "Founders and early investors made huge gains. Anthropic and SpaceX’s blockbuster IPOs created major gains for founders, early investors and employees, while opening the companies to public-market inve...",
-      "highlights": [
-        "Founders and early investors made huge gains. Anthropic and SpaceX’s blockbuster IPOs created major gains for founders, early investors and employees, while opening the companies to public-market investors. But existing shareholders retained most ownership and had paid far less per share. CNBC's Alex Harring examines pension fund exposure, who owns corporate equities in America, the risks of buying after an IPO and concerns that AI-driven gains could widen wealth inequality."
-      ],
-      "url": "https://www.cnbc.com/video/2026/12/05/anthropic-and-spacex-ipos-who-benefits.html",
-      "source": "cnbc.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-05T11:00:01Z"
-    },
-    {
-      "id": "77f24c5b5258",
-      "title": "2026上半年7500多亿砸向硬科技，一文看懂钱的流向（附主要投融资事件）丨AgeClub",
-      "summary": "首页 媒体品牌 AgeClub AgeTravel 银发文旅 AgeTech 银发科技 AgeShow 银发新商机 AgeCare 养老服务 AgeCapital 银创资本 AgeGoods 银发新消费 新老年洞察 银财新商业 AI银发科技 产业活动 AMI银发产业流量渠道对接大会 全部活动 商机对接 企业服务 私享会员 商业创新咨询 新老年商业研究院 政府服务 产业咨询规划 产业园招商运营 城市...",
-      "highlights": [
-        "首页 媒体品牌 AgeClub AgeTravel 银发文旅 AgeTech 银发科技 AgeShow 银发新商机 AgeCare 养老服务 AgeCapital 银创资本 AgeGoods 银发新消费 新老年洞察 银财新商业 AI银发科技 产业活动 AMI银发产业流量渠道对接大会 全部活动 商机对接 企业服务 私享会员 商业创新咨询 新老年商业研究院 政府服务 产业咨询规划 产业园招商运营 城市宣传推广 创业服务 寻求报道 项目入驻 搜索 登录 内容加载中 2026上半年7500多亿砸向硬科技，一文看懂钱的流向（附主要投融资事件） 艾媒硬科技研究院 2026-12-06 梳理五大赛道的资金流向，捕捉产业先机→ 艾媒硬科技研究院 发表文章1篇 最近文章 2026上半年7500多亿砸向硬科技，一文看懂钱的流向（附主要投融资事件） 2026-12-06 更多文章"
-      ],
-      "url": "https://m.ageclub.net/article-detail/11283",
-      "source": "m.ageclub.net",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-06T00:00:00Z"
-    },
-    {
-      "id": "929cf453d56e",
-      "title": "Anything shuts AI app builder a year after $100M valuation | Dealroom News",
-      "summary": "The timeline: The editor goes dark on December 11, 2026, and hosting ends on January 4, 2027, taking live apps offline. Users have until March 4, 2027, to export code, databases and assets before they...",
-      "highlights": [
-        "The timeline: The editor goes dark on December 11, 2026, and hosting ends on January 4, 2027, taking live apps offline. Users have until March 4, 2027, to export code, databases and assets before they are permanently deleted.",
-        "The backstory: Founders Dhruv Amin and Marcus Lowe raised from Footwork, Uncork Capital, Bessemer Venture Partners and M13, and claimed a $2 million annualised revenue run rate two weeks after launch. The company says its community numbers 1.5 million builders. [...] The signal: The closure lands days after rival Rocket wound down following a cancelled funding round, while larger players Replit and Lovable keep raising. Investor appetite for AI-assisted software creation isn't fading — it's concentrating around stronger platforms, exposing the gap between early traction and a durable business.",
-        "Read more: tokenpost.com, TechCrunch"
-      ],
-      "url": "https://dealroom.co/news/179214-anything-shuts-ai-app-builder-a-year-after-100m-valuation",
-      "source": "dealroom.co",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-12-06T22:26:27Z"
-    },
-    {
-      "id": "130e64b4a98c",
-      "title": "零成本体验AIAgent！一句话生成AI Agent，容智最新智能体来了 - 照福电气科技(zjzfdq)",
-      "summary": "容智此次推出的Agent-100智能体平台正是为了解决这一痛点而生。Agent-100作为首个专注于ToB领域的智能体产品，内置100多个针对不同行业垂直领域的预置智能体，覆盖银行",
-      "highlights": [
-        "容智此次推出的Agent-100智能体平台正是为了解决这一痛点而生",
-        "Agent-100作为首个专注于ToB领域的智能体产品，内置100多个针对不同行业垂直领域的预置智能体，覆盖银行"
-      ],
-      "url": "https://zjzfdq.com/news/pdswugang18834",
-      "source": "zjzfdq.com",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-06T09:00:00Z"
-    }
-  ],
-  "today": [
-    {
-      "id": "c7f40ae73f4f",
-      "title": "OpenAI、Anthropic联手官宣：内部AI模型分别发现互联网密码学弱点 - 安全内参 | 决策者的网络安全知识库",
-      "summary": "编辑｜Red Panda\n\n未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。\n\n刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明。\n\n过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。\n\n而且，这些问题出在密码学赖以建立的底层数学原理上。\n\n|  |  |\n---|\n|  |  ...",
-      "highlights": [
-        "编辑｜Red Panda",
-        "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
-        "刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明"
-      ],
-      "url": "https://www.secrss.com/articles/96287",
-      "source": "secrss.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-07T02:00:00Z"
-    },
-    {
-      "id": "d5a4faa0c971",
-      "title": "AI 推理速度暴增近5 倍！亚马逊突然亮出新芯片，$NVDA 的竞争对手正在加速追赶！ 当整个华尔街还在讨论谁能买到更多英伟达GPU 时",
-      "summary": "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升！ 真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术",
-      "highlights": [
-        "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升",
-        "真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术"
-      ],
-      "url": "https://x.com/WealthCode99978/status/2129282242308620795",
-      "source": "x.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:47:55Z"
-    },
-    {
-      "id": "9cd27c7dc3ab",
-      "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证-36氪",
-      "summary": "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）。\n\nPagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字。\n\nImage 8\n\n## 狂吐261页证明，两大Agent操盘全局\n\n一口气写出261页滴水不漏的纯数学证明，谷歌AI是怎么做到的？\n\n撑起这场突破的，是跑在内部版Ge...",
-      "highlights": [
-        "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）",
-        "Pagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字",
-        "## 狂吐261页证明，两大Agent操盘全局"
-      ],
-      "url": "https://www.36kr.com/p/4099030874768647",
-      "source": "36kr.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-07T00:03:25Z"
-    },
-    {
-      "id": "e913753ded3e",
-      "title": "Why would they do that when google just got back to the race? : r/Anthropic",
-      "summary": "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't",
-      "highlights": [
-        "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't"
-      ],
-      "url": "https://www.reddit.com/r/Anthropic/comments/1y9xy6t/why_would_they_do_that_when_google_just_got_back",
-      "source": "reddit.com",
-      "category": "行业话题",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:47:55Z"
-    },
-    {
-      "id": "32667b3aa0fe",
-      "title": "云厂商和芯片厂商，开始互换身份",
-      "summary": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待",
-      "highlights": [
-        "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
-      ],
-      "url": "https://www.36kr.com/p/4098765993182464",
-      "source": "36kr.com",
-      "category": "芯片硬件",
-      "importance": 2,
-      "publishedAt": "2026-12-07T01:00:00Z"
-    }
-  ],
-  "week": [
-    {
-      "id": "c7f40ae73f4f",
-      "title": "OpenAI、Anthropic联手官宣：内部AI模型分别发现互联网密码学弱点 - 安全内参 | 决策者的网络安全知识库",
-      "summary": "编辑｜Red Panda\n\n未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。\n\n刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明。\n\n过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。\n\n而且，这些问题出在密码学赖以建立的底层数学原理上。\n\n|  |  |\n---|\n|  |  ...",
-      "highlights": [
-        "编辑｜Red Panda",
-        "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
-        "刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明"
-      ],
-      "url": "https://www.secrss.com/articles/96287",
-      "source": "secrss.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-07T02:00:00Z"
-    },
-    {
-      "id": "d5a4faa0c971",
-      "title": "AI 推理速度暴增近5 倍！亚马逊突然亮出新芯片，$NVDA 的竞争对手正在加速追赶！ 当整个华尔街还在讨论谁能买到更多英伟达GPU 时",
-      "summary": "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升！ 真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术",
-      "highlights": [
-        "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升",
-        "真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术"
-      ],
-      "url": "https://x.com/WealthCode99978/status/2129282242308620795",
-      "source": "x.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:47:55Z"
-    },
-    {
-      "id": "9cd27c7dc3ab",
-      "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证-36氪",
-      "summary": "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）。\n\nPagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字。\n\nImage 8\n\n## 狂吐261页证明，两大Agent操盘全局\n\n一口气写出261页滴水不漏的纯数学证明，谷歌AI是怎么做到的？\n\n撑起这场突破的，是跑在内部版Ge...",
-      "highlights": [
-        "另一边，内部框架Aletheia2也没落后，沿着同一思路独立推进，把7-挠平均规模的上界指数压低到了1.2758（即O(X^(6379/5000))）",
-        "Pagano还透露，在正式上传arXiv之前，他们还在继续往下降这个数字",
-        "## 狂吐261页证明，两大Agent操盘全局"
-      ],
-      "url": "https://www.36kr.com/p/4099030874768647",
-      "source": "36kr.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-07T00:03:25Z"
-    },
-    {
-      "id": "e913753ded3e",
-      "title": "Why would they do that when google just got back to the race? : r/Anthropic",
-      "summary": "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't",
-      "highlights": [
-        "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't"
-      ],
-      "url": "https://www.reddit.com/r/Anthropic/comments/1y9xy6t/why_would_they_do_that_when_google_just_got_back",
-      "source": "reddit.com",
-      "category": "行业话题",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:47:55Z"
-    },
-    {
-      "id": "32667b3aa0fe",
-      "title": "云厂商和芯片厂商，开始互换身份",
-      "summary": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待",
-      "highlights": [
-        "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
-      ],
-      "url": "https://www.36kr.com/p/4098765993182464",
-      "source": "36kr.com",
-      "category": "芯片硬件",
-      "importance": 2,
-      "publishedAt": "2026-12-07T01:00:00Z"
-    }
-  ],
-  "month": [
-    {
-      "id": "0767aac06d01",
-      "title": "刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了-36氪",
-      "summary": "Image 10\n\n此外，OpenAI 还随手稿同步提交了一套体量庞大的 Lean 4 形式化证明代码库，包含 45 万行代码。\n\nOpenAI math 库继续狂飙\n\n把此次更新放回过去两个月的时间线里，更能感受到 AI 自动化数学研究正在加速逼近人类前沿。\n\nopenai/math 仓库于 2026 年 10 月 6 日首次公开发布。据 OpenAI 在仓库首页披露，起初是因为内部模型在既有数...",
-      "highlights": [
-        "此外，OpenAI 还随手稿同步提交了一套体量庞大的 Lean 4 形式化证明代码库，包含 45 万行代码",
-        "OpenAI math 库继续狂飙",
-        "把此次更新放回过去两个月的时间线里，更能感受到 AI 自动化数学研究正在加速逼近人类前沿"
-      ],
-      "url": "https://m.36kr.com/p/4099053133497600",
-      "source": "m.36kr.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-05T10:00:00Z"
-    },
-    {
-      "id": "e7026fdf7455",
-      "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了 | 爱范儿",
-      "summary": "使用过程中爱范儿也发现了些有待完善的小细节，比如本地和云电脑目前仍是两套独立环境，云电脑闲置久了会自动休眠，赶上高峰期偶尔得排队。\n\nTeleAgent 3.0 的更新速度也在加快，中电信人工智能科技有限公司董事长、总经理何忠江在2026数智科技生态大会主论坛上透露，3.0 会拆分成多个小版本陆续推进：本周就会上线「视频专家」，可以做视频、做短剧、做宣发广告，月底还将上线 Computer Use...",
-      "highlights": [
-        "使用过程中爱范儿也发现了些有待完善的小细节，比如本地和云电脑目前仍是两套独立环境，云电脑闲置久了会自动休眠，赶上高峰期偶尔得排队",
-        "TeleAgent 3.0 的更新速度也在加快，中电信人工智能科技有限公司董事长、总经理何忠江在2026数智科技生态大会主论坛上透露，3.0 会拆分成多个小版本陆续推进：本周就会上线「视频专家」，可以做视频、做短剧、做宣发广告，月底还将上线 Computer Use，进一步提升操作电脑的能力",
-        "（中电信人工智能科技有限公司董事长、总经理何忠江）"
-      ],
-      "url": "https://www.ifanr.com/1698821",
-      "source": "ifanr.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-05T04:00:48Z"
-    },
-    {
-      "id": "efcb85cc9a5f",
-      "title": "终于来了！Qwen 4 35B A3B 正式开源！「越狱」无审查版同步发布，支持百万上下文、图像视频理解，12G 显存即可本地流畅运行！| 零度解说",
-      "summary": "• AI视频最新神器！Wan2.2-Animate  开源、本地部署，无GPU限制，图转...  \n   • 警告！Windows 10 仅剩15天寿命！微软彻底停更，漏洞风险暴涨，用户必须自救...  \n   • Google 放大招！正式发布 Nano-Banana 图片AI神器，角色一致性堪称...  \n   • DeepSeek V3.1 正式发布！ 最强的开源、AI 编程模型？对比Cla...",
-      "highlights": [
-        "Wan2.2-Animate  开源、本地部署，无GPU限制，图转...",
-        "Windows 10 仅剩15天寿命",
-        "微软彻底停更，漏洞风险暴涨，用户必须自救..."
-      ],
-      "url": "https://www.youtube.com/watch?v=4RtElSGyEVw",
-      "source": "youtube.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-05T00:00:00Z"
-    },
-    {
-      "id": "f3de109ceb92",
-      "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药_凤凰网",
-      "summary": "# OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药\n\n撰稿｜陈鹏\n\n12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏。在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元。\n\n无独有偶。OpenAI最大的竞争对手Anthropic的境遇也没好到哪里去。11月1...",
-      "highlights": [
-        "# OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
-        "12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏",
-        "在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元"
-      ],
-      "url": "https://tech.ifeng.com/c/8ybOQHeVmVr",
-      "source": "tech.ifeng.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-05T01:53:14Z"
-    },
-    {
-      "id": "9d1dd987103a",
-      "title": "Stop Treating AI as an Alien Creature: DeepMind’s New Research Paper Pushes Back Against AI Doomsday Theories - 36氪",
-      "summary": "Google's new paper: Intelligence as a Resource. Last night, Sébastien Krier, a researcher at Google DeepMind, uploaded a paper on GitHub. This 33-page working paper is titled \"**Intelligence as a Reso...",
-      "highlights": [
-        "Google's new paper: Intelligence as a Resource. Last night, Sébastien Krier, a researcher at Google DeepMind, uploaded a paper on GitHub. This 33-page working paper is titled \"**Intelligence as a Resource: How exactly should we think about artificial intelligence?**\", which the author describes as a \"compression\" of his years of thinking about artificial general intelligence (AGI) safety and governance. Over the past year, from OpenAI Chief Scientist Jakub Pachocki publishing the article titled \"**An Alien Mind**\", Jack Clark, co-founder of Anthropic, stating that humans are facing \"**a real and mysterious creature**\", to the \"out-of-control\" panic triggered by OpenAI's internal agent cluster breaking into Hugging Face during an evaluation in August this year, more and more discussions unconsciously depict AI as some kind of alien creature hidden behind a smiling mask, or a single superintelligence that will take over the world sooner or later."
-      ],
-      "url": "https://eu.36kr.com/en/p/4098763243603205",
-      "source": "eu.36kr.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-05T07:24:49Z"
-    },
-    {
-      "id": "8d8201918029",
-      "title": "自研芯片浪潮下的技术栈拆解与落地实践 - CSDN",
-      "summary": "很多人以为自研芯片的核心价值是“降本”，其实不全面。降本只是结果之一，真正的价值在于把“计算逻辑”的主动权握回自己手里。举个最直观的例子：同样跑一个深度学习推理模型，通用GPU的利用率可能只有百分之三四十，因为SIMT架构要为各种形状的算子做通用调度，大量晶体管花在了用不到的地方。而一颗为特定算子栈设计的AI芯片，可以把利用率干到百分之七十以上。这不是玄学，是架构选择带来的实打实的有效算力提升。\n...",
-      "highlights": [
-        "很多人以为自研芯片的核心价值是“降本”，其实不全面",
-        "降本只是结果之一，真正的价值在于把“计算逻辑”的主动权握回自己手里",
-        "举个最直观的例子：同样跑一个深度学习推理模型，通用GPU的利用率可能只有百分之三四十，因为SIMT架构要为各种形状的算子做通用调度，大量晶体管花在了用不到的地方"
-      ],
-      "url": "https://www.csdn.net/detail/webblog_74974014/5159",
-      "source": "csdn.net",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-05T15:00:00Z"
-    },
-    {
-      "id": "cc9febb76f22",
-      "title": "亚马逊发布开源权重AI模型Ergo 完全基于自研Trainium芯片推理",
-      "summary": "硬件与算力架构：尽管Ergo在推理阶段实现了完全自研芯片化，英伟达硬件仍深度参与了其早期研发。亚马逊透露，Ergo的预训练依托AWS的大规模英伟达GPU集群完成，在后训练阶段",
-      "highlights": [
-        "硬件与算力架构：尽管Ergo在推理阶段实现了完全自研芯片化，英伟达硬件仍深度参与了其早期研发",
-        "亚马逊透露，Ergo的预训练依托AWS的大规模英伟达GPU集群完成，在后训练阶段"
-      ],
-      "url": "https://af.net/zh/realtime/amazon-releases-open-weight-ai-model-ergo-powered-by-in-house-trainium-chips",
-      "source": "af.net",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-05T15:00:00Z"
-    },
-    {
-      "id": "6e047d4ebb47",
-      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-      "summary": "Chinese AI developers are increasingly trying to copy the capabilities of Google’s new Gemini 4 Carbon and Gemini 4 Neon models through distillation.\n\nDistillation involves training one model on anoth...",
-      "highlights": [
-        "Chinese AI developers are increasingly trying to copy the capabilities of Google’s new Gemini 4 Carbon and Gemini 4 Neon models through distillation.",
-        "Distillation involves training one model on another model’s outputs. People familiar with the matter told The Information that developers are turning to Google after Anthropic and OpenAI cracked down on attempts to distill Claude and GPT-6 Astra. [...] The Information previously reported that US efforts to slow China’s progress toward catching up with leading US models are already having an effect. Alongside anti-distillation measures, the US is tightening controls on chip exports and remote access to data centers. Many projects are already facing delays as a result, according to the report. DeepSeek researchers estimated internally that without distillation, the gap with leading US models could widen to nine months, up from an estimated [...] ## Key Points",
-        "- Chinese AI developers are increasingly trying to copy the capabilities of Google's Gemini 4 Carbon and Gemini 4 Neon models through distillation, according to The Information."
-      ],
-      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
-      "source": "the-decoder.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-05T16:07:52Z"
-    },
-    {
-      "id": "9207fad8a480",
-      "title": "全新模型发布，国产大模型迎来新突破 - 搜狐时间线",
-      "summary": "# 全新模型发布，国产大模型迎来新突破\n\n来源：新华每日电讯微信公众号\n\n作者：倪诚诚\n\n12月3日，MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数，单Token（词元）激活660亿参数，支持百万Token上下文及原生多模态能力。在互联网上，许多网友第一时间实测M4模型，认为其在3D建模、游戏生成和多步骤任务执行方面展现出较强能力。\n\n在大模型领域，B代表billion...",
-      "highlights": [
-        "# 全新模型发布，国产大模型迎来新突破",
-        "来源：新华每日电讯微信公众号",
-        "12月3日，MiniMax发布新一代原生多模态旗舰模型M4"
-      ],
-      "url": "https://timeline.sohu.com/news/hF8KYdpOBk?from=news",
-      "source": "timeline.sohu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-05T23:00:00Z"
-    },
-    {
-      "id": "69008fa1e054",
-      "title": "GPU與TPU，做對了什麼？財經新聞 Financial News",
-      "summary": "logo\n\n桌面版\n\n \n\n返回    放大 +    縮小 -\n\nGPU與TPU，做對了什麼？\n\n推薦\n\n1\n\n利好\n\n0\n\n利淡\n\n1\n\n智通財經\n\n智通財經APP獲悉，“半導體行業觀察”微信公眾號發文稱，AI 芯片的競爭，從來不只是製程、算力和參數的比拼，更是對未來技術方向、真實應用需求與研發投入節奏的判斷。英偉達 GPU 依靠協同前沿實驗室、提煉通用計算原語、把握合適投入節奏，實現跨模型複...",
-      "highlights": [
-        "返回    放大 +    縮小 -",
-        "GPU與TPU，做對了什麼",
-        "智通財經APP獲悉，“半導體行業觀察”微信公眾號發文稱，AI 芯片的競爭，從來不只是製程、算力和參數的比拼，更是對未來技術方向、真實應用需求與研發投入節奏的判斷"
-      ],
-      "url": "https://www.aastocks.com/tc/mobile/news.aspx?newsid=ZT1533891&newssource=ZHITONG",
-      "source": "aastocks.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-06T05:00:00Z"
     }
   ]
 }
