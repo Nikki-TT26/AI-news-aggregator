@@ -1,6 +1,632 @@
 {
-  "updatedAt": "2026-12-09T02:57:07Z",
+  "updatedAt": "2026-12-09T19:30:40Z",
   "latest": [
+    {
+      "id": "93a7eee27e1b",
+      "title": "国产AI芯片十强出炉！这些公司正在改写中国算力格局_凤凰网",
+      "summary": "2020年成立，摩尔线程是国产GPU里最像英伟达的一家。全功能GPU路线，AI计算和图形渲染同步布局，从芯片到万卡集群全栈打通——这个定位，几乎就是英伟达的翻版。\n\n2025年登陆科创板，资本市场的认可给了摩尔线程充足的弹药。但全功能GPU意味着要同时面对AI计算和图形渲染两条战线的竞争，资源分散的风险不容忽视。万卡集群的落地能力，是它证明自己的关键。\n\n第六名：沐曦股份——国家级计算平台的入场券...",
+      "highlights": [
+        "2020年成立，摩尔线程是国产GPU里最像英伟达的一家",
+        "全功能GPU路线，AI计算和图形渲染同步布局，从芯片到万卡集群全栈打通——这个定位，几乎就是英伟达的翻版",
+        "2025年登陆科创板，资本市场的认可给了摩尔线程充足的弹药"
+      ],
+      "url": "https://finance.ifeng.com/c/8ygUCjJgMt7",
+      "source": "finance.ifeng.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-07T22:51:02Z"
+    },
+    {
+      "id": "a7bf41067e60",
+      "title": "虞仁荣84亿并购疑点重重，豪威集团被追问是否“利益输送”-36氪",
+      "summary": "截至今年三季度末，豪威集团货币资金余额为148.80亿元，交易性金融资产余额为6.15亿元，合计154.95亿元。同期公司短期借款、一年内到期的非流动负债余额合计约96亿元。此次84亿元的收购价显著超出其差值。\n\n## 虞仁荣追光“豪赌”\n\n在并购方案出炉当晚，上交所就火速下发问询，随后市场对这笔交易的疑虑逐渐升温。\n\n作为知名芯片大佬、前“中国芯片首富”，虞仁荣之所以要推进此次并购，背后的逻辑值...",
+      "highlights": [
+        "截至今年三季度末，豪威集团货币资金余额为148.80亿元，交易性金融资产余额为6.15亿元，合计154.95亿元",
+        "同期公司短期借款、一年内到期的非流动负债余额合计约96亿元",
+        "此次84亿元的收购价显著超出其差值"
+      ],
+      "url": "https://www.36kr.com/p/4102201240552968",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-08T01:16:34Z"
+    },
+    {
+      "id": "a39bc2c70883",
+      "title": "ME News on X: \"2026 年 AI 年终决战前夕，六大模型厂商正在酝酿怎样的技术升级？\"",
+      "summary": "# ME News on X: \"2026 年 AI 年终决战前夕，六大模型厂商正在酝酿怎样的技术升级？\"\n- Author: @MetaEraCN (ME News)\n- Posted: 2026-12-08T09:08:17+00:00\n- Views: 492\n- Likes: 1\n- Reposts: 0\n- Replies: 0\n- Quotes: 0\n- Bookmarks: 1\n- ...",
+      "highlights": [
+        "# ME News on X: \"2026 年 AI 年终决战前夕，六大模型厂商正在酝酿怎样的技术升级",
+        "- Author: @MetaEraCN (ME News)",
+        "- Posted: 2026-12-08T09:08:17+00:00"
+      ],
+      "url": "https://x.com/MetaEraCN/status/2130227957511942567",
+      "source": "x.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-08T09:08:17Z"
+    },
+    {
+      "id": "bad664b3eeff",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座 – 量子位",
+      "summary": "# OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座\nOmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide\n\n当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。\n\n而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，...",
+      "highlights": [
+        "# OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+        "当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策"
+      ],
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "source": "qbitai.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-08T02:00:00Z"
+    },
+    {
+      "id": "ff480357cc3b",
+      "title": "OpenAI自研芯片300兆瓦，AI算力去英伟达化，这场变局已经开场 - 哔哩哔哩",
+      "summary": "大家好，今天是十二月三日。过去十二个小时里，人工智能算力领域出现了一条很有分量的消息：OpenAI准备在软银系的数据中心里，部署三百兆瓦的自研推理芯片。信号很清楚，这家全球最大的AI公司，正在加速摆脱对英伟达的依赖。这件事加上同一天披露的其他几条动态，勾勒出一条正在成形的主线，值得说清楚。\n\n先把事实层摆出来。据华尔街见闻十二月三日报道，为降低对英伟达GPU的依赖，OpenAI正洽谈在软银旗下SB...",
+      "highlights": [
+        "大家好，今天是十二月三日",
+        "过去十二个小时里，人工智能算力领域出现了一条很有分量的消息：OpenAI准备在软银系的数据中心里，部署三百兆瓦的自研推理芯片",
+        "信号很清楚，这家全球最大的AI公司，正在加速摆脱对英伟达的依赖"
+      ],
+      "url": "http://www.bilibili.com/read/cv54200632",
+      "source": "bilibili.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-08T12:00:00Z"
+    },
+    {
+      "id": "89c65cfd09e9",
+      "title": "Amazon剛推出完全跑在自研芯片上的前沿AI模型 對Nvidia投資者意味著甚麼",
+      "summary": "# Amazon剛推出完全跑在自研芯片上的前沿AI模型 對Nvidia投資者意味著甚麼\n亞馬遜（AMZN）於12月1日re:Invent大會發布Ergo——一款面向編程的新開放權重人工智能（AI）模型。該模型設計在亞馬遜雲端以自家GPU與CPU運行——無需Nvidia（NVDA）芯片。\n\n那麼，這對這家芯片巨頭的投資者意味甚麼？\n\n## 亞馬遜在自家Trainium芯片上提供Ergo\n\n由於Erg...",
+      "highlights": [
+        "# Amazon剛推出完全跑在自研芯片上的前沿AI模型 對Nvidia投資者意味著甚麼",
+        "亞馬遜（AMZN）於12月1日re:Invent大會發布Ergo——一款面向編程的新開放權重人工智能（AI）模型",
+        "該模型設計在亞馬遜雲端以自家GPU與CPU運行——無需Nvidia（NVDA）芯片"
+      ],
+      "url": "https://hk.finance.yahoo.com/news/amazon%E5%89%9B%E6%8E%A8%E5%87%BA%E5%AE%8C%E5%85%A8%E8%B7%91%E5%9C%A8%E8%87%AA%E7%A0%94%E8%8A%AF%E7%89%87%E4%B8%8A%E7%9A%84%E5%89%8D%E6%B2%BFai%E6%A8%A1%E5%9E%8B-%E5%B0%8Dnvidia%E6%8A%95%E8%B3%87%E8%80%85%E6%84%8F%E5%91%B3%E8%91%97%E7%94%9A%E9%BA%BC-100500159.html",
+      "source": "hk.finance.yahoo.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-08T10:05:00Z"
+    },
+    {
+      "id": "c5f88acb0323",
+      "title": "引资超7000亿元，投资机构计划在粤港澳大湾区投入20亿元布局AI赛道_中国经济网——国家经济门户",
+      "summary": "日前，2026深圳全球招商大会在深圳国际交流中心举行，大会主题为“开放汇全球创新共繁荣”。本次大会洽谈项目超330个，投资总额超7000亿元。\n\n来自全球40个国家和地区的1200余家企业、机构代表参会，其中包括280多家世界500强及跨国公司，约150家央企、国企。现场集中发布一批产业项目，为部分落户企业、招商优胜区授牌，不少企业负责人分享在深投资经历。\n\n国雄资本有限公司董事长姚尚坤接受采访时...",
+      "highlights": [
+        "日前，2026深圳全球招商大会在深圳国际交流中心举行，大会主题为“开放汇全球创新共繁荣”",
+        "本次大会洽谈项目超330个，投资总额超7000亿元",
+        "来自全球40个国家和地区的1200余家企业、机构代表参会，其中包括280多家世界500强及跨国公司，约150家央企、国企"
+      ],
+      "url": "http://www.ce.cn/macro/more/202612/t20261208_3323095.shtml",
+      "source": "ce.cn",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-07T23:00:00Z"
+    },
+    {
+      "id": "a4f1156755ff",
+      "title": "智元机器人完成数十亿元融资估值达600亿元，高盛将其列为全球人形机器人第一梯? | 企服科学",
+      "summary": "12月1日，智元机器人宣布完成新一轮数十亿元融资，估值突破600亿元。此时距其上一轮融资仅过去不到两个月，估值从500亿元升至600亿元。在具身智能赛道整体融资降温的背景下，这一轮融资的规模和速度引发行业关注。\n\n与智元融资形成对照的是赛道整体的收缩态势。据IT桔子数据，10月具身智能赛道融资33起、总额101.05亿元，较9月的60起明显减少，总额较6月峰值308.92亿元缩水67％。医疗机器人...",
+      "highlights": [
+        "12月1日，智元机器人宣布完成新一轮数十亿元融资，估值突破600亿元",
+        "此时距其上一轮融资仅过去不到两个月，估值从500亿元升至600亿元",
+        "在具身智能赛道整体融资降温的背景下，这一轮融资的规模和速度引发行业关注"
+      ],
+      "url": "https://qifukexue.com?p=48686",
+      "source": "qifukexue.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-08T01:27:41Z"
+    },
+    {
+      "id": "af1c0fb7864f",
+      "title": "Nvidia, OpenAI, Microsoft to make AI agents interoperable - iTnews",
+      "summary": "## Cyberattacks hit global companies from factory floors to IPO ## Nvidia, OpenAI, Microsoft to make AI agents interoperable ## Zurich Financial Services Australia cuts call handling time with AI 'cop...",
+      "highlights": [
+        "## Cyberattacks hit global companies from factory floors to IPO ## Nvidia, OpenAI, Microsoft to make AI agents interoperable ## Zurich Financial Services Australia cuts call handling time with AI 'copilot' ## Tyro embarks on three-year data and AI uplift ## Meta says Australia social media ban hit 1.5 million teen accounts in first year. # Nvidia, OpenAI, Microsoft to make AI agents interoperable. Nvidia, Microsoft and ⁠OpenAI are ⁠forming a consortium to help users exchange data between different artificial intelligence agents, according ‌to a letter posted ‌on ‌the initiative's website. The move ⁠comes as tech companies race to build AI agents that can carry out multi-step tasks, ​but often work in isolation, with standards such as ⁠Anthropic's Model Context Protocol and Google's Agent2Agent emerging to help bridge them. Productivity startup Notion ​is also part of the ‌group, ⁠which is committing to expand support for new and existing standards that let ‌data and context be shared across agents."
+      ],
+      "url": "https://www.itnews.com.au/news/nvidia-openai-microsoft-to-make-ai-agents-interoperable-630952",
+      "source": "itnews.com.au",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-07T19:52:00Z"
+    },
+    {
+      "id": "201ee2a9c49f",
+      "title": "华尔街仍然无法为AI定价：810亿美元的Anthropic上市之年让公开市场投资者只能猜测这个行业的价值",
+      "summary": "# 华尔街仍然无法为AI定价：810亿美元的Anthropic上市之年让公开市场投资者只能猜测这个行业的价值\n## 要点速览\n- •Anthropic将IPO发行价定在83美元，高于其70至78美元的区间，股票在11月19日开盘上涨34%，但不到一周便跌破发行价。\n- •PitchBook的Nizar Tarhuni指出终值是估值的核心问题，因为标准模型将AI公司价值的大部分分配给难以预测的遥远未...",
+      "highlights": [
+        "# 华尔街仍然无法为AI定价：810亿美元的Anthropic上市之年让公开市场投资者只能猜测这个行业的价值",
+        "- •Anthropic将IPO发行价定在83美元，高于其70至78美元的区间，股票在11月19日开盘上涨34%，但不到一周便跌破发行价",
+        "- •PitchBook的Nizar Tarhuni指出终值是估值的核心问题，因为标准模型将AI公司价值的大部分分配给难以预测的遥远未来现金流"
+      ],
+      "url": "https://pro.edgex.exchange/zh-MY/news/article/ai-ipo-pricing-public-markets",
+      "source": "pro.edgex.exchange",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-07T20:39:06Z"
+    },
+    {
+      "id": "3cdceb8154bf",
+      "title": "收着千亿融资，出去当小股东，梁文锋要做什么？_腾讯新闻",
+      "summary": "在最新的工商变更记录里，上海温宇瓦力科技有限公司新近多了几个股东，其中一个是DeepSeek的运营主体杭州深度求索，认缴1.3789万元，持股1.2512%，排第七大股东。它自己刚融了上千亿，转头出去参股机器人公司，拿的却是小比例少数股权。\n\n这条消息被归进了“DeepSeek布局具身智能”的清单。但把几笔投资记录放在一起比对，金额、轮次、标的成色和交割状态差别都不小。\n\n宇树科技是已经上市的本体...",
+      "highlights": [
+        "在最新的工商变更记录里，上海温宇瓦力科技有限公司新近多了几个股东，其中一个是DeepSeek的运营主体杭州深度求索，认缴1.3789万元，持股1.2512%，排第七大股东",
+        "它自己刚融了上千亿，转头出去参股机器人公司，拿的却是小比例少数股权",
+        "这条消息被归进了“DeepSeek布局具身智能”的清单"
+      ],
+      "url": "https://news.qq.com/rain/a/20261208A09D7500",
+      "source": "news.qq.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-08T05:52:42Z"
+    },
+    {
+      "id": "3603af4a964e",
+      "title": "从Google、Facebook到Anthropic：创始人为何在上市时套现| 蔚言大义",
+      "summary": "2026年11月19日，成立仅仅5年的人工智能企业Anthropic在纳斯达克上市。在创造美国资本市场IPO融资纪录的同时，国内媒体关注到一个细节：Anthropic的七位联合创始人各自",
+      "highlights": [
+        "2026年11月19日，成立仅仅5年的人工智能企业Anthropic在纳斯达克上市",
+        "在创造美国资本市场IPO融资纪录的同时，国内媒体关注到一个细节：Anthropic的七位联合创始人各自"
+      ],
+      "url": "https://www.sohu.com/a/1112008312_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "sohu.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-08T19:00:00Z"
+    },
+    {
+      "id": "fa2b56c15630",
+      "title": "复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径-36氪",
+      "summary": "# 复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径-36氪\n搜索\n\n项目推荐\n\n我要入驻\n\n城市合作\n\n# 复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径\n\n36氪品牌_·_ 2026年12月07日 23:43\n\n极目天舒成立 70天获天使轮，推进纯视觉端侧大脑规模落地\n\n近日，复旦系物理AI公司极目天...",
+      "highlights": [
+        "# 复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径-36氪",
+        "# 复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径",
+        "36氪品牌_·_ 2026年12月07日 23:43"
+      ],
+      "url": "https://www.36kr.com/p/4103140252796417",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-08T08:00:00Z"
+    },
+    {
+      "id": "39d65133479d",
+      "title": "微博正文 - 微博",
+      "summary": "# 微博正文 - 微博\n登录注册\n\n无障碍\n\n## 推荐\n\n热门推荐热门榜单\n\n微博热搜\n\n我的热搜文娱社会科技生活体育ACG\n\n同城\n\n 返回 \n\n托马斯电火车\n\n公开\n\nImage 1\n\n托马斯电火车\n\nImage 2\n\n26-11-30 23:08\n\n发布于 广东\n\n已编辑\n\n 关注\n\n上周2026 小鹏科技日，一些分析机构的观点供大家参考。  \n  \n小鹏发布图灵具身智能架构，展示了汽车与...",
+      "highlights": [
+        "# 微博正文 - 微博",
+        "我的热搜文娱社会科技生活体育ACG",
+        "26-11-30 23:08"
+      ],
+      "url": "https://weibo.com/1882934071/RtUvo8MOx",
+      "source": "weibo.com",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-12-08T21:00:00Z"
+    },
+    {
+      "id": "d65c307b7305",
+      "title": "GOOGLE QUIETLY BUILT THE ONE THING OPENAI AND ANTHROPIC ...",
+      "summary": "GOOGLE QUIETLY BUILT THE ONE THING OPENAI AND ANTHROPIC CAN'T BUY. Google designs its own AI chips, called TPUs (Tensor Processing Units), and its new",
+      "highlights": [
+        "GOOGLE QUIETLY BUILT THE ONE THING OPENAI AND ANTHROPIC CAN'T BUY. Google designs its own AI chips, called TPUs (Tensor Processing Units), and its new"
+      ],
+      "url": "https://x.com/WhaleNewsDaily/status/2130664745027965070/photo/1",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-09T19:30:40Z"
+    },
+    {
+      "id": "d9642724d68d",
+      "title": "AI估值回调了|融资|人工智能|资本市场_网易订阅",
+      "summary": "吉星：我来自光源资本，大家比较熟悉的是我们的FA业务。自2014年创立以来，光源累计服务创新企业600余家，交易总金额超过5000亿元人民币。现在，光源已经成长为贯穿企业全生命周期、全价值链的资本赋能平台。\n\n除FA业务外，我们还有三块核心业务。第一是并购，例如帮助富创精密完成关键产业并购；第二是资产管理，2025年初成立L2F光源创业者基金，这是中国首个面向AI和未来科技的Multi Found...",
+      "highlights": [
+        "吉星：我来自光源资本，大家比较熟悉的是我们的FA业务",
+        "自2014年创立以来，光源累计服务创新企业600余家，交易总金额超过5000亿元人民币",
+        "现在，光源已经成长为贯穿企业全生命周期、全价值链的资本赋能平台"
+      ],
+      "url": "https://www.163.com/dy/article/LDK7L8O005568W0A.html",
+      "source": "163.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-08T01:11:16Z"
+    },
+    {
+      "id": "f60dcac21935",
+      "title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+      "summary": "UPDATED 20:42 EST / DECEMBER 07 2026\n\nImage 20EMERGING TECH\n\n### AMD buys robot testing startup Robotec.ai to push further into physical AI\n\nImage 21\n\nby Mike Wheatley\n\nAdvanced Micro Devices Inc. is ...",
+      "highlights": [
+        "UPDATED 20:42 EST / DECEMBER 07 2026",
+        "Image 20EMERGING TECH",
+        "### AMD buys robot testing startup Robotec.ai to push further into physical AI"
+      ],
+      "url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai",
+      "source": "siliconangle.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-08T01:42:57Z"
+    },
+    {
+      "id": "a1e56f3451da",
+      "title": "AI大模型与大语言模型列表 - 参数、API价格与评测 | DataLearnerAI",
+      "summary": "# AI大模型与大语言模型列表\n## 全部模型\n### Gemini 4 Neon\n闭源模型 2026-11-17推理大模型\n\n### MAI Code 2\n\n微软MAI Code 2 - 微软 标志\n\n闭源模型 2026-11-17推理大模型\n\n### GPT-6.2 Sol\n\nOpenAI又名：gpt-6.2-sol / GPT 6.2 SolGPT-6.2 Sol - OpenAI 标志\n\n...",
+      "highlights": [
+        "# AI大模型与大语言模型列表",
+        "### Gemini 4 Neon",
+        "闭源模型 2026-11-17推理大模型"
+      ],
+      "url": "https://www.datalearner.com/ai-models",
+      "source": "datalearner.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-08T14:00:00Z"
+    },
+    {
+      "id": "153312b73c9c",
+      "title": "全球首个工业物理大模型IIINNOW发布",
+      "summary": "科技日报记者 付丽丽\n\n近日，联合国工业发展组织成立60周年大会在奥地利维也纳举行。会上，中国物理AI企业亿脑万象发布全球首个工业物理大模型IIINNOW。与追求数字内容生成的通用大模型不同，该模型以“机理知识+数据驱动”双校验为底座，试图将依附于工程师个体的材料选型、结构受力、工艺优化等隐性经验，转化为可计算、可验证的系统能力。\n\n工业场景的痛点恰恰在于“没有标准答案”。结构能否承受冲击载荷、换...",
+      "highlights": [
+        "近日，联合国工业发展组织成立60周年大会在奥地利维也纳举行",
+        "会上，中国物理AI企业亿脑万象发布全球首个工业物理大模型IIINNOW",
+        "与追求数字内容生成的通用大模型不同，该模型以“机理知识+数据驱动”双校验为底座，试图将依附于工程师个体的材料选型、结构受力、工艺优化等隐性经验，转化为可计算、可验证的系统能力"
+      ],
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/08/content_626306.html",
+      "source": "stdaily.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-08T07:00:00Z"
+    },
+    {
+      "id": "6d12e283c180",
+      "title": "蚂蚁整合灵光阿宝，加码个人智能体_凤凰网",
+      "summary": "# 蚂蚁整合灵光阿宝，加码个人智能体\n《科创板日报》今日独家获悉，蚂蚁集团进一步聚焦Personal Agent（个人智能体）领域的产品探索，已于近日整合灵光、阿宝产研团队，成立新的灵光团队，以更集中地投入个人智能体产品创新。新团队由灵光负责人蔡伟负责。\n\n作为蚂蚁面向个人智能体赛道的核心产品，灵光已展现出较强的市场认可。其2.0版本定位于“能管事的个人AI助理”，上线两周事务托管量超过300万项...",
+      "highlights": [
+        "# 蚂蚁整合灵光阿宝，加码个人智能体",
+        "《科创板日报》今日独家获悉，蚂蚁集团进一步聚焦Personal Agent（个人智能体）领域的产品探索，已于近日整合灵光、阿宝产研团队，成立新的灵光团队，以更集中地投入个人智能体产品创新",
+        "新团队由灵光负责人蔡伟负责"
+      ],
+      "url": "https://i.ifeng.com/c/8yglOcFCisC",
+      "source": "i.ifeng.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-08T07:05:50Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
+      "highlights": [
+        "ID: p4PyTakV77G9",
+        "Website: www.openai.com",
+        "Headquarters: San Francisco, CA, United States"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-09T02:57:07Z"
+    },
+    {
+      "id": "7bd9def4e8f6",
+      "title": "Wang Dong Net Worth: $1.4 billion (December 2026) - CEOWORLD magazine",
+      "summary": "### CEOWORLD magazine. # Wang Dong. Net worth**$1.4B**Ranked **#2692** in the world. Wang Dong is a cofounder of Moore Threads Technology, the Chinese semiconductor maker positioned as the country’s a...",
+      "highlights": [
+        "### CEOWORLD magazine. # Wang Dong. Net worth**$1.4B**Ranked **#2692** in the world. Wang Dong is a cofounder of Moore Threads Technology, the Chinese semiconductor maker positioned as the country’s answer to Nvidia, designing the graphics processing units that China’s push for AI self-sufficiency demands. The company went public in Shanghai in December 2025, raising $1.1 billion in one of the year’s most watched listings, a debut that minted fortunes for its founding team, including chairman and chief executive Zhang Jianzhong, himself a billionaire. Wang’s credentials come from the company Moore Threads seeks to challenge: he worked as a sales director for Nvidia for over a decade before cofounding the startup in 2020, carrying the American GPU playbook into Chinese hands. Views expressed are the authors' own and do not necessarily reflect those of CEOWORLD magazine, its Editorial Board, or management. **CEOWORLD magazine methodology.** Net worth figures are CEOWORLD magazine estimates based on publicly available information and are revised periodically. ZY**Zhang Yiming***$84.0B*ZS**Zhong Shanshan***$65.2B*LW**Liang Wenfeng***$59.3B*HF**He Xiangjian & family***$40.0B*MH**Ma Huateng***$39.4B*WD**William Ding***$36.0B*."
+      ],
+      "url": "https://ceoworld.biz/wealth-rankings/wang-dong/",
+      "source": "ceoworld.biz",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-08T11:55:00Z"
+    },
+    {
+      "id": "c6fab0bbe29f",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up - TechCrunch",
+      "summary": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.”....",
+      "highlights": [
+        "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.”. Chinese antitrust regulators wouldn’t approve the deal unless Nvidia agreed to several non-public provisions designed to ensure that Chinese companies could still access the tech; one notably said that Mellanox’s operations wouldn’t be moved to the United States, where US regulators might be able to prevent the export of its networking tech abroad. That agreement mattered, at least to DeepSeek, a Chinese AI lab working to build a rival to ChatGPT in 2024. DeepSeek was using Nvidia H800 chips to train its model, an export-approved version of the H100 chips with slower communication links. In a report outlining how it built DeepSeek V3, researchers described how they configured the Infiniband network systems to make up for shortcomings in GPU to GPU bandwidth in the H800 chips."
+      ],
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "techcrunch.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-07T21:23:35Z"
+    },
+    {
+      "id": "c5847f46fcb6",
+      "title": "Nvidia May Pass On 2 Million China Chip Orders Despite 150% Price Jump: FT - NVIDIA (NASDAQ:NVDA) - Benzinga",
+      "summary": "# Nvidia May Pass On 2 Million China Chip Orders Despite 150% Price Jump: FT. **Nvidia** (NASDAQ:NVDA) may leave orders for about two million chips from Chinese technology companies unfilled, even as ...",
+      "highlights": [
+        "# Nvidia May Pass On 2 Million China Chip Orders Despite 150% Price Jump: FT. **Nvidia** (NASDAQ:NVDA) may leave orders for about two million chips from Chinese technology companies unfilled, even as shortages have driven the black-market price of its RTX 5090 graphics processor up 150% in five months. Nvidia has told Chinese customers that shipments of its RTX Pro 5500, a chip permitted under U.S. export controls, are unlikely until it reassesses its China business, the Financial Times reported, citing a data center executive. Several chip sellers told the FT that RTX 5090 prices have climbed from 20,000 yuan ($3,000) to 50,000 yuan ($7,500) in five months. Nvidia’s revenue from customers headquartered in China and Hong Kong nearly quadrupled year over year to $11.05 billion across all product categories in its latest quarter, according to an SEC filing. Nvidia’s AI data center chip shipments in China fell 44% year over year in the first half of 2026, while Huawei’s nearly doubled, bringing its market share to 28% against Nvidia’s 34%, according to IDC."
+      ],
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63949497/nvidia-china-chip-black-market-prices",
+      "source": "benzinga.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-08T14:00:09Z"
+    },
+    {
+      "id": "ed61fdbc7a4a",
+      "title": "The 2026 MacBook Air With New Apple M5 Chip Drops Below $1,000 for the Holidays - IGN",
+      "summary": "# The 2026 MacBook Air With New Apple M5 Chip Drops Below $1,000 for the Holidays. ## The best MacBook for most people. Apple's newest MacBook Air is on sale again during the holiday season. Save $200...",
+      "highlights": [
+        "# The 2026 MacBook Air With New Apple M5 Chip Drops Below $1,000 for the Holidays. ## The best MacBook for most people. Apple's newest MacBook Air is on sale again during the holiday season. Save $200 off the new 2026 13\" base model, which includes an M5 chip, 16GB of RAM, and a 512GB SSD, now just $999 with free shipping. ## Save $200 Off the 2026 Apple Macbook Air 13\" M5 (16GB/512GB). ### Apple MacBook Air 13.6\" M5 (16GB/512GB). The MacBook Air 13\" M5 was released on March 11, 2026. It features a 13.6\" 2560x1664 (224ppi) Retina display with P3 Wide Color and True Tone, Apple M5 chip with 10-core CPU, 8-core GPU, and 16-core NPU (for AI), 16GB of RAM, and a 512GB SSD. The MacBook Air is also equipped with Apple's new N1 networking chip with Wi-Fi 7 support. Because the MacBook Air offers so much versatility for its price, it's the best MacBook to buy for most people."
+      ],
+      "url": "https://www.ign.com/articles/macbook-air-deal-december-2026",
+      "source": "ign.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-08T22:05:00Z"
+    },
+    {
+      "id": "dcfde09fef42",
+      "title": "'Secret' Nvidia-China deal for Mellanox reportedly included thousands of GPUs - The Jerusalem Post",
+      "summary": "# Nvidia-China 'secret deal' to buy Mellanox allowed Beijing to buy thousands of top chips - report. ## Nvidia needed Chinese approval to buy Mellanox under Beijing's anti-monopoly rules, a move the w...",
+      "highlights": [
+        "# Nvidia-China 'secret deal' to buy Mellanox allowed Beijing to buy thousands of top chips - report. ## Nvidia needed Chinese approval to buy Mellanox under Beijing's anti-monopoly rules, a move the would have allowed Chinese companies to buy Nvidia GPU accelerators. Nvidia made a \"secret agreement\" with China that would ensure certain technologies developed by Israel's Mellanox would not reach the United States, while also helping Beijing's state-controlled companies avoid export controls and buy thousands of chips, CBS News reported Monday. An additional CBS investigation then revealed that, according to a series of Chinese corporate and government filings, the main deal was centered on Nvidia's acquisition of Mellanox in 2020. By then, China was one of Mellanox's main clients, generating hundreds of millions of dollars in business with Chinese companies. Because of this, CBS reported, the deal to buy the Israeli firm had to be reviewed by China's anti-monopoly regulator. And one of the main clauses was to keep Mellanox's technology outside of the US, with the operations being kept in Israel."
+      ],
+      "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-917500",
+      "source": "jpost.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-08T13:13:05Z"
+    },
+    {
+      "id": "403c9a2efbb6",
+      "title": "Nvidia agreed to keep key Mellanox technology outside the U.S., report says - Superpower Daily",
+      "summary": "Nvidia agreed to keep key Mellanox technology outside the U.S.,...Anything requires split exports above 200 MB, but public guides...California senator proposes limits on AI used to build more pow...Cr...",
+      "highlights": [
+        "Nvidia agreed to keep key Mellanox technology outside the U.S.,...Anything requires split exports above 200 MB, but public guides...California senator proposes limits on AI used to build more pow...CrowdStrike traces three company breaches to a suspected AI-ass...Viktor raises $100 million for AI agents that take on business...Wing and DoorDash target 50 communities for drone delivery in 2...Nvidia agreed to keep key Mellanox technology outside the U.S.,...Anything requires split exports above 200 MB, but public guides...California senator proposes limits on AI used to build more pow...CrowdStrike traces three company breaches to a suspected AI-ass...Viktor raises $100 million for AI agents that take on business...Wing and DoorDash target 50 communities for drone delivery in 2... TechCrunch reports China conditioned Nvidia’s 2019 Mellanox deal on keeping key technology outside the U.S. That matters because DeepSeek’s use of the networking shows how it could offset slower H800 connections—but the reporting does not establish the deal enabled that access. That chip was an export-approved version of Nvidia’s H100, with slower communication links; exports of the H800 to China were restricted in 2023. TechCrunch reported that Chinese antitrust approval of Nvidia’s $6.9 billion Mellanox acquisition in 2019 included a non-public provision to keep critical Mellanox technology outside the United States and preserve Chinese companies’ access."
+      ],
+      "url": "https://superpowerdaily.com/posts/nvidia-agreed-to-keep-key-mellanox-technology-outside-the-u-s-report-says",
+      "source": "superpowerdaily.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-07T21:45:26Z"
+    },
+    {
+      "id": "f628029e6468",
+      "title": "NVIDIA ditches SBTi after ‘achieving targets ahead of schedule’ - edie",
+      "summary": "These included a 50% reduction in absolute Scope 1 and 2 market-based greenhouse gas (GHG) emissions, along with a 75% reduction in Scope 3 emissions intensity from use of sold graphics processing uni...",
+      "highlights": [
+        "These included a 50% reduction in absolute Scope 1 and 2 market-based greenhouse gas (GHG) emissions, along with a 75% reduction in Scope 3 emissions intensity from use of sold graphics processing unit (GPU) products, measured per PetaFLOP of computing performance by FY2030. The company did not set a broader Scope 3 reduction target. The company also saw its market-based Scopes 1 and 2 fall by almost 85% to 10,390 metric tonnes of CO2e as of FY2026. “Having achieved the targets ahead of schedule, NVIDIA is withdrawing from the SBTi while continuing to make energy efficiency advancements across its technology stack,” wrote the company. In June this year, the company published its 2026 sustainability report, which revealed that its total GHG emissions have almost tripled in the last couple of years to 10,700,940 metric tonnes of CO2e in FY2026. In response to the company’s significant growth in Scope 3 emissions, Greenpeace East Asia has demanded that NVIDIA:."
+      ],
+      "url": "https://www.edie.net/nvidia-ditches-sbti-after-achieving-targets-ahead-of-schedule/?amp=true",
+      "source": "edie.net",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-09T11:40:27Z"
+    },
+    {
+      "id": "39d866f9b185",
+      "title": "翻译领域的 AI 智能体：哪些是现实，哪些是炒作，接下来会发生什么 - Translated",
+      "summary": "AI 智能体正在引起整个本地化行业的极大关注，但营销声称与企业已具备能力之间存在巨大差距。 本指南将阐明当前行之有效的方法、仍处于猜测阶段的内容，以及企业本地化团队的现实采用时间表。\n\n## AI 智能体对翻译行业的意义\n\nAI 智能体是能够实现多智能体协调的自主系统；它们能够理解高层次目标，做出独立决策，并执行多步任务。\n\n与遵循僵化脚本的传统自动化不同，智能体能够感知其所处环境，推理最佳行动方...",
+      "highlights": [
+        "AI 智能体正在引起整个本地化行业的极大关注，但营销声称与企业已具备能力之间存在巨大差距",
+        "本指南将阐明当前行之有效的方法、仍处于猜测阶段的内容，以及企业本地化团队的现实采用时间表",
+        "## AI 智能体对翻译行业的意义"
+      ],
+      "url": "https://translated.com/%E8%B5%84%E6%BA%90/ai-agents-translation-real-vs-hype",
+      "source": "translated.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-07T21:00:00Z"
+    },
+    {
+      "id": "1d3b60219c8a",
+      "title": "智能体运营解决方案 – AWS Ops 智能体 – AWS",
+      "summary": "# AWS Ops 智能体（以前称为 DevOps 智能体）\n## 为何选择 AWS Ops 智能体？\nDiagram of the AWS Ops Agent with three columns: Connectors, Production Intelligence, and Workflows. Each column has text boxes and icons. The Conne...",
+      "highlights": [
+        "# AWS Ops 智能体（以前称为 DevOps 智能体）",
+        "## 为何选择 AWS Ops 智能体",
+        "Diagram of the AWS Ops Agent with three columns: Connectors, Production Intelligence, and Workflows. Each column has text boxes and icons. The Connectors column includes observability, code and CI/CD, collaboration, and incidents and tickets. The Production Intelligence column includes domain expert"
+      ],
+      "url": "https://aws.amazon.com/cn/ops-agent",
+      "source": "aws.amazon.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-08T21:00:00Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "d65c307b7305",
+      "title": "GOOGLE QUIETLY BUILT THE ONE THING OPENAI AND ANTHROPIC ...",
+      "summary": "GOOGLE QUIETLY BUILT THE ONE THING OPENAI AND ANTHROPIC CAN'T BUY. Google designs its own AI chips, called TPUs (Tensor Processing Units), and its new",
+      "highlights": [
+        "GOOGLE QUIETLY BUILT THE ONE THING OPENAI AND ANTHROPIC CAN'T BUY. Google designs its own AI chips, called TPUs (Tensor Processing Units), and its new"
+      ],
+      "url": "https://x.com/WhaleNewsDaily/status/2130664745027965070/photo/1",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-09T19:30:40Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
+      "highlights": [
+        "ID: p4PyTakV77G9",
+        "Website: www.openai.com",
+        "Headquarters: San Francisco, CA, United States"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-09T02:57:07Z"
+    },
+    {
+      "id": "f628029e6468",
+      "title": "NVIDIA ditches SBTi after ‘achieving targets ahead of schedule’ - edie",
+      "summary": "These included a 50% reduction in absolute Scope 1 and 2 market-based greenhouse gas (GHG) emissions, along with a 75% reduction in Scope 3 emissions intensity from use of sold graphics processing uni...",
+      "highlights": [
+        "These included a 50% reduction in absolute Scope 1 and 2 market-based greenhouse gas (GHG) emissions, along with a 75% reduction in Scope 3 emissions intensity from use of sold graphics processing unit (GPU) products, measured per PetaFLOP of computing performance by FY2030. The company did not set a broader Scope 3 reduction target. The company also saw its market-based Scopes 1 and 2 fall by almost 85% to 10,390 metric tonnes of CO2e as of FY2026. “Having achieved the targets ahead of schedule, NVIDIA is withdrawing from the SBTi while continuing to make energy efficiency advancements across its technology stack,” wrote the company. In June this year, the company published its 2026 sustainability report, which revealed that its total GHG emissions have almost tripled in the last couple of years to 10,700,940 metric tonnes of CO2e in FY2026. In response to the company’s significant growth in Scope 3 emissions, Greenpeace East Asia has demanded that NVIDIA:."
+      ],
+      "url": "https://www.edie.net/nvidia-ditches-sbti-after-achieving-targets-ahead-of-schedule/?amp=true",
+      "source": "edie.net",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-09T11:40:27Z"
+    },
+    {
+      "id": "c30a12126c39",
+      "title": "OpenAI and Anthropic Threatened by Companies, Developers Shifting to Cheaper Chinese Models - WSJ",
+      "summary": "The AI industry is in a race to the bottom on price. Leading labs OpenAI and Anthropic ANT 0.97%increase; up pointing triangle might be growing, but they are losing market share to established U.S. te...",
+      "highlights": [
+        "The AI industry is in a race to the bottom on price. Leading labs OpenAI and Anthropic ANT 0.97%increase; up pointing triangle might be growing, but they are losing market share to established U.S. tech giants as well as upstarts from China. [...] This shift is most visible on AI marketplace OpenRouter, which allows more than 15 million developers and companies across the world to access different AI models. Research just released by the company shows that—while overall artificial-intelligence use is booming across all models—U.S. AI labs went from dominating the share of tokens used to being a minority of it.",
+        "Copyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8"
+      ],
+      "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+      "source": "wsj.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-09T02:00:00Z"
+    },
+    {
+      "id": "75a012c2177a",
+      "title": "Nintendo has developed its own AI upscaler for Switch 2 called NDSR - VideoCardz.com",
+      "summary": "# Nintendo has developed its own AI upscaler for Switch 2 called NDSR. Nintendo's NDSR is a custom AI spatial upscaler accelerated by NVIDIA Tensor Cores. ## **Nintendo uses its own upscaling technolo...",
+      "highlights": [
+        "# Nintendo has developed its own AI upscaler for Switch 2 called NDSR. Nintendo's NDSR is a custom AI spatial upscaler accelerated by NVIDIA Tensor Cores. ## **Nintendo uses its own upscaling technology alongside NVIDIA DLSS**. Nintendo has developed an in-house AI upscaler called NDSR, according to findings published by software developer OatmealDome. The technology is already used in at least ten Nintendo Switch 2 games, including Donkey Kong Bananza, Mario Kart World and Kirby Air Riders. NDSR is a spatial upscaler accelerated by the Tensor Cores of the Switch 2’s NVIDIA GPU. **Unlike NVIDIA DLSS** or modern versions of AMD FSR, Nintendo’s technology **does not rely on motion vectors** or previous rendered images. | Nintendo Switch 2 games using NDSR |. | Mario Kart World | 1.1.0 |. | The Legend of Zelda: Ocarina of Time | 2.3.2 |. Nintendo has previously used AMD FSR on the original Switch, with evidence of its implementation in Nintendo Switch Sports dating back to 2022."
+      ],
+      "url": "https://videocardz.com/newz/nintendo-has-developed-its-own-ai-upscaler-for-switch-2-called-ndsr",
+      "source": "videocardz.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-09T08:00:26Z"
+    },
+    {
+      "id": "67f77c3bc126",
+      "title": "中国科学院报告研判123个科学研究前沿：AI成为贯穿性主题_凤凰网",
+      "summary": "# 中国科学院报告研判123个科学研究前沿：AI成为贯穿性主题\n独家抢先看\n\nIT之家 12 月 9 日消息，据新华社，《2026 研究前沿》与《2026 研究前沿热度指数》今日在京发布。该报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合完成，今年是双方连续第 13 年合作发布该系列报告。\n\n报告从科睿唯安 ESI 数据库的 14337 个研究前沿中，遴选出 110 个热点...",
+      "highlights": [
+        "# 中国科学院报告研判123个科学研究前沿：AI成为贯穿性主题",
+        "IT之家 12 月 9 日消息，据新华社，《2026 研究前沿》与《2026 研究前沿热度指数》今日在京发布",
+        "该报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合完成，今年是双方连续第 13 年合作发布该系列报告"
+      ],
+      "url": "https://tech.ifeng.com/c/8yisobBMqU5",
+      "source": "tech.ifeng.com",
+      "category": "行业话题",
+      "importance": 3,
+      "publishedAt": "2026-12-09T13:35:13Z"
+    },
+    {
+      "id": "2b3498e09e17",
+      "title": "中国科学院报告研判 123 个科学研究前沿：AI 成为贯穿性主题 - IT之家",
+      "summary": "IT之家 12 月 9 日消息，据新华社，《2026 研究前沿》与《2026 研究前沿热度指数》今日在京发布。该报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合完成，今年是双方连续第 13 年合作发布该系列报告。\n\n报告从科睿唯安 ESI 数据库的 14337 个研究前沿中，遴选出 110 个热点前沿与 13 个新兴前沿，合计 123 个，覆盖 11 个大学科领域，整体呈现...",
+      "highlights": [
+        "IT之家 12 月 9 日消息，据新华社，《2026 研究前沿》与《2026 研究前沿热度指数》今日在京发布",
+        "该报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合完成，今年是双方连续第 13 年合作发布该系列报告",
+        "报告从科睿唯安 ESI 数据库的 14337 个研究前沿中，遴选出 110 个热点前沿与 13 个新兴前沿，合计 123 个，覆盖 11 个大学科领域，整体呈现出人工智能赋能科学研究、健康领域精准化、能源领域绿色化、观测设施大型化以及治理方式计算化等特点"
+      ],
+      "url": "https://www.ithome.com/1/039/519.htm",
+      "source": "ithome.com",
+      "category": "行业话题",
+      "importance": 3,
+      "publishedAt": "2026-12-09T13:00:00Z"
+    },
+    {
+      "id": "8c464509efba",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in ...",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing",
+      "highlights": [
+        "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing"
+      ],
+      "url": "https://www.reddit.com/r/cybersecurity/comments/1ydoiwt/joint_statement_from_anthropic_and_openai_on",
+      "source": "reddit.com",
+      "category": "前沿理论",
+      "importance": 3,
+      "publishedAt": "2026-12-09T19:30:40Z"
+    },
+    {
+      "id": "e84924c8c3d9",
+      "title": "Meta and OpenAI Are Buying Their Way Into the Software Development Business. What Do They See Coming?",
+      "summary": "# Meta and OpenAI Are Buying Their Way Into the Software Development Business. What Do They See Coming?\nQuick Read\n- Meta and OpenAI Are Racing to Build AI That Can Write Code. Bito Is Tackling the Ne...",
+      "highlights": [
+        "# Meta and OpenAI Are Buying Their Way Into the Software Development Business. What Do They See Coming?",
+        "- Meta and OpenAI Are Racing to Build AI That Can Write Code. Bito Is Tackling the Next Challenge: Helping AI Understand the Code It Creates. Invest in Bito's AI technology through its current funding round. (Sponsor) [...]",
+        "On November 4, 2026, Meta and OpenAI each announced they were buying a small startup that makes tools for computer programmers."
+      ],
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-openai-buying-way-software-151506507.html",
+      "source": "finance.yahoo.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-09T15:15:06Z"
+    },
+    {
+      "id": "f34293cf5547",
+      "title": "AI狂潮退燒？Nscale砍併購、延IPO 資料中心資金壓力全面引爆",
+      "summary": "英國資料中心業者Nscale(NSCL)在資金吃緊下喊停對Anyscale的165億美元全股併購、延後IPO時程，改以策略合作方式取得AI工作負載管理能力，凸顯AI基建投資風險升溫，也",
+      "highlights": [
+        "英國資料中心業者Nscale(NSCL)在資金吃緊下喊停對Anyscale的165億美元全股併購、延後IPO時程，改以策略合作方式取得AI工作負載管理能力，凸顯AI基建投資風險升溫，也"
+      ],
+      "url": "https://www.cmoney.tw/notes/note-detail.aspx?nid=1306677",
+      "source": "cmoney.tw",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-09T13:00:00Z"
+    },
+    {
+      "id": "fd88117c3b17",
+      "title": "凤凰观察｜AI并购潮疯狂内卷！这家资本的反常识操作",
+      "summary": "具体来看，她把这件事拆成了三步：第一步是产业验证，把技术放到真实产线上，看良率、看停机时间、看交付周期；第二步是股权投资，基金与上市公司共同投；第三步才是战略",
+      "highlights": [
+        "具体来看，她把这件事拆成了三步：第一步是产业验证，把技术放到真实产线上，看良率、看停机时间、看交付周期；第二步是股权投资，基金与上市公司共同投；第三步才是战略"
+      ],
+      "url": "https://www.163.com/dy/article/LDNO1PLQ0550PX53.html",
+      "source": "163.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-09T09:00:00Z"
+    },
+    {
+      "id": "ca762f20ed17",
+      "title": "Venice.ai discloses $13.33 million equity sale linked to an unnamed deal",
+      "summary": "Venice.ai disclosed $13,334,845 in equity sales in a December 9, 2026 SEC filing, linking the offering to a business combination.",
+      "highlights": [
+        "Venice.ai disclosed $13,334,845 in equity sales in a December 9, 2026 SEC filing, linking the offering to a business combination."
+      ],
+      "url": "https://superpowerdaily.com/posts/venice-ai-discloses-13-33-million-equity-sale-linked-to-an-unnamed-deal",
+      "source": "superpowerdaily.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-09T18:00:00Z"
+    },
+    {
+      "id": "b10cbb47007e",
+      "title": "Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs",
+      "summary": "Mecka AI is acquiring Taso Labs and its solo founder to boost its AI research efforts and provide the data that informs how robots behave in the real world.",
+      "highlights": [
+        "Mecka AI is acquiring Taso Labs and its solo founder to boost its AI research efforts and provide the data that informs how robots behave in the real world."
+      ],
+      "url": "https://betakit.com/physical-ai-unicorn-mecka-raises-series-c-round-adds-research-expertise-with-taso-labs",
+      "source": "betakit.com",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "55d709f3921d",
+      "title": "Adobe has acquired Liminary, a Seattle-based startup that develops AI-powered technology ...",
+      "summary": "Adobe has acquired Liminary, a Seattle-based startup that develops AI-powered technology to help users save, search and retrieve information from different",
+      "highlights": [
+        "Adobe has acquired Liminary, a Seattle-based startup that develops AI-powered technology to help users save, search and retrieve information from different"
+      ],
+      "url": "https://www.linkedin.com/posts/globalstartupsinsights_adobe-has-acquired-liminary-a-seattle-based-activity-7536273302097440768-aFZU",
+      "source": "linkedin.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-09T19:30:40Z"
+    }
+  ],
+  "week": [
     {
       "id": "0bea62448ca9",
       "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用_芯片_模型_灵骏",
@@ -223,261 +849,9 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-08T10:05:00Z"
-    },
-    {
-      "id": "a531220aff7d",
-      "title": "Personal Agent：AI2C 的下一场豪赌-36氪",
-      "summary": "# Personal Agent：AI2C 的下一场豪赌\n5 月，Google 发布PA产品 Gemini Spark（后更名 Gemini Tasks）；\n\n8-9 月，xAI、Meta、OpenAI 相继推出 Grok Bot、Muse 和 Dots。\n\n海外创业公司也加速入场，其中，通用型 PA 公司 Instinct 上线仅三周，用户就超过了 10 万，9 月，该公司官宣完成 10 亿美元...",
-      "highlights": [
-        "# Personal Agent：AI2C 的下一场豪赌",
-        "5 月，Google 发布PA产品 Gemini Spark（后更名 Gemini Tasks）；",
-        "8-9 月，xAI、Meta、OpenAI 相继推出 Grok Bot、Muse 和 Dots"
-      ],
-      "url": "https://m.36kr.com/p/4102959453767424",
-      "source": "m.36kr.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-07T15:00:00Z"
-    },
-    {
-      "id": "c5f88acb0323",
-      "title": "引资超7000亿元，投资机构计划在粤港澳大湾区投入20亿元布局AI赛道_中国经济网——国家经济门户",
-      "summary": "日前，2026深圳全球招商大会在深圳国际交流中心举行，大会主题为“开放汇全球创新共繁荣”。本次大会洽谈项目超330个，投资总额超7000亿元。\n\n来自全球40个国家和地区的1200余家企业、机构代表参会，其中包括280多家世界500强及跨国公司，约150家央企、国企。现场集中发布一批产业项目，为部分落户企业、招商优胜区授牌，不少企业负责人分享在深投资经历。\n\n国雄资本有限公司董事长姚尚坤接受采访时...",
-      "highlights": [
-        "日前，2026深圳全球招商大会在深圳国际交流中心举行，大会主题为“开放汇全球创新共繁荣”",
-        "本次大会洽谈项目超330个，投资总额超7000亿元",
-        "来自全球40个国家和地区的1200余家企业、机构代表参会，其中包括280多家世界500强及跨国公司，约150家央企、国企"
-      ],
-      "url": "http://www.ce.cn/macro/more/202612/t20261208_3323095.shtml",
-      "source": "ce.cn",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-07T23:00:00Z"
-    },
-    {
-      "id": "a4f1156755ff",
-      "title": "智元机器人完成数十亿元融资估值达600亿元，高盛将其列为全球人形机器人第一梯? | 企服科学",
-      "summary": "12月1日，智元机器人宣布完成新一轮数十亿元融资，估值突破600亿元。此时距其上一轮融资仅过去不到两个月，估值从500亿元升至600亿元。在具身智能赛道整体融资降温的背景下，这一轮融资的规模和速度引发行业关注。\n\n与智元融资形成对照的是赛道整体的收缩态势。据IT桔子数据，10月具身智能赛道融资33起、总额101.05亿元，较9月的60起明显减少，总额较6月峰值308.92亿元缩水67％。医疗机器人...",
-      "highlights": [
-        "12月1日，智元机器人宣布完成新一轮数十亿元融资，估值突破600亿元",
-        "此时距其上一轮融资仅过去不到两个月，估值从500亿元升至600亿元",
-        "在具身智能赛道整体融资降温的背景下，这一轮融资的规模和速度引发行业关注"
-      ],
-      "url": "https://qifukexue.com?p=48686",
-      "source": "qifukexue.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-08T01:27:41Z"
-    },
-    {
-      "id": "e1ceb8c6f332",
-      "title": "浙大校友三年两夺NeurIPS最佳论文 英伟达开源模型加冕AI领域新突破",
-      "summary": "# 浙大校友三年2夺NeurIPS最佳论文，英伟达开源模型加冕\n整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。\n\n刚刚，NeurIPS 2026（第40届神经信息处理系统大会）揭晓主赛道四篇最佳论文。\n\n英伟达凭借开源推理模型工作《Nemotron-Cascade》，从30709篇有效投稿中杀出重围，夺得一席。\n\n值得一提的是，由于AI带来的论文通胀，今年的获奖率仅为0.013%。...",
-      "highlights": [
-        "# 浙大校友三年2夺NeurIPS最佳论文，英伟达开源模型加冕",
-        "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可",
-        "刚刚，NeurIPS 2026（第40届神经信息处理系统大会）揭晓主赛道四篇最佳论文"
-      ],
-      "url": "https://eu.36kr.com/zh/p/4102850682668805",
-      "source": "eu.36kr.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-07T09:00:00Z"
-    },
-    {
-      "id": "42d0955eb3ba",
-      "title": "爱可可AI前沿推介(12.7)",
-      "summary": "# 爱可可AI前沿推介(12.7)\n## 1、[CV] Clipstral: Image, Video, and Multilingual Text Embedder\n*   指出大语言模型在数学和理论计算机科学领域已取得超人突破，但在实证机器学习（ML）领域尚未实现同等跨越，核心原因并非模型能力不足或实验室不重视，而是实证机器学习缺乏可信赖的进展验证机制。\n*   揭露现有AI科研基准普遍存在的...",
-      "highlights": [
-        "# 爱可可AI前沿推介(12.7)",
-        "## 1、[CV] Clipstral: Image, Video, and Multilingual Text Embedder",
-        "*   指出大语言模型在数学和理论计算机科学领域已取得超人突破，但在实证机器学习（ML）领域尚未实现同等跨越，核心原因并非模型能力不足或实验室不重视，而是实证机器学习缺乏可信赖的进展验证机制"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2113151882453586437",
-      "source": "zhuanlan.zhihu.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-07T06:00:00Z"
-    },
-    {
-      "id": "af1c0fb7864f",
-      "title": "Nvidia, OpenAI, Microsoft to make AI agents interoperable - iTnews",
-      "summary": "## Cyberattacks hit global companies from factory floors to IPO ## Nvidia, OpenAI, Microsoft to make AI agents interoperable ## Zurich Financial Services Australia cuts call handling time with AI 'cop...",
-      "highlights": [
-        "## Cyberattacks hit global companies from factory floors to IPO ## Nvidia, OpenAI, Microsoft to make AI agents interoperable ## Zurich Financial Services Australia cuts call handling time with AI 'copilot' ## Tyro embarks on three-year data and AI uplift ## Meta says Australia social media ban hit 1.5 million teen accounts in first year. # Nvidia, OpenAI, Microsoft to make AI agents interoperable. Nvidia, Microsoft and ⁠OpenAI are ⁠forming a consortium to help users exchange data between different artificial intelligence agents, according ‌to a letter posted ‌on ‌the initiative's website. The move ⁠comes as tech companies race to build AI agents that can carry out multi-step tasks, ​but often work in isolation, with standards such as ⁠Anthropic's Model Context Protocol and Google's Agent2Agent emerging to help bridge them. Productivity startup Notion ​is also part of the ‌group, ⁠which is committing to expand support for new and existing standards that let ‌data and context be shared across agents."
-      ],
-      "url": "https://www.itnews.com.au/news/nvidia-openai-microsoft-to-make-ai-agents-interoperable-630952",
-      "source": "itnews.com.au",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-07T19:52:00Z"
-    },
-    {
-      "id": "201ee2a9c49f",
-      "title": "华尔街仍然无法为AI定价：810亿美元的Anthropic上市之年让公开市场投资者只能猜测这个行业的价值",
-      "summary": "# 华尔街仍然无法为AI定价：810亿美元的Anthropic上市之年让公开市场投资者只能猜测这个行业的价值\n## 要点速览\n- •Anthropic将IPO发行价定在83美元，高于其70至78美元的区间，股票在11月19日开盘上涨34%，但不到一周便跌破发行价。\n- •PitchBook的Nizar Tarhuni指出终值是估值的核心问题，因为标准模型将AI公司价值的大部分分配给难以预测的遥远未...",
-      "highlights": [
-        "# 华尔街仍然无法为AI定价：810亿美元的Anthropic上市之年让公开市场投资者只能猜测这个行业的价值",
-        "- •Anthropic将IPO发行价定在83美元，高于其70至78美元的区间，股票在11月19日开盘上涨34%，但不到一周便跌破发行价",
-        "- •PitchBook的Nizar Tarhuni指出终值是估值的核心问题，因为标准模型将AI公司价值的大部分分配给难以预测的遥远未来现金流"
-      ],
-      "url": "https://pro.edgex.exchange/zh-MY/news/article/ai-ipo-pricing-public-markets",
-      "source": "pro.edgex.exchange",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-07T20:39:06Z"
-    },
-    {
-      "id": "0eb52b680b24",
-      "title": "引资超7000亿元，投资机构计划在粤港澳大湾区投入20亿元布局AI赛道_深圳_企业_资本",
-      "summary": "日前，2026深圳全球招商大会在深圳国际交流中心举行，大会主题为“开放汇全球创新共繁荣”。本次大会洽谈项目超330个，投资总额超7000亿元。\n\n来自全球40个国家和地区的1200余家企业、机构代表参会，其中包括280多家世界500强及跨国公司，约150家央企、国企。现场集中发布一批产业项目，为部分落户企业、招商优胜区授牌，不少企业负责人分享在深投资经历。\n\n国雄资本有限公司董事长姚尚坤接受采访时...",
-      "highlights": [
-        "日前，2026深圳全球招商大会在深圳国际交流中心举行，大会主题为“开放汇全球创新共繁荣”",
-        "本次大会洽谈项目超330个，投资总额超7000亿元",
-        "来自全球40个国家和地区的1200余家企业、机构代表参会，其中包括280多家世界500强及跨国公司，约150家央企、国企"
-      ],
-      "url": "https://www.sohu.com/a/1111484759_119778",
-      "source": "sohu.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-07T15:24:00Z"
-    },
-    {
-      "id": "d5a4faa0c971",
-      "title": "AI 推理速度暴增近5 倍！亚马逊突然亮出新芯片，$NVDA 的竞争对手正在加速追赶！ 当整个华尔街还在讨论谁能买到更多英伟达GPU 时",
-      "summary": "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升！ 真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术",
-      "highlights": [
-        "这意味着，同一个AI 模型，通过改变芯片架构，就能实现接近5 倍的输出速度提升",
-        "真正值得关注的，并不是这个数字本身，而是亚马逊找到了一条不同于单纯堆叠GPU 算力的技术"
-      ],
-      "url": "https://x.com/WealthCode99978/status/2129282242308620795",
-      "source": "x.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:47:55Z"
-    },
-    {
-      "id": "e913753ded3e",
-      "title": "Why would they do that when google just got back to the race? : r/Anthropic",
-      "summary": "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't",
-      "highlights": [
-        "Anthropic and openAI are pushing to restrict new entries into AI and development restrictions. OpenAI and Anthropic can only make money while they aren't"
-      ],
-      "url": "https://www.reddit.com/r/Anthropic/comments/1y9xy6t/why_would_they_do_that_when_google_just_got_back",
-      "source": "reddit.com",
-      "category": "行业话题",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:47:55Z"
-    },
-    {
-      "id": "d9642724d68d",
-      "title": "AI估值回调了|融资|人工智能|资本市场_网易订阅",
-      "summary": "吉星：我来自光源资本，大家比较熟悉的是我们的FA业务。自2014年创立以来，光源累计服务创新企业600余家，交易总金额超过5000亿元人民币。现在，光源已经成长为贯穿企业全生命周期、全价值链的资本赋能平台。\n\n除FA业务外，我们还有三块核心业务。第一是并购，例如帮助富创精密完成关键产业并购；第二是资产管理，2025年初成立L2F光源创业者基金，这是中国首个面向AI和未来科技的Multi Found...",
-      "highlights": [
-        "吉星：我来自光源资本，大家比较熟悉的是我们的FA业务",
-        "自2014年创立以来，光源累计服务创新企业600余家，交易总金额超过5000亿元人民币",
-        "现在，光源已经成长为贯穿企业全生命周期、全价值链的资本赋能平台"
-      ],
-      "url": "https://www.163.com/dy/article/LDK7L8O005568W0A.html",
-      "source": "163.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-08T01:11:16Z"
-    },
-    {
-      "id": "f60dcac21935",
-      "title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
-      "summary": "UPDATED 20:42 EST / DECEMBER 07 2026\n\nImage 20EMERGING TECH\n\n### AMD buys robot testing startup Robotec.ai to push further into physical AI\n\nImage 21\n\nby Mike Wheatley\n\nAdvanced Micro Devices Inc. is ...",
-      "highlights": [
-        "UPDATED 20:42 EST / DECEMBER 07 2026",
-        "Image 20EMERGING TECH",
-        "### AMD buys robot testing startup Robotec.ai to push further into physical AI"
-      ],
-      "url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai",
-      "source": "siliconangle.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-08T01:42:57Z"
-    },
-    {
-      "id": "a1e56f3451da",
-      "title": "AI大模型与大语言模型列表 - 参数、API价格与评测 | DataLearnerAI",
-      "summary": "# AI大模型与大语言模型列表\n## 全部模型\n### Gemini 4 Neon\n闭源模型 2026-11-17推理大模型\n\n### MAI Code 2\n\n微软MAI Code 2 - 微软 标志\n\n闭源模型 2026-11-17推理大模型\n\n### GPT-6.2 Sol\n\nOpenAI又名：gpt-6.2-sol / GPT 6.2 SolGPT-6.2 Sol - OpenAI 标志\n\n...",
-      "highlights": [
-        "# AI大模型与大语言模型列表",
-        "### Gemini 4 Neon",
-        "闭源模型 2026-11-17推理大模型"
-      ],
-      "url": "https://www.datalearner.com/ai-models",
-      "source": "datalearner.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-08T14:00:00Z"
-    },
-    {
-      "id": "153312b73c9c",
-      "title": "全球首个工业物理大模型IIINNOW发布",
-      "summary": "科技日报记者 付丽丽\n\n近日，联合国工业发展组织成立60周年大会在奥地利维也纳举行。会上，中国物理AI企业亿脑万象发布全球首个工业物理大模型IIINNOW。与追求数字内容生成的通用大模型不同，该模型以“机理知识+数据驱动”双校验为底座，试图将依附于工程师个体的材料选型、结构受力、工艺优化等隐性经验，转化为可计算、可验证的系统能力。\n\n工业场景的痛点恰恰在于“没有标准答案”。结构能否承受冲击载荷、换...",
-      "highlights": [
-        "近日，联合国工业发展组织成立60周年大会在奥地利维也纳举行",
-        "会上，中国物理AI企业亿脑万象发布全球首个工业物理大模型IIINNOW",
-        "与追求数字内容生成的通用大模型不同，该模型以“机理知识+数据驱动”双校验为底座，试图将依附于工程师个体的材料选型、结构受力、工艺优化等隐性经验，转化为可计算、可验证的系统能力"
-      ],
-      "url": "https://www.stdaily.com/web/gdxw/2026-12/08/content_626306.html",
-      "source": "stdaily.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-08T07:00:00Z"
-    },
-    {
-      "id": "6d12e283c180",
-      "title": "蚂蚁整合灵光阿宝，加码个人智能体_凤凰网",
-      "summary": "# 蚂蚁整合灵光阿宝，加码个人智能体\n《科创板日报》今日独家获悉，蚂蚁集团进一步聚焦Personal Agent（个人智能体）领域的产品探索，已于近日整合灵光、阿宝产研团队，成立新的灵光团队，以更集中地投入个人智能体产品创新。新团队由灵光负责人蔡伟负责。\n\n作为蚂蚁面向个人智能体赛道的核心产品，灵光已展现出较强的市场认可。其2.0版本定位于“能管事的个人AI助理”，上线两周事务托管量超过300万项...",
-      "highlights": [
-        "# 蚂蚁整合灵光阿宝，加码个人智能体",
-        "《科创板日报》今日独家获悉，蚂蚁集团进一步聚焦Personal Agent（个人智能体）领域的产品探索，已于近日整合灵光、阿宝产研团队，成立新的灵光团队，以更集中地投入个人智能体产品创新",
-        "新团队由灵光负责人蔡伟负责"
-      ],
-      "url": "https://i.ifeng.com/c/8yglOcFCisC",
-      "source": "i.ifeng.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-08T07:05:50Z"
     }
   ],
-  "today": [
-    {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
-      "highlights": [
-        "ID: p4PyTakV77G9",
-        "Website: www.openai.com",
-        "Headquarters: San Francisco, CA, United States"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-09T02:57:07Z"
-    }
-  ],
-  "week": [
-    {
-      "id": "c7f40ae73f4f",
-      "title": "OpenAI、Anthropic联手官宣：内部AI模型分别发现互联网密码学弱点 - 安全内参 | 决策者的网络安全知识库",
-      "summary": "编辑｜Red Panda\n\n未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。\n\n刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明。\n\n过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。\n\n而且，这些问题出在密码学赖以建立的底层数学原理上。\n\n|  |  |\n---|\n|  |  ...",
-      "highlights": [
-        "编辑｜Red Panda",
-        "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
-        "刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明"
-      ],
-      "url": "https://www.secrss.com/articles/96287",
-      "source": "secrss.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-07T02:00:00Z"
-    },
+  "month": [
     {
       "id": "0bea62448ca9",
       "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用_芯片_模型_灵骏",
@@ -507,21 +881,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-07T04:00:00Z"
-    },
-    {
-      "id": "ca8bfd5ef4d0",
-      "title": "云厂商和芯片厂商，开始互换身份-36氪",
-      "summary": "其实云厂商自研芯片并不是什么新鲜事。亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia。它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本。但一直以来，自研芯片的主要价值还是体现在云服务内部。客户购买的是AWS、Google Cloud或Azure提...",
-      "highlights": [
-        "其实云厂商自研芯片并不是什么新鲜事",
-        "亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia",
-        "它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本"
-      ],
-      "url": "http://www.36kr.com/p/4098765993182464",
-      "source": "36kr.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-07T02:11:05Z"
     },
     {
       "id": "d5040dcd91a2",
@@ -640,201 +999,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-08T09:08:17Z"
-    },
-    {
-      "id": "bad664b3eeff",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座 – 量子位",
-      "summary": "# OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座\nOmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide\n\n当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。\n\n而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，...",
-      "highlights": [
-        "# OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-        "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-        "当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策"
-      ],
-      "url": "https://www.qbitai.com/2026/12/515914.html",
-      "source": "qbitai.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-08T02:00:00Z"
-    },
-    {
-      "id": "ff480357cc3b",
-      "title": "OpenAI自研芯片300兆瓦，AI算力去英伟达化，这场变局已经开场 - 哔哩哔哩",
-      "summary": "大家好，今天是十二月三日。过去十二个小时里，人工智能算力领域出现了一条很有分量的消息：OpenAI准备在软银系的数据中心里，部署三百兆瓦的自研推理芯片。信号很清楚，这家全球最大的AI公司，正在加速摆脱对英伟达的依赖。这件事加上同一天披露的其他几条动态，勾勒出一条正在成形的主线，值得说清楚。\n\n先把事实层摆出来。据华尔街见闻十二月三日报道，为降低对英伟达GPU的依赖，OpenAI正洽谈在软银旗下SB...",
-      "highlights": [
-        "大家好，今天是十二月三日",
-        "过去十二个小时里，人工智能算力领域出现了一条很有分量的消息：OpenAI准备在软银系的数据中心里，部署三百兆瓦的自研推理芯片",
-        "信号很清楚，这家全球最大的AI公司，正在加速摆脱对英伟达的依赖"
-      ],
-      "url": "http://www.bilibili.com/read/cv54200632",
-      "source": "bilibili.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-08T12:00:00Z"
-    },
-    {
-      "id": "ae8a6b1896aa",
-      "title": "阿里云公布自研AI算力最新进展，科创芯片设计指数早盘最高涨超1%|摩尔线程|沐曦股份|峰岹科技|国芯科技|字节跳动_新浪新闻",
-      "summary": "截至2026年12月7日 13:48，上证科创板芯片设计主题指数(950162)下跌3.27%，早盘最高涨超1%。成分股沐曦股份-U上涨8.25%，峰岹科技上涨5.21%，国芯科技、摩尔线程-U等个股跟涨。\n\n消息面上，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。这是该实例继今年8月在乌兰察布首发后，开服的第...",
-      "highlights": [
-        "截至2026年12月7日 13:48，上证科创板芯片设计主题指数(950162)下跌3.27%，早盘最高涨超1%",
-        "成分股沐曦股份-U上涨8.25%，峰岹科技上涨5.21%，国芯科技、摩尔线程-U等个股跟涨",
-        "消息面上，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用"
-      ],
-      "url": "https://k.sina.com.cn/article_5182171545_134e1a99902002lylm.html?from=finance",
-      "source": "k.sina.com.cn",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-07T14:08:44Z"
-    }
-  ],
-  "month": [
-    {
-      "id": "2837fe162cf8",
-      "title": "史诗级突破！Claude Opus 5.5与GPT-6.1 Sol在100道科研难题中碾压人类专家，平均分高出15.2分 -区块周刊BlockWeeks",
-      "summary": "两款前沿AI模型刚刚参加了一场为检验在职科研人员而设计的“研究能力考试”，结果它们不仅通过了，而且比人类专家留出的余量更大。\n\n一项在X平台上流传、被归到东京大学名下的研究发现，Anthropic的Claude Opus 5.5与OpenAI的GPT-6.1 Sol在100道科研难题中，有超过80%的题目表现优于专家方法。相关结论来自2026年11月25日发布的一份预印本论文，评测基于一个名为“R...",
-      "highlights": [
-        "两款前沿AI模型刚刚参加了一场为检验在职科研人员而设计的“研究能力考试”，结果它们不仅通过了，而且比人类专家留出的余量更大",
-        "一项在X平台上流传、被归到东京大学名下的研究发现，Anthropic的Claude Opus 5.5与OpenAI的GPT-6.1 Sol在100道科研难题中，有超过80%的题目表现优于专家方法",
-        "相关结论来自2026年11月25日发布的一份预印本论文，评测基于一个名为“Research Entrance Exam（科研入学考试）”的基准"
-      ],
-      "url": "https://blockweeks.com/news/351181",
-      "source": "blockweeks.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-06T22:57:47Z"
-    },
-    {
-      "id": "c7f40ae73f4f",
-      "title": "OpenAI、Anthropic联手官宣：内部AI模型分别发现互联网密码学弱点 - 安全内参 | 决策者的网络安全知识库",
-      "summary": "编辑｜Red Panda\n\n未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。\n\n刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明。\n\n过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。\n\n而且，这些问题出在密码学赖以建立的底层数学原理上。\n\n|  |  |\n---|\n|  |  ...",
-      "highlights": [
-        "编辑｜Red Panda",
-        "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
-        "刚刚，OpenAI 和 Anthropic 罕见地发布了一份联合声明"
-      ],
-      "url": "https://www.secrss.com/articles/96287",
-      "source": "secrss.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-07T02:00:00Z"
-    },
-    {
-      "id": "0bea62448ca9",
-      "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用_芯片_模型_灵骏",
-      "summary": "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。\n\n这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模。\n\n据了解，灵骏真武M890超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力。这一超节点可以通过平头哥自研Switch芯片，将...",
-      "highlights": [
-        "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用",
-        "这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模",
-        "据了解，灵骏真武M890超节点实例可支撑数万亿参数大模型的高效推理，目前全球仅少数公司具备这一能力"
-      ],
-      "url": "https://www.sohu.com/a/1111362822_161795",
-      "source": "sohu.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-07T04:00:00Z"
-    },
-    {
-      "id": "e44c2313a9d5",
-      "title": "阿里云自研AI算力单机群达10万卡，企业可在云上直接调用 - 搜狐时间线",
-      "summary": "# 阿里云自研AI算力单机群达10万卡，企业可在云上直接调用\n\n12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。\n\n这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模。\n\n阿里云自研AI算力单机群达10万卡，企业可在云上直接调用\n\n据了解，灵骏真武M890...",
-      "highlights": [
-        "# 阿里云自研AI算力单机群达10万卡，企业可在云上直接调用",
-        "12月7日，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用",
-        "这是该实例继今年8月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研AI算力的服务规模"
-      ],
-      "url": "https://timeline.sohu.com/news/sN4EXDFpi2",
-      "source": "timeline.sohu.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-07T04:00:00Z"
-    },
-    {
-      "id": "ca8bfd5ef4d0",
-      "title": "云厂商和芯片厂商，开始互换身份-36氪",
-      "summary": "其实云厂商自研芯片并不是什么新鲜事。亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia。它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本。但一直以来，自研芯片的主要价值还是体现在云服务内部。客户购买的是AWS、Google Cloud或Azure提...",
-      "highlights": [
-        "其实云厂商自研芯片并不是什么新鲜事",
-        "亚马逊有Graviton CPU和Trainium AI加速器，谷歌有TPU，微软也在推进自研AI芯片Maia",
-        "它们研发芯片的初衷，主要是为了满足自身数据中心的特定需求：一方面降低对外部芯片供应商的依赖，另一方面针对自家工作负载优化性能、能耗和总体成本"
-      ],
-      "url": "http://www.36kr.com/p/4098765993182464",
-      "source": "36kr.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-07T02:11:05Z"
-    },
-    {
-      "id": "d5040dcd91a2",
-      "title": "Anthropic CEO backs AI pause on one condition - Fox Business",
-      "summary": "* #### China expert calls attention to President Trump’s new position on Jensen Huang. * #### Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang. Reflection ...",
-      "highlights": [
-        "* #### China expert calls attention to President Trump’s new position on Jensen Huang. * #### Arm CEO responds to reports he was considered as potential successor to Nvidia’s Jensen Huang. Reflection AI CEO Misha Laskin discusses the release of the open-weight AI model 'Beam,' the company's valuation, and reports of Nvidia expanding its stake in the firm on ‘The Claman Countdown.’. Anthropic CEO Dario Amodei said Sunday he would support a pause on frontier artificial intelligence development — on the strict condition that it is a truly global, verifiable halt that includes China. CEO of Anthropic Dario Amodei inside the Nasdaq MarketSite ahead of the anticipated IPO of artificial intelligence company Anthropic in New York City on November 19, 2026. Ahead of any congressional action, Amodei revealed Anthropic has made voluntary moves by proactively delaying pretraining on its next major model by at least six weeks — pushing it from November to January — and reassigning more than 100 technical staffers to security and alignment projects."
-      ],
-      "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition",
-      "source": "foxbusiness.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-07T12:04:01Z"
-    },
-    {
-      "id": "0940b088ee6f",
-      "title": "Big Tech’s biggest AI bets of 2026: Who invested billions, and where did the money go?",
-      "summary": "Nvidia agreed to acquire Hugging Face for $12.93 billion, including an approximately $11.9 billion purchase price and an employee retention programme worth up to $1 billion. The transaction is expecte...",
-      "highlights": [
-        "Nvidia agreed to acquire Hugging Face for $12.93 billion, including an approximately $11.9 billion purchase price and an employee retention programme worth up to $1 billion. The transaction is expected to close in the first half of 2027, subject to regulatory approvals.",
-        "Reuters reported that Hugging Face operates a platform where developers share, test and deploy open-source AI models, datasets and applications.",
-        "Why would a chipmaker want a developer platform? [...] ## 7. OpenAI: A $6.5 billion step towards AI hardware"
-      ],
-      "url": "https://www.peoplematters.in/article/ai-and-emerging-tech/big-techs-biggest-ai-bets-of-2026-who-invested-billions-and-where-did-the-money-go-53777",
-      "source": "peoplematters.in",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-07T03:17:57Z"
-    },
-    {
-      "id": "6ffd916ba40a",
-      "title": "一周AI大事件",
-      "summary": "12月3日，MiniMax发布原生多模态大模型M4。该模型拥有2.74万亿参数，通过创新架构大幅降低显存依赖，可高效运行于国产芯片。其在代码生成、3D建模及复杂软件工程等任务中表现良好。测试显示，该模型已具备破解现代密码方案及发现未知系统漏洞的能力。出于安全风险考量，官方已在公开版本中限制相关功能，仅向合规机构提供，并计划近期开源模型权重。\n\n### OpenAI发布GPT-6.2 Cyber，G...",
-      "highlights": [
-        "12月3日，MiniMax发布原生多模态大模型M4",
-        "该模型拥有2.74万亿参数，通过创新架构大幅降低显存依赖，可高效运行于国产芯片",
-        "其在代码生成、3D建模及复杂软件工程等任务中表现良好"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2113328173039481374",
-      "source": "zhuanlan.zhihu.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-07T09:00:00Z"
-    },
-    {
-      "id": "d4b5f437b9af",
-      "title": "阿里云公布自研AI算力最新进展，科创芯片设计指数早盘最高涨超1%_投资_购买基金_规模",
-      "summary": "截至2026年12月7日 13:48，上证科创板芯片设计主题指数(950162)下跌3.27%，早盘最高涨超1%。成分股沐曦股份-U上涨8.25%，峰岹科技上涨5.21%，国芯科技、摩尔线程-U等个股跟涨。\n\n消息面上，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用。这是该实例继今年8月在乌兰察布首发后，开服的第...",
-      "highlights": [
-        "截至2026年12月7日 13:48，上证科创板芯片设计主题指数(950162)下跌3.27%，早盘最高涨超1%",
-        "成分股沐曦股份-U上涨8.25%，峰岹科技上涨5.21%，国芯科技、摩尔线程-U等个股跟涨",
-        "消息面上，阿里云灵骏真武M890超节点实例新增中卫可用区，采用平头哥自研GPU真武M890，单机群可达10万卡规模，即日起企业可在云上直接调用"
-      ],
-      "url": "https://www.sohu.com/a/1111402093_223785",
-      "source": "sohu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-07T14:02:00Z"
-    },
-    {
-      "id": "93a7eee27e1b",
-      "title": "国产AI芯片十强出炉！这些公司正在改写中国算力格局_凤凰网",
-      "summary": "2020年成立，摩尔线程是国产GPU里最像英伟达的一家。全功能GPU路线，AI计算和图形渲染同步布局，从芯片到万卡集群全栈打通——这个定位，几乎就是英伟达的翻版。\n\n2025年登陆科创板，资本市场的认可给了摩尔线程充足的弹药。但全功能GPU意味着要同时面对AI计算和图形渲染两条战线的竞争，资源分散的风险不容忽视。万卡集群的落地能力，是它证明自己的关键。\n\n第六名：沐曦股份——国家级计算平台的入场券...",
-      "highlights": [
-        "2020年成立，摩尔线程是国产GPU里最像英伟达的一家",
-        "全功能GPU路线，AI计算和图形渲染同步布局，从芯片到万卡集群全栈打通——这个定位，几乎就是英伟达的翻版",
-        "2025年登陆科创板，资本市场的认可给了摩尔线程充足的弹药"
-      ],
-      "url": "https://finance.ifeng.com/c/8ygUCjJgMt7",
-      "source": "finance.ifeng.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-07T22:51:02Z"
     }
   ]
 }
