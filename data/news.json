@@ -1,6 +1,466 @@
 {
-  "updatedAt": "2026-12-13T07:06:51Z",
+  "updatedAt": "2026-12-14T02:43:47Z",
   "latest": [
+    {
+      "id": "ff480357cc3b",
+      "title": "OpenAI自研芯片300兆瓦，AI算力去英伟达化，这场变局已经开场 - 哔哩哔哩",
+      "summary": "大家好，今天是十二月三日。过去十二个小时里，人工智能算力领域出现了一条很有分量的消息：OpenAI准备在软银系的数据中心里，部署三百兆瓦的自研推理芯片。信号很清楚，这家全球最大的AI公司，正在加速摆脱对英伟达的依赖。这件事加上同一天披露的其他几条动态，勾勒出一条正在成形的主线，值得说清楚。\n\n先把事实层摆出来。据华尔街见闻十二月三日报道，为降低对英伟达GPU的依赖，OpenAI正洽谈在软银旗下SB...",
+      "highlights": [
+        "大家好，今天是十二月三日",
+        "过去十二个小时里，人工智能算力领域出现了一条很有分量的消息：OpenAI准备在软银系的数据中心里，部署三百兆瓦的自研推理芯片",
+        "信号很清楚，这家全球最大的AI公司，正在加速摆脱对英伟达的依赖"
+      ],
+      "url": "http://www.bilibili.com/read/cv54200632",
+      "source": "bilibili.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-12T03:00:00Z"
+    },
+    {
+      "id": "8bae02bae65f",
+      "title": "This Week in AI: Why ‘neuralese’ has Microsoft worried - Forbes India",
+      "summary": "## From AI agents becoming more difficult to oversee to Anthropic opening its Claude Duet to paid subscribers, here are the highlights from the world of AI this week. Week on week, AI is moving faster...",
+      "highlights": [
+        "## From AI agents becoming more difficult to oversee to Anthropic opening its Claude Duet to paid subscribers, here are the highlights from the world of AI this week. Week on week, AI is moving faster than any of us can keep up with, and lately, it’s been getting a little scarier. He said some AI agents are beginning to communicate in a machine shorthand known as “neuralese”. His concern is how people can keep tabs on those agents when they can’t read what the agents are saying to each other. Read on for this week’s key developments in AI:. Anthropic lifted the waitlist for Claude Duet on December 10, opening its AI assistant to subscribers on its Pro, Max, Ultra and Team plans in more than 150 countries, including India. Nvidia CEO Jensen Huang will draw an annual base salary of $1 through the end of the chipmaker’s 2028 fiscal year, the company disclosed in a December 9 filing."
+      ],
+      "url": "https://www.forbesindia.com/business/tech/this-week-in-ai-why-neuralese-has-microsoft-worried-article/3001547",
+      "source": "forbesindia.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-12T04:40:00Z"
+    },
+    {
+      "id": "f1a555cc6646",
+      "title": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for ‘forgiveness’ - The Times of India",
+      "summary": "- News\n- Technology News\n- Tech News\n- OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for ‘forgiveness’\nTrending\n\nOpenAI has launched its newest flagship artificial intel...",
+      "highlights": [
+        "- Technology News",
+        "- Tech News",
+        "- OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for ‘forgiveness’"
+      ],
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/articleshow/136679115.cms",
+      "source": "timesofindia.indiatimes.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-12T11:24:00Z"
+    },
+    {
+      "id": "24cda112684d",
+      "title": "Google’s Gemini Challenges Anthropic and OpenAI, Nuro Targets 2027 Robotaxi Launch",
+      "summary": "# Google’s Gemini Challenges Anthropic and OpenAI, Nuro Targets 2027 Robotaxi Launch\nThe Information’s Google Reporter Ryan Barwick talks with TITV Host Akash Pasricha about Gemini 4’s growing enterpr...",
+      "highlights": [
+        "# Google’s Gemini Challenges Anthropic and OpenAI, Nuro Targets 2027 Robotaxi Launch",
+        "The Information’s Google Reporter Ryan Barwick talks with TITV Host Akash Pasricha about Gemini 4’s growing enterprise adoption and Google’s competition with Anthropic and OpenAI. We also talk with The Information Pro’s Head of Research Eric Bellomo about the latest AI Inflection Index findings and Nuro Co-Founder and Co-CEO Dave Ferguson about its robotaxi rollout with Uber and Lucid. [...] Lastly, Zo Founder and CEO Rob Cheung discusses its $20 million Series A and cloud infrastructure for autonomous software.",
+        "Articles discussed in today’s show:"
+      ],
+      "url": "https://www.youtube.com/watch?v=9j94YdkzsEc",
+      "source": "youtube.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-13T07:06:51Z"
+    },
+    {
+      "id": "7a906c684aff",
+      "title": "发布“地球最强”模型仅几天后 OpenAI首席科学家发长文呼吁放慢AI开发",
+      "summary": "```\n①在发布一款性能极强的全新模型仅几天后，OpenAI首席科学家Jakub Pachocki便发声呼吁业界放慢AI开发脚步；\n②在周日发布的一篇长篇博客文章中，Pachocki表示，他担心“对于机器智能持续快速崛起所带来的后果，目前没有任何人做好了准备”。\n```\n [...] 财联社9月7日讯（编辑 卞纯）在发布一款性能极强的全新模型仅几天后，OpenAI首席科学家Jakub Pachoc...",
+      "highlights": [
+        "①在发布一款性能极强的全新模型仅几天后，OpenAI首席科学家Jakub Pachocki便发声呼吁业界放慢AI开发脚步；",
+        "②在周日发布的一篇长篇博客文章中，Pachocki表示，他担心“对于机器智能持续快速崛起所带来的后果，目前没有任何人做好了准备”",
+        "[...] 财联社9月7日讯（编辑 卞纯）在发布一款性能极强的全新模型仅几天后，OpenAI首席科学家Jakub Pachocki便发声呼吁业界放慢AI开发脚步"
+      ],
+      "url": "https://www.cls.cn/detail/2475526",
+      "source": "cls.cn",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-12T14:00:00Z"
+    },
+    {
+      "id": "3c34b9d91b4c",
+      "title": "复仇！被美国列入实体清单的中国GPU公司，一口气交付了2万张AI卡_凤凰网",
+      "summary": "# 复仇！被美国列入实体清单的中国GPU公司，一口气交付了2万张AI卡\n被美国列入“实体清单”之后，中国本土GPU企业摩尔线程不仅没有被技术封锁击垮，反而依托向国内重构的半导体供应链与自研MTTS5000智算卡，打通了万卡乃至两万卡级别大规模智算集群的部署与交付。\n\n2026年12月6日，摩尔线程发布正式公告，确认其全功能GPU产品MTTS5000首次在单体智算集群层面实现20000卡批量交付，相...",
+      "highlights": [
+        "被美国列入实体清单的中国GPU公司，一口气交付了2万张AI卡",
+        "被美国列入“实体清单”之后，中国本土GPU企业摩尔线程不仅没有被技术封锁击垮，反而依托向国内重构的半导体供应链与自研MTTS5000智算卡，打通了万卡乃至两万卡级别大规模智算集群的部署与交付",
+        "2026年12月6日，摩尔线程发布正式公告，确认其全功能GPU产品MTTS5000首次在单体智算集群层面实现20000卡批量交付，相关订单产品已全部交付，且终端客户搭建的智算集群已全部上架并点亮，主要用于大模型训练"
+      ],
+      "url": "https://finance.ifeng.com/c/8yomQJUuob4",
+      "source": "finance.ifeng.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-13T01:48:00Z"
+    },
+    {
+      "id": "6e4c8a997e16",
+      "title": "AI已在机器学习前沿做出专家认可的新发现！伯克利全面检验：几乎全面超越人类最佳方法_大风号_凤凰网",
+      "summary": "AI 已经在数学和理论计算机科学里做出了超越人类的进展：证明可以被机器检查，新结果的对错一目了然。可到了实证机器学习（ML）研究，类似的突破迟迟没有出现。缺的不是兴趣，前沿实验室都在追踪自家模型能否自动化 AI 研究，只是大多用的是内部评测；也不全是能力问题。真正的瓶颈在于：ML 研究缺少可信的验证方式，很难判断 AI 提出的新方法到底有没有真正推进一个研究问题。\n\n为此，加州大学伯克利分校联合 ...",
+      "highlights": [
+        "AI 已经在数学和理论计算机科学里做出了超越人类的进展：证明可以被机器检查，新结果的对错一目了然",
+        "可到了实证机器学习（ML）研究，类似的突破迟迟没有出现",
+        "缺的不是兴趣，前沿实验室都在追踪自家模型能否自动化 AI 研究，只是大多用的是内部评测；也不全是能力问题"
+      ],
+      "url": "https://feng.ifeng.com/c/8yokpcHXTyA",
+      "source": "feng.ifeng.com",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-13T01:27:39Z"
+    },
+    {
+      "id": "9f8b1fa4d812",
+      "title": "传统IPO市场面临压力。急需资金的科技企业正在更多地利用认股权证 ...",
+      "summary": "急需资金的科技企业正在更多地利用认股权证、按市价增发股票以及特殊目的收购公司（SPAC）等方式融资。 人工智能公司Anthropic于11月19日在纳斯达克上市，发行价为83美元，",
+      "highlights": [
+        "急需资金的科技企业正在更多地利用认股权证、按市价增发股票以及特殊目的收购公司（SPAC）等方式融资",
+        "人工智能公司Anthropic于11月19日在纳斯达克上市，发行价为83美元，"
+      ],
+      "url": "https://x.com/CausMoney/status/2127156932184093092",
+      "source": "x.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    },
+    {
+      "id": "ed91d2a22a35",
+      "title": "A new study finds that OpenAI, Google, and Anthropic rely on a small group of ...",
+      "summary": "A new study finds that OpenAI, Google, and Anthropic rely on a small group of shared data suppliers, raising concerns about diversity in AI training.",
+      "highlights": [
+        "A new study finds that OpenAI, Google, and Anthropic rely on a small group of shared data suppliers, raising concerns about diversity in AI training."
+      ],
+      "url": "https://www.instagram.com/reel/Dg2ekxGi-DL",
+      "source": "instagram.com",
+      "category": "行业话题",
+      "importance": 4,
+      "publishedAt": "2026-12-13T07:06:51Z"
+    },
+    {
+      "id": "d099f7b77843",
+      "title": "ASIC类的专用加速卡在国内算力采购中的占比持续抬升，并已对GPGPU ...",
+      "summary": "国产卡与英伟达之间至少相差2-3代；芯片设计、研发的周期各为2-3年，再叠加工艺路线的绑定测算后，专家判断芯片设计层面的差距约在5-6年。 训练案例的验证：华为135B盘古大",
+      "highlights": [
+        "国产卡与英伟达之间至少相差2-3代；芯片设计、研发的周期各为2-3年，再叠加工艺路线的绑定测算后，专家判断芯片设计层面的差距约在5-6年",
+        "训练案例的验证：华为135B盘古大"
+      ],
+      "url": "https://x.com/freearkshaw/status/2132035713592070215",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-14T02:43:47Z"
+    },
+    {
+      "id": "5728112ea1ef",
+      "title": "快速入门：在 Agent Runtime 上开发和部署智能体 | Gemini platform | Google Cloud Documentation",
+      "summary": "# 在 Agent Runtime 上开发和部署智能体\nAgent Runtime 可让您托管使用各种框架开发的智能体。本文档介绍了如何使用 LangGraph、LangChain、AG2 或 LlamaIndex 创建、部署和测试代理。\n\n本快速入门将引导您完成以下步骤：\n- 设置 Google Cloud 项目。\n- 安装适用于 Python 的 Gemini 平台 SDK 以及您选择的框架。...",
+      "highlights": [
+        "# 在 Agent Runtime 上开发和部署智能体",
+        "Agent Runtime 可让您托管使用各种框架开发的智能体",
+        "本文档介绍了如何使用 LangGraph、LangChain、AG2 或 LlamaIndex 创建、部署和测试代理"
+      ],
+      "url": "https://docs.cloud.google.com/gemini/platform/build/runtime/quickstart?hl=zh-cn",
+      "source": "docs.cloud.google.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-13T01:00:00Z"
+    },
+    {
+      "id": "98e3ae799f02",
+      "title": "AI商业化提速：从IPO到蛋白设计，技术落地的双轮驱动",
+      "summary": "它上市后的市值会成为其他AI公司融资、并购时的参考基准。如果市场给它一个很高的估值，那其他同类公司讲故事的空间就更大；如果估值不及预期，那整个行业的融资环境都会收",
+      "highlights": [
+        "它上市后的市值会成为其他AI公司融资、并购时的参考基准",
+        "如果市场给它一个很高的估值，那其他同类公司讲故事的空间就更大；如果估值不及预期，那整个行业的融资环境都会收"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29038537/237547",
+      "source": "csdn.net",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-13T04:00:00Z"
+    },
+    {
+      "id": "3851f57f34f7",
+      "title": "算力、大模型与GPU芯片：中国AI技术追赶的现状与路径",
+      "summary": "在人工智能技术快速演进的今天，算力、大模型与GPU芯片构成了AI发展的三大核心支柱。算力不仅是GPU数量的堆砌，更涵盖总算力规模、结构、利用率与互联带宽，有效算力才",
+      "highlights": [
+        "在人工智能技术快速演进的今天，算力、大模型与GPU芯片构成了AI发展的三大核心支柱",
+        "算力不仅是GPU数量的堆砌，更涵盖总算力规模、结构、利用率与互联带宽，有效算力才"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29052717/232388",
+      "source": "csdn.net",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-13T07:00:00Z"
+    },
+    {
+      "id": "9dffc3cee17a",
+      "title": "企业级AI智能体平台选型指南：腾讯云ADP四层架构与AgentOps体系 ...",
+      "summary": "随着大模型技术从概念走向工程化落地，企业级AI智能体（Agent）的选型与运维成为技术团队关注的核心议题。不同于个人开发场景，企业级应用更强调安全合规、稳定性、",
+      "highlights": [
+        "随着大模型技术从概念走向工程化落地，企业级AI智能体（Agent）的选型与运维成为技术团队关注的核心议题",
+        "不同于个人开发场景，企业级应用更强调安全合规、稳定性、"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29029995/234956",
+      "source": "csdn.net",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-13T03:00:00Z"
+    },
+    {
+      "id": "2abaf4e19f76",
+      "title": "【具身智能机器人应用技术员：把机器人“教”进真实世界（新职·新知㊶ ...",
+      "summary": "... 自动驾驶。 2023年底，蒋泽彬选择回国，加入由宁波市政府与浙江 大学熊蓉教授团队联合共建的浙江人形机器人创新中心 有限公司，与一群同龄人一起，教人形机器人学本领。",
+      "highlights": [
+        "2023年底，蒋泽彬选择回国，加入由宁波市政府与浙江 大学熊蓉教授团队联合共建的浙江人形机器人创新中心 有限公司，与一群同龄人一起，教人形机器人学本领"
+      ],
+      "url": "https://www.facebook.com/Haiwainet/posts/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF%E5%91%98%E6%8A%8A%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%99%E8%BF%9B%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%96%B0%E8%81%8C%E6%96%B0%E7%9F%A5%E3%8A%B6%E5%98%80%E9%9A%8F%E7%9D%80%E6%8C%87%E4%BB%A4%E4%B8%8B%E8%BE%BE%E4%B8%80%E5%8F%B0%E5%8F%8C%E8%87%82%E8%BD%AE%E5%BC%8F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%9D%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%BC%93%E7%BC%93%E4%BC%B8%E5%87%BA%E6%89%8B%E8%87%82%E6%8A%AC%E8%87%82%E6%8C%A5%E5%8A%A8%E6%8E%A2%E5%8F%96%E7%9F%AD%E7%9F%AD%E6%95%B0%E7%A7%92%E5%AE%8C%E6%88%90%E6%8C%A5%E6%89%8B%E5%92%8C%E5%8F%96%E7%89%A9%E4%B8%A4%E4%B8%AA%E5%8A%A8%E4%BD%9C%E8%BF%99%E9%87%8C%E6%98%AF%E4%BD%8D/1591297299703264",
+      "source": "facebook.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    },
+    {
+      "id": "923a4d3147c8",
+      "title": "SpaceX Cursor Acquisition: Price History, Opportunities and Risks",
+      "summary": "SpaceX (NASDAQ: SPCX) acquired Anysphere, the company behind the AI coding tool, in a $60 billion stock-based transaction that closed on Aug. 14, 2026.",
+      "highlights": [
+        "SpaceX (NASDAQ: SPCX) acquired Anysphere, the company behind the AI coding tool, in a $60 billion stock-based transaction that closed on Aug. 14, 2026."
+      ],
+      "url": "https://smartasset.com/investing/spacex-cursor-acquisition",
+      "source": "smartasset.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-12T03:00:00Z"
+    },
+    {
+      "id": "1a40b4ec0bd1",
+      "title": "Agentic AI Systems - Nature",
+      "summary": "# Agentic AI Systems. Agentic systems mark a shift from models that merely respond to prompts toward systems that act: they perceive, decide, plan, remember, and adapt over time. In current times, AI ...",
+      "highlights": [
+        "# Agentic AI Systems. Agentic systems mark a shift from models that merely respond to prompts toward systems that act: they perceive, decide, plan, remember, and adapt over time. In current times, AI systems move from controlled benchmarks into open-ended, real-world environments, in the fields of robotics, but also systems build with Large Language models to enable reasoning and planning. With this cross-journal Collection, the editors at *Nature Communications* and *Communications AI & Computing* invite manuscripts that highlight advances in the design, evaluation, and real-world deployment of autonomous, goal-directed AI systems. *Nature Communications* and *Communications AI & Computing* will consider original Articles, Reviews and Perspectives. To submit, see the participating journals."
+      ],
+      "url": "https://www.nature.com/collections/gaejiiicah/participating-journals",
+      "source": "nature.com",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "f03229c00075",
+      "title": "Venture capital is entering a period of recalibration as concentrated bets ...",
+      "summary": "AI startups are closing funding rounds at record pace and valuations in 2026. AI took 64% of all global venture funding in Q3 2026. raised $102 billion of that",
+      "highlights": [
+        "AI startups are closing funding rounds at record pace and valuations in 2026. AI took 64% of all global venture funding in Q3 2026. raised $102 billion of that"
+      ],
+      "url": "https://www.instagram.com/reel/Dg3S_wwsmro",
+      "source": "instagram.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-13T07:06:51Z"
+    },
+    {
+      "id": "d9a39244d63b",
+      "title": "Back to Back Funding Rounds - The Innovation Attorney - Substack",
+      "summary": "Dec 12, 2026. Back to back funding rounds require a venture funded AI startup to document run rate revenue, option pricing, and acquisition consideration for",
+      "highlights": [
+        "Dec 12, 2026. Back to back funding rounds require a venture funded AI startup to document run rate revenue, option pricing, and acquisition consideration for"
+      ],
+      "url": "https://theinnovationattorney.substack.com/p/back-to-back-funding-rounds",
+      "source": "theinnovationattorney.substack.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-13T07:06:51Z"
+    },
+    {
+      "id": "cbb5882fcd7d",
+      "title": "库库",
+      "summary": "办公 日常 新建任务 团队 专家 · 技能 · 连接器 资料库 知识广场 自动化任务 远程连接 研报 会议助理 项目 对话 专业办公 教育科研 选择项目 AI 专家 AI 工具 内容由AI生成 请核实重要信息",
+      "highlights": [
+        "办公 日常 新建任务 团队 专家 · 技能 · 连接器 资料库 知识广场 自动化任务 远程连接 研报 会议助理 项目 对话 专业办公 教育科研 选择项目 AI 专家 AI 工具 内容由AI生成 请核实重要信息"
+      ],
+      "url": "https://kuku.baidu.com/landing/tscp_doc/c3ef19a30783fbad81f2af218cca2bd2",
+      "source": "kuku.baidu.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-12-13T01:00:00Z"
+    },
+    {
+      "id": "9e375425c5ad",
+      "title": "股权投资市场活跃度回升",
+      "summary": "2026年，中国股权投资市场经历了不平凡的一年。上半年，人工智能（AI）和具身智能领域融资活跃，多家企业相继登陆资本市场；下半年，全球AI算力企业的估值逻辑出现调整。",
+      "highlights": [
+        "2026年，中国股权投资市场经历了不平凡的一年",
+        "上半年，人工智能（AI）和具身智能领域融资活跃，多家企业相继登陆资本市场；下半年，全球AI算力企业的估值逻辑出现调整"
+      ],
+      "url": "https://m.sohu.com/a/1114374591_120702?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-13T22:00:00Z"
+    },
+    {
+      "id": "63d79d48a734",
+      "title": "教育技术研究前沿：从学习分析到生成式AI的实证探索",
+      "summary": "做教育技术方向研究的人，对《Interactive Learning Environments》（交互式学习环境）这本SSCI期刊应该都不陌生。它聚焦的是技术如何真正改变学习过程，而不是停留",
+      "highlights": [
+        "做教育技术方向研究的人，对《Interactive Learning Environments》（交互式学习环境）这本SSCI期刊应该都不陌生",
+        "它聚焦的是技术如何真正改变学习过程，而不是停留"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_31327207/237221",
+      "source": "csdn.net",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-13T04:00:00Z"
+    },
+    {
+      "id": "6a010aa91b13",
+      "title": "2/ According to Crunchbase, VC-backed AI companies acquired 195 AI startups through September 29, 2026 (already 14% more than in all of 2025). Just in Oct & Nov: • @meta acquired Conductor • @google acquired Howie • Sierra acquired Anon • Factory acquired Typedef • Prefect acquired ThruWire Each of these acquisitions added a specific technical capability that the buyer could integrate into a product or use to accelerate its roadmap. That's the type of strategic fit to look for in early-stage.",
+      "summary": "Home New thread Search Messages Activity Profile Insights Log in More Thread 14 views officialmbecker Startups 6h 2/ According to Crunchbase, VC-backed AI companies acquired 195 AI startups through Se...",
+      "highlights": [
+        "Home New thread Search Messages Activity Profile Insights Log in More Thread 14 views officialmbecker Startups 6h 2/ According to Crunchbase, VC-backed AI companies acquired 195 AI startups through September 29, 2026 (already 14% more than in all of 2025). [...] Just in Oct & Nov: • @ meta acquired Conductor • @ google acquired Howie • Sierra acquired Anon • Factory acquired Typedef • Prefect acquired ThruWire Each of these acquisitions added a specific technical capability that the buyer could integrate into a product or use to accelerate its roadmap. That's the type of strategic fit to look for in early-stage. 1 1 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead"
+      ],
+      "url": "https://www.threads.com/@officialmbecker/post/Dg3HLo7CeOl/according-to-crunchbase-vc-backed-ai-companies-acquired-ai-startups-through",
+      "source": "threads.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-12T20:00:18Z"
+    },
+    {
+      "id": "49c904cbabf0",
+      "title": "Corporate Giants Are Spending More Than Ever Buying Startups. What's ...",
+      "summary": "Approximately 56 percent of acquisition spending in 2026 went to AI-focused companies. ... The buying spree, however, has extended well beyond AI, with major",
+      "highlights": [
+        "Approximately 56 percent of acquisition spending in 2026 went to AI-focused companies. ... The buying spree, however, has extended well beyond AI, with major"
+      ],
+      "url": "https://www.inc.com/kevin-haynes/corporate-giants-are-spending-more-than-ever-buying-startups-whats-driving-the-boom/91450903",
+      "source": "inc.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-13T18:00:00Z"
+    },
+    {
+      "id": "cd3069291506",
+      "title": "從前沿科技到研究突破：解鎖你的學術情報力AI、半導體、6G 與機器人 ...",
+      "summary": "從前沿科技到研究突破：解鎖你的學術情報力 AI、半導體、6G 與機器人研究的文獻搜尋攻略 剛進實驗室抓不到關鍵字、寫報告找不到最新文獻、或 是文獻多到無從下手…… 面對",
+      "highlights": [
+        "從前沿科技到研究突破：解鎖你的學術情報力 AI、半導體、6G 與機器人研究的文獻搜尋攻略 剛進實驗室抓不到關鍵字、寫報告找不到最新文獻、或 是文獻多到無從下手…… 面對"
+      ],
+      "url": "https://www.facebook.com/NYCULIB/posts/%E5%BE%9E%E5%89%8D%E6%B2%BF%E7%A7%91%E6%8A%80%E5%88%B0%E7%A0%94%E7%A9%B6%E7%AA%81%E7%A0%B4%E8%A7%A3%E9%8E%96%E4%BD%A0%E7%9A%84%E5%AD%B8%E8%A1%93%E6%83%85%E5%A0%B1%E5%8A%9Bai%E5%8D%8A%E5%B0%8E%E9%AB%946g-%E8%88%87%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%A0%94%E7%A9%B6%E7%9A%84%E6%96%87%E7%8D%BB%E6%90%9C%E5%B0%8B%E6%94%BB%E7%95%A5%E5%89%9B%E9%80%B2%E5%AF%A6%E9%A9%97%E5%AE%A4%E6%8A%93%E4%B8%8D%E5%88%B0%E9%97%9C%E9%8D%B5%E5%AD%97%E5%AF%AB%E5%A0%B1%E5%91%8A%E6%89%BE%E4%B8%8D%E5%88%B0%E6%9C%80%E6%96%B0%E6%96%87%E7%8D%BB%E6%88%96%E6%98%AF%E6%96%87%E7%8D%BB%E5%A4%9A%E5%88%B0%E7%84%A1%E5%BE%9E%E4%B8%8B%E6%89%8B%E9%9D%A2%E5%B0%8D%E5%BF%AB%E9%80%9F%E7%B4%AF%E7%A9%8D%E7%9A%84%E7%A0%94%E7%A9%B6/1602587615245998",
+      "source": "facebook.com",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "9f8b1fa4d812",
+      "title": "传统IPO市场面临压力。急需资金的科技企业正在更多地利用认股权证 ...",
+      "summary": "急需资金的科技企业正在更多地利用认股权证、按市价增发股票以及特殊目的收购公司（SPAC）等方式融资。 人工智能公司Anthropic于11月19日在纳斯达克上市，发行价为83美元，",
+      "highlights": [
+        "急需资金的科技企业正在更多地利用认股权证、按市价增发股票以及特殊目的收购公司（SPAC）等方式融资",
+        "人工智能公司Anthropic于11月19日在纳斯达克上市，发行价为83美元，"
+      ],
+      "url": "https://x.com/CausMoney/status/2127156932184093092",
+      "source": "x.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    },
+    {
+      "id": "d099f7b77843",
+      "title": "ASIC类的专用加速卡在国内算力采购中的占比持续抬升，并已对GPGPU ...",
+      "summary": "国产卡与英伟达之间至少相差2-3代；芯片设计、研发的周期各为2-3年，再叠加工艺路线的绑定测算后，专家判断芯片设计层面的差距约在5-6年。 训练案例的验证：华为135B盘古大",
+      "highlights": [
+        "国产卡与英伟达之间至少相差2-3代；芯片设计、研发的周期各为2-3年，再叠加工艺路线的绑定测算后，专家判断芯片设计层面的差距约在5-6年",
+        "训练案例的验证：华为135B盘古大"
+      ],
+      "url": "https://x.com/freearkshaw/status/2132035713592070215",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-14T02:43:47Z"
+    },
+    {
+      "id": "2abaf4e19f76",
+      "title": "【具身智能机器人应用技术员：把机器人“教”进真实世界（新职·新知㊶ ...",
+      "summary": "... 自动驾驶。 2023年底，蒋泽彬选择回国，加入由宁波市政府与浙江 大学熊蓉教授团队联合共建的浙江人形机器人创新中心 有限公司，与一群同龄人一起，教人形机器人学本领。",
+      "highlights": [
+        "2023年底，蒋泽彬选择回国，加入由宁波市政府与浙江 大学熊蓉教授团队联合共建的浙江人形机器人创新中心 有限公司，与一群同龄人一起，教人形机器人学本领"
+      ],
+      "url": "https://www.facebook.com/Haiwainet/posts/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF%E5%91%98%E6%8A%8A%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%99%E8%BF%9B%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%96%B0%E8%81%8C%E6%96%B0%E7%9F%A5%E3%8A%B6%E5%98%80%E9%9A%8F%E7%9D%80%E6%8C%87%E4%BB%A4%E4%B8%8B%E8%BE%BE%E4%B8%80%E5%8F%B0%E5%8F%8C%E8%87%82%E8%BD%AE%E5%BC%8F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%9D%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%BC%93%E7%BC%93%E4%BC%B8%E5%87%BA%E6%89%8B%E8%87%82%E6%8A%AC%E8%87%82%E6%8C%A5%E5%8A%A8%E6%8E%A2%E5%8F%96%E7%9F%AD%E7%9F%AD%E6%95%B0%E7%A7%92%E5%AE%8C%E6%88%90%E6%8C%A5%E6%89%8B%E5%92%8C%E5%8F%96%E7%89%A9%E4%B8%A4%E4%B8%AA%E5%8A%A8%E4%BD%9C%E8%BF%99%E9%87%8C%E6%98%AF%E4%BD%8D/1591297299703264",
+      "source": "facebook.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    },
+    {
+      "id": "cd3069291506",
+      "title": "從前沿科技到研究突破：解鎖你的學術情報力AI、半導體、6G 與機器人 ...",
+      "summary": "從前沿科技到研究突破：解鎖你的學術情報力 AI、半導體、6G 與機器人研究的文獻搜尋攻略 剛進實驗室抓不到關鍵字、寫報告找不到最新文獻、或 是文獻多到無從下手…… 面對",
+      "highlights": [
+        "從前沿科技到研究突破：解鎖你的學術情報力 AI、半導體、6G 與機器人研究的文獻搜尋攻略 剛進實驗室抓不到關鍵字、寫報告找不到最新文獻、或 是文獻多到無從下手…… 面對"
+      ],
+      "url": "https://www.facebook.com/NYCULIB/posts/%E5%BE%9E%E5%89%8D%E6%B2%BF%E7%A7%91%E6%8A%80%E5%88%B0%E7%A0%94%E7%A9%B6%E7%AA%81%E7%A0%B4%E8%A7%A3%E9%8E%96%E4%BD%A0%E7%9A%84%E5%AD%B8%E8%A1%93%E6%83%85%E5%A0%B1%E5%8A%9Bai%E5%8D%8A%E5%B0%8E%E9%AB%946g-%E8%88%87%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%A0%94%E7%A9%B6%E7%9A%84%E6%96%87%E7%8D%BB%E6%90%9C%E5%B0%8B%E6%94%BB%E7%95%A5%E5%89%9B%E9%80%B2%E5%AF%A6%E9%A9%97%E5%AE%A4%E6%8A%93%E4%B8%8D%E5%88%B0%E9%97%9C%E9%8D%B5%E5%AD%97%E5%AF%AB%E5%A0%B1%E5%91%8A%E6%89%BE%E4%B8%8D%E5%88%B0%E6%9C%80%E6%96%B0%E6%96%87%E7%8D%BB%E6%88%96%E6%98%AF%E6%96%87%E7%8D%BB%E5%A4%9A%E5%88%B0%E7%84%A1%E5%BE%9E%E4%B8%8B%E6%89%8B%E9%9D%A2%E5%B0%8D%E5%BF%AB%E9%80%9F%E7%B4%AF%E7%A9%8D%E7%9A%84%E7%A0%94%E7%A9%B6/1602587615245998",
+      "source": "facebook.com",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    }
+  ],
+  "week": [
+    {
+      "id": "9f8b1fa4d812",
+      "title": "传统IPO市场面临压力。急需资金的科技企业正在更多地利用认股权证 ...",
+      "summary": "急需资金的科技企业正在更多地利用认股权证、按市价增发股票以及特殊目的收购公司（SPAC）等方式融资。 人工智能公司Anthropic于11月19日在纳斯达克上市，发行价为83美元，",
+      "highlights": [
+        "急需资金的科技企业正在更多地利用认股权证、按市价增发股票以及特殊目的收购公司（SPAC）等方式融资",
+        "人工智能公司Anthropic于11月19日在纳斯达克上市，发行价为83美元，"
+      ],
+      "url": "https://x.com/CausMoney/status/2127156932184093092",
+      "source": "x.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    },
+    {
+      "id": "d099f7b77843",
+      "title": "ASIC类的专用加速卡在国内算力采购中的占比持续抬升，并已对GPGPU ...",
+      "summary": "国产卡与英伟达之间至少相差2-3代；芯片设计、研发的周期各为2-3年，再叠加工艺路线的绑定测算后，专家判断芯片设计层面的差距约在5-6年。 训练案例的验证：华为135B盘古大",
+      "highlights": [
+        "国产卡与英伟达之间至少相差2-3代；芯片设计、研发的周期各为2-3年，再叠加工艺路线的绑定测算后，专家判断芯片设计层面的差距约在5-6年",
+        "训练案例的验证：华为135B盘古大"
+      ],
+      "url": "https://x.com/freearkshaw/status/2132035713592070215",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-14T02:43:47Z"
+    },
+    {
+      "id": "2abaf4e19f76",
+      "title": "【具身智能机器人应用技术员：把机器人“教”进真实世界（新职·新知㊶ ...",
+      "summary": "... 自动驾驶。 2023年底，蒋泽彬选择回国，加入由宁波市政府与浙江 大学熊蓉教授团队联合共建的浙江人形机器人创新中心 有限公司，与一群同龄人一起，教人形机器人学本领。",
+      "highlights": [
+        "2023年底，蒋泽彬选择回国，加入由宁波市政府与浙江 大学熊蓉教授团队联合共建的浙江人形机器人创新中心 有限公司，与一群同龄人一起，教人形机器人学本领"
+      ],
+      "url": "https://www.facebook.com/Haiwainet/posts/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF%E5%91%98%E6%8A%8A%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%99%E8%BF%9B%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%96%B0%E8%81%8C%E6%96%B0%E7%9F%A5%E3%8A%B6%E5%98%80%E9%9A%8F%E7%9D%80%E6%8C%87%E4%BB%A4%E4%B8%8B%E8%BE%BE%E4%B8%80%E5%8F%B0%E5%8F%8C%E8%87%82%E8%BD%AE%E5%BC%8F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%9D%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%BC%93%E7%BC%93%E4%BC%B8%E5%87%BA%E6%89%8B%E8%87%82%E6%8A%AC%E8%87%82%E6%8C%A5%E5%8A%A8%E6%8E%A2%E5%8F%96%E7%9F%AD%E7%9F%AD%E6%95%B0%E7%A7%92%E5%AE%8C%E6%88%90%E6%8C%A5%E6%89%8B%E5%92%8C%E5%8F%96%E7%89%A9%E4%B8%A4%E4%B8%AA%E5%8A%A8%E4%BD%9C%E8%BF%99%E9%87%8C%E6%98%AF%E4%BD%8D/1591297299703264",
+      "source": "facebook.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    },
+    {
+      "id": "cd3069291506",
+      "title": "從前沿科技到研究突破：解鎖你的學術情報力AI、半導體、6G 與機器人 ...",
+      "summary": "從前沿科技到研究突破：解鎖你的學術情報力 AI、半導體、6G 與機器人研究的文獻搜尋攻略 剛進實驗室抓不到關鍵字、寫報告找不到最新文獻、或 是文獻多到無從下手…… 面對",
+      "highlights": [
+        "從前沿科技到研究突破：解鎖你的學術情報力 AI、半導體、6G 與機器人研究的文獻搜尋攻略 剛進實驗室抓不到關鍵字、寫報告找不到最新文獻、或 是文獻多到無從下手…… 面對"
+      ],
+      "url": "https://www.facebook.com/NYCULIB/posts/%E5%BE%9E%E5%89%8D%E6%B2%BF%E7%A7%91%E6%8A%80%E5%88%B0%E7%A0%94%E7%A9%B6%E7%AA%81%E7%A0%B4%E8%A7%A3%E9%8E%96%E4%BD%A0%E7%9A%84%E5%AD%B8%E8%A1%93%E6%83%85%E5%A0%B1%E5%8A%9Bai%E5%8D%8A%E5%B0%8E%E9%AB%946g-%E8%88%87%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%A0%94%E7%A9%B6%E7%9A%84%E6%96%87%E7%8D%BB%E6%90%9C%E5%B0%8B%E6%94%BB%E7%95%A5%E5%89%9B%E9%80%B2%E5%AF%A6%E9%A9%97%E5%AE%A4%E6%8A%93%E4%B8%8D%E5%88%B0%E9%97%9C%E9%8D%B5%E5%AD%97%E5%AF%AB%E5%A0%B1%E5%91%8A%E6%89%BE%E4%B8%8D%E5%88%B0%E6%9C%80%E6%96%B0%E6%96%87%E7%8D%BB%E6%88%96%E6%98%AF%E6%96%87%E7%8D%BB%E5%A4%9A%E5%88%B0%E7%84%A1%E5%BE%9E%E4%B8%8B%E6%89%8B%E9%9D%A2%E5%B0%8D%E5%BF%AB%E9%80%9F%E7%B4%AF%E7%A9%8D%E7%9A%84%E7%A0%94%E7%A9%B6/1602587615245998",
+      "source": "facebook.com",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-14T02:44:12Z"
+    }
+  ],
+  "month": [
     {
       "id": "3792f5ccf154",
       "title": "评估生成式 AI 智能体 | Gemini platform | Google Cloud Documentation",
@@ -118,382 +578,6 @@
       "publishedAt": "2026-12-13T07:06:51Z"
     },
     {
-      "id": "2b16fc42eac8",
-      "title": "天数智芯：以自主通用GPU突破，筑牢AI时代全场景算力底座_搜狐网",
-      "summary": "# 天数智芯：以自主通用GPU突破，筑牢AI时代全场景算力底座\n【编者按】作为半导体行业的年度标杆盛会，第八届IC风云榜立足产业技术迭代与国产替代的关键窗口期。本届榜单全新升级，设置70项重磅大奖，覆盖AI、具身智能、智能汽车等八大核心领域，并新增优化多项特色奖项。评委会由百余家半导体投资联盟单位及500+行业CEO组成，获奖名单将在2027半导体投资年会盛典揭晓，全力挖掘产业标杆、树立行业创新典...",
-      "highlights": [
-        "# 天数智芯：以自主通用GPU突破，筑牢AI时代全场景算力底座",
-        "【编者按】作为半导体行业的年度标杆盛会，第八届IC风云榜立足产业技术迭代与国产替代的关键窗口期",
-        "本届榜单全新升级，设置70项重磅大奖，覆盖AI、具身智能、智能汽车等八大核心领域，并新增优化多项特色奖项"
-      ],
-      "url": "https://m.sohu.com/a/1113464802_166680?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-11T15:52:00Z"
-    },
-    {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nID: p4PyTakV77G9\nWebsite: www.openai.com\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 11,730,323 followers\nIndustry: Research Services\nIndustry c...",
-      "highlights": [
-        "ID: p4PyTakV77G9",
-        "Website: www.openai.com",
-        "Headquarters: San Francisco, CA, United States"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-11T22:30:40Z"
-    },
-    {
-      "id": "d92c1ae2ca2a",
-      "title": "AI智能体五级能力演进：从指令响应到自主协作的工程化路径 - CSDN",
-      "summary": "# AI智能体五级能力演进：从指令响应到自主协作的工程化路径\n## 1. 这不是又一个“AI聊天框”，而是一套正在接管真实任务的数字劳动力系统\n你有没有发现，最近打开某个办公工具、客服页面，甚至家里的智能设备，对话框里蹦出来的回复越来越“不像机器人”？它不再只是复述知识库条目，而是会主动问你“需要我帮你把这份合同条款整理成对比表格吗”，会盯着你上传的三张发票自动核对金额与税号，会在你写到一半的周报...",
-      "highlights": [
-        "# AI智能体五级能力演进：从指令响应到自主协作的工程化路径",
-        "## 1. 这不是又一个“AI聊天框”，而是一套正在接管真实任务的数字劳动力系统",
-        "你有没有发现，最近打开某个办公工具、客服页面，甚至家里的智能设备，对话框里蹦出来的回复越来越“不像机器人”"
-      ],
-      "url": "https://www.csdn.net/detail/weixin_29061041/229680",
-      "source": "csdn.net",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-11T12:00:00Z"
-    },
-    {
-      "id": "93d02f5a0df1",
-      "title": "Tech news: Digits touts SMB ledger AI agent harness - Accounting Today",
-      "summary": "# Tech news: Digits touts SMB ledger AI agent harness. AI-driven ledger solutions provider Digits launched digits [sic], ledger-harnessed accounting agents for SMBs built into its Agentic General Ledg...",
-      "highlights": [
-        "# Tech news: Digits touts SMB ledger AI agent harness. AI-driven ledger solutions provider Digits launched digits [sic], ledger-harnessed accounting agents for SMBs built into its Agentic General Ledger that take on accounting work and answer questions about clients’ books while accountants approve and sign off. Digits AGL remains open to other agents through the Digits API and MCP, so firms can build their own agent workflows on that foundation. Ernst & Young rolled out a next-generation AI-powered platform, OneEdge; Aiwork releases its Luca accounting platform; Zeni releases agents for accounting firms; Bill adds new travel features; Updraft rebrands to Quarby; and other news from the world of accounting technology. Plus, Digits introduces Budgets; RightRev announces new agents, AI trust model; and other accounting tech news and updates. Plus, Optro unveils agents for audit, compliance, third-party risk and AI governance teams; Digits launches Write MCP; and other accounting tech news and updates."
-      ],
-      "url": "https://www.accountingtoday.com/news/tech-news-digits-touts-smb-ledger-ai-agent-harness",
-      "source": "accountingtoday.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-11T16:29:42Z"
-    },
-    {
-      "id": "b2cbaa4ccefd",
-      "title": "Meta To Ban Third-Party AI Agents From WhatsApp Business API 12/14/2026 - MediaPost",
-      "summary": "Subscribe today to gain access to every *Research Intelligencer* article we publish as well as the exclusive daily newsletter, full access to *The MediaPost Cases*, first-look research and daily insig...",
-      "highlights": [
-        "Subscribe today to gain access to every *Research Intelligencer* article we publish as well as the exclusive daily newsletter, full access to *The MediaPost Cases*, first-look research and daily insights from Joe Mandese, Editor in Chief. # Meta To Ban Third-Party AI Agents From WhatsApp Business API. intelligence (AI) agents, Meta has decided to officially ban outside agents from accessing its popular messaging app WhatsApp in the U.S. and other markets, despite regulatory concerns. Meta confirmed that along with Instinct, it will ban all general-purpose AI assistants from the WhatsApp. Business API by Dec. 14. The move to ban outside AI assistants from WhatsApp comes as the tech giant works to expand access to its own Muse agent to social-media users, consumers and. Since its initial U.S. launch of Muse in September, Meta has positioned the AI agent as the next pillar of its AI business strategy, integrating the agent into Instagram and."
-      ],
-      "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
-      "source": "mediapost.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-11T19:29:13Z"
-    },
-    {
-      "id": "e5e31105c96d",
-      "title": "Meta Will Start Blocking AI Agents From WhatsApp - CNET",
-      "summary": "# Meta Will Start Blocking AI Agents From WhatsApp. Agent apps like Instinct are already moving to other platforms. Dashia is the consumer insights editor for CNET. If you’re using AI agents on WhatsA...",
-      "highlights": [
-        "# Meta Will Start Blocking AI Agents From WhatsApp. Agent apps like Instinct are already moving to other platforms. Dashia is the consumer insights editor for CNET. If you’re using AI agents on WhatsApp to help handle tasks like dinner reservations, flights and paying monthly bills, you’ll have to find a new way starting Monday, Dec. 14. That’s when Meta will block AI agents from accessing WhatsApp, including Meta’s own, Muse. AI agents have grown increasingly popular in recent months, with the launch of Muse, OpenAI’s Dots and more. While some of these agents have their own apps, others operate within messaging tools like WhatsApp — you just text the agent, essentially, to have it do stuff. Now Meta is putting a stop to those, at least on WhatsApp. Some third-party AI agents are charting their own paths forward without Meta’s messaging platform. Dashia is the consumer insights editor for CNET.… Read full bio. * Meta Will Start Blocking AI Agents From WhatsApp."
-      ],
-      "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
-      "source": "cnet.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-11T22:27:31Z"
-    },
-    {
-      "id": "ed91d2a22a35",
-      "title": "A new study finds that OpenAI, Google, and Anthropic rely on a small group of ...",
-      "summary": "A new study finds that OpenAI, Google, and Anthropic rely on a small group of shared data suppliers, raising concerns about diversity in AI training.",
-      "highlights": [
-        "A new study finds that OpenAI, Google, and Anthropic rely on a small group of shared data suppliers, raising concerns about diversity in AI training."
-      ],
-      "url": "https://www.instagram.com/reel/Dg2ekxGi-DL",
-      "source": "instagram.com",
-      "category": "行业话题",
-      "importance": 4,
-      "publishedAt": "2026-12-13T07:06:51Z"
-    },
-    {
-      "id": "d309d1010cd8",
-      "title": "使用AI 智能体和管道自动化3D 数据准备",
-      "summary": "使用Unity Asset Transformer、Asset Manager 和管道自动化实现3D 数据准备的四个AI Agent 工作流程。无需专家。",
-      "highlights": [
-        "使用Unity Asset Transformer、Asset Manager 和管道自动化实现3D 数据准备的四个AI Agent 工作流程"
-      ],
-      "url": "https://unity.com/cn/blog/automate-3d-data-prep-ai-agents-and-pipelines",
-      "source": "unity.com",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-11T17:00:00Z"
-    },
-    {
-      "id": "73f6b8c8e8a6",
-      "title": "IPO - 最新IPO实时滚动快讯，聚合所有IPO相关热门新闻快讯",
-      "summary": "最近关于DeepSeek拟以约2500亿美元（约合1.67万亿元人民币）估值冲刺科创板IPO的消息传开后，不少人第一反应是：一家成立才几年的AI公司，估值就要超过阿里，这里面是不是",
-      "highlights": [
-        "最近关于DeepSeek拟以约2500亿美元（约合1.67万亿元人民币）估值冲刺科创板IPO的消息传开后，不少人第一反应是：一家成立才几年的AI公司，估值就要超过阿里，这里面是不是"
-      ],
-      "url": "https://tags.sina.com.cn/finance_ipo",
-      "source": "tags.sina.com.cn",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-11T21:00:00Z"
-    },
-    {
-      "id": "50473b481b2e",
-      "title": "科创金融卡在哪？专家认为退出不能依赖IPO，建议并购重组与S基金接棒_搜狐网",
-      "summary": "# 科创金融卡在哪？专家认为退出不能依赖IPO，建议并购重组与S基金接棒\n本报（chinatimes.net.cn）记者付乐 北京报道\n\n“我国以银行为主的间接融资体制，与科创企业轻资产、长周期的特征存在结构性错配，早期科创企业获得的支持仍然有限。可从完善风险定价、发展耐心资本、分散风险、推进并购整合入手。”日前，在北京举办的第十一届新金融论坛上，上海财经大学滴水湖高级金融学院执行院长陈选娟对《华...",
-      "highlights": [
-        "专家认为退出不能依赖IPO，建议并购重组与S基金接棒",
-        "本报（chinatimes.net.cn）记者付乐 北京报道",
-        "“我国以银行为主的间接融资体制，与科创企业轻资产、长周期的特征存在结构性错配，早期科创企业获得的支持仍然有限"
-      ],
-      "url": "https://m.sohu.com/a/1113335045_116062?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-11T11:30:00Z"
-    },
-    {
-      "id": "46a3cc1a2514",
-      "title": "AI 测试Agent 与自动化平台",
-      "summary": "TestSprite 是一个独立的智能体，自己记录着你的产品应该怎样。它在运行中的应用上测试前端和后端，而测试的预期只有在你批准后才会改变，所以失败的检查不可能被悄悄改写",
-      "highlights": [
-        "TestSprite 是一个独立的智能体，自己记录着你的产品应该怎样",
-        "它在运行中的应用上测试前端和后端，而测试的预期只有在你批准后才会改变，所以失败的检查不可能被悄悄改写"
-      ],
-      "url": "https://www.testsprite.com/zh",
-      "source": "testsprite.com",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-11T12:00:00Z"
-    },
-    {
-      "id": "8fe64c468da9",
-      "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-      "summary": "Want to keep track of the largest startup funding deals in 2026 with our curated list of $100 million-plus venture deals to U.S.-based companies? Check out The Crunchbase Megadeals Board.\n\nThis is a w...",
-      "highlights": [
-        "Want to keep track of the largest startup funding deals in 2026 with our curated list of $100 million-plus venture deals to U.S.-based companies? Check out The Crunchbase Megadeals Board.",
-        "This is a weekly feature that runs down the week’s Top 10 announced funding rounds in the U.S. Check out last week’s biggest funding deal roundup here. [...]",
-        "3. Exa, $500M, data tools: Exa, a startup that puts together indexes of public and proprietary data organized for AI agents, closed on $500 million in Series D funding led by Menlo Ventures. The round reportedly set a $7 billion valuation for the San Francisco-based startup. [...]"
-      ],
-      "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca",
-      "source": "news.crunchbase.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-11T18:58:13Z"
-    },
-    {
-      "id": "ba01d82d1f59",
-      "title": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
-      "summary": "# Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup\n- Advanced Micro Devices (NasdaqGS:AMD) agreed to acquire Fei-Fei Li's AI startup World Labs for US$8.2b.\n- The transa...",
-      "highlights": [
-        "# Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
-        "- Advanced Micro Devices (NasdaqGS:AMD) agreed to acquire Fei-Fei Li's AI startup World Labs for US$8.2b.",
-        "- The transaction brings World Labs' research team and AI platform under AMD, aligning with the chipmaker's push into artificial intelligence technology. [...]"
-      ],
-      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html",
-      "source": "finance.yahoo.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-11T20:20:19Z"
-    },
-    {
-      "id": "1e558a0cfcd6",
-      "title": "China Telecom (Macau) taps power of U6GHz - Developing Telecoms",
-      "summary": "## China Telecom (Macau) taps power of U6GHz. China Telecom (Macau) enhanced its 5G network and AI portfolio, commercially deploying Upper 6GHz (U6G) technology and officially launching its TeleAgent,...",
-      "highlights": [
-        "## China Telecom (Macau) taps power of U6GHz. China Telecom (Macau) enhanced its 5G network and AI portfolio, commercially deploying Upper 6GHz (U6G) technology and officially launching its TeleAgent, its group's self-developed AI agent, in the territory. At the AI Manufacturing and Electronics (AIE) exhibition in Macau in early December, it showcased U6GHz VitaAAU at its booth. The operator aims to attract both retail and enterprise customers to the AI subscription service while continuously developing other AI application scenarios, with the U6GHz band providing new capacity to support mobile AI applications. The operator highlighted the U6GHz deployment represents more than a standard network upgrade by a single operator, arguing it demonstrates how, with Huawei’s VitaAAU, U6GHz can work alongside existing bands, such as the C-band, as a hotspot capacity layer. Huawei recently unveiled a next-generation antenna system for the U6GHz band designed to boost network capacity as well as match the coverage of existing C-band assets, providing support for operators to deploy ultra-high bandwidth spectrum."
-      ],
-      "url": "https://developingtelecoms.com/telecom-business/operator-news/21268-china-telecom-macau-taps-power-of-u6ghz.html",
-      "source": "developingtelecoms.com",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-11T14:52:20Z"
-    },
-    {
-      "id": "3e31c08f5fec",
-      "title": "Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway - ADWEEK",
-      "summary": "# Meta Is Spending Big to Market Muse. ## Meta has dedicated nearly half of its Q4 advertising budget so far to promote the personal AI agent as seeks to maintain early momentum. * Meta spent 41% of i...",
-      "highlights": [
-        "# Meta Is Spending Big to Market Muse. ## Meta has dedicated nearly half of its Q4 advertising budget so far to promote the personal AI agent as seeks to maintain early momentum. * Meta spent 41% of its ad budget on Muse in Q4. * Why consumer trust is the biggest barrier to Muse's international expansion. Subscribers get the full story and full key takeaways. * Meta's Muse dropped from 163% weekly growth at launch to under 1% by week 13, despite major ad investments. * About 70% of Muse's 35 million global downloads come from North America, with international markets ramping up far more slowly than the U.S. Growth of Meta’s personal AI agent Muse is slowing just three months after its explosion onto the market. Weekly growth of daily active users fell from 163% in the product’s second week to under 1% by week 13, according to new data from market intelligence firm Sensor Tower."
-      ],
-      "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
-      "source": "adweek.com",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-11T21:31:03Z"
-    },
-    {
-      "id": "ffc95c0cb1f1",
-      "title": "Brandon Andrews on Facebook: \"December AI funding tops $6 billion in six days. Two deals dominate. AI Funding's December roundup c…\"",
-      "summary": "# Brandon Andrews on Facebook: \"December AI funding tops $6 billion in six days. Two deals dominate. AI Funding's December roundup c…\"\n\nDecember AI funding tops $6 billion in six days. Two deals domin...",
-      "highlights": [
-        "# Brandon Andrews on Facebook: \"December AI funding tops $6 billion in six days. Two deals dominate. AI Funding's December roundup c…\"",
-        "December AI funding tops $6 billion in six days. Two deals dominate.",
-        "AI Funding's December roundup counts 31 deals and $6.0B in dollar rounds so far, led by Cognition at $3.0B and Discovery Loop at $1.2B, with a $40M median round. Enterprise AI and infrastructure take most of the dollars. [...] The ecosystem signal: capital is shifting from frontier models alone to agents and the hyperscaler infrastructure that runs them. For founders and everyday users, that means tools get cheaper and more embedded, while concentration risk grows."
-      ],
-      "url": "https://www.facebook.com/Mr.BrandonAndrews/posts/december-ai-funding-tops-6-billion-in-six-days-two-deals-dominateai-fundings-dec/1749792973725595",
-      "source": "facebook.com",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-12-12T00:00:06Z"
-    },
-    {
-      "id": "38e37ef89464",
-      "title": "超维动力CEO喻杰：具身智能将迎来洗牌，2028年通用人形机器人或迎爆发期_搜狐网",
-      "summary": "# 超维动力CEO喻杰：具身智能将迎来洗牌，2028年通用人形机器人或迎爆发期\n经历了资本密集涌入、技术路线百花齐放的一年，具身智能产业即将迎来商业化能力的检验。\n\n12月10日至11日，第七届中国机器人行业年会在杭州举行。超维动力CEO喻杰在接受财闻等媒体采访时表示，随着机器人企业陆续进入真实应用场景，过去行业“难以证伪”的问题正在得到缓解，投资机构也开始更加关注企业的工程能力和商业化进展。\n\n...",
-      "highlights": [
-        "# 超维动力CEO喻杰：具身智能将迎来洗牌，2028年通用人形机器人或迎爆发期",
-        "经历了资本密集涌入、技术路线百花齐放的一年，具身智能产业即将迎来商业化能力的检验",
-        "12月10日至11日，第七届中国机器人行业年会在杭州举行"
-      ],
-      "url": "https://m.sohu.com/a/1113492394_121157270?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "具身智能",
-      "importance": 2,
-      "publishedAt": "2026-12-11T08:00:00Z"
-    },
-    {
-      "id": "729ebae4a379",
-      "title": "Anthropic研究人員發表工作論文《遞歸式自我改進與AI進步的速度》",
-      "summary": "當地時間12月10日，Anthropic研究人員發表工作論文《遞歸式自我改進與AI進步的速度》，試圖解釋這種加速可能如何發生。 論文估算，在不採取額外減速措施的情境下，",
-      "highlights": [
-        "當地時間12月10日，Anthropic研究人員發表工作論文《遞歸式自我改進與AI進步的速度》，試圖解釋這種加速可能如何發生",
-        "論文估算，在不採取額外減速措施的情境下，"
-      ],
-      "url": "https://www.threads.com/@wang_sosa/post/Dgz2xXFEm3X/%E7%95%B6%E5%9C%B0%E6%99%82%E9%96%9312%E6%9C%8810%E6%97%A5anthropic%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%93%A1%E7%99%BC%E8%A1%A8%E5%B7%A5%E4%BD%9C%E8%AB%96%E6%96%87%E9%81%9E%E6%AD%B8%E5%BC%8F%E8%87%AA%E6%88%91%E6%94%B9%E9%80%B2%E8%88%87ai%E9%80%B2%E6%AD%A5%E7%9A%84%E9%80%9F%E5%BA%A6%E8%A9%A6%E5%9C%96%E8%A7%A3%E9%87%8B%E9%80%99%E7%A8%AE%E5%8A%A0%E9%80%9F%E5%8F%AF%E8%83%BD%E5%A6%82%E4%BD%95%E7%99%BC%E7%94%9F-%E8%AB%96%E6%96%87%E4%BC%B0%E7%AE%97%E5%9C%A8%E4%B8%8D%E6%8E%A1%E5%8F%96%E9%A1%8D%E5%A4%96%E6%B8%9B%E9%80%9F%E6%8E%AA%E6%96%BD%E7%9A%84%E6%83%85%E5%A2%83%E4%B8%8B%E7%B4%8469",
-      "source": "threads.com",
-      "category": "前沿理论",
-      "importance": 2,
-      "publishedAt": "2026-12-11T22:30:40Z"
-    },
-    {
-      "id": "a5cf9e02d0e8",
-      "title": "AI科研赋能计划：构建学术研究智能新范式 - Baidu AI Cloud",
-      "summary": "通过将前沿AI技术与学术研究深度融合，不仅提升个体研究效率，更推动整个科研生态向数据驱动、智能协同的方向演进。未来随着多模态大模型与专用加速硬件的成熟，学术",
-      "highlights": [
-        "通过将前沿AI技术与学术研究深度融合，不仅提升个体研究效率，更推动整个科研生态向数据驱动、智能协同的方向演进",
-        "未来随着多模态大模型与专用加速硬件的成熟，学术"
-      ],
-      "url": "https://intl.cloud.baidu.com/zh/article/9164003",
-      "source": "intl.cloud.baidu.com",
-      "category": "模型发布",
-      "importance": 2,
-      "publishedAt": "2026-12-11T10:00:00Z"
-    },
-    {
-      "id": "923a4d3147c8",
-      "title": "SpaceX Cursor Acquisition: Price History, Opportunities and Risks",
-      "summary": "SpaceX (NASDAQ: SPCX) acquired Anysphere, the company behind the AI coding tool, in a $60 billion stock-based transaction that closed on Aug. 14, 2026.",
-      "highlights": [
-        "SpaceX (NASDAQ: SPCX) acquired Anysphere, the company behind the AI coding tool, in a $60 billion stock-based transaction that closed on Aug. 14, 2026."
-      ],
-      "url": "https://smartasset.com/investing/spacex-cursor-acquisition",
-      "source": "smartasset.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-12T03:00:00Z"
-    },
-    {
-      "id": "1289afc678ab",
-      "title": "话题-股吧话题-东方财富网股吧",
-      "summary": "东方财富网 移动客户端 天天基金网 东方财富证券 东方财富期货 choice数据 股吧 | 股吧首页 基金吧 话题 问董秘 人气榜 您好，欢迎来股吧！ 登录/注册",
-      "highlights": [
-        "东方财富网 移动客户端 天天基金网 东方财富证券 东方财富期货 choice数据 股吧 | 股吧首页 基金吧 话题 问董秘 人气榜 您好，欢迎来股吧"
-      ],
-      "url": "https://gubatopic.eastmoney.com/topic_v3.html?htid=12348",
-      "source": "gubatopic.eastmoney.com",
-      "category": "行业话题",
-      "importance": 2,
-      "publishedAt": "2026-12-11T10:00:00Z"
-    },
-    {
-      "id": "46f42463d69b",
-      "title": "Tata Consultancy Services Unveils TCS Payer Competitive Intelligence - - HIT Consultant",
-      "summary": "* Tata Consultancy Services (TCS) unveiled TCS Payer Competitive Intelligence, an agentic AI capability demonstrator built with AWS, at AWS re:Invent 2026 in Las Vegas. * Built with auto-scaling for A...",
-      "highlights": [
-        "* Tata Consultancy Services (TCS) unveiled TCS Payer Competitive Intelligence, an agentic AI capability demonstrator built with AWS, at AWS re:Invent 2026 in Las Vegas. * Built with auto-scaling for AEP demand spikes, continuous market-signal ingestion, HIPAA-ready enterprise security, and a multi-agent coordination model, outputs include source citations, confidence scores, cross-agent validation, analyst review, and audit trails. #### **Source Citations, Cross-Agent Validation, and Audit Trails**. To meet health plan executive and actuarial governance standards, every generated landscape summary, executive brief, or bid scenario embeds granular source citations, confidence scores, cross-agent validation checks, analyst review workflows, and immutable audit trails—allowing strategy and actuarial leaders to trace every benchmark directly back to primary CMS or market records before making product decisions. By bringing agentic AI into competitive intelligence, we are enabling payer teams to spend less time assembling information and more time applying their expertise to the decisions that shape their business and the members they serve.”."
-      ],
-      "url": "https://hitconsultant.net/2026/12/11/tcs-unveils-payer-competitive-intelligence-agentic-ai-aws-reinvent-2026/",
-      "source": "hitconsultant.net",
-      "category": "产品进展",
-      "importance": 2,
-      "publishedAt": "2026-12-11T14:00:00Z"
-    }
-  ],
-  "today": [
-    {
-      "id": "24cda112684d",
-      "title": "Google’s Gemini Challenges Anthropic and OpenAI, Nuro Targets 2027 Robotaxi Launch",
-      "summary": "# Google’s Gemini Challenges Anthropic and OpenAI, Nuro Targets 2027 Robotaxi Launch\nThe Information’s Google Reporter Ryan Barwick talks with TITV Host Akash Pasricha about Gemini 4’s growing enterpr...",
-      "highlights": [
-        "# Google’s Gemini Challenges Anthropic and OpenAI, Nuro Targets 2027 Robotaxi Launch",
-        "The Information’s Google Reporter Ryan Barwick talks with TITV Host Akash Pasricha about Gemini 4’s growing enterprise adoption and Google’s competition with Anthropic and OpenAI. We also talk with The Information Pro’s Head of Research Eric Bellomo about the latest AI Inflection Index findings and Nuro Co-Founder and Co-CEO Dave Ferguson about its robotaxi rollout with Uber and Lucid. [...] Lastly, Zo Founder and CEO Rob Cheung discusses its $20 million Series A and cloud infrastructure for autonomous software.",
-        "Articles discussed in today’s show:"
-      ],
-      "url": "https://www.youtube.com/watch?v=9j94YdkzsEc",
-      "source": "youtube.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-13T07:06:51Z"
-    },
-    {
-      "id": "ed91d2a22a35",
-      "title": "A new study finds that OpenAI, Google, and Anthropic rely on a small group of ...",
-      "summary": "A new study finds that OpenAI, Google, and Anthropic rely on a small group of shared data suppliers, raising concerns about diversity in AI training.",
-      "highlights": [
-        "A new study finds that OpenAI, Google, and Anthropic rely on a small group of shared data suppliers, raising concerns about diversity in AI training."
-      ],
-      "url": "https://www.instagram.com/reel/Dg2ekxGi-DL",
-      "source": "instagram.com",
-      "category": "行业话题",
-      "importance": 4,
-      "publishedAt": "2026-12-13T07:06:51Z"
-    },
-    {
-      "id": "1a40b4ec0bd1",
-      "title": "Agentic AI Systems - Nature",
-      "summary": "# Agentic AI Systems. Agentic systems mark a shift from models that merely respond to prompts toward systems that act: they perceive, decide, plan, remember, and adapt over time. In current times, AI ...",
-      "highlights": [
-        "# Agentic AI Systems. Agentic systems mark a shift from models that merely respond to prompts toward systems that act: they perceive, decide, plan, remember, and adapt over time. In current times, AI systems move from controlled benchmarks into open-ended, real-world environments, in the fields of robotics, but also systems build with Large Language models to enable reasoning and planning. With this cross-journal Collection, the editors at *Nature Communications* and *Communications AI & Computing* invite manuscripts that highlight advances in the design, evaluation, and real-world deployment of autonomous, goal-directed AI systems. *Nature Communications* and *Communications AI & Computing* will consider original Articles, Reviews and Perspectives. To submit, see the participating journals."
-      ],
-      "url": "https://www.nature.com/collections/gaejiiicah/participating-journals",
-      "source": "nature.com",
-      "category": "具身智能",
-      "importance": 2,
-      "publishedAt": "2026-12-13T00:00:00Z"
-    },
-    {
-      "id": "f03229c00075",
-      "title": "Venture capital is entering a period of recalibration as concentrated bets ...",
-      "summary": "AI startups are closing funding rounds at record pace and valuations in 2026. AI took 64% of all global venture funding in Q3 2026. raised $102 billion of that",
-      "highlights": [
-        "AI startups are closing funding rounds at record pace and valuations in 2026. AI took 64% of all global venture funding in Q3 2026. raised $102 billion of that"
-      ],
-      "url": "https://www.instagram.com/reel/Dg3S_wwsmro",
-      "source": "instagram.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-13T07:06:51Z"
-    },
-    {
-      "id": "d9a39244d63b",
-      "title": "Back to Back Funding Rounds - The Innovation Attorney - Substack",
-      "summary": "Dec 12, 2026. Back to back funding rounds require a venture funded AI startup to document run rate revenue, option pricing, and acquisition consideration for",
-      "highlights": [
-        "Dec 12, 2026. Back to back funding rounds require a venture funded AI startup to document run rate revenue, option pricing, and acquisition consideration for"
-      ],
-      "url": "https://theinnovationattorney.substack.com/p/back-to-back-funding-rounds",
-      "source": "theinnovationattorney.substack.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-13T07:06:51Z"
-    }
-  ],
-  "week": [
-    {
       "id": "77f9e59b407f",
       "title": "8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁-36氪",
       "summary": "*   直播 \n*   视频 \n*   专题 \n*   活动 \n*   广东\n*   浙江\n*   四川\n*   安徽\n*   江苏\n搜索\n\n项目推荐\n\n我要入驻\n\n城市合作\n\n# 8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁\n\n8点1氪_·_ 2026年12月10日 19:19\n\n如果DeepSeek能够实现这一目标估值，那么该公...",
@@ -520,347 +604,6 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-11T04:51:14Z"
-    },
-    {
-      "id": "a7820b59e6d7",
-      "title": "Why Big Tech could wipe out today's hottest AI startups - TheStreet",
-      "summary": "Few investment themes in recent years have generated as much excitement on Wall Street as artificial intelligence (AI), prompting venture capital firms to pour billions into startups developing the te...",
-      "highlights": [
-        "Few investment themes in recent years have generated as much excitement on Wall Street as artificial intelligence (AI), prompting venture capital firms to pour billions into startups developing the technology.",
-        "Global venture funding reached $159 billion in the third quarter (Q3) of 2026, a 53% jump from the same period in 2025, Crunchbase reported. [...]",
-        "# A record $102 billion flows to AI startups, but a big share goes to a select few"
-      ],
-      "url": "https://www.thestreet.com/investing/ai-startups-venture-capital-big-tech-wipeout",
-      "source": "thestreet.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-10T20:33:00Z"
-    },
-    {
-      "id": "c94e5bf40098",
-      "title": "国产算力突围：性价比追平后 开始“考验战术” _ 东方财富网",
-      "summary": "AI正在走向人类认知的边缘，用马斯克的话来说，人类已经进入AI奇点时代。这一切的燃料是算力。GPU（图形处理器）被视为AI竞赛中军火一样的战略物资。而作为近年最积极游说美国政府放宽芯片出口管制的科技巨头，英伟达的态度正在变化。这对国产大模型来说，意味着优质算力的缺口可能进一步扩大。\n\n供需的巨大落差催促国产算力走向主舞台。有消息称，字节跳动、腾讯、阿里巴巴等国内头部大厂正将数百亿元原本用于采购英伟...",
-      "highlights": [
-        "AI正在走向人类认知的边缘，用马斯克的话来说，人类已经进入AI奇点时代",
-        "GPU（图形处理器）被视为AI竞赛中军火一样的战略物资",
-        "而作为近年最积极游说美国政府放宽芯片出口管制的科技巨头，英伟达的态度正在变化"
-      ],
-      "url": "https://emwap.eastmoney.com/a/202612103952642463.html",
-      "source": "emwap.eastmoney.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-10T14:00:00Z"
-    },
-    {
-      "id": "356d20daa43d",
-      "title": "Nscale考虑出售旗舰数据中心，IPO计划受阻后急需融资 提供者 Investing.com",
-      "summary": "Investing.com - 据《金融时报》周四报道，英国人工智能基础设施初创公司Nscale正考虑出售其位于西弗吉尼亚州的旗舰数据中心，此举源于该公司350亿美元IPO计划遭遇延迟，公司正竭力筹集资金。\n\n据《金融时报》援引知情人士透露，Nscale董事会预计本周将就出售占地2,250英亩的Monarch计算园区（Monarch Compute Campus）一事展开讨论，此举为多项融资方案之...",
-      "highlights": [
-        "Investing.com - 据《金融时报》周四报道，英国人工智能基础设施初创公司Nscale正考虑出售其位于西弗吉尼亚州的旗舰数据中心，此举源于该公司350亿美元IPO计划遭遇延迟，公司正竭力筹集资金",
-        "据《金融时报》援引知情人士透露，Nscale董事会预计本周将就出售占地2,250英亩的Monarch计算园区（Monarch Compute Campus）一事展开讨论，此举为多项融资方案之一",
-        "出售该园区将是最后手段"
-      ],
-      "url": "https://cn.investing.com/news/stock-market-news/article-3709611",
-      "source": "cn.investing.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-10T19:45:13Z"
-    },
-    {
-      "id": "e041bc4a6c00",
-      "title": "AI model releases 2026: a tracker of every launch we have covered · Silicon AI News",
-      "summary": "# AI model releases 2026\n## September 2026\n1. GPT-6.1 SolOpenAIReleasedFrontier\nAn upgrade to GPT-6 Sol. OpenAI says it nearly matches GPT-6 Astra on coding, computer use and office work at a fifth of...",
-      "highlights": [
-        "# AI model releases 2026",
-        "## September 2026",
-        "1. GPT-6.1 SolOpenAIReleasedFrontier"
-      ],
-      "url": "https://siliconainews.com/tracker/ai-model-releases",
-      "source": "siliconainews.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-11T00:00:00Z"
-    },
-    {
-      "id": "2d682cd3982d",
-      "title": "LLM Updates (December 2026) - AI Model Releases & Provider ...",
-      "summary": "In the last 30 days alone, 42 new models were added from 20 providers. On average, multiple new models launch every week across providers like OpenAI, Anthropic, Google, DeepSeek, Meta, and Mistral.",
-      "highlights": [
-        "In the last 30 days alone, 42 new models were added from 20 providers. On average, multiple new models launch every week across providers like OpenAI, Anthropic, Google, DeepSeek, Meta, and Mistral."
-      ],
-      "url": "https://lmmarketcap.com/llm-updates",
-      "source": "lmmarketcap.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-11T00:00:00Z"
-    },
-    {
-      "id": "3792f5ccf154",
-      "title": "评估生成式 AI 智能体 | Gemini platform | Google Cloud Documentation",
-      "summary": "构建并评估生成式 AI 模型后，您便可以使用该模型构建智能体，例如聊天机器人。借助 Gen AI Evaluation Service，您可以衡量该智能体在您的应用场景中完成任务和实现目标的能力。\n\n## 概览\n\n您可以通过以下方式评估智能体：\n- 最终回答评估：评估智能体的最终输出（无论该智能体是否实现了其目标）。\n- 轨迹评估：评估代理为生成最终回答而采取的路径（工具调用序列）。\n借助 Gen...",
-      "highlights": [
-        "构建并评估生成式 AI 模型后，您便可以使用该模型构建智能体，例如聊天机器人",
-        "借助 Gen AI Evaluation Service，您可以衡量该智能体在您的应用场景中完成任务和实现目标的能力",
-        "您可以通过以下方式评估智能体："
-      ],
-      "url": "https://docs.cloud.google.com/gemini/platform/models/evaluation/agents?hl=zh-cn",
-      "source": "docs.cloud.google.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-11T22:00:00Z"
-    },
-    {
-      "id": "c212a6e2c73f",
-      "title": "英伟达机器人布局：从GPU到具身智能的转型之路 - CSDN",
-      "summary": "# 英伟达机器人布局：从GPU到具身智能的转型之路\n## 1. 从芯片到具身智能：英伟达的下一张牌\n过去两年，AI行业的聚光灯几乎都打在GPU上。大模型训练、推理、微调，每一轮融资故事都绕不开算力。英伟达凭借数据中心业务的爆发，市值一度登顶全球，H系列、A系列芯片成为稀缺资源，甚至出现“一卡难求”的局面。但如果你只盯着财报里的数据中心营收，可能会忽略一个正在发生的转向——英伟达正在把触角从“给AI...",
-      "highlights": [
-        "# 英伟达机器人布局：从GPU到具身智能的转型之路",
-        "## 1. 从芯片到具身智能：英伟达的下一张牌",
-        "过去两年，AI行业的聚光灯几乎都打在GPU上"
-      ],
-      "url": "https://www.csdn.net/detail/weixin_32487557/229421",
-      "source": "csdn.net",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-11T13:00:00Z"
-    },
-    {
-      "id": "3163be490354",
-      "title": "爱可可AI前沿推介(12.11) - 知乎",
-      "summary": "# 爱可可AI前沿推介(12.11)\n## 1、\\[AI] Proof or Hack? Hacks are Contagious, Intelligence is Less So\n主旨： 解决超人类 AI 时代“人类与自动化裁判都无法可靠甄别复杂 AI 产出究竟是科学突破还是隐蔽作弊”的评估鸿沟难题。为此，论文提出通过测量候选解在多样化无关任务上的可迁移后果（D2 测试）以及在多智能体蜂群中的传...",
-      "highlights": [
-        "# 爱可可AI前沿推介(12.11)",
-        "## 1、\\[AI] Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-        "主旨： 解决超人类 AI 时代“人类与自动化裁判都无法可靠甄别复杂 AI 产出究竟是科学突破还是隐蔽作弊”的评估鸿沟难题"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2114598370316768668",
-      "source": "zhuanlan.zhihu.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-10T21:53:15Z"
-    },
-    {
-      "id": "6609dca39da5",
-      "title": "创业邦 - 关注创新经济及其推动者",
-      "summary": "公众号矩阵\n\n创业邦\n\n帮助创业者成功\n\n快鲤鱼\n\n发现最前沿的创新公司\n\n毒舌科技\n\n「毒」立思考的科技媒体\n\n创业邦学园\n\n创业者一站式成长平台\n- 中际旭创背后的公司，刚刚上市了！投资人爆赚70倍\n- 卖饺子年入28亿元，这个湖南人今天敲钟了\n- \n- 给大模型卖Token，撑起2000亿估值\n- 一束光，等了六十年：照见AI浪潮下的机遇、狂热与生死局丨光子产业系列观察\n<!--THE EN...",
-      "highlights": [
-        "「毒」立思考的科技媒体",
-        "- 中际旭创背后的公司，刚刚上市了",
-        "- 卖饺子年入28亿元，这个湖南人今天敲钟了"
-      ],
-      "url": "https://special.cyzone.cn",
-      "source": "special.cyzone.cn",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-10T02:00:00Z"
-    },
-    {
-      "id": "39eb94a54f6a",
-      "title": "中国信通院发布12月大模型基准测试结果 MiniMax M4等位列国产大模型前列_大风号_凤凰网",
-      "summary": "央广网北京12月9日消息（记者 邹煦晨）12月9日，微信号认证为中国信息通信研究院的可信AI评测发布2026年12月“方升”大模型基准测试结果。在最新一轮测试中，共对国内外30余个大模型或智能体进行了132次系统评估，覆盖大语言模型的复杂学科推理能力、代码能力，智能体的综合能力与系统可靠性，以及大模型Token服务性能等关键维度。\n\n2026年大模型综合能力提升超过30%，前沿模型在复杂学科推理、...",
-      "highlights": [
-        "央广网北京12月9日消息（记者 邹煦晨）12月9日，微信号认证为中国信息通信研究院的可信AI评测发布2026年12月“方升”大模型基准测试结果",
-        "在最新一轮测试中，共对国内外30余个大模型或智能体进行了132次系统评估，覆盖大语言模型的复杂学科推理能力、代码能力，智能体的综合能力与系统可靠性，以及大模型Token服务性能等关键维度",
-        "2026年大模型综合能力提升超过30%，前沿模型在复杂学科推理、代码编程和智能体任务中持续进步"
-      ],
-      "url": "https://feng.ifeng.com/c/8yjiWWhSRh0",
-      "source": "feng.ifeng.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-10T01:10:38Z"
-    },
-    {
-      "id": "8db1693aa28b",
-      "title": "AI算力供需全景图：从模型ARR、资本开支到AI硬件盈利重估-研究报告正文 _ 数据中心 _ 东方财富网",
-      "summary": "# AI算力供需全景图：从模型ARR、资本开支到AI硬件盈利重估\n从资本开支端来看，Hyperscale（北美四大CSP+Meta）占英伟达今年数据中心收入的约55%，26年资本开支预期落在8000-8500亿美元区间，2027年有望进一步抬升至1.1万亿美元左右，同比增速40%左右。其他的算力建设方如SpaceX和新云厂商CoreWeave、Nebius、IREN等也有激进建设计划和大量算力框架...",
-      "highlights": [
-        "# AI算力供需全景图：从模型ARR、资本开支到AI硬件盈利重估",
-        "从资本开支端来看，Hyperscale（北美四大CSP+Meta）占英伟达今年数据中心收入的约55%，26年资本开支预期落在8000-8500亿美元区间，2027年有望进一步抬升至1.1万亿美元左右，同比增速40%左右",
-        "其他的算力建设方如SpaceX和新云厂商CoreWeave、Nebius、IREN等也有激进建设计划和大量算力框架合同，成为除了云厂商之外重要的增量，但其资本开支预期极其受到算力订单和需求景气度影响，不确定性较强"
-      ],
-      "url": "https://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=HPPmJW+U1hYiMXq0KjfGRwElSaqZV8RZT3U+vO9YZJM%3D",
-      "source": "data.eastmoney.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-10T01:00:00Z"
-    },
-    {
-      "id": "f75e98d7a469",
-      "title": "21 AI Startups to Watch in 2027",
-      "summary": "# 21 AI Startups to Watch\n## AI Agents\n### Cognition AI\n### Products that can make plans and follow through\n\nThere are two common ways to get programming done today: Use AI to help you write code, or ...",
-      "highlights": [
-        "# 21 AI Startups to Watch",
-        "## AI Agents",
-        "### Cognition AI"
-      ],
-      "url": "https://www.bloomberg.com/features/2026-top-ai-startups",
-      "source": "bloomberg.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-10T12:00:24Z"
-    },
-    {
-      "id": "a1e56f3451da",
-      "title": "全球AI大模型列表 - 2026年最新大模型目录 | DataLearnerAI",
-      "summary": "Step 5 Pro - StepFunAI 标志\n\n### Step 5 Pro\n\n已官宣 · 未开放\n\nStepFunAI·多模态\n\n持续更新的全球 AI 大模型目录，已收录来自 96 家研发机构的 1,173 个模型，涵盖大语言模型、推理、多模态、图像、视频及语音模型，提供发布时间、参数规模、开源状态、API 价格与评测数据。\n\n模型记录最近更新：\n\n2026年12月 · 已收录 11 个新...",
-      "highlights": [
-        "Step 5 Pro - StepFunAI 标志",
-        "### Step 5 Pro",
-        "StepFunAI·多模态"
-      ],
-      "url": "https://www.datalearner.com/ai-models",
-      "source": "datalearner.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-10T05:00:00Z"
-    }
-  ],
-  "month": [
-    {
-      "id": "77f9e59b407f",
-      "title": "8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁-36氪",
-      "summary": "*   直播 \n*   视频 \n*   专题 \n*   活动 \n*   广东\n*   浙江\n*   四川\n*   安徽\n*   江苏\n搜索\n\n项目推荐\n\n我要入驻\n\n城市合作\n\n# 8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁\n\n8点1氪_·_ 2026年12月10日 19:19\n\n如果DeepSeek能够实现这一目标估值，那么该公...",
-      "highlights": [
-        "# 8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁",
-        "8点1氪_·_ 2026年12月10日 19:19",
-        "如果DeepSeek能够实现这一目标估值，那么该公司的估值将在几个月前的水平上增长近两倍"
-      ],
-      "url": "http://www.36kr.com/p/4107078437308163",
-      "source": "36kr.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-11T04:14:46Z"
-    },
-    {
-      "id": "58c36626e7ba",
-      "title": "Major AI labs including Google, OpenAI, and Anthropic are ...",
-      "summary": "OpenAI, Google and Anthropic are using AI to design their own chips, potentially reducing their dependence on Nvidia. OpenAI says AI improved chip designs by up",
-      "highlights": [
-        "OpenAI, Google and Anthropic are using AI to design their own chips, potentially reducing their dependence on Nvidia. OpenAI says AI improved chip designs by up"
-      ],
-      "url": "https://www.instagram.com/p/DgoqH5BCbVY",
-      "source": "instagram.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-11T04:51:14Z"
-    },
-    {
-      "id": "a7820b59e6d7",
-      "title": "Why Big Tech could wipe out today's hottest AI startups - TheStreet",
-      "summary": "Few investment themes in recent years have generated as much excitement on Wall Street as artificial intelligence (AI), prompting venture capital firms to pour billions into startups developing the te...",
-      "highlights": [
-        "Few investment themes in recent years have generated as much excitement on Wall Street as artificial intelligence (AI), prompting venture capital firms to pour billions into startups developing the technology.",
-        "Global venture funding reached $159 billion in the third quarter (Q3) of 2026, a 53% jump from the same period in 2025, Crunchbase reported. [...]",
-        "# A record $102 billion flows to AI startups, but a big share goes to a select few"
-      ],
-      "url": "https://www.thestreet.com/investing/ai-startups-venture-capital-big-tech-wipeout",
-      "source": "thestreet.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-10T20:33:00Z"
-    },
-    {
-      "id": "c94e5bf40098",
-      "title": "国产算力突围：性价比追平后 开始“考验战术” _ 东方财富网",
-      "summary": "AI正在走向人类认知的边缘，用马斯克的话来说，人类已经进入AI奇点时代。这一切的燃料是算力。GPU（图形处理器）被视为AI竞赛中军火一样的战略物资。而作为近年最积极游说美国政府放宽芯片出口管制的科技巨头，英伟达的态度正在变化。这对国产大模型来说，意味着优质算力的缺口可能进一步扩大。\n\n供需的巨大落差催促国产算力走向主舞台。有消息称，字节跳动、腾讯、阿里巴巴等国内头部大厂正将数百亿元原本用于采购英伟...",
-      "highlights": [
-        "AI正在走向人类认知的边缘，用马斯克的话来说，人类已经进入AI奇点时代",
-        "GPU（图形处理器）被视为AI竞赛中军火一样的战略物资",
-        "而作为近年最积极游说美国政府放宽芯片出口管制的科技巨头，英伟达的态度正在变化"
-      ],
-      "url": "https://emwap.eastmoney.com/a/202612103952642463.html",
-      "source": "emwap.eastmoney.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-10T14:00:00Z"
-    },
-    {
-      "id": "356d20daa43d",
-      "title": "Nscale考虑出售旗舰数据中心，IPO计划受阻后急需融资 提供者 Investing.com",
-      "summary": "Investing.com - 据《金融时报》周四报道，英国人工智能基础设施初创公司Nscale正考虑出售其位于西弗吉尼亚州的旗舰数据中心，此举源于该公司350亿美元IPO计划遭遇延迟，公司正竭力筹集资金。\n\n据《金融时报》援引知情人士透露，Nscale董事会预计本周将就出售占地2,250英亩的Monarch计算园区（Monarch Compute Campus）一事展开讨论，此举为多项融资方案之...",
-      "highlights": [
-        "Investing.com - 据《金融时报》周四报道，英国人工智能基础设施初创公司Nscale正考虑出售其位于西弗吉尼亚州的旗舰数据中心，此举源于该公司350亿美元IPO计划遭遇延迟，公司正竭力筹集资金",
-        "据《金融时报》援引知情人士透露，Nscale董事会预计本周将就出售占地2,250英亩的Monarch计算园区（Monarch Compute Campus）一事展开讨论，此举为多项融资方案之一",
-        "出售该园区将是最后手段"
-      ],
-      "url": "https://cn.investing.com/news/stock-market-news/article-3709611",
-      "source": "cn.investing.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-10T19:45:13Z"
-    },
-    {
-      "id": "e041bc4a6c00",
-      "title": "AI model releases 2026: a tracker of every launch we have covered · Silicon AI News",
-      "summary": "# AI model releases 2026\n## September 2026\n1. GPT-6.1 SolOpenAIReleasedFrontier\nAn upgrade to GPT-6 Sol. OpenAI says it nearly matches GPT-6 Astra on coding, computer use and office work at a fifth of...",
-      "highlights": [
-        "# AI model releases 2026",
-        "## September 2026",
-        "1. GPT-6.1 SolOpenAIReleasedFrontier"
-      ],
-      "url": "https://siliconainews.com/tracker/ai-model-releases",
-      "source": "siliconainews.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-11T00:00:00Z"
-    },
-    {
-      "id": "2d682cd3982d",
-      "title": "LLM Updates (December 2026) - AI Model Releases & Provider ...",
-      "summary": "In the last 30 days alone, 42 new models were added from 20 providers. On average, multiple new models launch every week across providers like OpenAI, Anthropic, Google, DeepSeek, Meta, and Mistral.",
-      "highlights": [
-        "In the last 30 days alone, 42 new models were added from 20 providers. On average, multiple new models launch every week across providers like OpenAI, Anthropic, Google, DeepSeek, Meta, and Mistral."
-      ],
-      "url": "https://lmmarketcap.com/llm-updates",
-      "source": "lmmarketcap.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-11T00:00:00Z"
-    },
-    {
-      "id": "3792f5ccf154",
-      "title": "评估生成式 AI 智能体 | Gemini platform | Google Cloud Documentation",
-      "summary": "构建并评估生成式 AI 模型后，您便可以使用该模型构建智能体，例如聊天机器人。借助 Gen AI Evaluation Service，您可以衡量该智能体在您的应用场景中完成任务和实现目标的能力。\n\n## 概览\n\n您可以通过以下方式评估智能体：\n- 最终回答评估：评估智能体的最终输出（无论该智能体是否实现了其目标）。\n- 轨迹评估：评估代理为生成最终回答而采取的路径（工具调用序列）。\n借助 Gen...",
-      "highlights": [
-        "构建并评估生成式 AI 模型后，您便可以使用该模型构建智能体，例如聊天机器人",
-        "借助 Gen AI Evaluation Service，您可以衡量该智能体在您的应用场景中完成任务和实现目标的能力",
-        "您可以通过以下方式评估智能体："
-      ],
-      "url": "https://docs.cloud.google.com/gemini/platform/models/evaluation/agents?hl=zh-cn",
-      "source": "docs.cloud.google.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-11T22:00:00Z"
-    },
-    {
-      "id": "c212a6e2c73f",
-      "title": "英伟达机器人布局：从GPU到具身智能的转型之路 - CSDN",
-      "summary": "# 英伟达机器人布局：从GPU到具身智能的转型之路\n## 1. 从芯片到具身智能：英伟达的下一张牌\n过去两年，AI行业的聚光灯几乎都打在GPU上。大模型训练、推理、微调，每一轮融资故事都绕不开算力。英伟达凭借数据中心业务的爆发，市值一度登顶全球，H系列、A系列芯片成为稀缺资源，甚至出现“一卡难求”的局面。但如果你只盯着财报里的数据中心营收，可能会忽略一个正在发生的转向——英伟达正在把触角从“给AI...",
-      "highlights": [
-        "# 英伟达机器人布局：从GPU到具身智能的转型之路",
-        "## 1. 从芯片到具身智能：英伟达的下一张牌",
-        "过去两年，AI行业的聚光灯几乎都打在GPU上"
-      ],
-      "url": "https://www.csdn.net/detail/weixin_32487557/229421",
-      "source": "csdn.net",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-11T13:00:00Z"
-    },
-    {
-      "id": "3163be490354",
-      "title": "爱可可AI前沿推介(12.11) - 知乎",
-      "summary": "# 爱可可AI前沿推介(12.11)\n## 1、\\[AI] Proof or Hack? Hacks are Contagious, Intelligence is Less So\n主旨： 解决超人类 AI 时代“人类与自动化裁判都无法可靠甄别复杂 AI 产出究竟是科学突破还是隐蔽作弊”的评估鸿沟难题。为此，论文提出通过测量候选解在多样化无关任务上的可迁移后果（D2 测试）以及在多智能体蜂群中的传...",
-      "highlights": [
-        "# 爱可可AI前沿推介(12.11)",
-        "## 1、\\[AI] Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-        "主旨： 解决超人类 AI 时代“人类与自动化裁判都无法可靠甄别复杂 AI 产出究竟是科学突破还是隐蔽作弊”的评估鸿沟难题"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2114598370316768668",
-      "source": "zhuanlan.zhihu.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-10T21:53:15Z"
     }
   ]
 }
