@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:34:16Z",
+  "updatedAt": "2026-12-17T21:33:54Z",
   "latest": [
     {
       "id": "053a136a413d",
@@ -355,6 +355,59 @@
       "publishedAt": "2026-12-16T21:00:00Z"
     },
     {
+      "id": "b9c5dd0144a8",
+      "title": "国产算力迎来放量窗口期",
+      "summary": "消息面上，12月14日晚，DeepSeek首次披露国产芯片参与旗下大模型训练。DeepSeek表示，旗下大模型V4.1 Flash通过英伟达GPU和华为昇腾950DT联合训练，完成了最新版本的迭代。",
+      "highlights": [
+        "消息面上，12月14日晚，DeepSeek首次披露国产芯片参与旗下大模型训练",
+        "DeepSeek表示，旗下大模型V4.1 Flash通过英伟达GPU和华为昇腾950DT联合训练，完成了最新版本的迭代"
+      ],
+      "url": "https://app.xinhuanet.com/news/article.html?articleId=202612173c2f4731d30e4dc3a62ef0d83ba30db5",
+      "source": "app.xinhuanet.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-17T08:00:00Z"
+    },
+    {
+      "id": "d099f7b77843",
+      "title": "ASIC类的专用加速卡在国内算力采购中的占比持续抬升，并已对GPGPU ...",
+      "summary": "自研的逻辑与成本考量：大厂以自研或布局绑定芯片厂商的意义在于：将内部推理负载标准化，逐步迁移到自研平台，并借助内部流量摊薄研发与软件投入，进而压降外购、外租算力",
+      "highlights": [
+        "自研的逻辑与成本考量：大厂以自研或布局绑定芯片厂商的意义在于：将内部推理负载标准化，逐步迁移到自研平台，并借助内部流量摊薄研发与软件投入，进而压降外购、外租算力"
+      ],
+      "url": "https://x.com/freearkshaw/status/2132035713592070215",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-17T21:33:54Z"
+    },
+    {
+      "id": "af4bc634e9e6",
+      "title": "稳市场强监管促发展沪深北交易所明确2027年工作方向 - 东方财富网",
+      "summary": "上交所表示，将加力做好市场监测监控、分析研判，加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市；更大力度引导上市公司开展股份回购、增持，深入推进“提",
+      "highlights": [
+        "上交所表示，将加力做好市场监测监控、分析研判，加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市；更大力度引导上市公司开展股份回购、增持，深入推进“提"
+      ],
+      "url": "https://emwap.eastmoney.com/a/202612173957265752.html",
+      "source": "emwap.eastmoney.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-16T21:00:00Z"
+    },
+    {
+      "id": "f95805a8550a",
+      "title": "OpenAI and Anthropic expand orders for Google chips through 2029 - CiVL",
+      "summary": "Google TPU Visibility Extends to 2029 on OpenAI, Anthropic Orders Analyst Ming-Chi Kuo reported November 16 that strong new orders from OpenAI. OpenAI and",
+      "highlights": [
+        "Google TPU Visibility Extends to 2029 on OpenAI, Anthropic Orders Analyst Ming-Chi Kuo reported November 16 that strong new orders from OpenAI. OpenAI and"
+      ],
+      "url": "https://civl.com/news/story/openai-and-anthropic-expand-orders-for-google-chips-through-2029-46129874",
+      "source": "civl.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-16T21:00:00Z"
+    },
+    {
       "id": "99f84af5c22a",
       "title": "AI startup acquisitions top 308 billion dollars in 2026",
       "summary": "AI startup acquisitions have already topped 308 billion dollars in 2026, more than the whole of 2025. Amazon acquired Zoox. Microsoft acquired GitHub. Google",
@@ -366,62 +419,6 @@
       "category": "投并购",
       "importance": 3,
       "publishedAt": "2026-12-16T08:11:32Z"
-    },
-    {
-      "id": "429dec0e6f58",
-      "title": "GPU与TPU并行演进，国产TPU赛道亟待加速崛起",
-      "summary": "以谷歌TPU v7为例,其峰值算力与英伟达B200相当,但能效比达后者2-4倍,每美元性能高出1.4倍,在处理搜索类负载时速度可达其5倍。TPU正成为全球科技巨头算力布局的核心选择。AI",
-      "highlights": [
-        "以谷歌TPU v7为例,其峰值算力与英伟达B200相当,但能效比达后者2-4倍,每美元性能高出1.4倍,在处理搜索类负载时速度可达其5倍",
-        "TPU正成为全球科技巨头算力布局的核心选择"
-      ],
-      "url": "https://finance.ifeng.com/c/8ysZoMaFabu",
-      "source": "finance.ifeng.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-15T20:00:00Z"
-    },
-    {
-      "id": "73f6b8c8e8a6",
-      "title": "IPO - 最新IPO实时滚动快讯，聚合所有IPO相关热门新闻快讯_新浪财经",
-      "summary": "华尔街预计，即使科技公司竞相为人工智能支出计划提供资金，今年股权融资的破纪录 ... [话筒]监管持续从严，严把融资并购入口，健全全链条防造假机制，重拳打击",
-      "highlights": [
-        "华尔街预计，即使科技公司竞相为人工智能支出计划提供资金，今年股权融资的破纪录 ... [话筒]监管持续从严，严把融资并购入口，健全全链条防造假机制，重拳打击"
-      ],
-      "url": "https://tags.sina.com.cn/finance_ipo",
-      "source": "tags.sina.com.cn",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-16T17:00:00Z"
-    },
-    {
-      "id": "6e1fb2699c07",
-      "title": "加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市",
-      "summary": "不断提升服务实体经济能力，持续推进投融资综合改革，深化科创板“1+6”改革，全面落实再融资、并购重组改革举措。 ... 推进科技赋能监管，加快推动反舞弊、异常交易线索核查等",
-      "highlights": [
-        "不断提升服务实体经济能力，持续推进投融资综合改革，深化科创板“1+6”改革，全面落实再融资、并购重组改革举措",
-        "... 推进科技赋能监管，加快推动反舞弊、异常交易线索核查等"
-      ],
-      "url": "https://www.fengkouapp.com/news.html?id=1330626455226552320&type=news",
-      "source": "fengkouapp.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-16T17:00:00Z"
-    },
-    {
-      "id": "0a13fa701557",
-      "title": "中科院博士的百亿独角兽，要去上海IPO了",
-      "summary": "就在今日，羲禾科技开放申购。 本次发行3254.74万股，顶格申购需沪市市值7.5万元，发行价88.7元，发行市盈率69.31倍。 对大多数人来说，这只是账户里又一次“摇号”的",
-      "highlights": [
-        "就在今日，羲禾科技开放申购",
-        "本次发行3254.74万股，顶格申购需沪市市值7.5万元，发行价88.7元，发行市盈率69.31倍",
-        "对大多数人来说，这只是账户里又一次“摇号”的"
-      ],
-      "url": "https://www.36kr.com/p/4114569014543876",
-      "source": "36kr.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-16T08:00:00Z"
     }
   ],
   "today": [
@@ -507,6 +504,33 @@
       "category": "芯片硬件",
       "importance": 4,
       "publishedAt": "2026-12-17T17:34:16Z"
+    },
+    {
+      "id": "b9c5dd0144a8",
+      "title": "国产算力迎来放量窗口期",
+      "summary": "消息面上，12月14日晚，DeepSeek首次披露国产芯片参与旗下大模型训练。DeepSeek表示，旗下大模型V4.1 Flash通过英伟达GPU和华为昇腾950DT联合训练，完成了最新版本的迭代。",
+      "highlights": [
+        "消息面上，12月14日晚，DeepSeek首次披露国产芯片参与旗下大模型训练",
+        "DeepSeek表示，旗下大模型V4.1 Flash通过英伟达GPU和华为昇腾950DT联合训练，完成了最新版本的迭代"
+      ],
+      "url": "https://app.xinhuanet.com/news/article.html?articleId=202612173c2f4731d30e4dc3a62ef0d83ba30db5",
+      "source": "app.xinhuanet.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-17T08:00:00Z"
+    },
+    {
+      "id": "d099f7b77843",
+      "title": "ASIC类的专用加速卡在国内算力采购中的占比持续抬升，并已对GPGPU ...",
+      "summary": "自研的逻辑与成本考量：大厂以自研或布局绑定芯片厂商的意义在于：将内部推理负载标准化，逐步迁移到自研平台，并借助内部流量摊薄研发与软件投入，进而压降外购、外租算力",
+      "highlights": [
+        "自研的逻辑与成本考量：大厂以自研或布局绑定芯片厂商的意义在于：将内部推理负载标准化，逐步迁移到自研平台，并借助内部流量摊薄研发与软件投入，进而压降外购、外租算力"
+      ],
+      "url": "https://x.com/freearkshaw/status/2132035713592070215",
+      "source": "x.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-17T21:33:54Z"
     },
     {
       "id": "a99d4472f10b",
@@ -627,6 +651,32 @@
       "category": "投并购",
       "importance": 2,
       "publishedAt": "2026-12-17T12:00:00Z"
+    },
+    {
+      "id": "3d9d469ebef2",
+      "title": "https://mp.weixin.qq.com/s/ZJIYSjYVQZrKImc1hWKftQ",
+      "summary": "No information is available for this page.",
+      "highlights": [
+        "No information is available for this page."
+      ],
+      "url": "https://mp.weixin.qq.com/s/ZJIYSjYVQZrKImc1hWKftQ",
+      "source": "mp.weixin.qq.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-17T21:33:54Z"
+    },
+    {
+      "id": "99eb709bb4ca",
+      "title": "https://mp.weixin.qq.com/s?__biz=Mzg2OTk1NDQ4Ng==&...",
+      "summary": "No information is available for this page.",
+      "highlights": [
+        "No information is available for this page."
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2OTk1NDQ4Ng%3D%3D&mid=2247484584&idx=1&sn=7bf4cc2fa7698b4add1d7913564c6a89&scene=21",
+      "source": "mp.weixin.qq.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-17T21:33:54Z"
     }
   ],
   "week": [
@@ -732,6 +782,78 @@
       "publishedAt": "2026-12-16T11:00:00Z"
     },
     {
+      "id": "46180e602aca",
+      "title": "AI大模型技术突破：某系列模型获国际认可，编程与微调场景应用深化",
+      "summary": "# AI大模型技术突破：某系列模型获国际认可，编程与微调场景应用深化\n本文聚焦某系列大模型近期技术突破，解析其在编程工具集成与监督微调数据生产中的核心应用，揭示模型性能提升背后的技术逻辑，并探讨开发者如何通过标准化接口高效调用模型能力，为AI工程化落地提供实践参考。\n\n### 一、技术突破引发市场关注：某系列模型获国际机构认可\n\n近期，某系列大模型凭借其技术优势获得国际资本与行业机构的双重认可。某...",
+      "highlights": [
+        "# AI大模型技术突破：某系列模型获国际认可，编程与微调场景应用深化",
+        "本文聚焦某系列大模型近期技术突破，解析其在编程工具集成与监督微调数据生产中的核心应用，揭示模型性能提升背后的技术逻辑，并探讨开发者如何通过标准化接口高效调用模型能力，为AI工程化落地提供实践参考",
+        "### 一、技术突破引发市场关注：某系列模型获国际机构认可"
+      ],
+      "url": "https://intl.cloud.baidu.com/zh/article/9182722",
+      "source": "intl.cloud.baidu.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-16T03:00:00Z"
+    },
+    {
+      "id": "b294e79df06b",
+      "title": "黄仁勋借力华尔街卖芯片首单在望Anthropic拟筹170亿美元采购",
+      "summary": "AI新创公司Anthropic正与华尔街金融机构洽谈筹资约170亿美元，用于采购Nvidia（辉达，另译英伟达）高端芯片。如果顺利成局，辉达首席执行官黄仁勋今年稍早联手华尔街六大",
+      "highlights": [
+        "AI新创公司Anthropic正与华尔街金融机构洽谈筹资约170亿美元，用于采购Nvidia（辉达，另译英伟达）高端芯片",
+        "如果顺利成局，辉达首席执行官黄仁勋今年稍早联手华尔街六大"
+      ],
+      "url": "https://www.worldjournal.com/wj/story/121208/9946868?zh-cn=",
+      "source": "worldjournal.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-17T12:00:00Z"
+    },
+    {
+      "id": "04b52d8b4b2e",
+      "title": "Anthropic’s Model 7 Just Crossed a MAJOR Threshold…",
+      "summary": "# Anthropic’s Model 7 Just Crossed a MAJOR Threshold…\n## Channel: AI Copium\n38.6K subscribers\n1.1K likes\n\n### Description\n114,700 views\nPosted: 2026-12-16\nAnthropic’s unreleased Model 7 has crossed a ...",
+      "highlights": [
+        "# Anthropic’s Model 7 Just Crossed a MAJOR Threshold…",
+        "## Channel: AI Copium",
+        "38.6K subscribers"
+      ],
+      "url": "https://www.youtube.com/watch?v=ziWTxOa6AKs",
+      "source": "youtube.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "aa963bb6340a",
+      "title": "A TON of AI announcements from Anthropic, OpenAI, Google, and ...",
+      "summary": "Anthropic published data showing about 43,000 Claude agents 17x faster than its old computer-use tool. It works well but burns a ton of tokens... 1 petaflop of",
+      "highlights": [
+        "Anthropic published data showing about 43,000 Claude agents 17x faster than its old computer-use tool. It works well but burns a ton of tokens... 1 petaflop of"
+      ],
+      "url": "https://www.facebook.com/groups/aiwiththeblind/posts/1149718577844439",
+      "source": "facebook.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-17T17:34:16Z"
+    },
+    {
+      "id": "b12670be7ae9",
+      "title": "Build It To Sell It. Why 2026 Was The Year Startups Got Bought, Not Listed - Bluesky Thinking",
+      "summary": "# Build It To Sell It. Why 2026 Was The Year Startups Got Bought, Not Listed\nSpaceX’s purchase of Cursor, the AI coding tool, for around $60 billion is the largest acquisition of a private startup eve...",
+      "highlights": [
+        "# Build It To Sell It. Why 2026 Was The Year Startups Got Bought, Not Listed",
+        "SpaceX’s purchase of Cursor, the AI coding tool, for around $60 billion is the largest acquisition of a private startup ever. It is roughly twice the size of the previous record, Google’s purchase of the cybersecurity company Wiz, which was agreed in 2025 and closed this year. It also sits at the top of a remarkable year for founders who sell. [...] According to Crunchbase, publicly listed companies spent about $224 billion buying venture-backed startups in 2026, the highest total on record and 87% more than last year. The number of deals is only slightly up, so most of the growth comes from bigger cheques. At least 48 deals were worth $1 billion or more, against 27 in 2025. Nvidia has proposed paying $12.9 billion for Hugging Face, the open-source AI platform. [...] Eli Lilly bought Kelonia Therapeutics, and Capital One bought the fintech company Brex. Around 56% of the money spent went to AI companies.",
+        "If being bought is the most likely happy ending for a startup, how should that change what you build and who you build it with?"
+      ],
+      "url": "https://bluesky-thinking.com/build-it-to-sell-it-why-2026-was-the-year-startups-got-bought-not-listed",
+      "source": "bluesky-thinking.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-16T00:34:15Z"
+    },
+    {
       "id": "5d9bc4014e5c",
       "title": "FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
       "summary": "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相\n## 二、国产 FP4 芯片全景：真正支持的屈指可数\n华为昇腾 950 系列——目前唯一已商用的原生 FP4。 今年 4 月 DeepSeek 新模型发布时，华为合作伙伴的评价是：昇腾 950 是\"国内唯一已商用、并明确支持 FP4 低精度推理的 AI 加速卡\"。从参数即可看出其依据：昇腾 950PR/950DT 规格为 FP8 ...",
@@ -775,81 +897,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-14T23:00:00Z"
-    },
-    {
-      "id": "d5079c072f7c",
-      "title": "谷歌发布全新AI智能体Gemini Agent，能帮你打电话买东西_凤凰网",
-      "summary": "# 谷歌发布全新AI智能体Gemini Agent，能帮你打电话买东西\nIT之家\n\n下载客户端  \n独家抢先看\n\n来自山东\n\nIT之家 12 月 15 日消息，谷歌当地时间周一又推出了一款 AI 智能体（AI Agent），进一步扩充其面向消费者和企业的智能体产品阵容。这一次，它的目标是直接挑战 Instinct 和 Muse。\n\n这款名为 Gemini Agent 的新产品，核心理念是提供一个能...",
-      "highlights": [
-        "# 谷歌发布全新AI智能体Gemini Agent，能帮你打电话买东西",
-        "IT之家 12 月 15 日消息，谷歌当地时间周一又推出了一款 AI 智能体（AI Agent），进一步扩充其面向消费者和企业的智能体产品阵容",
-        "这一次，它的目标是直接挑战 Instinct 和 Muse"
-      ],
-      "url": "https://tech.ifeng.com/c/8yrs1Hvgrkd",
-      "source": "tech.ifeng.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-14T23:28:53Z"
-    },
-    {
-      "id": "4e5d44923023",
-      "title": "AI融资狂潮打破美股20年供需格局！科技巨头争抢资金，市场波动风险加剧 提供者 智通财经",
-      "summary": "智通财经AP获悉，在美国历史上规模最大的投资周期之一中，科技行业对资金近乎无止境的需求正在华尔街掀起一轮新的市场波动。随着人工智能(AI)基础设施建设持续扩张，科技巨头不仅需要投入巨额资本建设数据中心、采购GPU和保障电力供应，还开始越来越多地依赖股票和债券市场融资。这一变化正在打破过去20年美国股市相对稳定的资金供需格局。\n\n原本，Anthropic(ANT.US)的巨额首次公开募股(IPO)应...",
-      "highlights": [
-        "智通财经AP获悉，在美国历史上规模最大的投资周期之一中，科技行业对资金近乎无止境的需求正在华尔街掀起一轮新的市场波动",
-        "随着人工智能(AI)基础设施建设持续扩张，科技巨头不仅需要投入巨额资本建设数据中心、采购GPU和保障电力供应，还开始越来越多地依赖股票和债券市场融资",
-        "这一变化正在打破过去20年美国股市相对稳定的资金供需格局"
-      ],
-      "url": "https://cn.investing.com/news/stock-market-news/article-3714026",
-      "source": "cn.investing.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-15T02:19:39Z"
-    },
-    {
-      "id": "c0e039ed6068",
-      "title": "A股最会玩资本的猎手，港股IPO终止_凤凰网",
-      "summary": "A股最会玩资本的猎手，港股IPO终止\n\n# A股最会玩资本的猎手，港股IPO终止\n\n来自北京市\n\n然后再从2017年开始，累计计提商誉减值34.63亿，于是利欧18年亏18.6亿，21年亏10.2亿，到今年Q3，商誉只剩3.44亿。\n\n利欧无疑是聪明的，传统机械制造缺乏前景，通过收并购买买买转型数字营销，如今已是双主业格局。\n\n并且，得益于数字营销业务带有“AI应用”概念，今年1月初，利欧10个交...",
-      "highlights": [
-        "A股最会玩资本的猎手，港股IPO终止",
-        "# A股最会玩资本的猎手，港股IPO终止",
-        "然后再从2017年开始，累计计提商誉减值34.63亿，于是利欧18年亏18.6亿，21年亏10.2亿，到今年Q3，商誉只剩3.44亿"
-      ],
-      "url": "https://finance.ifeng.com/c/8ysPh2uZStC",
-      "source": "finance.ifeng.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-15T02:40:01Z"
-    },
-    {
-      "id": "3b5f021a77d3",
-      "title": "【深度报道】汽车与具身智能：双向赋能，协同进阶_搜狐网",
-      "summary": "# 【深度报道】汽车与具身智能：双向赋能，协同进阶\n以螺钉拧紧工序为例，在洗衣机高节拍产线中，由于双臂方案无法匹配人工效率，因此库卡采用六臂机器人方案，在该工位达到替代一名工人的作业节拍，方案已在工厂产线应用验证一年以上。在焊装上料场景，包帅认为，AMR衔接仓储物流、配合人形机器人上料，在能耗和节拍上比单用双足机器人更适合这一工况。包帅认为，机器人形态没有优劣，制造场景应以任务需求、节拍、成本为标...",
-      "highlights": [
-        "# 【深度报道】汽车与具身智能：双向赋能，协同进阶",
-        "以螺钉拧紧工序为例，在洗衣机高节拍产线中，由于双臂方案无法匹配人工效率，因此库卡采用六臂机器人方案，在该工位达到替代一名工人的作业节拍，方案已在工厂产线应用验证一年以上",
-        "在焊装上料场景，包帅认为，AMR衔接仓储物流、配合人形机器人上料，在能耗和节拍上比单用双足机器人更适合这一工况"
-      ],
-      "url": "https://m.sohu.com/a/1114473662_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-14T10:55:18Z"
-    },
-    {
-      "id": "5523042454ab",
-      "title": "【深度报道】汽车与具身智能：双向赋能，协同进阶",
-      "summary": "从技术层面来看，汽车产业与具身智能双向互鉴、彼此赋能。杨中平认为，智能驾驶是物理AI率先实现大规模商业化落地的场景，其形成的数据闭环、端到端大模型、车规级芯片与域控制器、仿真与实车相结合的测试验证体系，可为具身智能提供成熟的工程化参考。与此同时，具身智能在多模态感知、虚拟数据仿真、通用任务规划领域的探索，也反向赋能汽车产业；汽车正从单纯的交通工具，向具备感知、决策、执行能力的移动具身智能体演进，二...",
-      "highlights": [
-        "从技术层面来看，汽车产业与具身智能双向互鉴、彼此赋能",
-        "杨中平认为，智能驾驶是物理AI率先实现大规模商业化落地的场景，其形成的数据闭环、端到端大模型、车规级芯片与域控制器、仿真与实车相结合的测试验证体系，可为具身智能提供成熟的工程化参考",
-        "与此同时，具身智能在多模态感知、虚拟数据仿真、通用任务规划领域的探索，也反向赋能汽车产业；汽车正从单纯的交通工具，向具备感知、决策、执行能力的移动具身智能体演进，二者相互借力、协同进阶"
-      ],
-      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405375982357053638?domain=auto",
-      "source": "weibo.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-14T11:05:37Z"
     }
   ],
   "month": [
@@ -955,49 +1002,48 @@
       "publishedAt": "2026-12-16T11:00:00Z"
     },
     {
-      "id": "5d9bc4014e5c",
-      "title": "FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
-      "summary": "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相\n## 二、国产 FP4 芯片全景：真正支持的屈指可数\n华为昇腾 950 系列——目前唯一已商用的原生 FP4。 今年 4 月 DeepSeek 新模型发布时，华为合作伙伴的评价是：昇腾 950 是\"国内唯一已商用、并明确支持 FP4 低精度推理的 AI 加速卡\"。从参数即可看出其依据：昇腾 950PR/950DT 规格为 FP8 ...",
+      "id": "46180e602aca",
+      "title": "AI大模型技术突破：某系列模型获国际认可，编程与微调场景应用深化",
+      "summary": "# AI大模型技术突破：某系列模型获国际认可，编程与微调场景应用深化\n本文聚焦某系列大模型近期技术突破，解析其在编程工具集成与监督微调数据生产中的核心应用，揭示模型性能提升背后的技术逻辑，并探讨开发者如何通过标准化接口高效调用模型能力，为AI工程化落地提供实践参考。\n\n### 一、技术突破引发市场关注：某系列模型获国际机构认可\n\n近期，某系列大模型凭借其技术优势获得国际资本与行业机构的双重认可。某...",
       "highlights": [
-        "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
-        "## 二、国产 FP4 芯片全景：真正支持的屈指可数",
-        "华为昇腾 950 系列——目前唯一已商用的原生 FP4"
+        "# AI大模型技术突破：某系列模型获国际认可，编程与微调场景应用深化",
+        "本文聚焦某系列大模型近期技术突破，解析其在编程工具集成与监督微调数据生产中的核心应用，揭示模型性能提升背后的技术逻辑，并探讨开发者如何通过标准化接口高效调用模型能力，为AI工程化落地提供实践参考",
+        "### 一、技术突破引发市场关注：某系列模型获国际机构认可"
       ],
-      "url": "https://www.cnblogs.com/shanyou/p/23982011",
-      "source": "cnblogs.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-15T09:40:00Z"
-    },
-    {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nwww.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers [...] \n##...",
-      "highlights": [
-        "www.openai.com",
-        "Also known as: openai opco",
-        "Industry: Research Services"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-14T23:38:32Z"
-    },
-    {
-      "id": "81deedf3162d",
-      "title": "谷歌发布全新 AI 智能体 Gemini Agent，能帮你打电话买东西",
-      "summary": "注册登录\n\n业界手机电脑测评视频AI苹果iPhone鸿蒙软件\n\n智车数码学院游戏直播5G微软Win10Win11专题\n\n搜索\n\n热搜：deepseek华为小米豆包苹果ios贾跃亭27.3荣耀gpt\n\nDeepSeek V4.1 Flash-1214 发布苹果国行 AI 正式上线\n\n首页>智能时代>人工智能\n\n# 谷歌发布全新 AI 智能体 Gemini Agent，能帮你打电话买东西\n\n2026/...",
-      "highlights": [
-        "业界手机电脑测评视频AI苹果iPhone鸿蒙软件",
-        "智车数码学院游戏直播5G微软Win10Win11专题",
-        "热搜：deepseek华为小米豆包苹果ios贾跃亭27.3荣耀gpt"
-      ],
-      "url": "https://www.ithome.com/1/041/827.htm",
-      "source": "ithome.com",
+      "url": "https://intl.cloud.baidu.com/zh/article/9182722",
+      "source": "intl.cloud.baidu.com",
       "category": "产品进展",
       "importance": 5,
-      "publishedAt": "2026-12-14T23:00:00Z"
+      "publishedAt": "2026-12-16T03:00:00Z"
+    },
+    {
+      "id": "b294e79df06b",
+      "title": "黄仁勋借力华尔街卖芯片首单在望Anthropic拟筹170亿美元采购",
+      "summary": "AI新创公司Anthropic正与华尔街金融机构洽谈筹资约170亿美元，用于采购Nvidia（辉达，另译英伟达）高端芯片。如果顺利成局，辉达首席执行官黄仁勋今年稍早联手华尔街六大",
+      "highlights": [
+        "AI新创公司Anthropic正与华尔街金融机构洽谈筹资约170亿美元，用于采购Nvidia（辉达，另译英伟达）高端芯片",
+        "如果顺利成局，辉达首席执行官黄仁勋今年稍早联手华尔街六大"
+      ],
+      "url": "https://www.worldjournal.com/wj/story/121208/9946868?zh-cn=",
+      "source": "worldjournal.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-17T12:00:00Z"
+    },
+    {
+      "id": "04b52d8b4b2e",
+      "title": "Anthropic’s Model 7 Just Crossed a MAJOR Threshold…",
+      "summary": "# Anthropic’s Model 7 Just Crossed a MAJOR Threshold…\n## Channel: AI Copium\n38.6K subscribers\n1.1K likes\n\n### Description\n114,700 views\nPosted: 2026-12-16\nAnthropic’s unreleased Model 7 has crossed a ...",
+      "highlights": [
+        "# Anthropic’s Model 7 Just Crossed a MAJOR Threshold…",
+        "## Channel: AI Copium",
+        "38.6K subscribers"
+      ],
+      "url": "https://www.youtube.com/watch?v=ziWTxOa6AKs",
+      "source": "youtube.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-16T00:00:00Z"
     }
   ]
 }
