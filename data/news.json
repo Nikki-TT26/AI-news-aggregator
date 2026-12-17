@@ -1,6 +1,515 @@
 {
-  "updatedAt": "2026-12-17T03:38:55Z",
+  "updatedAt": "2026-12-17T11:58:34Z",
   "latest": [
+    {
+      "id": "053a136a413d",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "summary": "# States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks\n## OpenAI announces new AI safety program; researchers worry it won't be enough\nThe attorneys general allege the co...",
+      "highlights": [
+        "# States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+        "## OpenAI announces new AI safety program; researchers worry it won't be enough",
+        "The attorneys general allege the companies named in their lawsuit are racing toward recursive self-improvement, in which AI systems design and train the next generation of AI with little or no human involvement. Once that happens, the complaint warns, humans will further struggle to understand what the systems are doing or why. [...] Image 19: A collage of 6 artificial intelligence figures, clockwise from top left: Then-Google AI research scientist Timnit Gebru, Anthropic Co-founder and CEO Dario Amodei, White House AI and crypto czar David Sacks, Steve Bannon, computer scientist and cognitive psychologist Geoffrey Hinton, researcher Fei-Fei Li. [...]"
+      ],
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "source": "npr.org",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T13:00:03Z"
+    },
+    {
+      "id": "2bff869ef94a",
+      "title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片-36氪",
+      "summary": "# 硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片\n简单来说，大模型生成答案时，主要涉及两类计算：一类是Attention（注意力机制），负责从上下文中提取相关信息；另一类是FFN（前馈神经网络），负责利用模型参数对信息进行进一步加工。\n\n过去，这两类计算通常由同一套GPU完成，但二者对硬件资源的需求并不相同。在大模型解码阶段，Attention对存储容量和带宽较...",
+      "highlights": [
+        "# 硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片",
+        "简单来说，大模型生成答案时，主要涉及两类计算：一类是Attention（注意力机制），负责从上下文中提取相关信息；另一类是FFN（前馈神经网络），负责利用模型参数对信息进行进一步加工",
+        "过去，这两类计算通常由同一套GPU完成，但二者对硬件资源的需求并不相同"
+      ],
+      "url": "https://www.36kr.com/p/4114288714925576",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T04:42:39Z"
+    },
+    {
+      "id": "5628320aaae3",
+      "title": "OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片",
+      "summary": "在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。在造出这颗芯片之前，",
+      "highlights": [
+        "在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍"
+      ],
+      "url": "https://m.sohu.com/a/1115519123_130887?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T03:00:00Z"
+    },
+    {
+      "id": "b3b4ba7d005a",
+      "title": "融资大事件的文章_投资界",
+      "summary": "首页 资讯 快讯 VC情报局 活动 研究 创投号 深度 热门 天天IPO AI先锋 机器人 医疗健康 大消费 视频 99个发现 投资界 融资大事件 融资大事件 融资最新消息 + 关注 立即入驻 最新入驻 数字生命卡兹克 努力分享一些很新、很酷的AI干货，愿我们永远对世界保持好奇。 + 关注 预言家游报 关注科技领域及游戏行业 + 关注 品玩 品玩是具有全球化视野的科技内容平台和创新连接器，致力于服...",
+      "highlights": [
+        "首页 资讯 快讯 VC情报局 活动 研究 创投号 深度 热门 天天IPO AI先锋 机器人 医疗健康 大消费 视频 99个发现 投资界 融资大事件 融资大事件 融资最新消息 + 关注 立即入驻 最新入驻 数字生命卡兹克 努力分享一些很新、很酷的AI干货，愿我们永远对世界保持好奇",
+        "+ 关注 预言家游报 关注科技领域及游戏行业 + 关注 品玩 品玩是具有全球化视野的科技内容平台和创新连接器，致力于服务全球科技创新者",
+        "+ 关注 科技新知 以犀利的风格、独特的视角解读科技、互联网商业动态"
+      ],
+      "url": "https://www.pedaily.cn/media/m830",
+      "source": "pedaily.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T01:00:00Z"
+    },
+    {
+      "id": "f2a94363fcb1",
+      "title": "赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道",
+      "summary": "# 赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道\n据上海证券报，12月15日，赛力斯方面介绍，公司物理AI新品牌AIROB将于12月17日发布首款消费级四足机器人。AIROB人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。\n\n资本市场反应方面，12月15日午后，赛力斯A股（601127.SH）直线拉升涨停，收报45.38元，涨幅10.01%，总市值790.51亿元；H股（0...",
+      "highlights": [
+        "# 赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道",
+        "据上海证券报，12月15日，赛力斯方面介绍，公司物理AI新品牌AIROB将于12月17日发布首款消费级四足机器人",
+        "AIROB人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作"
+      ],
+      "url": "https://m.sohu.com/a/1115579821_313745?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-16T06:12:26Z"
+    },
+    {
+      "id": "fb65dd2b09b9",
+      "title": "Google says its latest cyber model outperforms competition from Anthropic and OpenAI",
+      "summary": "# Google says its latest cyber model outperforms competition from Anthropic and OpenAI\n## Channel: CNBC Television (verified)\n3.44M subscribers\n8 likes\n\n### Description\n397 views\nPosted: 2026-12-16\nGo...",
+      "highlights": [
+        "# Google says its latest cyber model outperforms competition from Anthropic and OpenAI",
+        "## Channel: CNBC Television (verified)",
+        "3.44M subscribers"
+      ],
+      "url": "https://www.youtube.com/watch?v=R0ealLY5sC0",
+      "source": "youtube.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d7c4633ce8d2",
+      "title": "AI 算力芯片与加速卡– 企服科学 - QIFUKEXUE",
+      "summary": "GPU 智算集群 2026-12-16 10:40. OpenAI自研芯片Jalapeño每瓦吞吐量达英伟达17倍，GPT参与设计. SemiAnalysis的AgentX基准显示，OpenAI首款自研推理芯片Jala… 异构算力",
+      "highlights": [
+        "GPU 智算集群 2026-12-16 10:40. OpenAI自研芯片Jalapeño每瓦吞吐量达英伟达17倍，GPT参与设计. SemiAnalysis的AgentX基准显示，OpenAI首款自研推理芯片Jala… 异构算力"
+      ],
+      "url": "https://qifukexue.com/industry/infra/ai-%E7%AE%97%E5%8A%9B%E8%8A%AF%E7%89%87%E4%B8%8E%E5%8A%A0%E9%80%9F%E5%8D%A1",
+      "source": "qifukexue.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T11:00:00Z"
+    },
+    {
+      "id": "5f695e2aef21",
+      "title": "字节跳动，招聘并购员工了-36氪",
+      "summary": "# 字节跳动，招聘并购员工了\n## 字节招人，投资并购岗流出\nImage 2\n\n职位要求写得很详细：5年以上相关财务工作经验，熟悉境内外主流会计准则框架及重要税务法规政策；对交易项下基础税务和法律知识框架有概念，能与税务、法律专家讨论交叉领域问题；英语可作为工作语言；有四大会计师事务所交易咨询／财务尽调经验，或有私募、企业战略投资部中台风控经验者优先。\n\n第三方招聘平台显示，这个岗位挂在北京大钟寺...",
+      "highlights": [
+        "# 字节跳动，招聘并购员工了",
+        "## 字节招人，投资并购岗流出",
+        "职位要求写得很详细：5年以上相关财务工作经验，熟悉境内外主流会计准则框架及重要税务法规政策；对交易项下基础税务和法律知识框架有概念，能与税务、法律专家讨论交叉领域问题；英语可作为工作语言；有四大会计师事务所交易咨询／财务尽调经验，或有私募、企业战略投资部中台风控经验者优先"
+      ],
+      "url": "https://www.36kr.com/p/4113152042927872",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-15T16:26:53Z"
+    },
+    {
+      "id": "c9f276d192b9",
+      "title": "AI數學突破：威脅不只數學家，更是整個互聯網？比特幣大跌只是第一 ...",
+      "summary": "# Transcript\n佢先澄清話根據佢嘅確切消息，呢啲發現可 能唔會帶嚟即時威脅，不過有好多傳聞中嘅 發現，可能會對加密系統帶嚟即時威脅， Aon而 力非凡，一出兩次被金融時報文章引用更加 引起人想嘅系，11月28號一班密學家突 然成立咗個叫做密碼審查組嘅組織，好似搞 緊危機應變，同一日一個程式開發者喺X上 面宣稱話佢聽到風有前AI公司破解咗 RSA20400k 一日之後就回應話佢都有聽過咁嘅...",
+      "highlights": [
+        "# Transcript",
+        "佢先澄清話根據佢嘅確切消息，呢啲發現可 能唔會帶嚟即時威脅，不過有好多傳聞中嘅 發現，可能會對加密系統帶嚟即時威脅， Aon而 力非凡，一出兩次被金融時報文章引用更加 引起人想嘅系，11月28號一班密學家突 然成立咗個叫做密碼審查組嘅組織，好似搞 緊危機應變，同一日一個程式開發者喺X上 面宣稱話佢聽到風有前AI公司破解咗 RSA20400k 一日之後就回應話佢都有聽過咁嘅講法，而 頭先提過嗰個9月嗰種迅速破咗RSA 896嘅Anthopic工程施te wise亦都share咗密碼調查組嘅一 時之間全世界都喺度擔心 11月號星期一終於公佈咗第一個被歸類為 密嘅突破嘅一共論文，點知佢會發現原來同 RSA無關，只系關於個美國國家標準技術 研究院嘅後指加密殼標準揾到一個理論上可 以破解一啲原本認為只電腦都唔能夠解決問 題嘅辦法，而呢啲辦法只係適用於大到超越 嗮成個可觀察宇宙原子數量嘅理論性可能入 面，亦都表呢啲結果對於今日嘅安全系統一 啲實際影響到當然代科學嘅進展通常係一小 步一小步咁樣向前行嘅，呢個發現就係其中 嘅一小部",
+        "但係呢個完全冇實際影響嘅發現 並冇平息國嘅憂慮Mic嘅問一出而我哋頭 [...] 已經提過，平時好少公開事件嘅美國國家安 全局，同埋九大科技一齊呼籲大家要加速升 級到後指物標準呢種聯合警告嘅逼設同埋 Enwop論文嘅純美理論性之間有非常大 嘅差，而且警告一出之後事報就收到話，美 國家安全局要求openAI同埋暫停佢哋 嘅密碼，而且未來嘅研究工作需要有一個特 特別少同國家安全局緊合作進行呢種消息出 就令到大家唔能夠唔懷疑兩大AI舉頭真係 有啲重大發現美國政府因為公 慮，可能想將呢啲發現暫時收為，其後英國 家網絡安全中心亦都表示AI龍頭發現嘅威 脅同opic嘅論文無關，而係有關其他加 密嘅情同埋OpenAI之後其實亦都發表 咗聯合聲明去證明呢一點，話佢哋未公佈嘅 無刑到保護聯網嘅加密學弱點，佢哋正喺度 同美國政府合作同埋相點樣公佈呢，一啲發 現，而呢啲弱點同opic嘅論文係無關嘅 ，佢哋兩間業都會提前幾年趕喺上半年過度 到後子密學嘅安全標準報，今個禮拜都報導 ，話佢哋收到風被發現弱點嘅加埋標準係 RSA以外嘅另一個常用物方式曲密同 C,C作為密技術嘅最基本原理，其實同 RS差唔多就係，如果你有私人嘅鎖匙去計 [...] 貨幣嘅投資者招先，令到其他行業有更多時 間去應對，當我哋呢條片拍攝嘅時候，我哋 都唔知道openAI同埋背後究竟有啲咩 不可發現，我哋頭先睇過嘅紐約報嘅報導就 話，呢個發現，可能構成一個嚴重嘅數學攻 擊，唔系理論性嘅，亦都唔使用到量指電腦 ，如果你哋從面上咁睇，如果呢個描述真嘅 話呢個發現係數學原則上嘅而係工程技術上 嘅，而且唔使用到仲未規模嘅量子電腦，亦 都唔係於利論，咁樣睇落真係非常大，唔通 係破c加密嘅效法，除呢種未經證實嘅消息 同埋猜測，而家AI對於聯網加密系統嘅威 脅，大體上都只係存在於理論層，無論係 openAI同hropic對於指數時間 假設定係11月以有關破解後物嘅論文，理 論上嘅成果其實未必能夠複製到現實世界"
+      ],
+      "url": "https://www.youtube.com/watch?v=B9u3zzsuz9k",
+      "source": "youtube.com",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-15T17:11:41Z"
+    },
+    {
+      "id": "30f50a34af27",
+      "title": "It's clear Anthropic, OpenAI and Google have all entered RSI.",
+      "summary": "Anthropic appears to warn that the company may be approaching a major threshold in AI development: recursive self- improvement (RSI).",
+      "highlights": [
+        "Anthropic appears to warn that the company may be approaching a major threshold in AI development: recursive self- improvement (RSI)."
+      ],
+      "url": "https://www.facebook.com/groups/claudecommunity/posts/1217025254171471",
+      "source": "facebook.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-15T17:11:41Z"
+    },
+    {
+      "id": "63522c0620a1",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools - TechCrunch",
+      "summary": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Fre...",
+      "highlights": [
+        "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for API access, making it a popular choice among student developers and others who are trying to manage their AI expenses. To make the system work, the company uses open-source models under the hood, which Freebuff co-founder and CEO James Grugett says have improved since the first version of the Freebuff software, which was still fairly buggy and underwhelming when it was launched in March. “When I relaunched in May, DeepSeek V4 had come out, and we served their Flash and their Pro models in our app,” says James Grugett, a serial entrepreneur who is now Freebuff co-founder and CEO. After building other startups in the AI coding and prediction markets space, Grugett was excited to finally get into the Y Combinator startup accelerator."
+      ],
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "techcrunch.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-15T14:00:00Z"
+    },
+    {
+      "id": "6d4d98b81f95",
+      "title": "推出 GPT‑6.3 Astra | OpenAI",
+      "summary": "我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。它更聪明、速度更快，也更善于协作。\n\nGPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。这些进步相结合，使它能够端到端地完成以往任何模型都无法实现的创作与构建。在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claud...",
+      "highlights": [
+        "我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作",
+        "它更聪明、速度更快，也更善于协作",
+        "GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界"
+      ],
+      "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra",
+      "source": "openai.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-15T16:00:00Z"
+    },
+    {
+      "id": "688cec5e19de",
+      "title": "这15位大厂天才，集体杀入机器人赛道-36氪",
+      "summary": "# 这15位大厂天才，集体杀入机器人赛道\n## 华为系\n随后，他转任复旦大学青年研究员，留出时间思考具身智能的底层问题。在复旦做研究的这一时期，他发现自动驾驶成熟约需百万小时数据，而具身智能面对更为复杂的开放环境和灵巧手与四足的操作，难度至少高了数十倍。如果仍靠传统遥操作采集，效率和成本都不可接受。于是他决定创业，把研究方向转化为公司，作为联合创始人兼首席科学家参与创立它石智航，核心命题变成从人的...",
+      "highlights": [
+        "# 这15位大厂天才，集体杀入机器人赛道",
+        "随后，他转任复旦大学青年研究员，留出时间思考具身智能的底层问题",
+        "在复旦做研究的这一时期，他发现自动驾驶成熟约需百万小时数据，而具身智能面对更为复杂的开放环境和灵巧手与四足的操作，难度至少高了数十倍"
+      ],
+      "url": "https://www.36kr.com/p/4112900384933380",
+      "source": "36kr.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-12-15T22:00:25Z"
+    },
+    {
+      "id": "314723761920",
+      "title": "海光发布“深算四号” 国产算力瞄准2027黄金期",
+      "summary": "目前，千亿、万亿参数级大模型在海光及其他国产芯片平台上已有成功落地案例。国产芯片单卡算力可通过芯片部署规模提升性能，在算子精度达标、模型厂商算力与算子匹配度足够",
+      "highlights": [
+        "目前，千亿、万亿参数级大模型在海光及其他国产芯片平台上已有成功落地案例",
+        "国产芯片单卡算力可通过芯片部署规模提升性能，在算子精度达标、模型厂商算力与算子匹配度足够"
+      ],
+      "url": "https://www.eet-china.com/mp/a546870.html",
+      "source": "eet-china.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d49a4c368ca1",
+      "title": "OpenAI Reignites the AI Race With GPT-6.3 - The AI Edge",
+      "summary": "OpenAI has released GPT-6.3 Astra, its latest flagship model with stronger coding, reasoning, and native multimodal capabilities. The model sits less than a",
+      "highlights": [
+        "OpenAI has released GPT-6.3 Astra, its latest flagship model with stronger coding, reasoning, and native multimodal capabilities. The model sits less than a"
+      ],
+      "url": "https://theaiedge.substack.com/p/openai-reignites-the-ai-race-with",
+      "source": "theaiedge.substack.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-16T20:28:22Z"
+    },
+    {
+      "id": "8fcbad501999",
+      "title": "OpenAI, Anthropic, Google, and others sued over knowingly ...",
+      "summary": "Four US state attorneys general sue OpenAI, Anthropic, Google and others, seeking to halt AI training until they demonstrate safe development.",
+      "highlights": [
+        "Four US state attorneys general sue OpenAI, Anthropic, Google and others, seeking to halt AI training until they demonstrate safe development."
+      ],
+      "url": "https://seekingalpha.com/news/4683202-four-us-states-sue-openai-anthropic-google-and-others-to-halt-ai-training-report",
+      "source": "seekingalpha.com",
+      "category": "行业话题",
+      "importance": 4,
+      "publishedAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "ab59334239b9",
+      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI ...",
+      "summary": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
+      "highlights": [
+        "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents."
+      ],
+      "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google",
+      "source": "cbsnews.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-16T16:00:00Z"
+    },
+    {
+      "id": "4a6396c4f61a",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "# US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI\nAttorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measur...",
+      "highlights": [
+        "# US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models.",
+        "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai. [...] To mitigate what they claim is a significant risk, the attorneys general have asked the court to stop firms from continuing to train and release \"high-risk AI\" until it can be independently verified that the models \"are reasonably safe\"."
+      ],
+      "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+      "source": "bbc.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-16T14:46:00Z"
+    },
+    {
+      "id": "46da78c2ddc9",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等 - 少数派",
+      "summary": "# Google 发布决策模型 Gemini Decision 2\n12 月 15 日，Google 公司发布新一代 AI 决策模型 Gemini Decision 2，原生支持文本、图像、音频、视频及 PDF 文件。在推理速度和决策能力提升的同时，新模型维持上一代定价，提供免费和付费两种使用方式，付费版每百万输入 Token 收费 0.1 美元。\n\nGemini Decision 2 可以在一次...",
+      "highlights": [
+        "# Google 发布决策模型 Gemini Decision 2",
+        "12 月 15 日，Google 公司发布新一代 AI 决策模型 Gemini Decision 2，原生支持文本、图像、音频、视频及 PDF 文件",
+        "在推理速度和决策能力提升的同时，新模型维持上一代定价，提供免费和付费两种使用方式，付费版每百万输入 Token 收费 0.1 美元"
+      ],
+      "url": "https://sspai.com/post/120876",
+      "source": "sspai.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-17T00:40:09Z"
+    },
+    {
+      "id": "22a375176f8a",
+      "title": "AI产业动态密集落地叠加科创板融资渠道拓宽",
+      "summary": "据上交所公开数据，自2024年6月“科创板八条”发布至2026年10月底，科创板公司累计新披露并购交易244单，合计61单重大资产重组，规模超过2019年至2023年总和，政策支持上市",
+      "highlights": [
+        "据上交所公开数据，自2024年6月“科创板八条”发布至2026年10月底，科创板公司累计新披露并购交易244单，合计61单重大资产重组，规模超过2019年至2023年总和，政策支持上市"
+      ],
+      "url": "https://feng.ifeng.com/c/8ytySLyfPN5",
+      "source": "feng.ifeng.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-16T11:00:00Z"
+    },
+    {
+      "id": "920a50ef67a3",
+      "title": "沪深北交易所明确2027年工作方向-经济参考网 _ 新华社《经济参考报》官方网站",
+      "summary": "# 首页>> 正文\n资本市场事关经济发展大局。突出稳字当头，全力维护市场平稳运行，深交所表示，将深入实施新一轮上市公司治理专项行动，推动上市公司增强高质量发展内生动力；加强IPO、再融资、融资融券等逆周期调节，推动上市公司加大分红回购增持力度，用好用足两项结构性货币政策工具，协同各方更好发挥稳市作用；加强投资端建设，持续丰富权益性和多资产类别产品体系，支持中长期资金加大入市力度。\n\n上交所表示，将...",
+      "highlights": [
+        "资本市场事关经济发展大局",
+        "突出稳字当头，全力维护市场平稳运行，深交所表示，将深入实施新一轮上市公司治理专项行动，推动上市公司增强高质量发展内生动力；加强IPO、再融资、融资融券等逆周期调节，推动上市公司加大分红回购增持力度，用好用足两项结构性货币政策工具，协同各方更好发挥稳市作用；加强投资端建设，持续丰富权益性和多资产类别产品体系，支持中长期资金加大入市力度",
+        "上交所表示，将加力做好市场监测监控、分析研判，加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市；更大力度引导上市公司开展股份回购、增持，深入推进“提质增效重回报”2.0专项行动"
+      ],
+      "url": "http://jjckb.xinhuanet.com/20261217/c58acf5436d942c899cfe692b3a38639/c.html",
+      "source": "jjckb.xinhuanet.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "99f84af5c22a",
+      "title": "AI startup acquisitions top 308 billion dollars in 2026",
+      "summary": "AI startup acquisitions have already topped 308 billion dollars in 2026, more than the whole of 2025. Amazon acquired Zoox. Microsoft acquired GitHub. Google",
+      "highlights": [
+        "AI startup acquisitions have already topped 308 billion dollars in 2026, more than the whole of 2025. Amazon acquired Zoox. Microsoft acquired GitHub. Google"
+      ],
+      "url": "https://www.facebook.com/corpshore/posts/new-data-out-this-week-ai-startup-acquisitions-have-already-topped-308-billion-d/1808964361231062",
+      "source": "facebook.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-16T08:11:32Z"
+    },
+    {
+      "id": "429dec0e6f58",
+      "title": "GPU与TPU并行演进，国产TPU赛道亟待加速崛起",
+      "summary": "以谷歌TPU v7为例,其峰值算力与英伟达B200相当,但能效比达后者2-4倍,每美元性能高出1.4倍,在处理搜索类负载时速度可达其5倍。TPU正成为全球科技巨头算力布局的核心选择。AI",
+      "highlights": [
+        "以谷歌TPU v7为例,其峰值算力与英伟达B200相当,但能效比达后者2-4倍,每美元性能高出1.4倍,在处理搜索类负载时速度可达其5倍",
+        "TPU正成为全球科技巨头算力布局的核心选择"
+      ],
+      "url": "https://finance.ifeng.com/c/8ysZoMaFabu",
+      "source": "finance.ifeng.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-15T20:00:00Z"
+    },
+    {
+      "id": "73f6b8c8e8a6",
+      "title": "IPO - 最新IPO实时滚动快讯，聚合所有IPO相关热门新闻快讯_新浪财经",
+      "summary": "华尔街预计，即使科技公司竞相为人工智能支出计划提供资金，今年股权融资的破纪录 ... [话筒]监管持续从严，严把融资并购入口，健全全链条防造假机制，重拳打击",
+      "highlights": [
+        "华尔街预计，即使科技公司竞相为人工智能支出计划提供资金，今年股权融资的破纪录 ... [话筒]监管持续从严，严把融资并购入口，健全全链条防造假机制，重拳打击"
+      ],
+      "url": "https://tags.sina.com.cn/finance_ipo",
+      "source": "tags.sina.com.cn",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-16T17:00:00Z"
+    },
+    {
+      "id": "6e1fb2699c07",
+      "title": "加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市",
+      "summary": "不断提升服务实体经济能力，持续推进投融资综合改革，深化科创板“1+6”改革，全面落实再融资、并购重组改革举措。 ... 推进科技赋能监管，加快推动反舞弊、异常交易线索核查等",
+      "highlights": [
+        "不断提升服务实体经济能力，持续推进投融资综合改革，深化科创板“1+6”改革，全面落实再融资、并购重组改革举措",
+        "... 推进科技赋能监管，加快推动反舞弊、异常交易线索核查等"
+      ],
+      "url": "https://www.fengkouapp.com/news.html?id=1330626455226552320&type=news",
+      "source": "fengkouapp.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-16T17:00:00Z"
+    },
+    {
+      "id": "0a13fa701557",
+      "title": "中科院博士的百亿独角兽，要去上海IPO了",
+      "summary": "就在今日，羲禾科技开放申购。 本次发行3254.74万股，顶格申购需沪市市值7.5万元，发行价88.7元，发行市盈率69.31倍。 对大多数人来说，这只是账户里又一次“摇号”的",
+      "highlights": [
+        "就在今日，羲禾科技开放申购",
+        "本次发行3254.74万股，顶格申购需沪市市值7.5万元，发行价88.7元，发行市盈率69.31倍",
+        "对大多数人来说，这只是账户里又一次“摇号”的"
+      ],
+      "url": "https://www.36kr.com/p/4114569014543876",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-16T08:00:00Z"
+    },
+    {
+      "id": "c72f42bcf3ca",
+      "title": "超维动力CEO喻杰：具身智能企业的竞争边界正在改变",
+      "summary": "具身智能企业而言，研发出一套算法与将其转化为机器人稳定的实际作业能力，是两个不同的问题。” 与自动驾驶产业相比，目前具身智能行业内不同机器人",
+      "highlights": [
+        "具身智能企业而言，研发出一套算法与将其转化为机器人稳定的实际作业能力，是两个不同的问题",
+        "” 与自动驾驶产业相比，目前具身智能行业内不同机器人"
+      ],
+      "url": "http://www.cb.com.cn/index/show/zj/cv/cv135409981268",
+      "source": "cb.com.cn",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-16T08:00:00Z"
+    },
+    {
+      "id": "e449d8facf5a",
+      "title": "【网通社快报】赛力斯AIROB品牌将于12月17日发布首款消费级四足机器人",
+      "summary": "公开信息显示，赛力斯已完成双足人形、四足、轮式及轮足多形态机器人的研发测试，设有独立机器人组装产线，人形机器人年设计产能6000台，核心部件国产化率75%。",
+      "highlights": [
+        "公开信息显示，赛力斯已完成双足人形、四足、轮式及轮足多形态机器人的研发测试，设有独立机器人组装产线，人形机器人年设计产能6000台，核心部件国产化率75%"
+      ],
+      "url": "https://auto.ifeng.com/c/8yu3n3ojTte",
+      "source": "auto.ifeng.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "14626289c390",
+      "title": "加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市",
+      "summary": "不断提升服务实体经济能力，持续推进投融资综合改革，深化科创板“1+6”改革，全面落实再融资、并购重组改革举措。 ... 推进科技赋能监管，加快推动反舞弊、异常交易线索核查等",
+      "highlights": [
+        "不断提升服务实体经济能力，持续推进投融资综合改革，深化科创板“1+6”改革，全面落实再融资、并购重组改革举措",
+        "... 推进科技赋能监管，加快推动反舞弊、异常交易线索核查等"
+      ],
+      "url": "https://m.sohu.com/a/1115626349_237556?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-16T11:00:00Z"
+    },
+    {
+      "id": "a99d4472f10b",
+      "title": "蓝帆医疗旗下蓝帆柏盛B1轮融资交割财务结构持续改善",
+      "summary": "上述交易源自今年9月23日蓝帆医疗披露的蓝帆柏盛B1轮融资方案，蓝帆柏盛拟通过股权转让方式引入投资者融华海创和国创启程，股份转让金额合计7亿元，对应标的14.5833%的股份",
+      "highlights": [
+        "上述交易源自今年9月23日蓝帆医疗披露的蓝帆柏盛B1轮融资方案，蓝帆柏盛拟通过股权转让方式引入投资者融华海创和国创启程，股份转让金额合计7亿元，对应标的14.5833%的股份"
+      ],
+      "url": "https://www.fengkouapp.com/news.html?id=1330892654799753216&type=news",
+      "source": "fengkouapp.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-17T08:00:00Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "46da78c2ddc9",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等 - 少数派",
+      "summary": "# Google 发布决策模型 Gemini Decision 2\n12 月 15 日，Google 公司发布新一代 AI 决策模型 Gemini Decision 2，原生支持文本、图像、音频、视频及 PDF 文件。在推理速度和决策能力提升的同时，新模型维持上一代定价，提供免费和付费两种使用方式，付费版每百万输入 Token 收费 0.1 美元。\n\nGemini Decision 2 可以在一次...",
+      "highlights": [
+        "# Google 发布决策模型 Gemini Decision 2",
+        "12 月 15 日，Google 公司发布新一代 AI 决策模型 Gemini Decision 2，原生支持文本、图像、音频、视频及 PDF 文件",
+        "在推理速度和决策能力提升的同时，新模型维持上一代定价，提供免费和付费两种使用方式，付费版每百万输入 Token 收费 0.1 美元"
+      ],
+      "url": "https://sspai.com/post/120876",
+      "source": "sspai.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-17T00:40:09Z"
+    },
+    {
+      "id": "920a50ef67a3",
+      "title": "沪深北交易所明确2027年工作方向-经济参考网 _ 新华社《经济参考报》官方网站",
+      "summary": "# 首页>> 正文\n资本市场事关经济发展大局。突出稳字当头，全力维护市场平稳运行，深交所表示，将深入实施新一轮上市公司治理专项行动，推动上市公司增强高质量发展内生动力；加强IPO、再融资、融资融券等逆周期调节，推动上市公司加大分红回购增持力度，用好用足两项结构性货币政策工具，协同各方更好发挥稳市作用；加强投资端建设，持续丰富权益性和多资产类别产品体系，支持中长期资金加大入市力度。\n\n上交所表示，将...",
+      "highlights": [
+        "资本市场事关经济发展大局",
+        "突出稳字当头，全力维护市场平稳运行，深交所表示，将深入实施新一轮上市公司治理专项行动，推动上市公司增强高质量发展内生动力；加强IPO、再融资、融资融券等逆周期调节，推动上市公司加大分红回购增持力度，用好用足两项结构性货币政策工具，协同各方更好发挥稳市作用；加强投资端建设，持续丰富权益性和多资产类别产品体系，支持中长期资金加大入市力度",
+        "上交所表示，将加力做好市场监测监控、分析研判，加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市；更大力度引导上市公司开展股份回购、增持，深入推进“提质增效重回报”2.0专项行动"
+      ],
+      "url": "http://jjckb.xinhuanet.com/20261217/c58acf5436d942c899cfe692b3a38639/c.html",
+      "source": "jjckb.xinhuanet.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "a99d4472f10b",
+      "title": "蓝帆医疗旗下蓝帆柏盛B1轮融资交割财务结构持续改善",
+      "summary": "上述交易源自今年9月23日蓝帆医疗披露的蓝帆柏盛B1轮融资方案，蓝帆柏盛拟通过股权转让方式引入投资者融华海创和国创启程，股份转让金额合计7亿元，对应标的14.5833%的股份",
+      "highlights": [
+        "上述交易源自今年9月23日蓝帆医疗披露的蓝帆柏盛B1轮融资方案，蓝帆柏盛拟通过股权转让方式引入投资者融华海创和国创启程，股份转让金额合计7亿元，对应标的14.5833%的股份"
+      ],
+      "url": "https://www.fengkouapp.com/news.html?id=1330892654799753216&type=news",
+      "source": "fengkouapp.com",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-17T08:00:00Z"
+    },
+    {
+      "id": "58c43efaa269",
+      "title": "AI 模型排行榜",
+      "summary": "融合人类偏好、独立基准测试、OrcaRouter 盲测对战胜率与生态采用度的AI 模型排名——可靠性、延迟与吞吐量作为参考信息，覆盖200+ 模型。",
+      "highlights": [
+        "融合人类偏好、独立基准测试、OrcaRouter 盲测对战胜率与生态采用度的AI 模型排名——可靠性、延迟与吞吐量作为参考信息，覆盖200+ 模型"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/leaderboard",
+      "source": "orcarouter.ai",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-17T10:00:00Z"
+    },
+    {
+      "id": "30a1a9b02cae",
+      "title": "具身智能，该躺平了",
+      "summary": "按照国际电信联盟（ITU）的定义，具身智能是将人工智能融入物理系统，使其能够自主地与物理世界交互，并适应真实环境的变化。 在这份技术建议书中，与人形机器人一同被列举",
+      "highlights": [
+        "按照国际电信联盟（ITU）的定义，具身智能是将人工智能融入物理系统，使其能够自主地与物理世界交互，并适应真实环境的变化",
+        "在这份技术建议书中，与人形机器人一同被列举"
+      ],
+      "url": "https://c.m.163.com/news/a/LECBKN4C051188EA.html",
+      "source": "c.m.163.com",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-17T09:00:00Z"
+    },
+    {
+      "id": "bc74db5732a2",
+      "title": "超维动力CEO喻杰：具身智能企业的竞争边界正在改变",
+      "summary": "对于未来的产业竞争格局，喻杰预计，到2028年，通用人形机器人有望逐步占据产业价值高点，更多企业可能向这一方向投入资源。不过，由于机器人本体研发、算法迭代以及数据",
+      "highlights": [
+        "对于未来的产业竞争格局，喻杰预计，到2028年，通用人形机器人有望逐步占据产业价值高点，更多企业可能向这一方向投入资源",
+        "不过，由于机器人本体研发、算法迭代以及数据"
+      ],
+      "url": "https://wap.eastmoney.com/a/202612163956876570.html",
+      "source": "wap.eastmoney.com",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-17T07:00:00Z"
+    }
+  ],
+  "week": [
     {
       "id": "5d9bc4014e5c",
       "title": "FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
@@ -105,327 +614,6 @@
       "publishedAt": "2026-12-16T00:00:00Z"
     },
     {
-      "id": "5f695e2aef21",
-      "title": "字节跳动，招聘并购员工了-36氪",
-      "summary": "# 字节跳动，招聘并购员工了\n## 字节招人，投资并购岗流出\nImage 2\n\n职位要求写得很详细：5年以上相关财务工作经验，熟悉境内外主流会计准则框架及重要税务法规政策；对交易项下基础税务和法律知识框架有概念，能与税务、法律专家讨论交叉领域问题；英语可作为工作语言；有四大会计师事务所交易咨询／财务尽调经验，或有私募、企业战略投资部中台风控经验者优先。\n\n第三方招聘平台显示，这个岗位挂在北京大钟寺...",
-      "highlights": [
-        "# 字节跳动，招聘并购员工了",
-        "## 字节招人，投资并购岗流出",
-        "职位要求写得很详细：5年以上相关财务工作经验，熟悉境内外主流会计准则框架及重要税务法规政策；对交易项下基础税务和法律知识框架有概念，能与税务、法律专家讨论交叉领域问题；英语可作为工作语言；有四大会计师事务所交易咨询／财务尽调经验，或有私募、企业战略投资部中台风控经验者优先"
-      ],
-      "url": "https://www.36kr.com/p/4113152042927872",
-      "source": "36kr.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-15T16:26:53Z"
-    },
-    {
-      "id": "c9f276d192b9",
-      "title": "AI數學突破：威脅不只數學家，更是整個互聯網？比特幣大跌只是第一 ...",
-      "summary": "# Transcript\n佢先澄清話根據佢嘅確切消息，呢啲發現可 能唔會帶嚟即時威脅，不過有好多傳聞中嘅 發現，可能會對加密系統帶嚟即時威脅， Aon而 力非凡，一出兩次被金融時報文章引用更加 引起人想嘅系，11月28號一班密學家突 然成立咗個叫做密碼審查組嘅組織，好似搞 緊危機應變，同一日一個程式開發者喺X上 面宣稱話佢聽到風有前AI公司破解咗 RSA20400k 一日之後就回應話佢都有聽過咁嘅...",
-      "highlights": [
-        "# Transcript",
-        "佢先澄清話根據佢嘅確切消息，呢啲發現可 能唔會帶嚟即時威脅，不過有好多傳聞中嘅 發現，可能會對加密系統帶嚟即時威脅， Aon而 力非凡，一出兩次被金融時報文章引用更加 引起人想嘅系，11月28號一班密學家突 然成立咗個叫做密碼審查組嘅組織，好似搞 緊危機應變，同一日一個程式開發者喺X上 面宣稱話佢聽到風有前AI公司破解咗 RSA20400k 一日之後就回應話佢都有聽過咁嘅講法，而 頭先提過嗰個9月嗰種迅速破咗RSA 896嘅Anthopic工程施te wise亦都share咗密碼調查組嘅一 時之間全世界都喺度擔心 11月號星期一終於公佈咗第一個被歸類為 密嘅突破嘅一共論文，點知佢會發現原來同 RSA無關，只系關於個美國國家標準技術 研究院嘅後指加密殼標準揾到一個理論上可 以破解一啲原本認為只電腦都唔能夠解決問 題嘅辦法，而呢啲辦法只係適用於大到超越 嗮成個可觀察宇宙原子數量嘅理論性可能入 面，亦都表呢啲結果對於今日嘅安全系統一 啲實際影響到當然代科學嘅進展通常係一小 步一小步咁樣向前行嘅，呢個發現就係其中 嘅一小部",
-        "但係呢個完全冇實際影響嘅發現 並冇平息國嘅憂慮Mic嘅問一出而我哋頭 [...] 已經提過，平時好少公開事件嘅美國國家安 全局，同埋九大科技一齊呼籲大家要加速升 級到後指物標準呢種聯合警告嘅逼設同埋 Enwop論文嘅純美理論性之間有非常大 嘅差，而且警告一出之後事報就收到話，美 國家安全局要求openAI同埋暫停佢哋 嘅密碼，而且未來嘅研究工作需要有一個特 特別少同國家安全局緊合作進行呢種消息出 就令到大家唔能夠唔懷疑兩大AI舉頭真係 有啲重大發現美國政府因為公 慮，可能想將呢啲發現暫時收為，其後英國 家網絡安全中心亦都表示AI龍頭發現嘅威 脅同opic嘅論文無關，而係有關其他加 密嘅情同埋OpenAI之後其實亦都發表 咗聯合聲明去證明呢一點，話佢哋未公佈嘅 無刑到保護聯網嘅加密學弱點，佢哋正喺度 同美國政府合作同埋相點樣公佈呢，一啲發 現，而呢啲弱點同opic嘅論文係無關嘅 ，佢哋兩間業都會提前幾年趕喺上半年過度 到後子密學嘅安全標準報，今個禮拜都報導 ，話佢哋收到風被發現弱點嘅加埋標準係 RSA以外嘅另一個常用物方式曲密同 C,C作為密技術嘅最基本原理，其實同 RS差唔多就係，如果你有私人嘅鎖匙去計 [...] 貨幣嘅投資者招先，令到其他行業有更多時 間去應對，當我哋呢條片拍攝嘅時候，我哋 都唔知道openAI同埋背後究竟有啲咩 不可發現，我哋頭先睇過嘅紐約報嘅報導就 話，呢個發現，可能構成一個嚴重嘅數學攻 擊，唔系理論性嘅，亦都唔使用到量指電腦 ，如果你哋從面上咁睇，如果呢個描述真嘅 話呢個發現係數學原則上嘅而係工程技術上 嘅，而且唔使用到仲未規模嘅量子電腦，亦 都唔係於利論，咁樣睇落真係非常大，唔通 係破c加密嘅效法，除呢種未經證實嘅消息 同埋猜測，而家AI對於聯網加密系統嘅威 脅，大體上都只係存在於理論層，無論係 openAI同hropic對於指數時間 假設定係11月以有關破解後物嘅論文，理 論上嘅成果其實未必能夠複製到現實世界"
-      ],
-      "url": "https://www.youtube.com/watch?v=B9u3zzsuz9k",
-      "source": "youtube.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-15T17:11:41Z"
-    },
-    {
-      "id": "30f50a34af27",
-      "title": "It's clear Anthropic, OpenAI and Google have all entered RSI.",
-      "summary": "Anthropic appears to warn that the company may be approaching a major threshold in AI development: recursive self- improvement (RSI).",
-      "highlights": [
-        "Anthropic appears to warn that the company may be approaching a major threshold in AI development: recursive self- improvement (RSI)."
-      ],
-      "url": "https://www.facebook.com/groups/claudecommunity/posts/1217025254171471",
-      "source": "facebook.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-15T17:11:41Z"
-    },
-    {
-      "id": "b84a28f28b22",
-      "title": "OpenAI valuation: what $1.25 trillion asks investors to believe - 21Shares",
-      "summary": "OpenAI valuation: what $1.25 trillion asks investors to believe. For many investors, access to private funding rounds and secondary market transactions in companies like OpenAI has been restricted to ...",
-      "highlights": [
-        "OpenAI valuation: what $1.25 trillion asks investors to believe. For many investors, access to private funding rounds and secondary market transactions in companies like OpenAI has been restricted to private equity funds and institutions with direct market access. Our pre-IPO ETPs offer listed exposure to the market-implied valuation of private companies without the need to take part in private placements, venture fund structures, or use illiquid secondary platforms. What would an investor be underwriting at a $1.25 trillion OpenAI valuation? That gives OpenAI a large audience for new products, room to sell more subscriptions, and a way to earn advertising revenue from people who use ChatGPT for free. For its November 2026 funding round, OpenAI initially sought $30 billion at a valuation of at least $1.4 trillion, then lowered its target to $20 billion at a $1.25 trillion valuation as investor demand softened. The difficulty closing the round raises the risk that OpenAI will have to accept a lower valuation in its next private fundraise or at its IPO."
-      ],
-      "url": "https://www.21shares.com/en-eu/insights/openai-valuation-pre-ipo-etp",
-      "source": "21shares.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-15T08:48:03Z"
-    },
-    {
-      "id": "63522c0620a1",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools - TechCrunch",
-      "summary": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Fre...",
-      "highlights": [
-        "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for API access, making it a popular choice among student developers and others who are trying to manage their AI expenses. To make the system work, the company uses open-source models under the hood, which Freebuff co-founder and CEO James Grugett says have improved since the first version of the Freebuff software, which was still fairly buggy and underwhelming when it was launched in March. “When I relaunched in May, DeepSeek V4 had come out, and we served their Flash and their Pro models in our app,” says James Grugett, a serial entrepreneur who is now Freebuff co-founder and CEO. After building other startups in the AI coding and prediction markets space, Grugett was excited to finally get into the Y Combinator startup accelerator."
-      ],
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "source": "techcrunch.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-15T14:00:00Z"
-    },
-    {
-      "id": "6d4d98b81f95",
-      "title": "推出 GPT‑6.3 Astra | OpenAI",
-      "summary": "我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。它更聪明、速度更快，也更善于协作。\n\nGPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。这些进步相结合，使它能够端到端地完成以往任何模型都无法实现的创作与构建。在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claud...",
-      "highlights": [
-        "我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作",
-        "它更聪明、速度更快，也更善于协作",
-        "GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界"
-      ],
-      "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra",
-      "source": "openai.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-15T16:00:00Z"
-    },
-    {
-      "id": "b6b133259382",
-      "title": "谷歌发布全新AI 智能体Gemini Agent",
-      "summary": "这款全新的Gemini Agent 现已面向美国、加拿大、澳大利亚和韩国的所有用户开放，支持安卓、iOS、网页端、macOS 和Windows 平台，并计划于明年在更多国家/ 地区上线。 声明",
-      "highlights": [
-        "这款全新的Gemini Agent 现已面向美国、加拿大、澳大利亚和韩国的所有用户开放，支持安卓、iOS、网页端、macOS 和Windows 平台，并计划于明年在更多国家/ 地区上线"
-      ],
-      "url": "https://www.moomoo.com/hans/news/post/1007562196",
-      "source": "moomoo.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-15T08:00:00Z"
-    },
-    {
-      "id": "aac80f5eed2a",
-      "title": "英伟达支持的Nscale融资承压，曾考虑合并比特币矿企Ionic Digital ...",
-      "summary": "12月15日，据路透社援引知情人士消息报道，英伟达投资的英国AI 云服务商Nscale 曾考虑与纳斯达克上市公司Ionic Digital 进行反向并购，以获得上市资格及资金支持，",
-      "highlights": [
-        "12月15日，据路透社援引知情人士消息报道，英伟达投资的英国AI 云服务商Nscale 曾考虑与纳斯达克上市公司Ionic Digital 进行反向并购，以获得上市资格及资金支持，"
-      ],
-      "url": "https://www.sohu.com/a/1115142553_121157270",
-      "source": "sohu.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-15T08:00:00Z"
-    },
-    {
-      "id": "688cec5e19de",
-      "title": "这15位大厂天才，集体杀入机器人赛道-36氪",
-      "summary": "# 这15位大厂天才，集体杀入机器人赛道\n## 华为系\n随后，他转任复旦大学青年研究员，留出时间思考具身智能的底层问题。在复旦做研究的这一时期，他发现自动驾驶成熟约需百万小时数据，而具身智能面对更为复杂的开放环境和灵巧手与四足的操作，难度至少高了数十倍。如果仍靠传统遥操作采集，效率和成本都不可接受。于是他决定创业，把研究方向转化为公司，作为联合创始人兼首席科学家参与创立它石智航，核心命题变成从人的...",
-      "highlights": [
-        "# 这15位大厂天才，集体杀入机器人赛道",
-        "随后，他转任复旦大学青年研究员，留出时间思考具身智能的底层问题",
-        "在复旦做研究的这一时期，他发现自动驾驶成熟约需百万小时数据，而具身智能面对更为复杂的开放环境和灵巧手与四足的操作，难度至少高了数十倍"
-      ],
-      "url": "https://www.36kr.com/p/4112900384933380",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-15T22:00:25Z"
-    },
-    {
-      "id": "314723761920",
-      "title": "海光发布“深算四号” 国产算力瞄准2027黄金期",
-      "summary": "目前，千亿、万亿参数级大模型在海光及其他国产芯片平台上已有成功落地案例。国产芯片单卡算力可通过芯片部署规模提升性能，在算子精度达标、模型厂商算力与算子匹配度足够",
-      "highlights": [
-        "目前，千亿、万亿参数级大模型在海光及其他国产芯片平台上已有成功落地案例",
-        "国产芯片单卡算力可通过芯片部署规模提升性能，在算子精度达标、模型厂商算力与算子匹配度足够"
-      ],
-      "url": "https://www.eet-china.com/mp/a546870.html",
-      "source": "eet-china.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-16T00:00:00Z"
-    },
-    {
-      "id": "d49a4c368ca1",
-      "title": "OpenAI Reignites the AI Race With GPT-6.3 - The AI Edge",
-      "summary": "OpenAI has released GPT-6.3 Astra, its latest flagship model with stronger coding, reasoning, and native multimodal capabilities. The model sits less than a",
-      "highlights": [
-        "OpenAI has released GPT-6.3 Astra, its latest flagship model with stronger coding, reasoning, and native multimodal capabilities. The model sits less than a"
-      ],
-      "url": "https://theaiedge.substack.com/p/openai-reignites-the-ai-race-with",
-      "source": "theaiedge.substack.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-16T20:28:22Z"
-    },
-    {
-      "id": "8fcbad501999",
-      "title": "OpenAI, Anthropic, Google, and others sued over knowingly ...",
-      "summary": "Four US state attorneys general sue OpenAI, Anthropic, Google and others, seeking to halt AI training until they demonstrate safe development.",
-      "highlights": [
-        "Four US state attorneys general sue OpenAI, Anthropic, Google and others, seeking to halt AI training until they demonstrate safe development."
-      ],
-      "url": "https://seekingalpha.com/news/4683202-four-us-states-sue-openai-anthropic-google-and-others-to-halt-ai-training-report",
-      "source": "seekingalpha.com",
-      "category": "行业话题",
-      "importance": 4,
-      "publishedAt": "2026-12-16T12:00:00Z"
-    },
-    {
-      "id": "ab59334239b9",
-      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI ...",
-      "summary": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
-      "highlights": [
-        "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents."
-      ],
-      "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google",
-      "source": "cbsnews.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-16T16:00:00Z"
-    },
-    {
-      "id": "4a6396c4f61a",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "# US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI\nAttorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measur...",
-      "highlights": [
-        "# US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-        "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models.",
-        "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai. [...] To mitigate what they claim is a significant risk, the attorneys general have asked the court to stop firms from continuing to train and release \"high-risk AI\" until it can be independently verified that the models \"are reasonably safe\"."
-      ],
-      "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
-      "source": "bbc.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-16T14:46:00Z"
-    },
-    {
-      "id": "2506ff56cca6",
-      "title": "“生怕别人不知道是哪天发布的”，DeepSeek新模型命名再引调侃",
-      "summary": "12月14日，深度求索（DeepSeek）上线最新AI大模型DeepSeek-V4.1-Flash-1214，再次登上开源模型榜首。不过名称仍沿用“厂牌-版本-规格-日期”格式。DeepSeek的命名风格",
-      "highlights": [
-        "12月14日，深度求索（DeepSeek）上线最新AI大模型DeepSeek-V4.1-Flash-1214，再次登上开源模型榜首",
-        "不过名称仍沿用“厂牌-版本-规格-日期”格式",
-        "DeepSeek的命名风格"
-      ],
-      "url": "https://m.sohu.com/a/1115186349_121448078?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-12-15T09:00:00Z"
-    },
-    {
-      "id": "bf60c607795d",
-      "title": "能效成本双优势凸显国产TPU打开算力新空间",
-      "summary": "目前，TPU与GPU都是经市场验证的AI算力芯片主流技术路线，两者互为补充。对比两条技术路线的特性，GPU的核心优势在于通用计算能力，但针对大模型训练、推理这类AI应用场景",
-      "highlights": [
-        "目前，TPU与GPU都是经市场验证的AI算力芯片主流技术路线，两者互为补充",
-        "对比两条技术路线的特性，GPU的核心优势在于通用计算能力，但针对大模型训练、推理这类AI应用场景"
-      ],
-      "url": "https://finance.ifeng.com/c/8ysMTnJmm77",
-      "source": "finance.ifeng.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-15T07:00:00Z"
-    },
-    {
-      "id": "99f84af5c22a",
-      "title": "AI startup acquisitions top 308 billion dollars in 2026",
-      "summary": "AI startup acquisitions have already topped 308 billion dollars in 2026, more than the whole of 2025. Amazon acquired Zoox. Microsoft acquired GitHub. Google",
-      "highlights": [
-        "AI startup acquisitions have already topped 308 billion dollars in 2026, more than the whole of 2025. Amazon acquired Zoox. Microsoft acquired GitHub. Google"
-      ],
-      "url": "https://www.facebook.com/corpshore/posts/new-data-out-this-week-ai-startup-acquisitions-have-already-topped-308-billion-d/1808964361231062",
-      "source": "facebook.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-16T08:11:32Z"
-    },
-    {
-      "id": "429dec0e6f58",
-      "title": "GPU与TPU并行演进，国产TPU赛道亟待加速崛起",
-      "summary": "以谷歌TPU v7为例,其峰值算力与英伟达B200相当,但能效比达后者2-4倍,每美元性能高出1.4倍,在处理搜索类负载时速度可达其5倍。TPU正成为全球科技巨头算力布局的核心选择。AI",
-      "highlights": [
-        "以谷歌TPU v7为例,其峰值算力与英伟达B200相当,但能效比达后者2-4倍,每美元性能高出1.4倍,在处理搜索类负载时速度可达其5倍",
-        "TPU正成为全球科技巨头算力布局的核心选择"
-      ],
-      "url": "https://finance.ifeng.com/c/8ysZoMaFabu",
-      "source": "finance.ifeng.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-15T20:00:00Z"
-    },
-    {
-      "id": "73f6b8c8e8a6",
-      "title": "IPO - 最新IPO实时滚动快讯，聚合所有IPO相关热门新闻快讯_新浪财经",
-      "summary": "华尔街预计，即使科技公司竞相为人工智能支出计划提供资金，今年股权融资的破纪录 ... [话筒]监管持续从严，严把融资并购入口，健全全链条防造假机制，重拳打击",
-      "highlights": [
-        "华尔街预计，即使科技公司竞相为人工智能支出计划提供资金，今年股权融资的破纪录 ... [话筒]监管持续从严，严把融资并购入口，健全全链条防造假机制，重拳打击"
-      ],
-      "url": "https://tags.sina.com.cn/finance_ipo",
-      "source": "tags.sina.com.cn",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-16T17:00:00Z"
-    },
-    {
-      "id": "6e1fb2699c07",
-      "title": "加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市",
-      "summary": "不断提升服务实体经济能力，持续推进投融资综合改革，深化科创板“1+6”改革，全面落实再融资、并购重组改革举措。 ... 推进科技赋能监管，加快推动反舞弊、异常交易线索核查等",
-      "highlights": [
-        "不断提升服务实体经济能力，持续推进投融资综合改革，深化科创板“1+6”改革，全面落实再融资、并购重组改革举措",
-        "... 推进科技赋能监管，加快推动反舞弊、异常交易线索核查等"
-      ],
-      "url": "https://www.fengkouapp.com/news.html?id=1330626455226552320&type=news",
-      "source": "fengkouapp.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-16T17:00:00Z"
-    },
-    {
-      "id": "0a13fa701557",
-      "title": "中科院博士的百亿独角兽，要去上海IPO了",
-      "summary": "就在今日，羲禾科技开放申购。 本次发行3254.74万股，顶格申购需沪市市值7.5万元，发行价88.7元，发行市盈率69.31倍。 对大多数人来说，这只是账户里又一次“摇号”的",
-      "highlights": [
-        "就在今日，羲禾科技开放申购",
-        "本次发行3254.74万股，顶格申购需沪市市值7.5万元，发行价88.7元，发行市盈率69.31倍",
-        "对大多数人来说，这只是账户里又一次“摇号”的"
-      ],
-      "url": "https://www.36kr.com/p/4114569014543876",
-      "source": "36kr.com",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-16T08:00:00Z"
-    },
-    {
-      "id": "c72f42bcf3ca",
-      "title": "超维动力CEO喻杰：具身智能企业的竞争边界正在改变",
-      "summary": "具身智能企业而言，研发出一套算法与将其转化为机器人稳定的实际作业能力，是两个不同的问题。” 与自动驾驶产业相比，目前具身智能行业内不同机器人",
-      "highlights": [
-        "具身智能企业而言，研发出一套算法与将其转化为机器人稳定的实际作业能力，是两个不同的问题",
-        "” 与自动驾驶产业相比，目前具身智能行业内不同机器人"
-      ],
-      "url": "http://www.cb.com.cn/index/show/zj/cv/cv135409981268",
-      "source": "cb.com.cn",
-      "category": "具身智能",
-      "importance": 3,
-      "publishedAt": "2026-12-16T08:00:00Z"
-    },
-    {
-      "id": "e449d8facf5a",
-      "title": "【网通社快报】赛力斯AIROB品牌将于12月17日发布首款消费级四足机器人",
-      "summary": "公开信息显示，赛力斯已完成双足人形、四足、轮式及轮足多形态机器人的研发测试，设有独立机器人组装产线，人形机器人年设计产能6000台，核心部件国产化率75%。",
-      "highlights": [
-        "公开信息显示，赛力斯已完成双足人形、四足、轮式及轮足多形态机器人的研发测试，设有独立机器人组装产线，人形机器人年设计产能6000台，核心部件国产化率75%"
-      ],
-      "url": "https://auto.ifeng.com/c/8yu3n3ojTte",
-      "source": "auto.ifeng.com",
-      "category": "具身智能",
-      "importance": 3,
-      "publishedAt": "2026-12-16T06:00:00Z"
-    }
-  ],
-  "today": [],
-  "week": [
-    {
       "id": "1b4845e24fa3",
       "title": "OpenAI",
       "summary": "# OpenAI\nwww.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers [...] \n##...",
@@ -454,21 +642,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-14T23:00:00Z"
-    },
-    {
-      "id": "5d9bc4014e5c",
-      "title": "FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
-      "summary": "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相\n## 二、国产 FP4 芯片全景：真正支持的屈指可数\n华为昇腾 950 系列——目前唯一已商用的原生 FP4。 今年 4 月 DeepSeek 新模型发布时，华为合作伙伴的评价是：昇腾 950 是\"国内唯一已商用、并明确支持 FP4 低精度推理的 AI 加速卡\"。从参数即可看出其依据：昇腾 950PR/950DT 规格为 FP8 ...",
-      "highlights": [
-        "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
-        "## 二、国产 FP4 芯片全景：真正支持的屈指可数",
-        "华为昇腾 950 系列——目前唯一已商用的原生 FP4"
-      ],
-      "url": "https://www.cnblogs.com/shanyou/p/23982011",
-      "source": "cnblogs.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-15T09:40:00Z"
     },
     {
       "id": "d5079c072f7c",
@@ -516,21 +689,6 @@
       "publishedAt": "2026-12-15T02:40:01Z"
     },
     {
-      "id": "053a136a413d",
-      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-      "summary": "# States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks\n## OpenAI announces new AI safety program; researchers worry it won't be enough\nThe attorneys general allege the co...",
-      "highlights": [
-        "# States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-        "## OpenAI announces new AI safety program; researchers worry it won't be enough",
-        "The attorneys general allege the companies named in their lawsuit are racing toward recursive self-improvement, in which AI systems design and train the next generation of AI with little or no human involvement. Once that happens, the complaint warns, humans will further struggle to understand what the systems are doing or why. [...] Image 19: A collage of 6 artificial intelligence figures, clockwise from top left: Then-Google AI research scientist Timnit Gebru, Anthropic Co-founder and CEO Dario Amodei, White House AI and crypto czar David Sacks, Steve Bannon, computer scientist and cognitive psychologist Geoffrey Hinton, researcher Fei-Fei Li. [...]"
-      ],
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-      "source": "npr.org",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-16T13:00:03Z"
-    },
-    {
       "id": "3b5f021a77d3",
       "title": "【深度报道】汽车与具身智能：双向赋能，协同进阶_搜狐网",
       "summary": "# 【深度报道】汽车与具身智能：双向赋能，协同进阶\n以螺钉拧紧工序为例，在洗衣机高节拍产线中，由于双臂方案无法匹配人工效率，因此库卡采用六臂机器人方案，在该工位达到替代一名工人的作业节拍，方案已在工厂产线应用验证一年以上。在焊装上料场景，包帅认为，AMR衔接仓储物流、配合人形机器人上料，在能耗和节拍上比单用双足机器人更适合这一工况。包帅认为，机器人形态没有优劣，制造场景应以任务需求、节拍、成本为标...",
@@ -573,85 +731,113 @@
       "category": "投并购",
       "importance": 5,
       "publishedAt": "2026-12-14T02:44:12Z"
-    },
-    {
-      "id": "350cc0181d4e",
-      "title": "股权投资市场活跃度回升_融资_企业_技术",
-      "summary": "2026年，中国股权投资市场经历了不平凡的一年。上半年，人工智能（AI）和具身智能领域融资活跃，多家企业相继登陆资本市场；下半年，全球AI算力企业的估值逻辑出现调整。与此同时，长期耐心资本保持流入态势，政策层面对股权投资市场的支持方向保持稳定，技术创新与产业竞争持续升温。\n\n在近日举办的第二十六届中国股权投资年度大会上，业内人士围绕一级市场发展趋势、资本结构变化、投资策略调整与退出机制等议题展开讨...",
-      "highlights": [
-        "2026年，中国股权投资市场经历了不平凡的一年",
-        "上半年，人工智能（AI）和具身智能领域融资活跃，多家企业相继登陆资本市场；下半年，全球AI算力企业的估值逻辑出现调整",
-        "与此同时，长期耐心资本保持流入态势，政策层面对股权投资市场的支持方向保持稳定，技术创新与产业竞争持续升温"
-      ],
-      "url": "https://www.sohu.com/a/1114377114_118392",
-      "source": "sohu.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-14T03:00:00Z"
-    },
-    {
-      "id": "33a6c5b28cac",
-      "title": "首发|百曜科技连续完成两轮融资，一个AI虚拟细胞团队火了_大风号_凤凰网",
-      "summary": "投资界获悉，AI虚拟细胞企业（AI virtual cell，简称“AIVC”）百曜科技（Vitaura）刚刚连续完成两轮融资，投资方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资等，资金将主要用于AI虚拟细胞底层算法创新、两条独 家高通量数据产线建设、肿瘤、再生医学和抗衰老领域商业化落地，以及全球顶 尖人才引进。\n\n同时，公司启动了AIVC“登月计划”，攻坚虚拟细胞产业落地的“三座大山”，...",
-      "highlights": [
-        "投资界获悉，AI虚拟细胞企业（AI virtual cell，简称“AIVC”）百曜科技（Vitaura）刚刚连续完成两轮融资，投资方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资等，资金将主要用于AI虚拟细胞底层算法创新、两条独 家高通量数据产线建设、肿瘤、再生医学和抗衰老领域商业化落地，以及全球顶 尖人才引进",
-        "同时，公司启动了AIVC“登月计划”，攻坚虚拟细胞产业落地的“三座大山”，推动AI虚拟细胞成为生命科学研发的新基础设施",
-        "这是公司今年半年内完成的第四轮融资"
-      ],
-      "url": "https://feng.ifeng.com/c/8yqGOgAKYkv",
-      "source": "feng.ifeng.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-14T00:15:00Z"
-    },
-    {
-      "id": "368912db356f",
-      "title": "Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
-      "summary": "# Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way\n- Google could reserve its TPU V9 chips for its own data centers from 2028.\n- Meanwhil...",
-      "highlights": [
-        "# Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
-        "- Google could reserve its TPU V9 chips for its own data centers from 2028.",
-        "- Meanwhile, the tech giant will continue to supply TPU V8 chips to OpenAI and Anthropic."
-      ],
-      "url": "https://finance.yahoo.com/technology/ai/articles/google-reportedly-keeps-next-gen-065653463.html",
-      "source": "finance.yahoo.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-14T06:56:53Z"
-    },
-    {
-      "id": "957bc721b44e",
-      "title": "OpenAI, Google, Meta & Anthropic Just Changed AI Forever! (19 BIG Updates)",
-      "summary": "# OpenAI, Google, Meta & Anthropic Just Changed AI Forever! (19 BIG Updates)\n## Channel: RACIAL TECH\n### Description\n🔥 WHAT'S COVERED:\n\n• OpenAI's latest AI developments\n• Google's Gemini ecosystem an...",
-      "highlights": [
-        "# OpenAI, Google, Meta & Anthropic Just Changed AI Forever! (19 BIG Updates)",
-        "## Channel: RACIAL TECH",
-        "### Description"
-      ],
-      "url": "https://www.youtube.com/watch?v=fdZIlKohwps",
-      "source": "youtube.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-14T00:00:00Z"
-    },
-    {
-      "id": "6dc4c1240763",
-      "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名 - IT之家",
-      "summary": "IT之家 12 月 14 日消息，Arena（arena.ai）平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单已更新。\n\n本周最大看点集中在前端开发与智能体两个高权重维度：OpenAI 最新旗舰 GPT-6.3 Astra (Max) 于 12 月 13 日发布，首秀即以 1951 分空降前端开发榜榜首，同时以 1385.0 的成绩位列智能体榜第 2 名；国产阵...",
-      "highlights": [
-        "IT之家 12 月 14 日消息，Arena（arena.ai）平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单已更新",
-        "本周最大看点集中在前端开发与智能体两个高权重维度：OpenAI 最新旗舰 GPT-6.3 Astra (Max) 于 12 月 13 日发布，首秀即以 1951 分空降前端开发榜榜首，同时以 1385.0 的成绩位列智能体榜第 2 名；国产阵营中，MiniMax 12 月 4 日发布的 MiniMax M4 前端开发榜首秀 1733 分、直接杀入第 13 名，成为本期国产模型中最亮眼的新面孔",
-        "IT之家注：本榜单基于 Arena（arena.ai）平台匿名盲测投票，通过 ELO（智能体榜为百分比信号）计算排名，反映用户主观偏好而非绝对能力测试；不同分榜相互独立，不宜跨榜比较，分差在误差范围内均视为并列，新模型也需积累一定投票量后才会正式入榜"
-      ],
-      "url": "https://www.ithome.com/1/041/580.htm",
-      "source": "ithome.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-14T00:00:00Z"
     }
   ],
   "month": [
     {
+      "id": "5d9bc4014e5c",
+      "title": "FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
+      "summary": "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相\n## 二、国产 FP4 芯片全景：真正支持的屈指可数\n华为昇腾 950 系列——目前唯一已商用的原生 FP4。 今年 4 月 DeepSeek 新模型发布时，华为合作伙伴的评价是：昇腾 950 是\"国内唯一已商用、并明确支持 FP4 低精度推理的 AI 加速卡\"。从参数即可看出其依据：昇腾 950PR/950DT 规格为 FP8 ...",
+      "highlights": [
+        "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
+        "## 二、国产 FP4 芯片全景：真正支持的屈指可数",
+        "华为昇腾 950 系列——目前唯一已商用的原生 FP4"
+      ],
+      "url": "https://www.cnblogs.com/shanyou/p/23982011",
+      "source": "cnblogs.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-15T09:40:00Z"
+    },
+    {
+      "id": "053a136a413d",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "summary": "# States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks\n## OpenAI announces new AI safety program; researchers worry it won't be enough\nThe attorneys general allege the co...",
+      "highlights": [
+        "# States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+        "## OpenAI announces new AI safety program; researchers worry it won't be enough",
+        "The attorneys general allege the companies named in their lawsuit are racing toward recursive self-improvement, in which AI systems design and train the next generation of AI with little or no human involvement. Once that happens, the complaint warns, humans will further struggle to understand what the systems are doing or why. [...] Image 19: A collage of 6 artificial intelligence figures, clockwise from top left: Then-Google AI research scientist Timnit Gebru, Anthropic Co-founder and CEO Dario Amodei, White House AI and crypto czar David Sacks, Steve Bannon, computer scientist and cognitive psychologist Geoffrey Hinton, researcher Fei-Fei Li. [...]"
+      ],
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "source": "npr.org",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T13:00:03Z"
+    },
+    {
+      "id": "2bff869ef94a",
+      "title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片-36氪",
+      "summary": "# 硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片\n简单来说，大模型生成答案时，主要涉及两类计算：一类是Attention（注意力机制），负责从上下文中提取相关信息；另一类是FFN（前馈神经网络），负责利用模型参数对信息进行进一步加工。\n\n过去，这两类计算通常由同一套GPU完成，但二者对硬件资源的需求并不相同。在大模型解码阶段，Attention对存储容量和带宽较...",
+      "highlights": [
+        "# 硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片",
+        "简单来说，大模型生成答案时，主要涉及两类计算：一类是Attention（注意力机制），负责从上下文中提取相关信息；另一类是FFN（前馈神经网络），负责利用模型参数对信息进行进一步加工",
+        "过去，这两类计算通常由同一套GPU完成，但二者对硬件资源的需求并不相同"
+      ],
+      "url": "https://www.36kr.com/p/4114288714925576",
+      "source": "36kr.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T04:42:39Z"
+    },
+    {
+      "id": "5628320aaae3",
+      "title": "OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片",
+      "summary": "在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。在造出这颗芯片之前，",
+      "highlights": [
+        "在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍"
+      ],
+      "url": "https://m.sohu.com/a/1115519123_130887?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T03:00:00Z"
+    },
+    {
+      "id": "b3b4ba7d005a",
+      "title": "融资大事件的文章_投资界",
+      "summary": "首页 资讯 快讯 VC情报局 活动 研究 创投号 深度 热门 天天IPO AI先锋 机器人 医疗健康 大消费 视频 99个发现 投资界 融资大事件 融资大事件 融资最新消息 + 关注 立即入驻 最新入驻 数字生命卡兹克 努力分享一些很新、很酷的AI干货，愿我们永远对世界保持好奇。 + 关注 预言家游报 关注科技领域及游戏行业 + 关注 品玩 品玩是具有全球化视野的科技内容平台和创新连接器，致力于服...",
+      "highlights": [
+        "首页 资讯 快讯 VC情报局 活动 研究 创投号 深度 热门 天天IPO AI先锋 机器人 医疗健康 大消费 视频 99个发现 投资界 融资大事件 融资大事件 融资最新消息 + 关注 立即入驻 最新入驻 数字生命卡兹克 努力分享一些很新、很酷的AI干货，愿我们永远对世界保持好奇",
+        "+ 关注 预言家游报 关注科技领域及游戏行业 + 关注 品玩 品玩是具有全球化视野的科技内容平台和创新连接器，致力于服务全球科技创新者",
+        "+ 关注 科技新知 以犀利的风格、独特的视角解读科技、互联网商业动态"
+      ],
+      "url": "https://www.pedaily.cn/media/m830",
+      "source": "pedaily.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-16T01:00:00Z"
+    },
+    {
+      "id": "f2a94363fcb1",
+      "title": "赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道",
+      "summary": "# 赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道\n据上海证券报，12月15日，赛力斯方面介绍，公司物理AI新品牌AIROB将于12月17日发布首款消费级四足机器人。AIROB人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。\n\n资本市场反应方面，12月15日午后，赛力斯A股（601127.SH）直线拉升涨停，收报45.38元，涨幅10.01%，总市值790.51亿元；H股（0...",
+      "highlights": [
+        "# 赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道",
+        "据上海证券报，12月15日，赛力斯方面介绍，公司物理AI新品牌AIROB将于12月17日发布首款消费级四足机器人",
+        "AIROB人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作"
+      ],
+      "url": "https://m.sohu.com/a/1115579821_313745?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-16T06:12:26Z"
+    },
+    {
+      "id": "fb65dd2b09b9",
+      "title": "Google says its latest cyber model outperforms competition from Anthropic and OpenAI",
+      "summary": "# Google says its latest cyber model outperforms competition from Anthropic and OpenAI\n## Channel: CNBC Television (verified)\n3.44M subscribers\n8 likes\n\n### Description\n397 views\nPosted: 2026-12-16\nGo...",
+      "highlights": [
+        "# Google says its latest cyber model outperforms competition from Anthropic and OpenAI",
+        "## Channel: CNBC Television (verified)",
+        "3.44M subscribers"
+      ],
+      "url": "https://www.youtube.com/watch?v=R0ealLY5sC0",
+      "source": "youtube.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-16T00:00:00Z"
+    },
+    {
       "id": "1b4845e24fa3",
       "title": "OpenAI",
       "summary": "# OpenAI\nwww.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers [...] \n##...",
@@ -682,21 +868,6 @@
       "publishedAt": "2026-12-14T23:00:00Z"
     },
     {
-      "id": "5d9bc4014e5c",
-      "title": "FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
-      "summary": "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相\n## 二、国产 FP4 芯片全景：真正支持的屈指可数\n华为昇腾 950 系列——目前唯一已商用的原生 FP4。 今年 4 月 DeepSeek 新模型发布时，华为合作伙伴的评价是：昇腾 950 是\"国内唯一已商用、并明确支持 FP4 低精度推理的 AI 加速卡\"。从参数即可看出其依据：昇腾 950PR/950DT 规格为 FP8 ...",
-      "highlights": [
-        "# FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相",
-        "## 二、国产 FP4 芯片全景：真正支持的屈指可数",
-        "华为昇腾 950 系列——目前唯一已商用的原生 FP4"
-      ],
-      "url": "https://www.cnblogs.com/shanyou/p/23982011",
-      "source": "cnblogs.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-15T09:40:00Z"
-    },
-    {
       "id": "d5079c072f7c",
       "title": "谷歌发布全新AI智能体Gemini Agent，能帮你打电话买东西_凤凰网",
       "summary": "# 谷歌发布全新AI智能体Gemini Agent，能帮你打电话买东西\nIT之家\n\n下载客户端  \n独家抢先看\n\n来自山东\n\nIT之家 12 月 15 日消息，谷歌当地时间周一又推出了一款 AI 智能体（AI Agent），进一步扩充其面向消费者和企业的智能体产品阵容。这一次，它的目标是直接挑战 Instinct 和 Muse。\n\n这款名为 Gemini Agent 的新产品，核心理念是提供一个能...",
@@ -710,95 +881,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-14T23:28:53Z"
-    },
-    {
-      "id": "4e5d44923023",
-      "title": "AI融资狂潮打破美股20年供需格局！科技巨头争抢资金，市场波动风险加剧 提供者 智通财经",
-      "summary": "智通财经AP获悉，在美国历史上规模最大的投资周期之一中，科技行业对资金近乎无止境的需求正在华尔街掀起一轮新的市场波动。随着人工智能(AI)基础设施建设持续扩张，科技巨头不仅需要投入巨额资本建设数据中心、采购GPU和保障电力供应，还开始越来越多地依赖股票和债券市场融资。这一变化正在打破过去20年美国股市相对稳定的资金供需格局。\n\n原本，Anthropic(ANT.US)的巨额首次公开募股(IPO)应...",
-      "highlights": [
-        "智通财经AP获悉，在美国历史上规模最大的投资周期之一中，科技行业对资金近乎无止境的需求正在华尔街掀起一轮新的市场波动",
-        "随着人工智能(AI)基础设施建设持续扩张，科技巨头不仅需要投入巨额资本建设数据中心、采购GPU和保障电力供应，还开始越来越多地依赖股票和债券市场融资",
-        "这一变化正在打破过去20年美国股市相对稳定的资金供需格局"
-      ],
-      "url": "https://cn.investing.com/news/stock-market-news/article-3714026",
-      "source": "cn.investing.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-15T02:19:39Z"
-    },
-    {
-      "id": "c0e039ed6068",
-      "title": "A股最会玩资本的猎手，港股IPO终止_凤凰网",
-      "summary": "A股最会玩资本的猎手，港股IPO终止\n\n# A股最会玩资本的猎手，港股IPO终止\n\n来自北京市\n\n然后再从2017年开始，累计计提商誉减值34.63亿，于是利欧18年亏18.6亿，21年亏10.2亿，到今年Q3，商誉只剩3.44亿。\n\n利欧无疑是聪明的，传统机械制造缺乏前景，通过收并购买买买转型数字营销，如今已是双主业格局。\n\n并且，得益于数字营销业务带有“AI应用”概念，今年1月初，利欧10个交...",
-      "highlights": [
-        "A股最会玩资本的猎手，港股IPO终止",
-        "# A股最会玩资本的猎手，港股IPO终止",
-        "然后再从2017年开始，累计计提商誉减值34.63亿，于是利欧18年亏18.6亿，21年亏10.2亿，到今年Q3，商誉只剩3.44亿"
-      ],
-      "url": "https://finance.ifeng.com/c/8ysPh2uZStC",
-      "source": "finance.ifeng.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-15T02:40:01Z"
-    },
-    {
-      "id": "053a136a413d",
-      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-      "summary": "# States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks\n## OpenAI announces new AI safety program; researchers worry it won't be enough\nThe attorneys general allege the co...",
-      "highlights": [
-        "# States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-        "## OpenAI announces new AI safety program; researchers worry it won't be enough",
-        "The attorneys general allege the companies named in their lawsuit are racing toward recursive self-improvement, in which AI systems design and train the next generation of AI with little or no human involvement. Once that happens, the complaint warns, humans will further struggle to understand what the systems are doing or why. [...] Image 19: A collage of 6 artificial intelligence figures, clockwise from top left: Then-Google AI research scientist Timnit Gebru, Anthropic Co-founder and CEO Dario Amodei, White House AI and crypto czar David Sacks, Steve Bannon, computer scientist and cognitive psychologist Geoffrey Hinton, researcher Fei-Fei Li. [...]"
-      ],
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-      "source": "npr.org",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-16T13:00:03Z"
-    },
-    {
-      "id": "3b5f021a77d3",
-      "title": "【深度报道】汽车与具身智能：双向赋能，协同进阶_搜狐网",
-      "summary": "# 【深度报道】汽车与具身智能：双向赋能，协同进阶\n以螺钉拧紧工序为例，在洗衣机高节拍产线中，由于双臂方案无法匹配人工效率，因此库卡采用六臂机器人方案，在该工位达到替代一名工人的作业节拍，方案已在工厂产线应用验证一年以上。在焊装上料场景，包帅认为，AMR衔接仓储物流、配合人形机器人上料，在能耗和节拍上比单用双足机器人更适合这一工况。包帅认为，机器人形态没有优劣，制造场景应以任务需求、节拍、成本为标...",
-      "highlights": [
-        "# 【深度报道】汽车与具身智能：双向赋能，协同进阶",
-        "以螺钉拧紧工序为例，在洗衣机高节拍产线中，由于双臂方案无法匹配人工效率，因此库卡采用六臂机器人方案，在该工位达到替代一名工人的作业节拍，方案已在工厂产线应用验证一年以上",
-        "在焊装上料场景，包帅认为，AMR衔接仓储物流、配合人形机器人上料，在能耗和节拍上比单用双足机器人更适合这一工况"
-      ],
-      "url": "https://m.sohu.com/a/1114473662_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "source": "m.sohu.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-14T10:55:18Z"
-    },
-    {
-      "id": "5523042454ab",
-      "title": "【深度报道】汽车与具身智能：双向赋能，协同进阶",
-      "summary": "从技术层面来看，汽车产业与具身智能双向互鉴、彼此赋能。杨中平认为，智能驾驶是物理AI率先实现大规模商业化落地的场景，其形成的数据闭环、端到端大模型、车规级芯片与域控制器、仿真与实车相结合的测试验证体系，可为具身智能提供成熟的工程化参考。与此同时，具身智能在多模态感知、虚拟数据仿真、通用任务规划领域的探索，也反向赋能汽车产业；汽车正从单纯的交通工具，向具备感知、决策、执行能力的移动具身智能体演进，二...",
-      "highlights": [
-        "从技术层面来看，汽车产业与具身智能双向互鉴、彼此赋能",
-        "杨中平认为，智能驾驶是物理AI率先实现大规模商业化落地的场景，其形成的数据闭环、端到端大模型、车规级芯片与域控制器、仿真与实车相结合的测试验证体系，可为具身智能提供成熟的工程化参考",
-        "与此同时，具身智能在多模态感知、虚拟数据仿真、通用任务规划领域的探索，也反向赋能汽车产业；汽车正从单纯的交通工具，向具备感知、决策、执行能力的移动具身智能体演进，二者相互借力、协同进阶"
-      ],
-      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405375982357053638?domain=auto",
-      "source": "weibo.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-14T11:05:37Z"
-    },
-    {
-      "id": "9f8b1fa4d812",
-      "title": "传统IPO市场面临压力。急需资金的科技企业正在更多地利用认股权证 ...",
-      "summary": "急需资金的科技企业正在更多地利用认股权证、按市价增发股票以及特殊目的收购公司（SPAC）等方式融资。 人工智能公司Anthropic于11月19日在纳斯达克上市，发行价为83美元，",
-      "highlights": [
-        "急需资金的科技企业正在更多地利用认股权证、按市价增发股票以及特殊目的收购公司（SPAC）等方式融资",
-        "人工智能公司Anthropic于11月19日在纳斯达克上市，发行价为83美元，"
-      ],
-      "url": "https://x.com/CausMoney/status/2127156932184093092",
-      "source": "x.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-14T02:44:12Z"
     }
   ]
 }
