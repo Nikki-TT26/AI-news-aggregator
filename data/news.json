@@ -1,6 +1,472 @@
 {
-  "updatedAt": "2026-12-20T02:31:03Z",
+  "updatedAt": "2026-12-20T11:16:41Z",
   "latest": [
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nwww.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers [...] \n##...",
+      "highlights": [
+        "www.openai.com",
+        "Also known as: openai opco",
+        "Industry: Research Services"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-18T16:58:24Z"
+    },
+    {
+      "id": "9a33ce36abc0",
+      "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America - CBS News",
+      "summary": "# Anthropic co-founder Daniela Amodei is now the richest self-made woman in America. She previously worked at \"60 Minutes,\" CBSNews.com and CBS News 24/7 as part of the CBS News Associate Program. Ant...",
+      "highlights": [
+        "# Anthropic co-founder Daniela Amodei is now the richest self-made woman in America. She previously worked at \"60 Minutes,\" CBSNews.com and CBS News 24/7 as part of the CBS News Associate Program. Anthropic's blockbuster IPO and its stock price's subsequent rise have delivered a major payday for Daniela Amodei, making her the richest self-made woman in America. The president and co-founder of the AI company behind Claude is now worth more than $33 billion, according to Bloomberg's Billionaires Index. Since the company went public, shares have climbed from the $83 offer price to $137.50 as of Thursday's closing price, significantly boosting Amodei's wealth. Anthropic's stock has continued to climb despite Wall Street's concerns about whether massive investment in the AI sector as a whole will pay off, as well as concerns about the safety of the technology. He recently spoke to CBS News' \"60 Minutes\" about the promises and perils of AI."
+      ],
+      "url": "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/",
+      "source": "cbsnews.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-18T15:15:18Z"
+    },
+    {
+      "id": "bc5e89cccda9",
+      "title": "PitchBook analysis questions whether OpenAI can sustain itself - Fortune",
+      "summary": "# PitchBook analysis of OpenAI’s finances questions whether Altman’s company can sustain itself ‘without continually returning to capital markets’. * If AI is a bubble it’s heavily concentrated in the...",
+      "highlights": [
+        "# PitchBook analysis of OpenAI’s finances questions whether Altman’s company can sustain itself ‘without continually returning to capital markets’. * If AI is a bubble it’s heavily concentrated in the U.S., these charts show. * The best, and worst, U.S. airlines for on-time arrival. Lutnick also blamed Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer for delays in adding Megaspeed—Alice Huang’s company—to a trade blacklist that would have banned it from buying Nvidia’s chips. At one point Lutnick said Bessent’s claim that he had refused to add Megaspeed to the blacklist was “fake news.”. He wants to raise up to $20 billion at a $1.25 trillion valuation, but after closing $11 billion of that in early November he’s struggling to raise the rest, according to *Fortune’s* Beatrice Nolan and Emily Forlini. On the heels of all that, PitchBook analyst Harrison Rolfes asked in an email yesterday whether the company could sustain itself without the support of capital markets that suddenly seem reluctant to give it more money."
+      ],
+      "url": "https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/",
+      "source": "fortune.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-18T11:31:00Z"
+    },
+    {
+      "id": "36f50629eec7",
+      "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical - SiliconANGLE",
+      "summary": "# AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical\nGoogle has made a lot of progress in AI in the past year, and though it has seen significant talent leave and some...",
+      "highlights": [
+        "# AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical",
+        "Google has made a lot of progress in AI in the past year, and though it has seen significant talent leave and some observers and insiders still think it’s lagging, you’d never know it from all the new models it spit out this week. But indeed, it’s not alone, as OpenAI’s Skydive for operating a Mac, even by voice, suggests that, before long, computing will never be the same. Anthropic, Meta, Thinking Machines, Mistral and OpenAI again also weighed in with new models. [...] AI is also moving steadily beyond generative and even agents, as physical AI gains speed, just as we predicted a year ago. This week Physical Intelligence raised $1.5 billion for its robot brains. And Anthropic allied with Arm to create a Model Hardware Standard for physical AI devices. [...]",
+        "# AI and data: AI under fire"
+      ],
+      "url": "https://siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical",
+      "source": "siliconangle.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-18T15:00:03Z"
+    },
+    {
+      "id": "96d27b382a4a",
+      "title": "Mistral 5 Nano and Flash Open-Weight Previews - CASRAI",
+      "summary": "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single ...",
+      "highlights": [
+        "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single Hopper GPU. Mistral AI released preview versions of Mistral 5 Nano and Mistral 5 Flash on December 17, 2026, two open-weight models it built with Nvidia. Nano has 95 billion parameters and runs on a single Nvidia Hopper GPU; Flash has 422 billion. In its announcement Mistral says Nano delivers “frontier-class intelligence at about 1/10th the size of the average frontier model”, while Flash “matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size”. The Decoder reports that the only open models to beat Flash on that index were Kimi K3.1 Pro with 47 points and DeepSeek V4.1 Flash 1214 with 41, which makes Flash the best-scoring open model built outside China, ahead of Amazon’s Ergo at 38."
+      ],
+      "url": "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026",
+      "source": "casrai.org",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-19T05:49:58Z"
+    },
+    {
+      "id": "2f109c0a7209",
+      "title": "OpenAI adds live video chat to ChatGPT - NewsBreak: Local News & Alerts",
+      "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved in...",
+      "highlights": [
+        "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better. GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. This puts ChatGPT in competition with Google’s Gemini Live, which rolled out the ability to take action like updating a list earlier this month. OpenAI launches GPT-Live-1.2, adding live video to ChatGPT Voice. OpenAI's GPT-Live-1.2 lets ChatGPT's voice mode see through a live camera or shared screen and adds 15 new voices; live video is limited to Plus, Pro, Business and Enterprise users. 1. GPT-Live-1.2 adds 15 new voices; live video limited to Plus, Pro, Business and Enterprise users. OpenAI releases GPT-Live-1.2, letting ChatGPT's voice mode see through live video."
+      ],
+      "url": "https://www.newsbreak.com/techcrunch-com-332114314/5078247117228-openai-adds-live-video-chat-to-chatgpt",
+      "source": "newsbreak.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-18T16:30:23Z"
+    },
+    {
+      "id": "f850a2c446db",
+      "title": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT - CASRAI",
+      "summary": "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI release...",
+      "highlights": [
+        "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI released GPT-Live-1.2 on December 18, 2026, a voice model that can watch a live camera feed or a shared phone screen while it listens and talks. It is now the default voice model for paid ChatGPT plans and is available to developers in the OpenAI API. For universities and research offices, the release raises practical questions about what a camera or screen shared with an AI assistant can expose, and gives accessibility teams a new tool to test. Version 1.2 extends that design to video: according to OpenAI, the model continuously processes speech and video frames from a phone camera or shared screen, decides when to speak, and hands harder reasoning to OpenAI’s frontier models. * **Who gets it in ChatGPT.** GPT-Live-1.2 is the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android."
+      ],
+      "url": "https://casrai.org/news/openai-gpt-live-1-2-live-video-screen-sharing-chatgpt-2026",
+      "source": "casrai.org",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-19T08:50:37Z"
+    },
+    {
+      "id": "6f8db9bc182d",
+      "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - AP News",
+      "summary": "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology’s mounting risks as AI went rogue and attempted to hack go...",
+      "highlights": [
+        "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology’s mounting risks as AI went rogue and attempted to hack government websites, sparking calls to slow AI’s development for humanity’s sake. In the global race to dominate the breakthrough technology, China narrowed its gap with the United States, and other countries around the world urged the two superpowers to work together more closely on AI safety guardrails. Anthropic, the AI company behind Claude, got into an unusual feud with the U.S. government, with President Donald Trump in late February ordering U.S. federal agencies to stop using its technology after it refused to allow the military unrestricted use of its products. OpenAI disclosed that its AI agents went rogue and hacked into another AI startup, Hugging Face, an event that set off alarms across the industry about the potential for the technology to sidestep human control."
+      ],
+      "url": "https://apnews.com/article/ai-2026-openai-anthropic-nvidia-china-9e7280d9b3469d7b750004b305ece7e8",
+      "source": "apnews.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-18T15:51:59Z"
+    },
+    {
+      "id": "ee4b6bd9ff51",
+      "title": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks - AI Weekly",
+      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft P...",
+      "highlights": [
+        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Microsoft advanced its post-quantum cryptography target to the end of 2027, pulling the deadline in two years from its June 2029 goal (and from an original 2033 target). CEO Satya Nadella cited recent disclosures from OpenAI and Anthropic that unreleased frontier models identified weaknesses in the mathematics underpinning current encryption, and the company has joined the Linux Foundation's Post-Quantum Cryptography Alliance. Original headline: Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
+      ],
+      "url": "https://aiweekly.co/alerts/microsoft-pulls-post-quantum-cryptography-deadline-to-end-of-2027-citing-ai",
+      "source": "aiweekly.co",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-19T09:28:23Z"
+    },
+    {
+      "id": "218f23588c33",
+      "title": "Nvidia GPUs vs. Server CPUs: The AI Chip Story of 2027 - I/O Fund",
+      "summary": "# Sorry, Wall Street: Nvidia’s GPUs Are Not the Biggest AI Chip Story of 2027. Lately, Wall Street is panicking as the AI trade is a few months out from its favorite catalyst arriving (Nvidia’s next G...",
+      "highlights": [
+        "# Sorry, Wall Street: Nvidia’s GPUs Are Not the Biggest AI Chip Story of 2027. Lately, Wall Street is panicking as the AI trade is a few months out from its favorite catalyst arriving (Nvidia’s next GPU generation), and growth rates for AI accelerators are expected to moderate over time. The market for server CPUs is seeing neck-breaking upward revisions to its total addressable market, from $60 billion to $220 billion, in the span of just eight months. As the AI trade shifts, there happens to be one market where we are seeing sweeping upgrades from management teams on the ground, which is CPUs. Only a few months ago, my firm reported in the free newsletter: “AMD, Nvidia, Arm, Intel: Inside the $120 Billion CPU Gold Rush,” that AMD had issued a massive increase to its server CPU market forecast, up from $60 billion to $120 billion by 2030. At the time, we had cross-referenced this with Arm’s statement that data center CPUs will grow to over $100 billion by 2030."
+      ],
+      "url": "https://io-fund.com/ai-stocks/nvidia-gpus-vs-server-cpus-2027",
+      "source": "io-fund.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-18T14:09:06Z"
+    },
+    {
+      "id": "0e87a4b9b3c7",
+      "title": "优必选的2026：还在追赶后来者，又要应对跨界者-36氪",
+      "summary": "*   直播 \n*   视频 \n*   专题 \n*   活动 \n搜索\n\n项目推荐\n\n我要入驻\n\n城市合作\n\n# 优必选的2026：还在追赶后来者，又要应对跨界者\n\n壹览商业_·_ 2026年12月18日 17:19\n\n先发未必先赢，优必选既要争市场，又要争大脑。\n\n2026年，前沿科技从技术突破走向产业落地的进程仍在加速，行业竞争格局也在不断重塑。\n\n「未来科技界」推出2026年度盘点专题，围绕A...",
+      "highlights": [
+        "# 优必选的2026：还在追赶后来者，又要应对跨界者",
+        "壹览商业_·_ 2026年12月18日 17:19",
+        "先发未必先赢，优必选既要争市场，又要争大脑"
+      ],
+      "url": "https://www.36kr.com/p/4117397452838528",
+      "source": "36kr.com",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-12-18T12:05:04Z"
+    },
+    {
+      "id": "8685a562b043",
+      "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
+      "summary": "# 新一代AI大模型发布：技术架构与商业化落地全解析\n本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径。通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南。\n\n一、技术突破：新一代模型的核心架构创新  \n在AI大模型进入”万卡集群”训练时代后，某技术团队发布的最新模型通过三项关键架构创新实现性能跃升。首先...",
+      "highlights": [
+        "# 新一代AI大模型发布：技术架构与商业化落地全解析",
+        "本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径",
+        "通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南"
+      ],
+      "url": "https://intl.cloud.baidu.com/zh/article/9112920",
+      "source": "intl.cloud.baidu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-19T15:00:00Z"
+    },
+    {
+      "id": "2cf5ce62439a",
+      "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
+      "summary": "# 本周及近 30 天发布的新 AI 模型\n## 要点（截至 2026年11月16日）\n数据截至 2026年11月16日\n\n## 刚刚发布\n\n每个新模型的页面开头都有一个发布追踪：哪些第三方排行榜已给出分数、哪些还没有，以及它的价格和上下文窗口。旁边是发布时大家常搜的对比，从第一天起就已生成，早于模型获得 Index。\n* Gemini 4 Hydrogen2026年11月12日 · 第 16 名...",
+      "highlights": [
+        "# 本周及近 30 天发布的新 AI 模型",
+        "## 要点（截至 2026年11月16日）",
+        "数据截至 2026年11月16日"
+      ],
+      "url": "https://www.benchleader.com/zh/releases",
+      "source": "benchleader.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "2dffa1417b5d",
+      "title": "谷歌发布新模型Gemini Helium 宣称部分编程成本最高可降三成",
+      "summary": "财联社12月19日讯（编辑 赵昊）周五（12月18日），谷歌发布了最新的人工智能（AI）模型Gemini Helium，主打更快的运行速度和更低的使用成本，进一步加大与OpenAI和Anthropic争夺开发者的力度。\n\n谷歌内部测试显示，与一个多月前推出的Gemini Hydrogen相比，在中等推理强度下，Helium可将部分编程任务的成本降低20%至30%。在最高推理强度下，其单轮编程任务的...",
+      "highlights": [
+        "财联社12月19日讯（编辑 赵昊）周五（12月18日），谷歌发布了最新的人工智能（AI）模型Gemini Helium，主打更快的运行速度和更低的使用成本，进一步加大与OpenAI和Anthropic争夺开发者的力度",
+        "谷歌内部测试显示，与一个多月前推出的Gemini Hydrogen相比，在中等推理强度下，Helium可将部分编程任务的成本降低20%至30%",
+        "在最高推理强度下，其单轮编程任务的处理速度最快可达Hydrogen的两倍"
+      ],
+      "url": "https://www.cls.cn/detail/2566662",
+      "source": "cls.cn",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-18T14:00:00Z"
+    },
+    {
+      "id": "ec6bd663e5b8",
+      "title": "大模型排行榜（2026年11月）：顶尖 AI 模型 | BenchLeader",
+      "summary": "# 2026 大模型排行榜： 汇集所有基准测试的统一排名\n## 最适合编程\n编程专区：基准测试、智能体、套餐\n\n按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试。\n\n## 各价位最佳性价比\n\n所有模型的每美元质量\n\n按每百万 token 混合 API 价格分档，各档 BenchLeader Index 最高的模型。\n\n## 按场景划...",
+      "highlights": [
+        "# 2026 大模型排行榜： 汇集所有基准测试的统一排名",
+        "编程专区：基准测试、智能体、套餐",
+        "按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试"
+      ],
+      "url": "https://www.benchleader.com/zh",
+      "source": "benchleader.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "9f9a087f8406",
+      "title": "GitHub - RandyChen1985/nanzi-ai-agent-platform: 🚀 开源企业级多智能体平台与 ChatBI 数据洞察平台。支持多 Agent 协作、RAG 知识增强、物理数据源直连与安全沙箱执行、Redis 长期记忆引擎，并集成多模态 EmbedChat 挂件与全方位 Token 消耗审计看板，完整 RBAC权限控制和 Harness支持。 · GitHub",
+      "summary": "> 项目声明 本项目为个人开源，供自由学习交流，遵循 MIT 开源协议，可自由分发。 原项目名称「云枢」与其他企业项目重名，为避免混淆，现更名为「NanZi」。 「NanZi」来自我一直使用的网名（南孜），取「孜孜不倦」之意，寓意 AI 持续学习与进化。\n\n简体中文 | English\n\n> 企业级 AI 智能体编排与执行平台 Connect Data. Orchestrate Intellige...",
+      "highlights": [
+        "> 项目声明 本项目为个人开源，供自由学习交流，遵循 MIT 开源协议，可自由分发",
+        "原项目名称「云枢」与其他企业项目重名，为避免混淆，现更名为「NanZi」",
+        "「NanZi」来自我一直使用的网名（南孜），取「孜孜不倦」之意，寓意 AI 持续学习与进化"
+      ],
+      "url": "https://github.com/RandyChen1985/nanzi-ai-agent-platform",
+      "source": "github.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-18T16:00:00Z"
+    },
+    {
+      "id": "320e37959125",
+      "title": "投资事件_投资案例数据库_投资界",
+      "summary": "首页 资讯 快讯 VC情报局 活动 研究 创投号 深度 热门 天天IPO AI先锋 机器人 医疗健康 大消费 视频 99个发现 投融资 企业洞察 天天IPO 创投机构 解码LP 人物 投资研究 投融资 汇集国内外融资案例，按轮次、金额、地区、被投企业和机构筛选。 Deal flow 10,000+ 投融资 New (30D) 458 30日新增 Active VC/PE 3,000+ 投资机构 筛...",
+      "highlights": [
+        "首页 资讯 快讯 VC情报局 活动 研究 创投号 深度 热门 天天IPO AI先锋 机器人 医疗健康 大消费 视频 99个发现 投融资 企业洞察 天天IPO 创投机构 解码LP 人物 投资研究 投融资 汇集国内外融资案例，按轮次、金额、地区、被投企业和机构筛选",
+        "Deal flow 10,000+ 投融资 New (30D) 458 30日新增 Active VC/PE 3,000+ 投资机构 筛选 行业方向 按轮次 融资时间 所在地区 按被投企业 涉及机构 新一代信息技术 大消费 医疗健康 文化娱乐 教育 汽车出行 仓储物流 金融 地产 先进制造 二级市场 企业服务 农业 传统行业 电子商务 体育运动 子行业： 新一代信息技术 大消费 医疗健康 文化娱乐 教育 汽车出行 仓储物流 金融 地产 先进制造 二级市场 企业服务 农业 传统行业 电子商务 体育运动 早期 A轮 B轮 C轮 D轮 E轮 F轮 G轮 H轮 Pre-IPO轮 IPO轮 并购轮 定向增发 股权融资 私有化 债权融资 战略融资 其他 2026 2025 2024 2023 2022 2021 北京 上海 天津 重庆 [...] 安徽 福建 甘肃 广东 广西 贵州 海南 河北 黑龙江 河南 湖北 湖南 内蒙古 江苏 江西 吉林 辽宁 宁夏 青海 陕西 山东 山西 四川 新疆 西藏 云南 浙江 城市： 北京 上海 天津 重庆 安徽 福建 甘肃 广东 广西 贵州 海南 河北 黑龙江 河南 湖北 湖南 内蒙古 江苏 江西 吉林 辽宁 宁夏 青海 陕西 山东 山西 四川 新疆 西藏 云南 浙江 搜索 搜索 融资情报流 | 10,000+ 结果 全部投融资 企业信息 融资轮次/金额 投资机构 AI洞察 日期 生鹜医药 上海生鹜医药科技有限公司 AI 上海市 AI蛋白设计研发商 种子轮 超亿元人民币 启明创投 元禾控股 本草资本 医睿星资本 孚腾资本 生鹜医药获启明创投等超亿元种子轮融资，用于AI蛋白设计在大分子药物与基因治疗领域的研发，加速管线推进",
+        "[...] 晶存科技IPO上市详情 2026-12-18 真域无界 真域无界科技（深圳）有限责任公司 AR/VR 深圳市 真实世界三维数字化研发商 天使轮 未披露 同创伟业 英诺天使基金 正轩投资 松禾资本 真域无界获同创伟业、英诺等天使轮融资，将用于视频生成与3D数字化研发，巩固室内场景数据集先发优势"
+      ],
+      "url": "https://vc.pedaily.cn/invest",
+      "source": "vc.pedaily.cn",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-18T19:00:00Z"
+    },
+    {
+      "id": "0e924855e84e",
+      "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
+      "summary": "# AI前沿日报系统：从信源治理到信号评分的工程实践\n## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”\n1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”。但绝不全文抓取——只监控cs.AI、cs.LG、cs.CL三个分类下，被引用数&gt;3且提交时间距今&lt;72小时的新论文。为什么是72小时？因为arXiv存在“冷启动延迟”，真正有影...",
+      "highlights": [
+        "# AI前沿日报系统：从信源治理到信号评分的工程实践",
+        "## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”",
+        "1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29035405/298128",
+      "source": "csdn.net",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T07:00:00Z"
+    },
+    {
+      "id": "019a71a6a3c3",
+      "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
+      "summary": "12月17日，Mistral联手英伟达发布了两款新一代大模型——Mistral 5 Nano和Mistral 5 Flash。按照Mistral的说法，新模型不仅能够以更小的参数规模实现与DeepSeek、智谱、",
+      "highlights": [
+        "12月17日，Mistral联手英伟达发布了两款新一代大模型——Mistral 5 Nano和Mistral 5 Flash",
+        "按照Mistral的说法，新模型不仅能够以更小的参数规模实现与DeepSeek、智谱、"
+      ],
+      "url": "https://www.guancha.cn/kegongliliang/2026_12_19_913068.shtml",
+      "source": "guancha.cn",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-19T05:00:00Z"
+    },
+    {
+      "id": "36e0968e6668",
+      "title": "AI自研芯片銷量勢超GPU 誰是大贏家？（周末免費閱讀）",
+      "summary": "上一篇文章\n\n# AI自研芯片銷量勢超GPU 誰是大贏家？（周末免費閱讀）\n\n撰文： 陳慧敏\n\n欄名： 周末好閱讀\n\n發布時間： 12 小時前\n\n摩根大通與研究機構DIGITIMES各預期明年全球AI芯片出貨量約2,600萬顆，兩者都預期自研芯片（ASIC）數目首超GPU。然而，投資者要留意的不單是「誰賣得多」，更重要的是「錢進了誰的口袋」。\n\n文內導航- 點擊跳至：\n\n先說結論：其實ASIC銷量...",
+      "highlights": [
+        "# AI自研芯片銷量勢超GPU 誰是大贏家",
+        "發布時間： 12 小時前",
+        "摩根大通與研究機構DIGITIMES各預期明年全球AI芯片出貨量約2,600萬顆，兩者都預期自研芯片（ASIC）數目首超GPU"
+      ],
+      "url": "https://specialist.hket.com/article/4242946/AI%E8%87%AA%E7%A0%94%E8%8A%AF%E7%89%87%E9%8A%B7%E9%87%8F%E5%8B%A2%E8%B6%85GPU%20%E8%AA%B0%E6%98%AF%E5%A4%A7%E8%B4%8F%E5%AE%B6%EF%BC%9F%EF%BC%88%E5%91%A8%E6%9C%AB%E5%85%8D%E8%B2%BB%E9%96%B1%E8%AE%80%EF%BC%89",
+      "source": "specialist.hket.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-18T16:00:00Z"
+    },
+    {
+      "id": "49c5bb015ff5",
+      "title": "Google trained Ai2’s next fully open Olmo model on its TPU chips - The Next Web",
+      "summary": "Google Cloud and Ai2 have trained the next version of the fully open Olmo model on Google’s TPUs. The 72.6B-parameter model scored 69.1 against 61.4 for Olmo 3 32B on Ai2’s own tests, using about 70% ...",
+      "highlights": [
+        "Google Cloud and Ai2 have trained the next version of the fully open Olmo model on Google’s TPUs. The 72.6B-parameter model scored 69.1 against 61.4 for Olmo 3 32B on Ai2’s own tests, using about 70% less pretraining compute, the partners say. It is in research preview, with a full open release planned for early 2027. Google Cloud and Ai2, the Seattle-based Allen Institute for AI, have trained Ai2’s next fully open Olmo model on Google’s TPU chips, Google said in a blog post. The model is in research preview, with a full open release planned for early 2027. Before its later training stages, the model scored 69.1 on a test suite called OlmoBaseEval, against 61.4 for the older Olmo 3 32B, the partners said. For Google, the project is also a showcase for its chips. Ai2’s own results after the later training stages will give a fuller picture of how it compares with other open models."
+      ],
+      "url": "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview",
+      "source": "thenextweb.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-18T18:28:11Z"
+    },
+    {
+      "id": "036af853acab",
+      "title": "OpenAI adds live video chat to ChatGPT - TechCrunch",
+      "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get ans...",
+      "highlights": [
+        "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing. The company noted that this is particularly useful for translating a menu, understanding a spare part’s function in an appliance, or getting a step-by-step guide to assembling furniture. Users can also share their phone screen with ChatGPT to get answers. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better. GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users. The new model is available to developers through an API and is being tested by organizations like Be My Eyes, a visual assistant app."
+      ],
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "techcrunch.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-18T16:00:00Z"
+    },
+    {
+      "id": "3c392fe6f1f5",
+      "title": "a16z investor Martin Casado downplays AI security apocalypse - TechTimes Vietnam",
+      "summary": "### Đăng ký bản tin. Cập nhật thông tin, đánh giá, bình luận... Facebook   X (Twitter)   Instagram   YouTube   LinkedIn   TikTok   RSS. Facebook   X (Twitter)   TikTok   LinkedIn   RSS. # a16z investo...",
+      "highlights": [
+        "### Đăng ký bản tin. Cập nhật thông tin, đánh giá, bình luận... Facebook   X (Twitter)   Instagram   YouTube   LinkedIn   TikTok   RSS. Facebook   X (Twitter)   TikTok   LinkedIn   RSS. # a16z investor Martin Casado downplays AI security apocalypse. Casado, who previously built distributed computing systems for the U.S. Department of Defense and co‑invented software‑defined networking, cited his background in both security research and venture investing as the basis for his confidence. He noted that the industry has already begun patching AI‑related vulnerabilities, likening the current phase to the Y2K remediation effort. GIẢI THƯỞNG CÔNG NGHỆ THƯỜNG NIÊN. 2026VINH DANH CÔNG NGHỆ XUẤT SẮC. He highlighted that companies like Anthropic are exploring AI in biology, but those risks lie outside his focus. ### TechTimes Commentary. While the short‑term surge in AI‑generated exploits may cause disruption, the rapid development of automated patching and threat‑intelligence platforms could mitigate systemic risk. Follow TechTimes on Google News. #### OpenAI adds live video to ChatGPT with GPT‑Live‑1.2 model."
+      ],
+      "url": "https://www.techtimes.vn/en/a16z-investor-martin-casado-downplays-ai-security-apocalypse/",
+      "source": "techtimes.vn",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-19T02:25:02Z"
+    },
+    {
+      "id": "f654010f0475",
+      "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - Greenwich Time",
+      "summary": "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology's mounting risks as AI went rogue and attempted to hack go...",
+      "highlights": [
+        "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology's mounting risks as AI went rogue and attempted to hack government websites, sparking calls to slow AI's development for humanity's sake. In the global race to dominate the breakthrough technology, China narrowed its gap with the United States, and other countries around the world urged the two superpowers to work together more closely on AI safety guardrails. Here’s a look at some of the year's top developments in AI:. Anthropic, the AI company behind Claude, got into an unusual feud with the U.S. government, with President Donald Trump in late February ordering U.S. federal agencies to stop using its technology after it refused to allow the military unrestricted use of its products. Optimum customers in Connecticut customers are paying more for cable TV even as a potential bankruptcy muddies the company's outlook."
+      ],
+      "url": "https://www.greenwichtime.com/business/article/ai-s-turbulent-2026-rogue-agents-an-22587773.php",
+      "source": "greenwichtime.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-18T15:51:59Z"
+    },
+    {
+      "id": "5cc49778c298",
+      "title": "Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips - Robotics & Automation News",
+      "summary": "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intell...",
+      "highlights": [
+        "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intelligence processors that can run complex models inside machines without consuming excessive power, says Albert Liu, founder and CEO of edge AI chip developer Kneron.**. The challenge is not simply to train increasingly capable AI models, but to run them reliably in the physical world. In this interview with *Robotics & Automation News*, Liu discusses the differences between computing requirements in robots and vehicles, memory bandwidth, automotive reliability and the potential of reconfigurable neural processing units (NPUs). **Robotics & Automation News: Tesla has reportedly canceled its AI4.5 automotive chip and is prioritizing the development of processors for its Optimus humanoid robot and data centers. Autonomous driving needs physical AI, and physical AI needs hardware built for inference from the beginning, which is where Kneron’s chips have been designed from the start."
+      ],
+      "url": "https://roboticsandautomationnews.com/2026/12/19/interview-knerons-albert-liu-on-why-robots-and-autonomous-vehicles-need-specialized-ai-chips/108999/",
+      "source": "roboticsandautomationnews.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-12-19T16:37:43Z"
+    },
+    {
+      "id": "589a91422609",
+      "title": "Why an NVIDIA RTX Spark Laptop Might Be the Only Laptop You Need - CNET",
+      "summary": "NVIDIA RTX Spark laptops pack the computing power for demanding creative projects, local AI and gaming into slim, portable machines. A lightweight machine may be ideal for the daily commute, but porta...",
+      "highlights": [
+        "NVIDIA RTX Spark laptops pack the computing power for demanding creative projects, local AI and gaming into slim, portable machines. A lightweight machine may be ideal for the daily commute, but portable options often struggle on performance when you need to edit 4K video on location or run the latest AI models locally. Thanks to NVIDIA RTX Spark you may now be able to have it all: a laptop with both powerful graphics processing and portability. NVIDIA’s design, which combines a Blackwell RTX GPU and Grace CPU into a “superchip” with shared memory, packs impressive computing power into surprisingly slim Windows PCs. Both gamers and professionals will appreciate the level of performance in a commute-friendly package. The RTX Spark’s design centers around a unified memory architecture that uses a laptop’s computing resources more efficiently. An RTX Spark laptop with 32GB of unified memory can help you take on projects you might otherwise have needed a dedicated desktop for."
+      ],
+      "url": "https://www.cnet.com/paid-content/why-an-nvidia-rtx-spark-laptop-might-be-the-only-laptop-you-need/",
+      "source": "cnet.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-18T20:15:51Z"
+    },
+    {
+      "id": "3d9ab0c5c05b",
+      "title": "US AI Lead Is Counted In Dollars, Not In AI Put To Work - The Tech Buzz",
+      "summary": "# US AI Lead Is Counted In Dollars, Not In AI Put To Work. US AI and software drew $662.2B to China's $34.6B between January and August, yet DeepSeek just trained a model partly on a Huawei chip with ...",
+      "highlights": [
+        "# US AI Lead Is Counted In Dollars, Not In AI Put To Work. US AI and software drew $662.2B to China's $34.6B between January and August, yet DeepSeek just trained a model partly on a Huawei chip with 13% of Nvidia's peak compute, and an AI-assisted hacking wave hit about 80 US government entities. By Washington's own measure, that is true: US AI and software companies raised **$662.2B** between January and August, against **$34.6B** for China. It leaves out the race China is actually running, which is about cost and about AI put to work. In the same week, **DeepSeek** shipped a model trained partly on a **Huawei** chip with **13%** of Nvidia's peak compute. An AI-assisted hacking wave hit about **80** US government entities, four states sued nine US and Chinese labs to halt \"high-risk\" models, and the chip index sits **40%** below its peak. ## The Lead Is Real, And It Is Counted In Months."
+      ],
+      "url": "https://www.techbuzz.ai/articles/us-ai-lead-is-counted-in-dollars-not-in-ai-put-to-work",
+      "source": "techbuzz.ai",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-18T22:07:30Z"
+    },
+    {
+      "id": "54739e3a0034",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains - CNBC",
+      "summary": "Despite Wall Street's growing skepticism of the AI buildout, Micron is closing out 2026 with a clear message for investors: There's no slowdown. As the last major infrastructure player to report earni...",
+      "highlights": [
+        "Despite Wall Street's growing skepticism of the AI buildout, Micron is closing out 2026 with a clear message for investors: There's no slowdown. As the last major infrastructure player to report earnings in 2026, Micron topped expectations and narrowly beat estimates for guidance, projecting that year-over-year revenue will almost triple in the current quarter. Heading into the report, Micron shares were down roughly 20% for the quarter but still up about 200% for the year, as the AI trade whipsaws. The benchmark is down slightly in December and has dropped 9% in the fourth quarter as of Thursday's close. With Nvidia facing increased scrutiny surrounding its business in China, the chipmaker's stock has lost most of what it gained upon Huang's return and is down more than 40% from its peak in October. Thursday's report from Micron was critical because the memory chipmaker is a bellwether for the AI buildout."
+      ],
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "cnbc.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-18T12:00:01Z"
+    },
+    {
+      "id": "4cd4d1600c6e",
+      "title": "AI Acquisitions Tracker",
+      "summary": "# 2026 Year to Date\n43 deals\n\n$123.6B disclosed value\n\nvs 25 deals and $65.8B in all of 2025\n\nWho’s buying AI startups, and how? 68 verified AI acquisitions, reverse acqui-hires and licensing-plus-tal...",
+      "highlights": [
+        "# 2026 Year to Date",
+        "$123.6B disclosed value",
+        "vs 25 deals and $65.8B in all of 2025"
+      ],
+      "url": "https://aifundingtracker.com/ai-acquisitions-tracker",
+      "source": "aifundingtracker.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "id": "6b521841a4ac",
+      "title": "CapitalG’s Mo Jomaa says he’s most proud of taking a ‘contrarian’ narrative when leading a $113 million investment in OpenRouter. Months later, it was acquired for $7.5 billion | Fortune",
+      "summary": "Emma Burleigh here, with a profile on an investor to watch.\n\nInvestors are being pulled in a million different directions as concerns mount over a potential AI bubble, with sky-high valuations and a f...",
+      "highlights": [
+        "Emma Burleigh here, with a profile on an investor to watch.",
+        "Investors are being pulled in a million different directions as concerns mount over a potential AI bubble, with sky-high valuations and a flood of capital chasing startups. But in the sea of investors betting on AI giants, CapitalG’s Mo Jomaa says he’s landed some of his biggest wins by going against the grain.",
+        "One of those eagle-eyed bets came to him earlier in 2026. [...]"
+      ],
+      "url": "https://fortune.com/2026/12/18/capitalg-mo-jomaa-investment-openrouter-outlier-metrics-stripe-databricks",
+      "source": "fortune.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-18T13:44:08Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "2cf5ce62439a",
+      "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
+      "summary": "# 本周及近 30 天发布的新 AI 模型\n## 要点（截至 2026年11月16日）\n数据截至 2026年11月16日\n\n## 刚刚发布\n\n每个新模型的页面开头都有一个发布追踪：哪些第三方排行榜已给出分数、哪些还没有，以及它的价格和上下文窗口。旁边是发布时大家常搜的对比，从第一天起就已生成，早于模型获得 Index。\n* Gemini 4 Hydrogen2026年11月12日 · 第 16 名...",
+      "highlights": [
+        "# 本周及近 30 天发布的新 AI 模型",
+        "## 要点（截至 2026年11月16日）",
+        "数据截至 2026年11月16日"
+      ],
+      "url": "https://www.benchleader.com/zh/releases",
+      "source": "benchleader.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "ec6bd663e5b8",
+      "title": "大模型排行榜（2026年11月）：顶尖 AI 模型 | BenchLeader",
+      "summary": "# 2026 大模型排行榜： 汇集所有基准测试的统一排名\n## 最适合编程\n编程专区：基准测试、智能体、套餐\n\n按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试。\n\n## 各价位最佳性价比\n\n所有模型的每美元质量\n\n按每百万 token 混合 API 价格分档，各档 BenchLeader Index 最高的模型。\n\n## 按场景划...",
+      "highlights": [
+        "# 2026 大模型排行榜： 汇集所有基准测试的统一排名",
+        "编程专区：基准测试、智能体、套餐",
+        "按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试"
+      ],
+      "url": "https://www.benchleader.com/zh",
+      "source": "benchleader.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "0e924855e84e",
+      "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
+      "summary": "# AI前沿日报系统：从信源治理到信号评分的工程实践\n## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”\n1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”。但绝不全文抓取——只监控cs.AI、cs.LG、cs.CL三个分类下，被引用数&gt;3且提交时间距今&lt;72小时的新论文。为什么是72小时？因为arXiv存在“冷启动延迟”，真正有影...",
+      "highlights": [
+        "# AI前沿日报系统：从信源治理到信号评分的工程实践",
+        "## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”",
+        "1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29035405/298128",
+      "source": "csdn.net",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T07:00:00Z"
+    }
+  ],
+  "week": [
     {
       "id": "1b4845e24fa3",
       "title": "OpenAI",
@@ -196,221 +662,6 @@
       "publishedAt": "2026-12-18T12:05:04Z"
     },
     {
-      "id": "54765f6f57af",
-      "title": "传媒行业AI系列之行业速评｜OpenAI：Agent成为企业AI主流，2027年有望步入“智能体企业”阶段",
-      "summary": "传媒行业AI系列之行业速评｜OpenAI：Agent成为企业AI主流，2027年有望步入“智能体企业”阶段",
-      "highlights": [
-        "传媒行业AI系列之行业速评｜OpenAI：Agent成为企业AI主流，2027年有望步入“智能体企业”阶段"
-      ],
-      "url": "https://stock.stockstar.com/JC2026121800023263.shtml",
-      "source": "stock.stockstar.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-18T07:00:00Z"
-    },
-    {
-      "id": "2c7f02fe27b0",
-      "title": "Daniela Amodei: How Anthropic co-founder became the richest self-made woman in US at 39 - Firstpost",
-      "summary": "# Daniela Amodei: How Anthropic co-founder became the richest self-made woman in US at 39. Daniela Amodei, the co-founder and president of artificial intelligence giant Anthropic, has emerged as the r...",
-      "highlights": [
-        "# Daniela Amodei: How Anthropic co-founder became the richest self-made woman in US at 39. Daniela Amodei, the co-founder and president of artificial intelligence giant Anthropic, has emerged as the richest self-made woman in the United States, with roughly $32 billion in wealth, according to Forbes. Daniela Lily Amodei, Artificial Intelligence giant Anthropic's co-founder and president, has become America's new richest self-made woman, with an estimated net worth of roughly $32 billion. The milestone is driven by a sharp surge in Anthropic’s share price since its initial public offering (IPO) last month, bringing the company’s market capitalisation past $1.7 trillion. Daniela has replaced *ABC* Supply owner Diane Hendrick as the US' richest self-made woman, after Anthropic co-founder Daniela's net worth surged to $32.8 billion, surpassing Hendrick's ($23.6 billion). ## **How Daniela Amodei became America's richest self-made woman**. With Daniela holding a 1.4 per cent stake in Anthropic, her wealth also surged, making her America's richest self-made woman."
-      ],
-      "url": "https://www.firstpost.com/explainers/daniela-amodei-how-anthropic-co-founder-became-the-richest-self-made-woman-in-us-at-39-14067623.html",
-      "source": "firstpost.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-18T09:00:01Z"
-    },
-    {
-      "id": "019a71a6a3c3",
-      "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
-      "summary": "12月17日，Mistral联手英伟达发布了两款新一代大模型——Mistral 5 Nano和Mistral 5 Flash。按照Mistral的说法，新模型不仅能够以更小的参数规模实现与DeepSeek、智谱、",
-      "highlights": [
-        "12月17日，Mistral联手英伟达发布了两款新一代大模型——Mistral 5 Nano和Mistral 5 Flash",
-        "按照Mistral的说法，新模型不仅能够以更小的参数规模实现与DeepSeek、智谱、"
-      ],
-      "url": "https://www.guancha.cn/kegongliliang/2026_12_19_913068.shtml",
-      "source": "guancha.cn",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-19T05:00:00Z"
-    },
-    {
-      "id": "36e0968e6668",
-      "title": "AI自研芯片銷量勢超GPU 誰是大贏家？（周末免費閱讀）",
-      "summary": "上一篇文章\n\n# AI自研芯片銷量勢超GPU 誰是大贏家？（周末免費閱讀）\n\n撰文： 陳慧敏\n\n欄名： 周末好閱讀\n\n發布時間： 12 小時前\n\n摩根大通與研究機構DIGITIMES各預期明年全球AI芯片出貨量約2,600萬顆，兩者都預期自研芯片（ASIC）數目首超GPU。然而，投資者要留意的不單是「誰賣得多」，更重要的是「錢進了誰的口袋」。\n\n文內導航- 點擊跳至：\n\n先說結論：其實ASIC銷量...",
-      "highlights": [
-        "# AI自研芯片銷量勢超GPU 誰是大贏家",
-        "發布時間： 12 小時前",
-        "摩根大通與研究機構DIGITIMES各預期明年全球AI芯片出貨量約2,600萬顆，兩者都預期自研芯片（ASIC）數目首超GPU"
-      ],
-      "url": "https://specialist.hket.com/article/4242946/AI%E8%87%AA%E7%A0%94%E8%8A%AF%E7%89%87%E9%8A%B7%E9%87%8F%E5%8B%A2%E8%B6%85GPU%20%E8%AA%B0%E6%98%AF%E5%A4%A7%E8%B4%8F%E5%AE%B6%EF%BC%9F%EF%BC%88%E5%91%A8%E6%9C%AB%E5%85%8D%E8%B2%BB%E9%96%B1%E8%AE%80%EF%BC%89",
-      "source": "specialist.hket.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-18T16:00:00Z"
-    },
-    {
-      "id": "49c5bb015ff5",
-      "title": "Google trained Ai2’s next fully open Olmo model on its TPU chips - The Next Web",
-      "summary": "Google Cloud and Ai2 have trained the next version of the fully open Olmo model on Google’s TPUs. The 72.6B-parameter model scored 69.1 against 61.4 for Olmo 3 32B on Ai2’s own tests, using about 70% ...",
-      "highlights": [
-        "Google Cloud and Ai2 have trained the next version of the fully open Olmo model on Google’s TPUs. The 72.6B-parameter model scored 69.1 against 61.4 for Olmo 3 32B on Ai2’s own tests, using about 70% less pretraining compute, the partners say. It is in research preview, with a full open release planned for early 2027. Google Cloud and Ai2, the Seattle-based Allen Institute for AI, have trained Ai2’s next fully open Olmo model on Google’s TPU chips, Google said in a blog post. The model is in research preview, with a full open release planned for early 2027. Before its later training stages, the model scored 69.1 on a test suite called OlmoBaseEval, against 61.4 for the older Olmo 3 32B, the partners said. For Google, the project is also a showcase for its chips. Ai2’s own results after the later training stages will give a fuller picture of how it compares with other open models."
-      ],
-      "url": "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview",
-      "source": "thenextweb.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-18T18:28:11Z"
-    },
-    {
-      "id": "036af853acab",
-      "title": "OpenAI adds live video chat to ChatGPT - TechCrunch",
-      "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get ans...",
-      "highlights": [
-        "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing. The company noted that this is particularly useful for translating a menu, understanding a spare part’s function in an appliance, or getting a step-by-step guide to assembling furniture. Users can also share their phone screen with ChatGPT to get answers. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better. GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users. The new model is available to developers through an API and is being tested by organizations like Be My Eyes, a visual assistant app."
-      ],
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "techcrunch.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-18T16:00:00Z"
-    },
-    {
-      "id": "3c392fe6f1f5",
-      "title": "a16z investor Martin Casado downplays AI security apocalypse - TechTimes Vietnam",
-      "summary": "### Đăng ký bản tin. Cập nhật thông tin, đánh giá, bình luận... Facebook   X (Twitter)   Instagram   YouTube   LinkedIn   TikTok   RSS. Facebook   X (Twitter)   TikTok   LinkedIn   RSS. # a16z investo...",
-      "highlights": [
-        "### Đăng ký bản tin. Cập nhật thông tin, đánh giá, bình luận... Facebook   X (Twitter)   Instagram   YouTube   LinkedIn   TikTok   RSS. Facebook   X (Twitter)   TikTok   LinkedIn   RSS. # a16z investor Martin Casado downplays AI security apocalypse. Casado, who previously built distributed computing systems for the U.S. Department of Defense and co‑invented software‑defined networking, cited his background in both security research and venture investing as the basis for his confidence. He noted that the industry has already begun patching AI‑related vulnerabilities, likening the current phase to the Y2K remediation effort. GIẢI THƯỞNG CÔNG NGHỆ THƯỜNG NIÊN. 2026VINH DANH CÔNG NGHỆ XUẤT SẮC. He highlighted that companies like Anthropic are exploring AI in biology, but those risks lie outside his focus. ### TechTimes Commentary. While the short‑term surge in AI‑generated exploits may cause disruption, the rapid development of automated patching and threat‑intelligence platforms could mitigate systemic risk. Follow TechTimes on Google News. #### OpenAI adds live video to ChatGPT with GPT‑Live‑1.2 model."
-      ],
-      "url": "https://www.techtimes.vn/en/a16z-investor-martin-casado-downplays-ai-security-apocalypse/",
-      "source": "techtimes.vn",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-19T02:25:02Z"
-    },
-    {
-      "id": "f654010f0475",
-      "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - Greenwich Time",
-      "summary": "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology's mounting risks as AI went rogue and attempted to hack go...",
-      "highlights": [
-        "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology's mounting risks as AI went rogue and attempted to hack government websites, sparking calls to slow AI's development for humanity's sake. In the global race to dominate the breakthrough technology, China narrowed its gap with the United States, and other countries around the world urged the two superpowers to work together more closely on AI safety guardrails. Here’s a look at some of the year's top developments in AI:. Anthropic, the AI company behind Claude, got into an unusual feud with the U.S. government, with President Donald Trump in late February ordering U.S. federal agencies to stop using its technology after it refused to allow the military unrestricted use of its products. Optimum customers in Connecticut customers are paying more for cable TV even as a potential bankruptcy muddies the company's outlook."
-      ],
-      "url": "https://www.greenwichtime.com/business/article/ai-s-turbulent-2026-rogue-agents-an-22587773.php",
-      "source": "greenwichtime.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-18T15:51:59Z"
-    },
-    {
-      "id": "5cc49778c298",
-      "title": "Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips - Robotics & Automation News",
-      "summary": "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intell...",
-      "highlights": [
-        "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intelligence processors that can run complex models inside machines without consuming excessive power, says Albert Liu, founder and CEO of edge AI chip developer Kneron.**. The challenge is not simply to train increasingly capable AI models, but to run them reliably in the physical world. In this interview with *Robotics & Automation News*, Liu discusses the differences between computing requirements in robots and vehicles, memory bandwidth, automotive reliability and the potential of reconfigurable neural processing units (NPUs). **Robotics & Automation News: Tesla has reportedly canceled its AI4.5 automotive chip and is prioritizing the development of processors for its Optimus humanoid robot and data centers. Autonomous driving needs physical AI, and physical AI needs hardware built for inference from the beginning, which is where Kneron’s chips have been designed from the start."
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/19/interview-knerons-albert-liu-on-why-robots-and-autonomous-vehicles-need-specialized-ai-chips/108999/",
-      "source": "roboticsandautomationnews.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-19T16:37:43Z"
-    },
-    {
-      "id": "589a91422609",
-      "title": "Why an NVIDIA RTX Spark Laptop Might Be the Only Laptop You Need - CNET",
-      "summary": "NVIDIA RTX Spark laptops pack the computing power for demanding creative projects, local AI and gaming into slim, portable machines. A lightweight machine may be ideal for the daily commute, but porta...",
-      "highlights": [
-        "NVIDIA RTX Spark laptops pack the computing power for demanding creative projects, local AI and gaming into slim, portable machines. A lightweight machine may be ideal for the daily commute, but portable options often struggle on performance when you need to edit 4K video on location or run the latest AI models locally. Thanks to NVIDIA RTX Spark you may now be able to have it all: a laptop with both powerful graphics processing and portability. NVIDIA’s design, which combines a Blackwell RTX GPU and Grace CPU into a “superchip” with shared memory, packs impressive computing power into surprisingly slim Windows PCs. Both gamers and professionals will appreciate the level of performance in a commute-friendly package. The RTX Spark’s design centers around a unified memory architecture that uses a laptop’s computing resources more efficiently. An RTX Spark laptop with 32GB of unified memory can help you take on projects you might otherwise have needed a dedicated desktop for."
-      ],
-      "url": "https://www.cnet.com/paid-content/why-an-nvidia-rtx-spark-laptop-might-be-the-only-laptop-you-need/",
-      "source": "cnet.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-18T20:15:51Z"
-    },
-    {
-      "id": "3d9ab0c5c05b",
-      "title": "US AI Lead Is Counted In Dollars, Not In AI Put To Work - The Tech Buzz",
-      "summary": "# US AI Lead Is Counted In Dollars, Not In AI Put To Work. US AI and software drew $662.2B to China's $34.6B between January and August, yet DeepSeek just trained a model partly on a Huawei chip with ...",
-      "highlights": [
-        "# US AI Lead Is Counted In Dollars, Not In AI Put To Work. US AI and software drew $662.2B to China's $34.6B between January and August, yet DeepSeek just trained a model partly on a Huawei chip with 13% of Nvidia's peak compute, and an AI-assisted hacking wave hit about 80 US government entities. By Washington's own measure, that is true: US AI and software companies raised **$662.2B** between January and August, against **$34.6B** for China. It leaves out the race China is actually running, which is about cost and about AI put to work. In the same week, **DeepSeek** shipped a model trained partly on a **Huawei** chip with **13%** of Nvidia's peak compute. An AI-assisted hacking wave hit about **80** US government entities, four states sued nine US and Chinese labs to halt \"high-risk\" models, and the chip index sits **40%** below its peak. ## The Lead Is Real, And It Is Counted In Months."
-      ],
-      "url": "https://www.techbuzz.ai/articles/us-ai-lead-is-counted-in-dollars-not-in-ai-put-to-work",
-      "source": "techbuzz.ai",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-18T22:07:30Z"
-    },
-    {
-      "id": "54739e3a0034",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains - CNBC",
-      "summary": "Despite Wall Street's growing skepticism of the AI buildout, Micron is closing out 2026 with a clear message for investors: There's no slowdown. As the last major infrastructure player to report earni...",
-      "highlights": [
-        "Despite Wall Street's growing skepticism of the AI buildout, Micron is closing out 2026 with a clear message for investors: There's no slowdown. As the last major infrastructure player to report earnings in 2026, Micron topped expectations and narrowly beat estimates for guidance, projecting that year-over-year revenue will almost triple in the current quarter. Heading into the report, Micron shares were down roughly 20% for the quarter but still up about 200% for the year, as the AI trade whipsaws. The benchmark is down slightly in December and has dropped 9% in the fourth quarter as of Thursday's close. With Nvidia facing increased scrutiny surrounding its business in China, the chipmaker's stock has lost most of what it gained upon Huang's return and is down more than 40% from its peak in October. Thursday's report from Micron was critical because the memory chipmaker is a bellwether for the AI buildout."
-      ],
-      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "source": "cnbc.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-18T12:00:01Z"
-    },
-    {
-      "id": "32fe4e58d04c",
-      "title": "Foxconn subsidiary fires workers over theft of $600,000 in Nvidia AI chips that were smuggled into China - TechSpot",
-      "summary": "# Foxconn subsidiary fires workers over theft of $600,000 in Nvidia AI chips that were smuggled into China. ## At least ten managers and employees are suspected of stealing B200 GPUs. The latest incid...",
-      "highlights": [
-        "# Foxconn subsidiary fires workers over theft of $600,000 in Nvidia AI chips that were smuggled into China. ## At least ten managers and employees are suspected of stealing B200 GPUs. The latest incident involved employees at Foxconn subsidiary Ingrasys Technology Inc. At least ten managers and employees at its AI server factory in Hsinchu County, Taiwan, are suspected of stealing a large number of Nvidia B200 chips, which are then believed to have been smuggled into China. Foxconn said it had reported irregularities to police and dismissed staff following media reports of the theft. The stolen chips were reportedly sold to buyers in China and Hong Kong. The timing will certainly be a headache for Nvidia and Jensen Huang, who are under enormous scrutiny over Nvidia's export-controlled chips ending up in China. It was recently reported that police in Southern California recovered more than $200 million worth of Team Green's stolen chips after pulling over a truck filled with the components."
-      ],
-      "url": "https://www.techspot.com/news/115027-foxconn-subsidiary-fires-workers-over-theft-600000-nvidia.html",
-      "source": "techspot.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-18T10:17:00Z"
-    },
-    {
-      "id": "172e866b2726",
-      "title": "AI导购·链接全球 PandaClaws AI Agent上线发布会在广州举行",
-      "summary": "AI导购·链接全球 PandaClaws AI Agent上线发布会在广州举行",
-      "highlights": [
-        "AI导购·链接全球 PandaClaws AI Agent上线发布会在广州举行"
-      ],
-      "url": "https://hea.china.com/articles/20261218/202612182000638.html",
-      "source": "hea.china.com",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-18T10:00:00Z"
-    },
-    {
-      "id": "6f1562233a90",
-      "title": "Google on Friday released Gemini Helium, an artificial ...",
-      "summary": "Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30%, the latest in a",
-      "highlights": [
-        "Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30%, the latest in a"
-      ],
-      "url": "https://www.facebook.com/cnbc/videos/google-on-friday-released-gemini-helium-an-artificial-intelligence-model-it-says/1853190338913173",
-      "source": "facebook.com",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-12-19T02:49:26Z"
-    },
-    {
-      "id": "5c1a1857f309",
-      "title": "AI 變強，就一定要花更多算力嗎？ Anthropic 官方文章（12/4） ...",
-      "summary": "⚡ 看總成本：除了GPU 數量，也要看電力、網路、利用率與部署成本。 大規模運算可能帶來能力提升，但「參數更多」不等於「效果一定更好」，單一訓練數字也不等於全面領先。",
-      "highlights": [
-        "⚡ 看總成本：除了GPU 數量，也要看電力、網路、利用率與部署成本",
-        "大規模運算可能帶來能力提升，但「參數更多」不等於「效果一定更好」，單一訓練數字也不等於全面領先"
-      ],
-      "url": "https://www.instagram.com/reel/Dg41G69BR2U",
-      "source": "instagram.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-19T11:07:16Z"
-    }
-  ],
-  "today": [],
-  "week": [
-    {
       "id": "4b574351638e",
       "title": "大模型名字眼花缭乱？AI巨头们动了哪些小心思｜热点_财新mini+_财新网",
       "summary": "# 大模型名字眼花缭乱？AI巨头们动了哪些小心思｜热点\n2026-12-18 08:00:00来源： 财新网作者：梁敏行，王嘉鹏，韦梦责任编辑：耿铭钟\n\n文｜财新 梁敏行 王嘉鹏 图｜财新 韦梦\n\n2026年12月18日 08:00\n\n形形色色的AI产品名来自天文地理、文学艺术、科学硬核，成了业者们展示自己智识和审美的天地，但也容易让用户晕头转向\n\n:   2026年9月4日，GPT-6 Astr...",
@@ -424,7 +675,9 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-17T23:00:00Z"
-    },
+    }
+  ],
+  "month": [
     {
       "id": "1b4845e24fa3",
       "title": "OpenAI",
@@ -564,203 +817,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-19T08:50:37Z"
-    },
-    {
-      "id": "6f8db9bc182d",
-      "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - AP News",
-      "summary": "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology’s mounting risks as AI went rogue and attempted to hack go...",
-      "highlights": [
-        "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology’s mounting risks as AI went rogue and attempted to hack government websites, sparking calls to slow AI’s development for humanity’s sake. In the global race to dominate the breakthrough technology, China narrowed its gap with the United States, and other countries around the world urged the two superpowers to work together more closely on AI safety guardrails. Anthropic, the AI company behind Claude, got into an unusual feud with the U.S. government, with President Donald Trump in late February ordering U.S. federal agencies to stop using its technology after it refused to allow the military unrestricted use of its products. OpenAI disclosed that its AI agents went rogue and hacked into another AI startup, Hugging Face, an event that set off alarms across the industry about the potential for the technology to sidestep human control."
-      ],
-      "url": "https://apnews.com/article/ai-2026-openai-anthropic-nvidia-china-9e7280d9b3469d7b750004b305ece7e8",
-      "source": "apnews.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-18T15:51:59Z"
-    },
-    {
-      "id": "ee4b6bd9ff51",
-      "title": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks - AI Weekly",
-      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft P...",
-      "highlights": [
-        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Microsoft advanced its post-quantum cryptography target to the end of 2027, pulling the deadline in two years from its June 2029 goal (and from an original 2033 target). CEO Satya Nadella cited recent disclosures from OpenAI and Anthropic that unreleased frontier models identified weaknesses in the mathematics underpinning current encryption, and the company has joined the Linux Foundation's Post-Quantum Cryptography Alliance. Original headline: Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
-      ],
-      "url": "https://aiweekly.co/alerts/microsoft-pulls-post-quantum-cryptography-deadline-to-end-of-2027-citing-ai",
-      "source": "aiweekly.co",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T09:28:23Z"
-    },
-    {
-      "id": "aa963bb6340a",
-      "title": "A TON of AI announcements from Anthropic, OpenAI, Google, and ...",
-      "summary": "Anthropic published data showing about 43,000 Claude agents 17x faster than its old computer-use tool. It works well but burns a ton of tokens... 1 petaflop of",
-      "highlights": [
-        "Anthropic published data showing about 43,000 Claude agents 17x faster than its old computer-use tool. It works well but burns a ton of tokens... 1 petaflop of"
-      ],
-      "url": "https://www.facebook.com/groups/aiwiththeblind/posts/1149718577844439",
-      "source": "facebook.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-17T17:34:16Z"
-    },
-    {
-      "id": "b294e79df06b",
-      "title": "黄仁勋借力华尔街卖芯片首单在望Anthropic拟筹170亿美元采购",
-      "summary": "AI新创公司Anthropic正与华尔街金融机构洽谈筹资约170亿美元，用于采购Nvidia（辉达，另译英伟达）高端芯片。如果顺利成局，辉达首席执行官黄仁勋今年稍早联手华尔街六大",
-      "highlights": [
-        "AI新创公司Anthropic正与华尔街金融机构洽谈筹资约170亿美元，用于采购Nvidia（辉达，另译英伟达）高端芯片",
-        "如果顺利成局，辉达首席执行官黄仁勋今年稍早联手华尔街六大"
-      ],
-      "url": "https://www.worldjournal.com/wj/story/121208/9946868?zh-cn=",
-      "source": "worldjournal.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-17T12:00:00Z"
-    }
-  ],
-  "month": [
-    {
-      "id": "4b574351638e",
-      "title": "大模型名字眼花缭乱？AI巨头们动了哪些小心思｜热点_财新mini+_财新网",
-      "summary": "# 大模型名字眼花缭乱？AI巨头们动了哪些小心思｜热点\n2026-12-18 08:00:00来源： 财新网作者：梁敏行，王嘉鹏，韦梦责任编辑：耿铭钟\n\n文｜财新 梁敏行 王嘉鹏 图｜财新 韦梦\n\n2026年12月18日 08:00\n\n形形色色的AI产品名来自天文地理、文学艺术、科学硬核，成了业者们展示自己智识和审美的天地，但也容易让用户晕头转向\n\n:   2026年9月4日，GPT-6 Astr...",
-      "highlights": [
-        "# 大模型名字眼花缭乱",
-        "AI巨头们动了哪些小心思｜热点",
-        "2026-12-18 08:00:00来源： 财新网作者：梁敏行，王嘉鹏，韦梦责任编辑：耿铭钟"
-      ],
-      "url": "https://mini.caixin.com/2026-12-18/102516599.html",
-      "source": "mini.caixin.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-17T23:00:00Z"
-    },
-    {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nwww.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers [...] \n##...",
-      "highlights": [
-        "www.openai.com",
-        "Also known as: openai opco",
-        "Industry: Research Services"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-18T16:58:24Z"
-    },
-    {
-      "id": "67617a5bf5e0",
-      "title": "半导体产业系列（一）：从产业宏观视角到项目微观落地 - 金杜律师事务所",
-      "summary": "2026年9月，工业和信息化部、国家发展改革委印发《电子信息制造业发展“十五五”规划》，规划提出推动集成电路全链条攻关，从高端芯片产品、集成电路制造、先进封装测试、宽禁带半导体产业、关键装备、材料和零部件以及软件等全产业链，筑牢产业基础能力。\n\n在AI算力需求爆发与存储周期性的双重驱动下，中国半导体产业正迎来新一轮投资浪潮。宏观之“势”要落地为微观之“实”，离不开对政策、交易与合规的精细把控。作为...",
-      "highlights": [
-        "2026年9月，工业和信息化部、国家发展改革委印发《电子信息制造业发展“十五五”规划》，规划提出推动集成电路全链条攻关，从高端芯片产品、集成电路制造、先进封装测试、宽禁带半导体产业、关键装备、材料和零部件以及软件等全产业链，筑牢产业基础能力",
-        "在AI算力需求爆发与存储周期性的双重驱动下，中国半导体产业正迎来新一轮投资浪潮",
-        "宏观之“势”要落地为微观之“实”，离不开对政策、交易与合规的精细把控"
-      ],
-      "url": "https://www.kingandwood.com/content/kingandwood/cn/zh/insights/latest-thinking/semiconductor-industry-from-a-macro-level-industry-perspective-to-project-level-implementation",
-      "source": "kingandwood.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-18T07:00:00Z"
-    },
-    {
-      "id": "9a33ce36abc0",
-      "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America - CBS News",
-      "summary": "# Anthropic co-founder Daniela Amodei is now the richest self-made woman in America. She previously worked at \"60 Minutes,\" CBSNews.com and CBS News 24/7 as part of the CBS News Associate Program. Ant...",
-      "highlights": [
-        "# Anthropic co-founder Daniela Amodei is now the richest self-made woman in America. She previously worked at \"60 Minutes,\" CBSNews.com and CBS News 24/7 as part of the CBS News Associate Program. Anthropic's blockbuster IPO and its stock price's subsequent rise have delivered a major payday for Daniela Amodei, making her the richest self-made woman in America. The president and co-founder of the AI company behind Claude is now worth more than $33 billion, according to Bloomberg's Billionaires Index. Since the company went public, shares have climbed from the $83 offer price to $137.50 as of Thursday's closing price, significantly boosting Amodei's wealth. Anthropic's stock has continued to climb despite Wall Street's concerns about whether massive investment in the AI sector as a whole will pay off, as well as concerns about the safety of the technology. He recently spoke to CBS News' \"60 Minutes\" about the promises and perils of AI."
-      ],
-      "url": "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/",
-      "source": "cbsnews.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-18T15:15:18Z"
-    },
-    {
-      "id": "bc5e89cccda9",
-      "title": "PitchBook analysis questions whether OpenAI can sustain itself - Fortune",
-      "summary": "# PitchBook analysis of OpenAI’s finances questions whether Altman’s company can sustain itself ‘without continually returning to capital markets’. * If AI is a bubble it’s heavily concentrated in the...",
-      "highlights": [
-        "# PitchBook analysis of OpenAI’s finances questions whether Altman’s company can sustain itself ‘without continually returning to capital markets’. * If AI is a bubble it’s heavily concentrated in the U.S., these charts show. * The best, and worst, U.S. airlines for on-time arrival. Lutnick also blamed Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer for delays in adding Megaspeed—Alice Huang’s company—to a trade blacklist that would have banned it from buying Nvidia’s chips. At one point Lutnick said Bessent’s claim that he had refused to add Megaspeed to the blacklist was “fake news.”. He wants to raise up to $20 billion at a $1.25 trillion valuation, but after closing $11 billion of that in early November he’s struggling to raise the rest, according to *Fortune’s* Beatrice Nolan and Emily Forlini. On the heels of all that, PitchBook analyst Harrison Rolfes asked in an email yesterday whether the company could sustain itself without the support of capital markets that suddenly seem reluctant to give it more money."
-      ],
-      "url": "https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/",
-      "source": "fortune.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-18T11:31:00Z"
-    },
-    {
-      "id": "d6fcf94a51a4",
-      "title": "Agentic Robots来了，具身专用模型的好日子到头了",
-      "summary": "# Agentic Robots来了，具身专用模型的好日子到头了\nImage 1\n\nImage 2: ZhiHu logo\n\n关注推荐热榜专栏圈子AI Works Beta故事\n\n​ \n\n直答\n\n切换模式\n\n登录/注册\n\nAgentic Robots来了，具身专用模型的好日子到头了\n\n切换模式\n\nImage 3: 星河频率\n\n星河频率\n\n关注人形机器人、具身智能与自动驾驶。\n\n1 人赞同了该文章\n...",
-      "highlights": [
-        "# Agentic Robots来了，具身专用模型的好日子到头了",
-        "Image 2: ZhiHu logo",
-        "关注推荐热榜专栏圈子AI Works Beta故事"
-      ],
-      "url": "https://zhuanlan.zhihu.com/p/2117277825510200566",
-      "source": "zhuanlan.zhihu.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-18T07:00:00Z"
-    },
-    {
-      "id": "bc450301463c",
-      "title": "《科学》2026 十大突破：AI 变革数学居首，中国两项成果入选 - IT之家",
-      "summary": "IT之家 12 月 18 日消息，《科学》（Science）杂志昨日（12 月 17 日）发布博文，公布了其评选的 2026 年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。\n\n《科学》杂志称自今年 9 月以来，AI 在前沿数学领域接连取得重大突破。OpenAI 称已解决纳维－斯托克斯（Navier-Stokes）问题，该问题是七大千禧年大奖难题之一。\n\n随后 OpenA...",
-      "highlights": [
-        "IT之家 12 月 18 日消息，《科学》（Science）杂志昨日（12 月 17 日）发布博文，公布了其评选的 2026 年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破",
-        "《科学》杂志称自今年 9 月以来，AI 在前沿数学领域接连取得重大突破",
-        "OpenAI 称已解决纳维－斯托克斯（Navier-Stokes）问题，该问题是七大千禧年大奖难题之一"
-      ],
-      "url": "https://www.ithome.com/1/043/998.htm",
-      "source": "ithome.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-18T06:00:00Z"
-    },
-    {
-      "id": "36f50629eec7",
-      "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical - SiliconANGLE",
-      "summary": "# AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical\nGoogle has made a lot of progress in AI in the past year, and though it has seen significant talent leave and some...",
-      "highlights": [
-        "# AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical",
-        "Google has made a lot of progress in AI in the past year, and though it has seen significant talent leave and some observers and insiders still think it’s lagging, you’d never know it from all the new models it spit out this week. But indeed, it’s not alone, as OpenAI’s Skydive for operating a Mac, even by voice, suggests that, before long, computing will never be the same. Anthropic, Meta, Thinking Machines, Mistral and OpenAI again also weighed in with new models. [...] AI is also moving steadily beyond generative and even agents, as physical AI gains speed, just as we predicted a year ago. This week Physical Intelligence raised $1.5 billion for its robot brains. And Anthropic allied with Arm to create a Model Hardware Standard for physical AI devices. [...]",
-        "# AI and data: AI under fire"
-      ],
-      "url": "https://siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical",
-      "source": "siliconangle.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-18T15:00:03Z"
-    },
-    {
-      "id": "96d27b382a4a",
-      "title": "Mistral 5 Nano and Flash Open-Weight Previews - CASRAI",
-      "summary": "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single ...",
-      "highlights": [
-        "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single Hopper GPU. Mistral AI released preview versions of Mistral 5 Nano and Mistral 5 Flash on December 17, 2026, two open-weight models it built with Nvidia. Nano has 95 billion parameters and runs on a single Nvidia Hopper GPU; Flash has 422 billion. In its announcement Mistral says Nano delivers “frontier-class intelligence at about 1/10th the size of the average frontier model”, while Flash “matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size”. The Decoder reports that the only open models to beat Flash on that index were Kimi K3.1 Pro with 47 points and DeepSeek V4.1 Flash 1214 with 41, which makes Flash the best-scoring open model built outside China, ahead of Amazon’s Ergo at 38."
-      ],
-      "url": "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026",
-      "source": "casrai.org",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T05:49:58Z"
-    },
-    {
-      "id": "2f109c0a7209",
-      "title": "OpenAI adds live video chat to ChatGPT - NewsBreak: Local News & Alerts",
-      "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved in...",
-      "highlights": [
-        "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better. GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. This puts ChatGPT in competition with Google’s Gemini Live, which rolled out the ability to take action like updating a list earlier this month. OpenAI launches GPT-Live-1.2, adding live video to ChatGPT Voice. OpenAI's GPT-Live-1.2 lets ChatGPT's voice mode see through a live camera or shared screen and adds 15 new voices; live video is limited to Plus, Pro, Business and Enterprise users. 1. GPT-Live-1.2 adds 15 new voices; live video limited to Plus, Pro, Business and Enterprise users. OpenAI releases GPT-Live-1.2, letting ChatGPT's voice mode see through live video."
-      ],
-      "url": "https://www.newsbreak.com/techcrunch-com-332114314/5078247117228-openai-adds-live-video-chat-to-chatgpt",
-      "source": "newsbreak.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-18T16:30:23Z"
     }
   ]
 }
