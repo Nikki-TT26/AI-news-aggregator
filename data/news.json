@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-21T13:38:57Z",
+  "updatedAt": "2026-12-21T23:52:03Z",
   "latest": [
-    {
-      "id": "8685a562b043",
-      "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
-      "summary": "# 新一代AI大模型发布：技术架构与商业化落地全解析\n本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径。通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南。\n\n一、技术突破：新一代模型的核心架构创新  \n在AI大模型进入”万卡集群”训练时代后，某技术团队发布的最新模型通过三项关键架构创新实现性能跃升。首先...",
-      "highlights": [
-        "# 新一代AI大模型发布：技术架构与商业化落地全解析",
-        "本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径",
-        "通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南"
-      ],
-      "url": "https://intl.cloud.baidu.com/zh/article/9112920",
-      "source": "intl.cloud.baidu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-19T15:00:00Z"
-    },
     {
       "id": "2cf5ce62439a",
       "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
@@ -91,17 +76,34 @@
       "publishedAt": "2026-12-21T08:53:11Z"
     },
     {
-      "id": "5cc49778c298",
-      "title": "Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips - Robotics & Automation News",
-      "summary": "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intell...",
+      "id": "d8ed9618c302",
+      "title": "CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
+      "summary": "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"\n\n🤖 Washington tightens AI chip export controls. Anthropic restricts Cl...",
       "highlights": [
-        "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intelligence processors that can run complex models inside machines without consuming excessive power, says Albert Liu, founder and CEO of edge AI chip developer Kneron.**. The challenge is not simply to train increasingly capable AI models, but to run them reliably in the physical world. In this interview with *Robotics & Automation News*, Liu discusses the differences between computing requirements in robots and vehicles, memory bandwidth, automotive reliability and the potential of reconfigurable neural processing units (NPUs). **Robotics & Automation News: Tesla has reportedly canceled its AI4.5 automotive chip and is prioritizing the development of processors for its Optimus humanoid robot and data centers. Autonomous driving needs physical AI, and physical AI needs hardware built for inference from the beginning, which is where Kneron’s chips have been designed from the start."
+        "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
+        "🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal model, and a DeepMind researcher warns of an “AI Chernobyl”. Meanwhile, Hyundai ramps up its $10 billion AI data centre bet.",
+        "#ArtificialIntelligence #AIChips #Anthropic #OpenAI #GoogleDeepMind #Hyundai #CNBCTV18Digital [...] [Image: Video by CNBC-TV18 on December 21, 2026. May be a graphic of poster, magazine and text.]"
       ],
-      "url": "https://roboticsandautomationnews.com/2026/12/19/interview-knerons-albert-liu-on-why-robots-and-autonomous-vehicles-need-specialized-ai-chips/108999/",
-      "source": "roboticsandautomationnews.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-19T16:37:43Z"
+      "url": "https://www.instagram.com/reel/DhNT9gRoW05",
+      "source": "instagram.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-21T10:56:10Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nWebsite: www.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers ...",
+      "highlights": [
+        "Website: www.openai.com",
+        "Also known as: openai opco",
+        "Industry: Research Services"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-21T23:52:03Z"
     },
     {
       "id": "3f234f9ae2c0",
@@ -131,58 +133,6 @@
       "publishedAt": "2026-12-20T20:00:00Z"
     },
     {
-      "id": "83fea59773c7",
-      "title": "Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October - AI Weekly",
-      "summary": "Join free with your email. No spam, ever — we'll never share your email address and you can opt out at any time. # Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in Oc...",
-      "highlights": [
-        "Join free with your email. No spam, ever — we'll never share your email address and you can opt out at any time. # Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October. Australian neocloud Sharon AI signed up to $400M in GPU-backed debt from Brookfield across two tranches of $150M and $250M at a fixed 12.67% rate, up 272 basis points from the 9.95% it paid on its $356M October facility. The loan is secured on Nvidia GPUs and customer contracts, with monthly repayments from January 2027 through end of 2029. Original headline: Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
-      ],
-      "url": "https://aiweekly.co/alerts/sharon-ai-raises-400m-gpu-backed-loan-from-brookfield-at-1267-up-from-995-in",
-      "source": "aiweekly.co",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-19T17:00:11Z"
-    },
-    {
-      "id": "3a5f2b10b2ea",
-      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Yahoo Finance",
-      "summary": "From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems,...",
-      "highlights": [
-        "From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems, the force that's been driving the stock market to repeated records over the past four years has fallen apart. \"There's this gigantic gulf between those who believe AI will continue, that the companies will continue to spend and grow, and the market perception that things will hit a wall in 2027 and be followed by a down year in 2028,\" said Tony Kim, head of the fundamental equities global technology team at BlackRock. The S&P 500 Index has lost more than $4.5 trillion in market value since peaking on Oct. 6, leaving the benchmark up just 6.7% in 2026 after three straight years of double-digit percentage gains. In the fourth quarter, Amazon, Alphabet, Microsoft and Meta are projected to have a combined net cash burn of roughly $7 billion, compared with free cash flow of more than $60 billion in the same quarter last year."
-      ],
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-breather-bust-4-5-140000221.html",
-      "source": "finance.yahoo.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-19T14:00:00Z"
-    },
-    {
-      "id": "6694de26a673",
-      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
-      "summary": "Stocks staged a dramatic comeback last week as investors scooped up beaten-down technology shares, offering some relief after months of turbulence in the artificial intelligence trade. The S & P 500 s...",
-      "highlights": [
-        "Stocks staged a dramatic comeback last week as investors scooped up beaten-down technology shares, offering some relief after months of turbulence in the artificial intelligence trade. The S & P 500 subsequently posted its biggest two-day advance since April 2025, while the Nasdaq surged 5.6% across Wednesday and Thursday. Here's a closer look at the three developments that shaped our portfolio last week. After booking a roughly 158% gain on the sale of 125 CrowdStrike shares Monday, we redirected cash toward areas less exposed to the AI trade. Renewed optimism around chip exports to China and encouraging developments at Nvidia and Micron fueled a sharp recovery Wednesday and Thursday , returning all three major averages to positive territory for the year. Despite the market's sharp recovery, the oscillator remained in oversold territory at minus 5.44% heading into Friday's session, prompting us to buy another 200 shares of BNY. We trimmed more than a third of our position last week, in keeping with our discipline of preserving capital."
-      ],
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "source": "cnbc.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-19T18:19:58Z"
-    },
-    {
-      "id": "596e7dfea15a",
-      "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
-      "summary": "A Taiwanese company that the U.S. Department of Commerce added to its trade blacklist on Friday had been identified six months ago in a State Department cable as the hub of an alleged $200 million Nvi...",
-      "highlights": [
-        "A Taiwanese company that the U.S. Department of Commerce added to its trade blacklist on Friday had been identified six months ago in a State Department cable as the hub of an alleged $200 million Nvidia chip smuggling network. The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology. CBS News was first to report the existence of a diplomatic cable, sent by officials at the American Institute in Taiwan, that sounded alarms inside the U.S. government about the rampant diversion of chips to China. The memo described \"systemic, industrial scale\" chip smuggling amounting to billions of dollars, spurred on by a perceived lack of enforcement by the Commerce Department, which is in charge of policing U.S. export controls. Lutnick told members of the U.S. Senate on Thursday that the information in the cable was actually developed by Commerce investigators — which he took to be evidence of their diligence."
-      ],
-      "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
-      "source": "cbsnews.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-19T21:52:31Z"
-    },
-    {
       "id": "67d56fc4b9fc",
       "title": "֤ƽ̨ʵ֡ˡ_",
       "summary": "ƽݽȻӦҵʵһ⣺GPT-6 AstraOpenAIGPT-6ϵͨôģͣͨôģԽԽǿģ͵Ĺ˾ûпռ䣿\n\nһʵͷݣGPT-5.5ھϵĳɹʽӽ0GPT-6 Astraڷ滷еƽɹԼ22%°汾ڲAgentΧߵ£ɹ71.8%GPT-6.3ڼеõ96֡ƽ˵Щ˵ͨôģھȷʵôҿ⣬ʵʱƵҲֱӿ˫ۡ [...] ƽԶʻȡ2009Waymoȸĸ˾AlphabetµԶʻ˾ʵL4·⣬ʮȥL4Զʻδءһӣԭʮ֣ʦߵ70ַǳ죬...",
@@ -198,19 +148,47 @@
       "publishedAt": "2026-12-20T00:00:00Z"
     },
     {
-      "id": "380f262b6a6c",
-      "title": "AI对数学研究的影响为何被美国《科学》杂志评为年度头号突破 - 乌有之乡",
-      "summary": "美国《科学》杂志2026年12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。\n\n《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。\n\n在众多基础学科里，为什么AI大模型偏偏最擅长做数学？就这个问题，央视网 2026年11月26日采访国内外有关人士并报道了有关内容...",
+      "id": "48765e033925",
+      "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
+      "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
       "highlights": [
-        "美国《科学》杂志2026年12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破",
-        "《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果",
-        "在众多基础学科里，为什么AI大模型偏偏最擅长做数学"
+        "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么",
+        "## GPT-Ada 是基线，而非上限",
+        "这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强"
       ],
-      "url": "https://www.wyzxwk.com/Article/shiping/2026/12/540270.html",
-      "source": "wyzxwk.com",
-      "category": "前沿理论",
-      "importance": 3,
-      "publishedAt": "2026-12-19T19:00:00Z"
+      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-successor-leak",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-21T21:50:20Z"
+    },
+    {
+      "id": "634e4e931da8",
+      "title": "Travel startup funding to hit another low in 2026? | PhocusWire",
+      "summary": "Travel startup funding to hit another low in 2026? News / Finance | Startups By Linda Fox | December 21, 2026 Share Artificial intelligence (AI) dealt travel startups a double whammy in 2026. Every re...",
+      "highlights": [
+        "Travel startup funding to hit another low in 2026? News / Finance | Startups By Linda Fox | December 21, 2026 Share Artificial intelligence (AI) dealt travel startups a double whammy in 2026. Every release from foundation platforms made founders question their business models while investors sought proven businesses. [...] Booking Holdings $100 million each to support its AI startups Lola and Vayo, was also newsworthy, although the investment comes with conditions around product development and market conditions. Pre-seed, seed and a plethora of smaller rounds were dotted throughout the year as investors hedged their bets with smaller checks across more businesses. Travel acquisition headlines In many ways, travel acquisitions made for a more interesting story in 2026. [...] Other noteworthy transactions in the travel space in 2026 Open AI acquires AI travel agent Odessia Omio to acquire Rail Europe Juniper Group acquires Deem from Travelport Choice Hotels acquires RV travel company Harvest Hosts for $130M Ixigo to acquire controlling stake in Yatra for $104M American Express GBT Booking Holdings CarTrawler Expedia Group Mews Tiqets Artificial Intelligence Finance Hot 25 Travel Startups Phocuswright Research Airline Investments"
+      ],
+      "url": "https://www.phocuswire.com/news/finance/travel-startup-funding-hit-another-low-2026",
+      "source": "phocuswire.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-21T05:00:00Z"
+    },
+    {
+      "id": "0f90c6f18b2f",
+      "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit – GeekWire",
+      "summary": "The Crimson Ray logo above the logo for Splunk, a Cisco company\n\nCrimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.\n\nCisco has acquired the AI security startu...",
+      "highlights": [
+        "The Crimson Ray logo above the logo for Splunk, a Cisco company",
+        "Crimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.",
+        "Cisco has acquired the AI security startup, founded in June of this year by longtime Seattle-area engineering leader Karim Fanous and Bay Area tech veterans Amol Kabe and Adityashankar Kini. The company is based in Los Altos, Calif. Its team is joining Cisco’s Splunk business unit. Financial terms weren’t disclosed. [...] Crimson Ray never publicly launched, at least not with any fanfare, but it wasn’t just a prototype. PitchBook lists the startup as generating revenue, with six employees and no outside funding on record before the deal."
+      ],
+      "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit",
+      "source": "geekwire.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-21T17:46:31Z"
     },
     {
       "id": "8fe8a331b33d",
@@ -228,58 +206,6 @@
       "publishedAt": "2026-12-20T07:30:58Z"
     },
     {
-      "id": "07c3b4800454",
-      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg",
-      "summary": "# AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market. ## Takeaways by Bloomberg AI. Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporari...",
-      "highlights": [
-        "# AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market. ## Takeaways by Bloomberg AI. Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily. From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems, the force that’s been driving the stock market to repeated records over the past four years has fallen apart."
-      ],
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-      "source": "bloomberg.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-19T14:00:00Z"
-    },
-    {
-      "id": "f3dc929d3ace",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | TechCrunch - Howl.link",
-      "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”. In his ann...",
-      "highlights": [
-        "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”. In his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”. McCandlish suggested that AI research could help find “compute multipliers,” which could make an AI model more powerful, “so that it can do the same work with fewer chips.” In his argument, that could lead to the spread of “dangerous models,” accelerate AI development beyond human control, or allow China to catch up in the AI race."
-      ],
-      "url": "https://t.co/4WeTxYRynR",
-      "source": "t.co",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-19T20:05:57Z"
-    },
-    {
-      "id": "80b55bc7f09f",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
-      "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”. In his ann...",
-      "highlights": [
-        "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”. In his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”. McCandlish suggested that AI research could help find “compute multipliers,” which could make an AI model more powerful, “so that it can do the same work with fewer chips.” In his argument, that could lead to the spread of “dangerous models,” accelerate AI development beyond human control, or allow China to catch up in the AI race."
-      ],
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "techcrunch.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-19T20:05:57Z"
-    },
-    {
-      "id": "c9956073c108",
-      "title": "How TSMC is turning Phoenix into nation's microchip capital - Axios",
-      "summary": "**The big picture:** It's not just that Taiwan Semiconductor Manufacturing Co. is investing $265 billion and employing thousands — it's also luring semiconductor-adjacent companies, helping position P...",
-      "highlights": [
-        "**The big picture:** It's not just that Taiwan Semiconductor Manufacturing Co. is investing $265 billion and employing thousands — it's also luring semiconductor-adjacent companies, helping position Phoenix as the nation's leader in all things chipmaking. * \"Whoever builds the chips wins the AI race, and America's chips are increasingly …built in Arizona,\" Danny Seiden, president and CEO of the Arizona Chamber of Commerce, tells Axios. * The semiconductor industry's annual SEMICON West conference announced this year that it's permanently relocating to Phoenix after decades in the San Francisco Bay Area. **State of play:** The semiconductor industry in Phoenix creates far more than just chips. **Flashback:** Phoenix's role as a semiconductor manufacturing hotspot didn't start with TSMC: Motorola came to the city in 1949, and Intel began operations in Arizona in 1979. * The region's \"existing semiconductor footprint\" is one of the things that attracted TSMC to Phoenix in the first place, the company tells Axios."
-      ],
-      "url": "https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-",
-      "source": "axios.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-19T19:15:07Z"
-    },
-    {
       "id": "c27696f94d7c",
       "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
       "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
@@ -292,32 +218,6 @@
       "category": "产品进展",
       "importance": 3,
       "publishedAt": "2026-12-21T03:00:00Z"
-    },
-    {
-      "id": "26152551d919",
-      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027 - Robotics & Automation News",
-      "summary": "# Bessemer Venture Partners identifies three physical AI and robotics trends for 2027. **Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence...",
-      "highlights": [
-        "# Bessemer Venture Partners identifies three physical AI and robotics trends for 2027. **Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new capabilities and put them to productive use in commercial environments.**. Talia Goldberg, a partner at Bessemer, has identified three trends she expects to shape the sector over the next two years, from the types of robotics businesses likely to succeed to the physical constraints that could slow their expansion. Her predictions focus on commercial outcomes, the number of real-world robotic installations and the adoption of physical AI in relatively controlled business environments. Goldberg predicts that many of the current generation of physical AI technologies will move into their first operational installations in 2027, with commercial growth accelerating in 2028. These are predictions for the emerging generation of physical AI businesses rather than a suggestion that commercial robotics will begin in 2027."
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
-      "source": "roboticsandautomationnews.com",
-      "category": "具身智能",
-      "importance": 2,
-      "publishedAt": "2026-12-19T18:52:00Z"
-    },
-    {
-      "id": "252c50c80a85",
-      "title": "The FPS Review Weekender: GTA 6 on PC Could Be Rough for Ryzen 5 3600 Owners, Plus 9 More Hardware Reviews - The FPS Review",
-      "summary": "# The FPS Review Weekender: GTA 6 on PC Could Be Rough for Ryzen 5 3600 Owners, Plus 9 More Hardware Reviews. TechSpot did that math with real hardware this week, and the answer for anyone still on a ...",
-      "highlights": [
-        "# The FPS Review Weekender: GTA 6 on PC Could Be Rough for Ryzen 5 3600 Owners, Plus 9 More Hardware Reviews. TechSpot did that math with real hardware this week, and the answer for anyone still on a Ryzen 5 3600 is not great. Elsewhere, Radeon owners got a look at what DLSS actually costs on their cards, OLED monitors kept getting cheaper and faster, and our own KLEVV CRAS V RGB review and Hardware Asylum’s HAVN HS 360 VGPU review lead a busy week for components. **Consensus summary:** With no PC version to test yet, Hardware Unboxed uses the Ryzen 5 3600 as a stand-in for the PS5’s CPU and pits it against the Ryzen 7 5800X3D across 14 games on an RTX 5090 at 1080p. If you’re on RDNA 3, our earlier coverage of FSR 4.1 on the Radeon RX 7000 series is still the more practical upgrade, and the same modding scene just got DLSS 5 running on Snapdragon X2, so expect this tool to keep evolving."
-      ],
-      "url": "https://www.thefpsreview.com/2026/12/19/the-fps-review-weekender-gta-6-on-pc-could-be-rough-for-ryzen-5-3600-owners-plus-9-more-hardware-reviews/",
-      "source": "thefpsreview.com",
-      "category": "芯片硬件",
-      "importance": 2,
-      "publishedAt": "2026-12-19T14:38:06Z"
     },
     {
       "id": "c6fa3fd19c83",
@@ -348,6 +248,19 @@
       "category": "投并购",
       "importance": 2,
       "publishedAt": "2026-12-21T12:00:37Z"
+    },
+    {
+      "id": "96de32b4177c",
+      "title": "最新动态_具身智能介绍",
+      "summary": "荣获《2026中国具身智能商业模式创变先锋企业TOP10》的企业有：德塔智能、光象科技、酷哇科技、聆动通用、魔法原子、擎天租、深朴智能、星源智、原力无限、自变量机器人。",
+      "highlights": [
+        "荣获《2026中国具身智能商业模式创变先锋企业TOP10》的企业有：德塔智能、光象科技、酷哇科技、聆动通用、魔法原子、擎天租、深朴智能、星源智、原力无限、自变量机器人"
+      ],
+      "url": "https://www.iyiou.com/t/jushenzhineng",
+      "source": "iyiou.com",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-20T23:00:00Z"
     }
   ],
   "today": [
@@ -365,6 +278,79 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-21T08:53:11Z"
+    },
+    {
+      "id": "d8ed9618c302",
+      "title": "CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
+      "summary": "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"\n\n🤖 Washington tightens AI chip export controls. Anthropic restricts Cl...",
+      "highlights": [
+        "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
+        "🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal model, and a DeepMind researcher warns of an “AI Chernobyl”. Meanwhile, Hyundai ramps up its $10 billion AI data centre bet.",
+        "#ArtificialIntelligence #AIChips #Anthropic #OpenAI #GoogleDeepMind #Hyundai #CNBCTV18Digital [...] [Image: Video by CNBC-TV18 on December 21, 2026. May be a graphic of poster, magazine and text.]"
+      ],
+      "url": "https://www.instagram.com/reel/DhNT9gRoW05",
+      "source": "instagram.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-21T10:56:10Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nWebsite: www.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers ...",
+      "highlights": [
+        "Website: www.openai.com",
+        "Also known as: openai opco",
+        "Industry: Research Services"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-21T23:52:03Z"
+    },
+    {
+      "id": "48765e033925",
+      "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
+      "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
+      "highlights": [
+        "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么",
+        "## GPT-Ada 是基线，而非上限",
+        "这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-successor-leak",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-21T21:50:20Z"
+    },
+    {
+      "id": "634e4e931da8",
+      "title": "Travel startup funding to hit another low in 2026? | PhocusWire",
+      "summary": "Travel startup funding to hit another low in 2026? News / Finance | Startups By Linda Fox | December 21, 2026 Share Artificial intelligence (AI) dealt travel startups a double whammy in 2026. Every re...",
+      "highlights": [
+        "Travel startup funding to hit another low in 2026? News / Finance | Startups By Linda Fox | December 21, 2026 Share Artificial intelligence (AI) dealt travel startups a double whammy in 2026. Every release from foundation platforms made founders question their business models while investors sought proven businesses. [...] Booking Holdings $100 million each to support its AI startups Lola and Vayo, was also newsworthy, although the investment comes with conditions around product development and market conditions. Pre-seed, seed and a plethora of smaller rounds were dotted throughout the year as investors hedged their bets with smaller checks across more businesses. Travel acquisition headlines In many ways, travel acquisitions made for a more interesting story in 2026. [...] Other noteworthy transactions in the travel space in 2026 Open AI acquires AI travel agent Odessia Omio to acquire Rail Europe Juniper Group acquires Deem from Travelport Choice Hotels acquires RV travel company Harvest Hosts for $130M Ixigo to acquire controlling stake in Yatra for $104M American Express GBT Booking Holdings CarTrawler Expedia Group Mews Tiqets Artificial Intelligence Finance Hot 25 Travel Startups Phocuswright Research Airline Investments"
+      ],
+      "url": "https://www.phocuswire.com/news/finance/travel-startup-funding-hit-another-low-2026",
+      "source": "phocuswire.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-21T05:00:00Z"
+    },
+    {
+      "id": "0f90c6f18b2f",
+      "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit – GeekWire",
+      "summary": "The Crimson Ray logo above the logo for Splunk, a Cisco company\n\nCrimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.\n\nCisco has acquired the AI security startu...",
+      "highlights": [
+        "The Crimson Ray logo above the logo for Splunk, a Cisco company",
+        "Crimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.",
+        "Cisco has acquired the AI security startup, founded in June of this year by longtime Seattle-area engineering leader Karim Fanous and Bay Area tech veterans Amol Kabe and Adityashankar Kini. The company is based in Los Altos, Calif. Its team is joining Cisco’s Splunk business unit. Financial terms weren’t disclosed. [...] Crimson Ray never publicly launched, at least not with any fanfare, but it wasn’t just a prototype. PitchBook lists the startup as generating revenue, with six employees and no outside funding on record before the deal."
+      ],
+      "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit",
+      "source": "geekwire.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-21T17:46:31Z"
     },
     {
       "id": "c27696f94d7c",
@@ -428,6 +414,79 @@
       "publishedAt": "2026-12-21T08:53:11Z"
     },
     {
+      "id": "d8ed9618c302",
+      "title": "CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
+      "summary": "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"\n\n🤖 Washington tightens AI chip export controls. Anthropic restricts Cl...",
+      "highlights": [
+        "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
+        "🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal model, and a DeepMind researcher warns of an “AI Chernobyl”. Meanwhile, Hyundai ramps up its $10 billion AI data centre bet.",
+        "#ArtificialIntelligence #AIChips #Anthropic #OpenAI #GoogleDeepMind #Hyundai #CNBCTV18Digital [...] [Image: Video by CNBC-TV18 on December 21, 2026. May be a graphic of poster, magazine and text.]"
+      ],
+      "url": "https://www.instagram.com/reel/DhNT9gRoW05",
+      "source": "instagram.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-21T10:56:10Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nWebsite: www.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers ...",
+      "highlights": [
+        "Website: www.openai.com",
+        "Also known as: openai opco",
+        "Industry: Research Services"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-21T23:52:03Z"
+    },
+    {
+      "id": "48765e033925",
+      "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
+      "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
+      "highlights": [
+        "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么",
+        "## GPT-Ada 是基线，而非上限",
+        "这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-successor-leak",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-21T21:50:20Z"
+    },
+    {
+      "id": "634e4e931da8",
+      "title": "Travel startup funding to hit another low in 2026? | PhocusWire",
+      "summary": "Travel startup funding to hit another low in 2026? News / Finance | Startups By Linda Fox | December 21, 2026 Share Artificial intelligence (AI) dealt travel startups a double whammy in 2026. Every re...",
+      "highlights": [
+        "Travel startup funding to hit another low in 2026? News / Finance | Startups By Linda Fox | December 21, 2026 Share Artificial intelligence (AI) dealt travel startups a double whammy in 2026. Every release from foundation platforms made founders question their business models while investors sought proven businesses. [...] Booking Holdings $100 million each to support its AI startups Lola and Vayo, was also newsworthy, although the investment comes with conditions around product development and market conditions. Pre-seed, seed and a plethora of smaller rounds were dotted throughout the year as investors hedged their bets with smaller checks across more businesses. Travel acquisition headlines In many ways, travel acquisitions made for a more interesting story in 2026. [...] Other noteworthy transactions in the travel space in 2026 Open AI acquires AI travel agent Odessia Omio to acquire Rail Europe Juniper Group acquires Deem from Travelport Choice Hotels acquires RV travel company Harvest Hosts for $130M Ixigo to acquire controlling stake in Yatra for $104M American Express GBT Booking Holdings CarTrawler Expedia Group Mews Tiqets Artificial Intelligence Finance Hot 25 Travel Startups Phocuswright Research Airline Investments"
+      ],
+      "url": "https://www.phocuswire.com/news/finance/travel-startup-funding-hit-another-low-2026",
+      "source": "phocuswire.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-21T05:00:00Z"
+    },
+    {
+      "id": "0f90c6f18b2f",
+      "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit – GeekWire",
+      "summary": "The Crimson Ray logo above the logo for Splunk, a Cisco company\n\nCrimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.\n\nCisco has acquired the AI security startu...",
+      "highlights": [
+        "The Crimson Ray logo above the logo for Splunk, a Cisco company",
+        "Crimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.",
+        "Cisco has acquired the AI security startup, founded in June of this year by longtime Seattle-area engineering leader Karim Fanous and Bay Area tech veterans Amol Kabe and Adityashankar Kini. The company is based in Los Altos, Calif. Its team is joining Cisco’s Splunk business unit. Financial terms weren’t disclosed. [...] Crimson Ray never publicly launched, at least not with any fanfare, but it wasn’t just a prototype. PitchBook lists the startup as generating revenue, with six employees and no outside funding on record before the deal."
+      ],
+      "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit",
+      "source": "geekwire.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-21T17:46:31Z"
+    },
+    {
       "id": "c27696f94d7c",
       "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
       "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
@@ -473,45 +532,6 @@
     }
   ],
   "month": [
-    {
-      "id": "96d27b382a4a",
-      "title": "Mistral 5 Nano and Flash Open-Weight Previews - CASRAI",
-      "summary": "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single ...",
-      "highlights": [
-        "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single Hopper GPU. Mistral AI released preview versions of Mistral 5 Nano and Mistral 5 Flash on December 17, 2026, two open-weight models it built with Nvidia. Nano has 95 billion parameters and runs on a single Nvidia Hopper GPU; Flash has 422 billion. In its announcement Mistral says Nano delivers “frontier-class intelligence at about 1/10th the size of the average frontier model”, while Flash “matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size”. The Decoder reports that the only open models to beat Flash on that index were Kimi K3.1 Pro with 47 points and DeepSeek V4.1 Flash 1214 with 41, which makes Flash the best-scoring open model built outside China, ahead of Amazon’s Ergo at 38."
-      ],
-      "url": "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026",
-      "source": "casrai.org",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T05:49:58Z"
-    },
-    {
-      "id": "f850a2c446db",
-      "title": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT - CASRAI",
-      "summary": "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI release...",
-      "highlights": [
-        "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI released GPT-Live-1.2 on December 18, 2026, a voice model that can watch a live camera feed or a shared phone screen while it listens and talks. It is now the default voice model for paid ChatGPT plans and is available to developers in the OpenAI API. For universities and research offices, the release raises practical questions about what a camera or screen shared with an AI assistant can expose, and gives accessibility teams a new tool to test. Version 1.2 extends that design to video: according to OpenAI, the model continuously processes speech and video frames from a phone camera or shared screen, decides when to speak, and hands harder reasoning to OpenAI’s frontier models. * **Who gets it in ChatGPT.** GPT-Live-1.2 is the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android."
-      ],
-      "url": "https://casrai.org/news/openai-gpt-live-1-2-live-video-screen-sharing-chatgpt-2026",
-      "source": "casrai.org",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T08:50:37Z"
-    },
-    {
-      "id": "ee4b6bd9ff51",
-      "title": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks - AI Weekly",
-      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft P...",
-      "highlights": [
-        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Microsoft advanced its post-quantum cryptography target to the end of 2027, pulling the deadline in two years from its June 2029 goal (and from an original 2033 target). CEO Satya Nadella cited recent disclosures from OpenAI and Anthropic that unreleased frontier models identified weaknesses in the mathematics underpinning current encryption, and the company has joined the Linux Foundation's Post-Quantum Cryptography Alliance. Original headline: Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
-      ],
-      "url": "https://aiweekly.co/alerts/microsoft-pulls-post-quantum-cryptography-deadline-to-end-of-2027-citing-ai",
-      "source": "aiweekly.co",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T09:28:23Z"
-    },
     {
       "id": "8685a562b043",
       "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
@@ -573,19 +593,6 @@
       "publishedAt": "2026-12-20T07:00:00Z"
     },
     {
-      "id": "ba6d1d3bf135",
-      "title": "This Week in AI: Meta’s Muse launch in India, Google’s $1 billion FTC settlement - Forbes India",
-      "summary": "## As AI agents reshape how we live and work, Anthropic expands Claude’s Indian language support, Google unveils Gemini Titanium to tackle cyber threats, and Meta faces scrutiny over agents on WhatsAp...",
-      "highlights": [
-        "## As AI agents reshape how we live and work, Anthropic expands Claude’s Indian language support, Google unveils Gemini Titanium to tackle cyber threats, and Meta faces scrutiny over agents on WhatsApp. Dec 19, 2026, 09:48 IST2 min. **Anthropic expands Claude’s voice support to five more Indian languages**. As part of the settlement, schools worldwide will be able to offer students a version of Google Search without AI Overviews, AI Mode or Google Lens. Until now, schools that wanted students to use Google Search had to accept the AI features built into the company’s search engine. Two days after blocking rival AI agents such as Instinct on WhatsApp in India, Meta launched its own AI agent, Muse, in the country on December 16. In India, Meta offers a free version of Muse and two paid plans priced at Rs 1,599 and Rs 8,999 a month."
-      ],
-      "url": "https://www.forbesindia.com/business/artificial-intelligence/this-week-in-ai-metas-muse-launch-in-india-googles-1-billion-ftc-settlement-photogallery/3001827",
-      "source": "forbesindia.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T04:23:54Z"
-    },
-    {
       "id": "7383a4616b4a",
       "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
       "summary": "# OpenAI shows the AI self-optimization potential Anthropic warned about\nOpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that...",
@@ -600,17 +607,71 @@
       "publishedAt": "2026-12-20T13:58:05Z"
     },
     {
-      "id": "3cd878e18162",
-      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week - CNET",
-      "summary": "Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s and the broader tech scene.… Read full bio. We have new voic...",
+      "id": "c860ff7ecdac",
+      "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
+      "summary": "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体\n查看全部模型 →\n\n返回全部文章\n\nNex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash...",
       "highlights": [
-        "Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s and the broader tech scene.… Read full bio. We have new voice features from Anthropic, new audio features from Google, more agentic AI for the Gemini app on mobile and a new speech-to-speech model from Meta. And OpenAI has new products that let you control your computer with your voice, along with a new voice model powering ChatGPT Voice. It wouldn’t be a week in this reality without at least one new big AI model announcement, and there are four: two from Mistral and two from Google, each very different. Anthropic dropped a series of new voice features this week and expanded its supported languages for dictation and voice mode significantly. It seems similar to Claude’s new features above, but OpenAI’s Skydive is a beast of its own, and can do a lot more than type for you."
+        "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体",
+        "Nex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash-Next 构建——但公司网站上并未发布上线公告",
+        "Hugging Face 仓库创建于 2026 年 12 月 14 日，权重于 12 月 14 日至 15 日上传，GitHub 仓库于 12 月 16 日开放，而 Nex-IC 的托管 FP8 端点于 12 月 17 日出现在商业列表中，定价为每百万输入 token 0.60 美元、每百万输出 token 2.40 美元"
       ],
-      "url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
-      "source": "cnet.com",
+      "url": "https://www.orcarouter.ai/zh-CN/blog/nex-ic-chip-design-agent-release",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T08:53:11Z"
+    },
+    {
+      "id": "96d27b382a4a",
+      "title": "Mistral 5 Nano and Flash Open-Weight Previews - CASRAI",
+      "summary": "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single ...",
+      "highlights": [
+        "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single Hopper GPU. Mistral AI released preview versions of Mistral 5 Nano and Mistral 5 Flash on December 17, 2026, two open-weight models it built with Nvidia. Nano has 95 billion parameters and runs on a single Nvidia Hopper GPU; Flash has 422 billion. In its announcement Mistral says Nano delivers “frontier-class intelligence at about 1/10th the size of the average frontier model”, while Flash “matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size”. The Decoder reports that the only open models to beat Flash on that index were Kimi K3.1 Pro with 47 points and DeepSeek V4.1 Flash 1214 with 41, which makes Flash the best-scoring open model built outside China, ahead of Amazon’s Ergo at 38."
+      ],
+      "url": "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026",
+      "source": "casrai.org",
       "category": "模型发布",
       "importance": 5,
-      "publishedAt": "2026-12-18T22:13:58Z"
+      "publishedAt": "2026-12-19T05:49:58Z"
+    },
+    {
+      "id": "f850a2c446db",
+      "title": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT - CASRAI",
+      "summary": "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI release...",
+      "highlights": [
+        "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI released GPT-Live-1.2 on December 18, 2026, a voice model that can watch a live camera feed or a shared phone screen while it listens and talks. It is now the default voice model for paid ChatGPT plans and is available to developers in the OpenAI API. For universities and research offices, the release raises practical questions about what a camera or screen shared with an AI assistant can expose, and gives accessibility teams a new tool to test. Version 1.2 extends that design to video: according to OpenAI, the model continuously processes speech and video frames from a phone camera or shared screen, decides when to speak, and hands harder reasoning to OpenAI’s frontier models. * **Who gets it in ChatGPT.** GPT-Live-1.2 is the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android."
+      ],
+      "url": "https://casrai.org/news/openai-gpt-live-1-2-live-video-screen-sharing-chatgpt-2026",
+      "source": "casrai.org",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-19T08:50:37Z"
+    },
+    {
+      "id": "ee4b6bd9ff51",
+      "title": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks - AI Weekly",
+      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft P...",
+      "highlights": [
+        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Microsoft advanced its post-quantum cryptography target to the end of 2027, pulling the deadline in two years from its June 2029 goal (and from an original 2033 target). CEO Satya Nadella cited recent disclosures from OpenAI and Anthropic that unreleased frontier models identified weaknesses in the mathematics underpinning current encryption, and the company has joined the Linux Foundation's Post-Quantum Cryptography Alliance. Original headline: Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
+      ],
+      "url": "https://aiweekly.co/alerts/microsoft-pulls-post-quantum-cryptography-deadline-to-end-of-2027-citing-ai",
+      "source": "aiweekly.co",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-19T09:28:23Z"
+    },
+    {
+      "id": "ba6d1d3bf135",
+      "title": "This Week in AI: Meta’s Muse launch in India, Google’s $1 billion FTC settlement - Forbes India",
+      "summary": "## As AI agents reshape how we live and work, Anthropic expands Claude’s Indian language support, Google unveils Gemini Titanium to tackle cyber threats, and Meta faces scrutiny over agents on WhatsAp...",
+      "highlights": [
+        "## As AI agents reshape how we live and work, Anthropic expands Claude’s Indian language support, Google unveils Gemini Titanium to tackle cyber threats, and Meta faces scrutiny over agents on WhatsApp. Dec 19, 2026, 09:48 IST2 min. **Anthropic expands Claude’s voice support to five more Indian languages**. As part of the settlement, schools worldwide will be able to offer students a version of Google Search without AI Overviews, AI Mode or Google Lens. Until now, schools that wanted students to use Google Search had to accept the AI features built into the company’s search engine. Two days after blocking rival AI agents such as Instinct on WhatsApp in India, Meta launched its own AI agent, Muse, in the country on December 16. In India, Meta offers a free version of Muse and two paid plans priced at Rs 1,599 and Rs 8,999 a month."
+      ],
+      "url": "https://www.forbesindia.com/business/artificial-intelligence/this-week-in-ai-metas-muse-launch-in-india-googles-1-billion-ftc-settlement-photogallery/3001827",
+      "source": "forbesindia.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-19T04:23:54Z"
     }
   ]
 }
