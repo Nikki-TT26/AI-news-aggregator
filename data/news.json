@@ -1,6 +1,478 @@
 {
-  "updatedAt": "2026-12-21T02:49:40Z",
+  "updatedAt": "2026-12-21T13:38:57Z",
   "latest": [
+    {
+      "id": "8685a562b043",
+      "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
+      "summary": "# 新一代AI大模型发布：技术架构与商业化落地全解析\n本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径。通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南。\n\n一、技术突破：新一代模型的核心架构创新  \n在AI大模型进入”万卡集群”训练时代后，某技术团队发布的最新模型通过三项关键架构创新实现性能跃升。首先...",
+      "highlights": [
+        "# 新一代AI大模型发布：技术架构与商业化落地全解析",
+        "本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径",
+        "通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南"
+      ],
+      "url": "https://intl.cloud.baidu.com/zh/article/9112920",
+      "source": "intl.cloud.baidu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-19T15:00:00Z"
+    },
+    {
+      "id": "2cf5ce62439a",
+      "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
+      "summary": "# 本周及近 30 天发布的新 AI 模型\n## 要点（截至 2026年11月16日）\n数据截至 2026年11月16日\n\n## 刚刚发布\n\n每个新模型的页面开头都有一个发布追踪：哪些第三方排行榜已给出分数、哪些还没有，以及它的价格和上下文窗口。旁边是发布时大家常搜的对比，从第一天起就已生成，早于模型获得 Index。\n* Gemini 4 Hydrogen2026年11月12日 · 第 16 名...",
+      "highlights": [
+        "# 本周及近 30 天发布的新 AI 模型",
+        "## 要点（截至 2026年11月16日）",
+        "数据截至 2026年11月16日"
+      ],
+      "url": "https://www.benchleader.com/zh/releases",
+      "source": "benchleader.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "ec6bd663e5b8",
+      "title": "大模型排行榜（2026年11月）：顶尖 AI 模型 | BenchLeader",
+      "summary": "# 2026 大模型排行榜： 汇集所有基准测试的统一排名\n## 最适合编程\n编程专区：基准测试、智能体、套餐\n\n按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试。\n\n## 各价位最佳性价比\n\n所有模型的每美元质量\n\n按每百万 token 混合 API 价格分档，各档 BenchLeader Index 最高的模型。\n\n## 按场景划...",
+      "highlights": [
+        "# 2026 大模型排行榜： 汇集所有基准测试的统一排名",
+        "编程专区：基准测试、智能体、套餐",
+        "按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试"
+      ],
+      "url": "https://www.benchleader.com/zh",
+      "source": "benchleader.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "0e924855e84e",
+      "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
+      "summary": "# AI前沿日报系统：从信源治理到信号评分的工程实践\n## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”\n1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”。但绝不全文抓取——只监控cs.AI、cs.LG、cs.CL三个分类下，被引用数&gt;3且提交时间距今&lt;72小时的新论文。为什么是72小时？因为arXiv存在“冷启动延迟”，真正有影...",
+      "highlights": [
+        "# AI前沿日报系统：从信源治理到信号评分的工程实践",
+        "## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”",
+        "1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29035405/298128",
+      "source": "csdn.net",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T07:00:00Z"
+    },
+    {
+      "id": "7383a4616b4a",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "summary": "# OpenAI shows the AI self-optimization potential Anthropic warned about\nOpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that...",
+      "highlights": [
+        "# OpenAI shows the AI self-optimization potential Anthropic warned about",
+        "OpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours. To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data. According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation. [...] Etched is developing a specialized AI chip, an ASIC called Sohu. Unlike Nvidia's GPUs, which can handle a wide range of tasks, Sohu is built to do one thing: run models based on the transformer architecture, which powers language models like GPT and Kimi K3. [...] In other tests, OpenAI says its models also improved the performance of systems that had already been optimized for Etched chips. With Kimi K3, they boosted per-chip input processing throughput by 14.2 percent over 30 hours, compared with a version that experts and AI had optimized together. With Deepseek-V3.1, they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel."
+      ],
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
+      "source": "the-decoder.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-20T13:58:05Z"
+    },
+    {
+      "id": "c860ff7ecdac",
+      "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
+      "summary": "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体\n查看全部模型 →\n\n返回全部文章\n\nNex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash...",
+      "highlights": [
+        "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体",
+        "Nex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash-Next 构建——但公司网站上并未发布上线公告",
+        "Hugging Face 仓库创建于 2026 年 12 月 14 日，权重于 12 月 14 日至 15 日上传，GitHub 仓库于 12 月 16 日开放，而 Nex-IC 的托管 FP8 端点于 12 月 17 日出现在商业列表中，定价为每百万输入 token 0.60 美元、每百万输出 token 2.40 美元"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/nex-ic-chip-design-agent-release",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T08:53:11Z"
+    },
+    {
+      "id": "5cc49778c298",
+      "title": "Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips - Robotics & Automation News",
+      "summary": "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intell...",
+      "highlights": [
+        "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intelligence processors that can run complex models inside machines without consuming excessive power, says Albert Liu, founder and CEO of edge AI chip developer Kneron.**. The challenge is not simply to train increasingly capable AI models, but to run them reliably in the physical world. In this interview with *Robotics & Automation News*, Liu discusses the differences between computing requirements in robots and vehicles, memory bandwidth, automotive reliability and the potential of reconfigurable neural processing units (NPUs). **Robotics & Automation News: Tesla has reportedly canceled its AI4.5 automotive chip and is prioritizing the development of processors for its Optimus humanoid robot and data centers. Autonomous driving needs physical AI, and physical AI needs hardware built for inference from the beginning, which is where Kneron’s chips have been designed from the start."
+      ],
+      "url": "https://roboticsandautomationnews.com/2026/12/19/interview-knerons-albert-liu-on-why-robots-and-autonomous-vehicles-need-specialized-ai-chips/108999/",
+      "source": "roboticsandautomationnews.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-12-19T16:37:43Z"
+    },
+    {
+      "id": "3f234f9ae2c0",
+      "title": "Anthropic's seven co-founders now hold about $37 billion each on paper - MLQ.ai",
+      "summary": "# Anthropic's seven co-founders now hold about $37 billion each on paper. * CTech put each co-founder's stake at about $36.8 billion to $37.3 billion, and the seven together at about $259.5 billion . ...",
+      "highlights": [
+        "# Anthropic's seven co-founders now hold about $37 billion each on paper. * CTech put each co-founder's stake at about $36.8 billion to $37.3 billion, and the seven together at about $259.5 billion . * The prospectus listed each co-founder at 237.3 million to 240.8 million shares after the offering, after each sold 3,378,378 shares in the IPO . Anthropic's seven co-founders each hold a stake in the company worth about $37 billion after the stock's record close on Friday, Dec. 18, Israeli tech outlet CTech calculated on Dec. 19 . CTech applied Friday's close to the share counts in Anthropic's final IPO prospectus and put the seven stakes at about $259.5 billion combined, up roughly $97 billion from their value at the Nov. 19 first-day close of $97.17 . Each of the seven sold 3,378,378 shares in the IPO as selling stockholders, and each was listed at 3.1% to 3.2% of the Class A stock after the deal ."
+      ],
+      "url": "https://mlq.ai/news/anthropics-seven-co-founders-now-hold-about-37-billion-each-on-paper/",
+      "source": "mlq.ai",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-20T00:11:35Z"
+    },
+    {
+      "id": "b89dec8944ac",
+      "title": "一级市场融资速递解读：从30起事件看资本流向与投资趋势",
+      "summary": "融资速递作为一级市场的结构化快照，通过记录投资、收购和IPO事件，反映资本流动趋势。其核心原理在于聚合公开数据，帮助从业者快速扫描市场动态，技术价值是提升信息",
+      "highlights": [
+        "融资速递作为一级市场的结构化快照，通过记录投资、收购和IPO事件，反映资本流动趋势",
+        "其核心原理在于聚合公开数据，帮助从业者快速扫描市场动态，技术价值是提升信息"
+      ],
+      "url": "https://www.csdn.net/detail/webblog_85473159/75447",
+      "source": "csdn.net",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-20T20:00:00Z"
+    },
+    {
+      "id": "83fea59773c7",
+      "title": "Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October - AI Weekly",
+      "summary": "Join free with your email. No spam, ever — we'll never share your email address and you can opt out at any time. # Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in Oc...",
+      "highlights": [
+        "Join free with your email. No spam, ever — we'll never share your email address and you can opt out at any time. # Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October. Australian neocloud Sharon AI signed up to $400M in GPU-backed debt from Brookfield across two tranches of $150M and $250M at a fixed 12.67% rate, up 272 basis points from the 9.95% it paid on its $356M October facility. The loan is secured on Nvidia GPUs and customer contracts, with monthly repayments from January 2027 through end of 2029. Original headline: Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
+      ],
+      "url": "https://aiweekly.co/alerts/sharon-ai-raises-400m-gpu-backed-loan-from-brookfield-at-1267-up-from-995-in",
+      "source": "aiweekly.co",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-19T17:00:11Z"
+    },
+    {
+      "id": "3a5f2b10b2ea",
+      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Yahoo Finance",
+      "summary": "From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems,...",
+      "highlights": [
+        "From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems, the force that's been driving the stock market to repeated records over the past four years has fallen apart. \"There's this gigantic gulf between those who believe AI will continue, that the companies will continue to spend and grow, and the market perception that things will hit a wall in 2027 and be followed by a down year in 2028,\" said Tony Kim, head of the fundamental equities global technology team at BlackRock. The S&P 500 Index has lost more than $4.5 trillion in market value since peaking on Oct. 6, leaving the benchmark up just 6.7% in 2026 after three straight years of double-digit percentage gains. In the fourth quarter, Amazon, Alphabet, Microsoft and Meta are projected to have a combined net cash burn of roughly $7 billion, compared with free cash flow of more than $60 billion in the same quarter last year."
+      ],
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-breather-bust-4-5-140000221.html",
+      "source": "finance.yahoo.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-19T14:00:00Z"
+    },
+    {
+      "id": "6694de26a673",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
+      "summary": "Stocks staged a dramatic comeback last week as investors scooped up beaten-down technology shares, offering some relief after months of turbulence in the artificial intelligence trade. The S & P 500 s...",
+      "highlights": [
+        "Stocks staged a dramatic comeback last week as investors scooped up beaten-down technology shares, offering some relief after months of turbulence in the artificial intelligence trade. The S & P 500 subsequently posted its biggest two-day advance since April 2025, while the Nasdaq surged 5.6% across Wednesday and Thursday. Here's a closer look at the three developments that shaped our portfolio last week. After booking a roughly 158% gain on the sale of 125 CrowdStrike shares Monday, we redirected cash toward areas less exposed to the AI trade. Renewed optimism around chip exports to China and encouraging developments at Nvidia and Micron fueled a sharp recovery Wednesday and Thursday , returning all three major averages to positive territory for the year. Despite the market's sharp recovery, the oscillator remained in oversold territory at minus 5.44% heading into Friday's session, prompting us to buy another 200 shares of BNY. We trimmed more than a third of our position last week, in keeping with our discipline of preserving capital."
+      ],
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "cnbc.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-19T18:19:58Z"
+    },
+    {
+      "id": "596e7dfea15a",
+      "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
+      "summary": "A Taiwanese company that the U.S. Department of Commerce added to its trade blacklist on Friday had been identified six months ago in a State Department cable as the hub of an alleged $200 million Nvi...",
+      "highlights": [
+        "A Taiwanese company that the U.S. Department of Commerce added to its trade blacklist on Friday had been identified six months ago in a State Department cable as the hub of an alleged $200 million Nvidia chip smuggling network. The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology. CBS News was first to report the existence of a diplomatic cable, sent by officials at the American Institute in Taiwan, that sounded alarms inside the U.S. government about the rampant diversion of chips to China. The memo described \"systemic, industrial scale\" chip smuggling amounting to billions of dollars, spurred on by a perceived lack of enforcement by the Commerce Department, which is in charge of policing U.S. export controls. Lutnick told members of the U.S. Senate on Thursday that the information in the cable was actually developed by Commerce investigators — which he took to be evidence of their diligence."
+      ],
+      "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+      "source": "cbsnews.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-19T21:52:31Z"
+    },
+    {
+      "id": "67d56fc4b9fc",
+      "title": "֤ƽ̨ʵ֡ˡ_",
+      "summary": "ƽݽȻӦҵʵһ⣺GPT-6 AstraOpenAIGPT-6ϵͨôģͣͨôģԽԽǿģ͵Ĺ˾ûпռ䣿\n\nһʵͷݣGPT-5.5ھϵĳɹʽӽ0GPT-6 Astraڷ滷еƽɹԼ22%°汾ڲAgentΧߵ£ɹ71.8%GPT-6.3ڼеõ96֡ƽ˵Щ˵ͨôģھȷʵôҿ⣬ʵʱƵҲֱӿ˫ۡ [...] ƽԶʻȡ2009Waymoȸĸ˾AlphabetµԶʻ˾ʵL4·⣬ʮȥL4Զʻδءһӣԭʮ֣ʦߵ70ַǳ죬...",
+      "highlights": [
+        "ƽݽȻӦҵʵһ⣺GPT-6 AstraOpenAIGPT-6ϵͨôģͣͨôģԽԽǿģ͵Ĺ˾ûпռ䣿",
+        "һʵͷݣGPT-5.5ھϵĳɹʽӽ0GPT-6 Astraڷ滷еƽɹԼ22%°汾ڲAgentΧߵ£ɹ71.8%GPT-6.3ڼеõ96֡ƽ˵Щ˵ͨôģھȷʵôҿ⣬ʵʱƵҲֱӿ˫ۡ [...] ƽԶʻȡ2009Waymoȸĸ˾AlphabetµԶʻ˾ʵL4·⣬ʮȥL4Զʻδءһӣԭʮ֣ʦߵ70ַǳ죬70ߵ90֣ȻСҪŬ࣬ʱҲܸ˵2027Ƿǳؼһܴ꣬ʵ־ܵġChatGPTʱ̡ChatGPTʱ̡ܿƣҪ㼸ʵûʵãͨɹԽϸߣﵽ60%ңнϴûģûԼвҪģ͡ҪģƶҲܳܡ [...] 2027ҵ֣ƽжϣҵӭϴơ͡սʱ̡ɰܹؼܷʵʳйģءΪͻƵǷҵʵּʮ̨ϰ̨˳̬УǱݻչʾУҪ724Сʱҵɳҵ",
+        "ĿǰڱԹʼʵʵӦãʵĻˣˡƽ˵ֳ˱ƽ̨ƵУԱܣϣֱۻִ칤3.0λ˲װ񣬰оƬ롢ְװ綯˿ʹáСذװȡ"
+      ],
+      "url": "https://www.cnr.cn/bj/isue/20261220/t20261220_527910580.shtml",
+      "source": "cnr.cn",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "380f262b6a6c",
+      "title": "AI对数学研究的影响为何被美国《科学》杂志评为年度头号突破 - 乌有之乡",
+      "summary": "美国《科学》杂志2026年12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。\n\n《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。\n\n在众多基础学科里，为什么AI大模型偏偏最擅长做数学？就这个问题，央视网 2026年11月26日采访国内外有关人士并报道了有关内容...",
+      "highlights": [
+        "美国《科学》杂志2026年12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破",
+        "《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果",
+        "在众多基础学科里，为什么AI大模型偏偏最擅长做数学"
+      ],
+      "url": "https://www.wyzxwk.com/Article/shiping/2026/12/540270.html",
+      "source": "wyzxwk.com",
+      "category": "前沿理论",
+      "importance": 3,
+      "publishedAt": "2026-12-19T19:00:00Z"
+    },
+    {
+      "id": "8fe8a331b33d",
+      "title": "Sterling raises $30M seed for AI stock research aimed at retail investors | Dealroom News",
+      "summary": "# Sterling raises $30M seed for AI stock research aimed at retail investors\nWhat's the deal? Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors...",
+      "highlights": [
+        "# Sterling raises $30M seed for AI stock research aimed at retail investors",
+        "What's the deal? Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors, has raised a $30 million seed round. The round, co-led by Lightspeed and Ribbit Capital with participation from DRW and Motive Partners, valued the company at $125 million post-money. [...] What's the endgame? Sterling compares its product to a personal hedge fund directed by text message. Investors write down their ideas and rules, and AI agents research companies, help build portfolios, and monitor risk.",
+        "Why now? Co-lead Lightspeed argues that, with enough data and compute, investment strategies that once required teams of professionals can reach far more people. Founder and chief executive officer Alek Safarov confirmed the $125 million post-money valuation to Axios. [...] The signal: A $30 million seed at a $125 million valuation is a notably large early-stage bet on AI-powered investing for individuals. It follows November's $20 million raise by Supertake, an AI platform that turns investors' ideas into stock portfolios — evidence that backers are funding products that move beyond research summaries toward portfolio construction and management."
+      ],
+      "url": "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors",
+      "source": "dealroom.co",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2026-12-20T07:30:58Z"
+    },
+    {
+      "id": "07c3b4800454",
+      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg",
+      "summary": "# AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market. ## Takeaways by Bloomberg AI. Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporari...",
+      "highlights": [
+        "# AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market. ## Takeaways by Bloomberg AI. Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily. From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems, the force that’s been driving the stock market to repeated records over the past four years has fallen apart."
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+      "source": "bloomberg.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-19T14:00:00Z"
+    },
+    {
+      "id": "f3dc929d3ace",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | TechCrunch - Howl.link",
+      "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”. In his ann...",
+      "highlights": [
+        "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”. In his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”. McCandlish suggested that AI research could help find “compute multipliers,” which could make an AI model more powerful, “so that it can do the same work with fewer chips.” In his argument, that could lead to the spread of “dangerous models,” accelerate AI development beyond human control, or allow China to catch up in the AI race."
+      ],
+      "url": "https://t.co/4WeTxYRynR",
+      "source": "t.co",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-19T20:05:57Z"
+    },
+    {
+      "id": "80b55bc7f09f",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
+      "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”. In his ann...",
+      "highlights": [
+        "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”. In his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”. McCandlish suggested that AI research could help find “compute multipliers,” which could make an AI model more powerful, “so that it can do the same work with fewer chips.” In his argument, that could lead to the spread of “dangerous models,” accelerate AI development beyond human control, or allow China to catch up in the AI race."
+      ],
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "techcrunch.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-19T20:05:57Z"
+    },
+    {
+      "id": "c9956073c108",
+      "title": "How TSMC is turning Phoenix into nation's microchip capital - Axios",
+      "summary": "**The big picture:** It's not just that Taiwan Semiconductor Manufacturing Co. is investing $265 billion and employing thousands — it's also luring semiconductor-adjacent companies, helping position P...",
+      "highlights": [
+        "**The big picture:** It's not just that Taiwan Semiconductor Manufacturing Co. is investing $265 billion and employing thousands — it's also luring semiconductor-adjacent companies, helping position Phoenix as the nation's leader in all things chipmaking. * \"Whoever builds the chips wins the AI race, and America's chips are increasingly …built in Arizona,\" Danny Seiden, president and CEO of the Arizona Chamber of Commerce, tells Axios. * The semiconductor industry's annual SEMICON West conference announced this year that it's permanently relocating to Phoenix after decades in the San Francisco Bay Area. **State of play:** The semiconductor industry in Phoenix creates far more than just chips. **Flashback:** Phoenix's role as a semiconductor manufacturing hotspot didn't start with TSMC: Motorola came to the city in 1949, and Intel began operations in Arizona in 1979. * The region's \"existing semiconductor footprint\" is one of the things that attracted TSMC to Phoenix in the first place, the company tells Axios."
+      ],
+      "url": "https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-",
+      "source": "axios.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-19T19:15:07Z"
+    },
+    {
+      "id": "c27696f94d7c",
+      "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
+      "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
+      "highlights": [
+        "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路",
+        "智能体（Agent）因具备工具调用与自主决策能力"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29053067/303339",
+      "source": "csdn.net",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-21T03:00:00Z"
+    },
+    {
+      "id": "26152551d919",
+      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027 - Robotics & Automation News",
+      "summary": "# Bessemer Venture Partners identifies three physical AI and robotics trends for 2027. **Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence...",
+      "highlights": [
+        "# Bessemer Venture Partners identifies three physical AI and robotics trends for 2027. **Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new capabilities and put them to productive use in commercial environments.**. Talia Goldberg, a partner at Bessemer, has identified three trends she expects to shape the sector over the next two years, from the types of robotics businesses likely to succeed to the physical constraints that could slow their expansion. Her predictions focus on commercial outcomes, the number of real-world robotic installations and the adoption of physical AI in relatively controlled business environments. Goldberg predicts that many of the current generation of physical AI technologies will move into their first operational installations in 2027, with commercial growth accelerating in 2028. These are predictions for the emerging generation of physical AI businesses rather than a suggestion that commercial robotics will begin in 2027."
+      ],
+      "url": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
+      "source": "roboticsandautomationnews.com",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-19T18:52:00Z"
+    },
+    {
+      "id": "252c50c80a85",
+      "title": "The FPS Review Weekender: GTA 6 on PC Could Be Rough for Ryzen 5 3600 Owners, Plus 9 More Hardware Reviews - The FPS Review",
+      "summary": "# The FPS Review Weekender: GTA 6 on PC Could Be Rough for Ryzen 5 3600 Owners, Plus 9 More Hardware Reviews. TechSpot did that math with real hardware this week, and the answer for anyone still on a ...",
+      "highlights": [
+        "# The FPS Review Weekender: GTA 6 on PC Could Be Rough for Ryzen 5 3600 Owners, Plus 9 More Hardware Reviews. TechSpot did that math with real hardware this week, and the answer for anyone still on a Ryzen 5 3600 is not great. Elsewhere, Radeon owners got a look at what DLSS actually costs on their cards, OLED monitors kept getting cheaper and faster, and our own KLEVV CRAS V RGB review and Hardware Asylum’s HAVN HS 360 VGPU review lead a busy week for components. **Consensus summary:** With no PC version to test yet, Hardware Unboxed uses the Ryzen 5 3600 as a stand-in for the PS5’s CPU and pits it against the Ryzen 7 5800X3D across 14 games on an RTX 5090 at 1080p. If you’re on RDNA 3, our earlier coverage of FSR 4.1 on the Radeon RX 7000 series is still the more practical upgrade, and the same modding scene just got DLSS 5 running on Snapdragon X2, so expect this tool to keep evolving."
+      ],
+      "url": "https://www.thefpsreview.com/2026/12/19/the-fps-review-weekender-gta-6-on-pc-could-be-rough-for-ryzen-5-3600-owners-plus-9-more-hardware-reviews/",
+      "source": "thefpsreview.com",
+      "category": "芯片硬件",
+      "importance": 2,
+      "publishedAt": "2026-12-19T14:38:06Z"
+    },
+    {
+      "id": "c6fa3fd19c83",
+      "title": "Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
+      "summary": "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"\n\n#MintPremium | The average post-money valuation of early-stage AI startups ...",
+      "highlights": [
+        "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
+        "#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025, rising from $15.65 million to $50.54 million. Funding for early-stage startups doubled to $1.86 billion from $929 million over the same period.",
+        "✍️ Nabodita Ganguly [...]"
+      ],
+      "url": "https://www.facebook.com/mint.live/posts/mintpremium-the-average-post-money-valuation-of-early-stage-ai-startups-has-more/1650068680496179",
+      "source": "facebook.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-21T03:44:13Z"
+    },
+    {
+      "id": "665eb0222fd6",
+      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+      "summary": "It’s been a big year for startup M&A, at least when it comes to dollars spent.\n\nAcquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crun...",
+      "highlights": [
+        "It’s been a big year for startup M&A, at least when it comes to dollars spent.",
+        "Acquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crunchbase data. That’s a 40.5% jump from nearly $228 billion in M&A deal value in 2025 and a 183% jump from $113.1 billion in 2024. [...]",
+        "# Bigger checks, similar deal counts"
+      ],
+      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026",
+      "source": "news.crunchbase.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-21T12:00:37Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "c860ff7ecdac",
+      "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
+      "summary": "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体\n查看全部模型 →\n\n返回全部文章\n\nNex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash...",
+      "highlights": [
+        "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体",
+        "Nex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash-Next 构建——但公司网站上并未发布上线公告",
+        "Hugging Face 仓库创建于 2026 年 12 月 14 日，权重于 12 月 14 日至 15 日上传，GitHub 仓库于 12 月 16 日开放，而 Nex-IC 的托管 FP8 端点于 12 月 17 日出现在商业列表中，定价为每百万输入 token 0.60 美元、每百万输出 token 2.40 美元"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/nex-ic-chip-design-agent-release",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T08:53:11Z"
+    },
+    {
+      "id": "c27696f94d7c",
+      "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
+      "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
+      "highlights": [
+        "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路",
+        "智能体（Agent）因具备工具调用与自主决策能力"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29053067/303339",
+      "source": "csdn.net",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-21T03:00:00Z"
+    },
+    {
+      "id": "c6fa3fd19c83",
+      "title": "Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
+      "summary": "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"\n\n#MintPremium | The average post-money valuation of early-stage AI startups ...",
+      "highlights": [
+        "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
+        "#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025, rising from $15.65 million to $50.54 million. Funding for early-stage startups doubled to $1.86 billion from $929 million over the same period.",
+        "✍️ Nabodita Ganguly [...]"
+      ],
+      "url": "https://www.facebook.com/mint.live/posts/mintpremium-the-average-post-money-valuation-of-early-stage-ai-startups-has-more/1650068680496179",
+      "source": "facebook.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-21T03:44:13Z"
+    },
+    {
+      "id": "665eb0222fd6",
+      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+      "summary": "It’s been a big year for startup M&A, at least when it comes to dollars spent.\n\nAcquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crun...",
+      "highlights": [
+        "It’s been a big year for startup M&A, at least when it comes to dollars spent.",
+        "Acquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crunchbase data. That’s a 40.5% jump from nearly $228 billion in M&A deal value in 2025 and a 183% jump from $113.1 billion in 2024. [...]",
+        "# Bigger checks, similar deal counts"
+      ],
+      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026",
+      "source": "news.crunchbase.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-21T12:00:37Z"
+    }
+  ],
+  "week": [
+    {
+      "id": "c860ff7ecdac",
+      "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
+      "summary": "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体\n查看全部模型 →\n\n返回全部文章\n\nNex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash...",
+      "highlights": [
+        "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体",
+        "Nex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash-Next 构建——但公司网站上并未发布上线公告",
+        "Hugging Face 仓库创建于 2026 年 12 月 14 日，权重于 12 月 14 日至 15 日上传，GitHub 仓库于 12 月 16 日开放，而 Nex-IC 的托管 FP8 端点于 12 月 17 日出现在商业列表中，定价为每百万输入 token 0.60 美元、每百万输出 token 2.40 美元"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/nex-ic-chip-design-agent-release",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T08:53:11Z"
+    },
+    {
+      "id": "c27696f94d7c",
+      "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
+      "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
+      "highlights": [
+        "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路",
+        "智能体（Agent）因具备工具调用与自主决策能力"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29053067/303339",
+      "source": "csdn.net",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-21T03:00:00Z"
+    },
+    {
+      "id": "c6fa3fd19c83",
+      "title": "Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
+      "summary": "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"\n\n#MintPremium | The average post-money valuation of early-stage AI startups ...",
+      "highlights": [
+        "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
+        "#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025, rising from $15.65 million to $50.54 million. Funding for early-stage startups doubled to $1.86 billion from $929 million over the same period.",
+        "✍️ Nabodita Ganguly [...]"
+      ],
+      "url": "https://www.facebook.com/mint.live/posts/mintpremium-the-average-post-money-valuation-of-early-stage-ai-startups-has-more/1650068680496179",
+      "source": "facebook.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-21T03:44:13Z"
+    },
+    {
+      "id": "665eb0222fd6",
+      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+      "summary": "It’s been a big year for startup M&A, at least when it comes to dollars spent.\n\nAcquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crun...",
+      "highlights": [
+        "It’s been a big year for startup M&A, at least when it comes to dollars spent.",
+        "Acquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crunchbase data. That’s a 40.5% jump from nearly $228 billion in M&A deal value in 2025 and a 183% jump from $113.1 billion in 2024. [...]",
+        "# Bigger checks, similar deal counts"
+      ],
+      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026",
+      "source": "news.crunchbase.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-21T12:00:37Z"
+    }
+  ],
+  "month": [
     {
       "id": "96d27b382a4a",
       "title": "Mistral 5 Nano and Flash Open-Weight Previews - CASRAI",
@@ -128,401 +600,6 @@
       "publishedAt": "2026-12-20T13:58:05Z"
     },
     {
-      "id": "019a71a6a3c3",
-      "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
-      "summary": "12月17日，Mistral联手英伟达发布了两款新一代大模型——Mistral 5 Nano和Mistral 5 Flash。按照Mistral的说法，新模型不仅能够以更小的参数规模实现与DeepSeek、智谱、",
-      "highlights": [
-        "12月17日，Mistral联手英伟达发布了两款新一代大模型——Mistral 5 Nano和Mistral 5 Flash",
-        "按照Mistral的说法，新模型不仅能够以更小的参数规模实现与DeepSeek、智谱、"
-      ],
-      "url": "https://www.guancha.cn/kegongliliang/2026_12_19_913068.shtml",
-      "source": "guancha.cn",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-19T05:00:00Z"
-    },
-    {
-      "id": "5cc49778c298",
-      "title": "Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips - Robotics & Automation News",
-      "summary": "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intell...",
-      "highlights": [
-        "# Interview: Kneron’s Albert Liu on why robots and autonomous vehicles need specialized AI chips. **The rapid growth of autonomous vehicles and humanoid robots is creating demand for artificial intelligence processors that can run complex models inside machines without consuming excessive power, says Albert Liu, founder and CEO of edge AI chip developer Kneron.**. The challenge is not simply to train increasingly capable AI models, but to run them reliably in the physical world. In this interview with *Robotics & Automation News*, Liu discusses the differences between computing requirements in robots and vehicles, memory bandwidth, automotive reliability and the potential of reconfigurable neural processing units (NPUs). **Robotics & Automation News: Tesla has reportedly canceled its AI4.5 automotive chip and is prioritizing the development of processors for its Optimus humanoid robot and data centers. Autonomous driving needs physical AI, and physical AI needs hardware built for inference from the beginning, which is where Kneron’s chips have been designed from the start."
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/19/interview-knerons-albert-liu-on-why-robots-and-autonomous-vehicles-need-specialized-ai-chips/108999/",
-      "source": "roboticsandautomationnews.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-19T16:37:43Z"
-    },
-    {
-      "id": "dcdb1324c38e",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - Iowa Public Radio",
-      "summary": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, accor...",
-      "highlights": [
-        "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee. According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\". In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S. and China, the plaintiffs included sworn declarations from over a dozen practitioners and researchers in the AI field, including Sharma. \"In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made,\" wrote Tomek Korbak, a former safety researcher at OpenAI."
-      ],
-      "url": "https://www.iowapublicradio.org/news-from-npr/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
-      "source": "iowapublicradio.org",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-19T10:00:00Z"
-    },
-    {
-      "id": "633860191bf7",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - Kansas Public Radio",
-      "summary": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, accor...",
-      "highlights": [
-        "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee. According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\". In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S. and China, the plaintiffs included sworn declarations from over a dozen practitioners and researchers in the AI field, including Sharma. \"Researchers whom Security had not contacted continued to launch the evaluations, including a run launched on July 7 that caused the Hugging Face incident,\" wrote Mikita Balesni, who worked on safety at OpenAI."
-      ],
-      "url": "https://kansaspublicradio.org/npr-news/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
-      "source": "kansaspublicradio.org",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-19T10:00:00Z"
-    },
-    {
-      "id": "178a21779be0",
-      "title": "Anthropic expands Claude safeguards on AI research - CNBC",
-      "summary": "Anthropic said on Friday it was expanding safeguards on the use of Claude for AI research and would block pretraining research in its next Opus model for large language models, a move aimed at prevent...",
-      "highlights": [
-        "Anthropic said on Friday it was expanding safeguards on the use of Claude for AI research and would block pretraining research in its next Opus model for large language models, a move aimed at preventing rapid, hard-to-control advances in AI. Anthropic said it will also change how it trains its publicly released models so that they improve more slowly at this kind of work. Anthropic is limiting Claude's AI research capabilities to tackle the issue of 'compute multipliers,' which are algorithmic improvements that let developers train a model with less computing power. The company also warned that AI is getting better at finding these shortcuts, so work that once took experts more than a year could soon take a model only a few hours. Anthropic said it would not block all AI research and claimed that coding and machine-learning work on models other than LLMs, including financial models, recommendation systems, or fraud prevention tools are not targeted."
-      ],
-      "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
-      "source": "cnbc.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-19T07:32:09Z"
-    },
-    {
-      "id": "3f234f9ae2c0",
-      "title": "Anthropic's seven co-founders now hold about $37 billion each on paper - MLQ.ai",
-      "summary": "# Anthropic's seven co-founders now hold about $37 billion each on paper. * CTech put each co-founder's stake at about $36.8 billion to $37.3 billion, and the seven together at about $259.5 billion . ...",
-      "highlights": [
-        "# Anthropic's seven co-founders now hold about $37 billion each on paper. * CTech put each co-founder's stake at about $36.8 billion to $37.3 billion, and the seven together at about $259.5 billion . * The prospectus listed each co-founder at 237.3 million to 240.8 million shares after the offering, after each sold 3,378,378 shares in the IPO . Anthropic's seven co-founders each hold a stake in the company worth about $37 billion after the stock's record close on Friday, Dec. 18, Israeli tech outlet CTech calculated on Dec. 19 . CTech applied Friday's close to the share counts in Anthropic's final IPO prospectus and put the seven stakes at about $259.5 billion combined, up roughly $97 billion from their value at the Nov. 19 first-day close of $97.17 . Each of the seven sold 3,378,378 shares in the IPO as selling stockholders, and each was listed at 3.1% to 3.2% of the Class A stock after the deal ."
-      ],
-      "url": "https://mlq.ai/news/anthropics-seven-co-founders-now-hold-about-37-billion-each-on-paper/",
-      "source": "mlq.ai",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-20T00:11:35Z"
-    },
-    {
-      "id": "5cad6fef3cb4",
-      "title": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
-      "summary": "# Anthropic announces price of $83 per share for IPO. Anthropic is set for a valuation well above $1 trillion. Anthropic announced on Wednesday it will sell stock at a price of $83 per share. The comp...",
-      "highlights": [
-        "# Anthropic announces price of $83 per share for IPO. Anthropic is set for a valuation well above $1 trillion. Anthropic announced on Wednesday it will sell stock at a price of $83 per share. The company behind popular chatbot Claude is expected to go public on Thursday at a valuation north of $1 trillion, which would immediately vault it into rarefied air among some of the largest public companies in the world. The price per share is above a previously expected range of $70 to $78 and means the company will raise $81 billion in the IPO with a valuation of about $1.5 trillion. Anthropic earned $16.3 billion in revenue over the first six months of this year, growing nearly 14-fold from the same period a year earlier, according to a government filing. Still, the company reported a net loss of $80.7 billion over the first six months of this year, indicating the scale of its spending over that period."
-      ],
-      "url": "https://abcnews.com/Business/anthropic-announces-price-83-share-ipo/story?id=138245320",
-      "source": "abcnews.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-19T10:46:56Z"
-    },
-    {
-      "id": "b89dec8944ac",
-      "title": "一级市场融资速递解读：从30起事件看资本流向与投资趋势",
-      "summary": "融资速递作为一级市场的结构化快照，通过记录投资、收购和IPO事件，反映资本流动趋势。其核心原理在于聚合公开数据，帮助从业者快速扫描市场动态，技术价值是提升信息",
-      "highlights": [
-        "融资速递作为一级市场的结构化快照，通过记录投资、收购和IPO事件，反映资本流动趋势",
-        "其核心原理在于聚合公开数据，帮助从业者快速扫描市场动态，技术价值是提升信息"
-      ],
-      "url": "https://www.csdn.net/detail/webblog_85473159/75447",
-      "source": "csdn.net",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-20T20:00:00Z"
-    },
-    {
-      "id": "83fea59773c7",
-      "title": "Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October - AI Weekly",
-      "summary": "Join free with your email. No spam, ever — we'll never share your email address and you can opt out at any time. # Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in Oc...",
-      "highlights": [
-        "Join free with your email. No spam, ever — we'll never share your email address and you can opt out at any time. # Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October. Australian neocloud Sharon AI signed up to $400M in GPU-backed debt from Brookfield across two tranches of $150M and $250M at a fixed 12.67% rate, up 272 basis points from the 9.95% it paid on its $356M October facility. The loan is secured on Nvidia GPUs and customer contracts, with monthly repayments from January 2027 through end of 2029. Original headline: Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
-      ],
-      "url": "https://aiweekly.co/alerts/sharon-ai-raises-400m-gpu-backed-loan-from-brookfield-at-1267-up-from-995-in",
-      "source": "aiweekly.co",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-19T17:00:11Z"
-    },
-    {
-      "id": "3a5f2b10b2ea",
-      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Yahoo Finance",
-      "summary": "From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems,...",
-      "highlights": [
-        "From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems, the force that's been driving the stock market to repeated records over the past four years has fallen apart. \"There's this gigantic gulf between those who believe AI will continue, that the companies will continue to spend and grow, and the market perception that things will hit a wall in 2027 and be followed by a down year in 2028,\" said Tony Kim, head of the fundamental equities global technology team at BlackRock. The S&P 500 Index has lost more than $4.5 trillion in market value since peaking on Oct. 6, leaving the benchmark up just 6.7% in 2026 after three straight years of double-digit percentage gains. In the fourth quarter, Amazon, Alphabet, Microsoft and Meta are projected to have a combined net cash burn of roughly $7 billion, compared with free cash flow of more than $60 billion in the same quarter last year."
-      ],
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-breather-bust-4-5-140000221.html",
-      "source": "finance.yahoo.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-19T14:00:00Z"
-    },
-    {
-      "id": "6a183786bfcd",
-      "title": "Meta's Muse to Share Chat Summaries With Facebook, Instagram Ads - AI Weekly",
-      "summary": "# Meta's Muse to Share Chat Summaries With Facebook, Instagram Ads. Meta AI Assistants privacy ai-assistants. * Meta will feed summaries of Muse AI conversations into Facebook and Instagram ad-targeti...",
-      "highlights": [
-        "# Meta's Muse to Share Chat Summaries With Facebook, Instagram Ads. Meta AI Assistants privacy ai-assistants. * Meta will feed summaries of Muse AI conversations into Facebook and Instagram ad-targeting profiles through a new 'Interests' connector, no earlier than March 31, 2027. * The setting will be on by default for new Muse users who already hold other profiles in their Meta account; existing users can opt in. * Political beliefs and sexual orientation are filtered out, and Meta AI products chief Vishal Shah declined to promise opt-out users the same features, pricing, or usage limits. Meta will begin piping summaries of what users tell its Muse AI agent into the ad-targeting profiles that power Facebook and Instagram, through a new 'Interests' connector, Axios reported. For new Muse users who have other profiles in their Meta account, the setting will be on by default. Original headline: Meta's Muse to Share User Chat Interests With Facebook and Instagram Ads Starting March 2027."
-      ],
-      "url": "https://aiweekly.co/alerts/metas-muse-to-share-chat-summaries-with-facebook-instagram-ads",
-      "source": "aiweekly.co",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-19T07:57:25Z"
-    },
-    {
-      "id": "b46772dc9fb5",
-      "title": "Meta's Muse to Share User Chat Interests With Facebook and Instagram Ads Starting March 2027 - AI Weekly",
-      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Meta's Muse...",
-      "highlights": [
-        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Meta's Muse to Share User Chat Interests With Facebook and Instagram Ads Starting March 2027. Meta said a new 'Interests' connector for its Muse AI agent will share summaries of users' chat interests and shopping preferences with Facebook and Instagram for ad targeting. The setting will be on by default for new Muse users with existing Meta profiles; political beliefs and sexual orientation are filtered out. Original headline: Meta's Muse to Share User Chat Interests With Facebook and Instagram Ads Starting March 2027. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
-      ],
-      "url": "https://aiweekly.co/alerts/metas-muse-to-share-user-chat-interests-with-facebook-and-instagram-ads",
-      "source": "aiweekly.co",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-12-19T07:57:25Z"
-    },
-    {
-      "id": "380f262b6a6c",
-      "title": "AI对数学研究的影响为何被美国《科学》杂志评为年度头号突破 - 乌有之乡",
-      "summary": "美国《科学》杂志2026年12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。\n\n《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。\n\n在众多基础学科里，为什么AI大模型偏偏最擅长做数学？就这个问题，央视网 2026年11月26日采访国内外有关人士并报道了有关内容...",
-      "highlights": [
-        "美国《科学》杂志2026年12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破",
-        "《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果",
-        "在众多基础学科里，为什么AI大模型偏偏最擅长做数学"
-      ],
-      "url": "https://www.wyzxwk.com/Article/shiping/2026/12/540270.html",
-      "source": "wyzxwk.com",
-      "category": "前沿理论",
-      "importance": 3,
-      "publishedAt": "2026-12-19T19:00:00Z"
-    },
-    {
-      "id": "f5063f003c64",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
-      "summary": "*   Foundation(opens in a new window). Log inTry ChatGPT(opens in a new window). Try ChatGPT(opens in a new window)Login. # Introducing GPT‑Live‑1.2 with full-duplex video. A new voice model that can ...",
-      "highlights": [
-        "*   Foundation(opens in a new window). Log inTry ChatGPT(opens in a new window). Try ChatGPT(opens in a new window)Login. # Introducing GPT‑Live‑1.2 with full-duplex video. A new voice model that can listen, speak, and see—all at the same time. We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT‑Live‑1.2, **ChatGPT can listen, speak, and see all at once** with the same natural back-and-forth you’re used to with earlier GPT‑Live models. You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities."
-      ],
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "source": "openai.com",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-12-19T08:08:17Z"
-    },
-    {
-      "id": "84dcc694af75",
-      "title": "HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals - The Manila Times",
-      "summary": "# HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals. BUENOS AIRES, ARGENTINA, Dec. 19, 2026 (GLOBE NEWSWIRE) --  HCXRobot today an...",
-      "highlights": [
-        "# HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals. BUENOS AIRES, ARGENTINA, Dec. 19, 2026 (GLOBE NEWSWIRE) --  HCXRobot today announced the rollout of its dual Robotics as a Service (RaaS) and Robot as a Service to People (RaaStp) ecosystem, designed to lower the barriers to advanced industrial automation for enterprises and individual participants alike. *As industrial automation continues to evolve, HCXRobot is committed to making advanced robotics more accessible to businesses and people.*. By connecting robotics, flexible services, and broader participation, we want to create new opportunities for businesses and people to benefit from industrial innovation.\". Its Robotics as a Service (RaaS) model allows businesses to access robotic automation without the substantial upfront costs of purchasing equipment. Through RaaS and RaaStp, the company aims to create a more flexible and accessible automation ecosystem-helping businesses modernize production while opening new ways for people to participate in the development of industrial robotics."
-      ],
-      "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/hcxrobot-launches-dual-raas-and-raastp-ecosystem-to-make-industrial-automation-accessible-to-businesses-and-individuals/2494750",
-      "source": "manilatimes.net",
-      "category": "模型发布",
-      "importance": 3,
-      "publishedAt": "2026-12-19T11:20:11Z"
-    },
-    {
-      "id": "8fe8a331b33d",
-      "title": "Sterling raises $30M seed for AI stock research aimed at retail investors | Dealroom News",
-      "summary": "# Sterling raises $30M seed for AI stock research aimed at retail investors\nWhat's the deal? Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors...",
-      "highlights": [
-        "# Sterling raises $30M seed for AI stock research aimed at retail investors",
-        "What's the deal? Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors, has raised a $30 million seed round. The round, co-led by Lightspeed and Ribbit Capital with participation from DRW and Motive Partners, valued the company at $125 million post-money. [...] What's the endgame? Sterling compares its product to a personal hedge fund directed by text message. Investors write down their ideas and rules, and AI agents research companies, help build portfolios, and monitor risk.",
-        "Why now? Co-lead Lightspeed argues that, with enough data and compute, investment strategies that once required teams of professionals can reach far more people. Founder and chief executive officer Alek Safarov confirmed the $125 million post-money valuation to Axios. [...] The signal: A $30 million seed at a $125 million valuation is a notably large early-stage bet on AI-powered investing for individuals. It follows November's $20 million raise by Supertake, an AI platform that turns investors' ideas into stock portfolios — evidence that backers are funding products that move beyond research summaries toward portfolio construction and management."
-      ],
-      "url": "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors",
-      "source": "dealroom.co",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-20T07:30:58Z"
-    },
-    {
-      "id": "07c3b4800454",
-      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg",
-      "summary": "# AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market. ## Takeaways by Bloomberg AI. Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporari...",
-      "highlights": [
-        "# AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market. ## Takeaways by Bloomberg AI. Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily. From fears about the trillions of dollars being spent, to concerns over building data centers, to the chaos at Nvidia Corp., to the relentless cases of AI agents breaking into secure computer systems, the force that’s been driving the stock market to repeated records over the past four years has fallen apart."
-      ],
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-      "source": "bloomberg.com",
-      "category": "芯片硬件",
-      "importance": 3,
-      "publishedAt": "2026-12-19T14:00:00Z"
-    },
-    {
-      "id": "c40f9c9678cd",
-      "title": "Zen Technologies Board Approves Five Acquisitions Worth Over Rs 70 Crore Across Defence, Aerospace and AI - Howl.link",
-      "summary": "The company will also purchase 220 equity shares of face value Rs. 10 each from an existing investor for Rs. 68,70,952.18. The second is Traana Technologies Private Limited, where the company will inv...",
-      "highlights": [
-        "The company will also purchase 220 equity shares of face value Rs. 10 each from an existing investor for Rs. 68,70,952.18. The second is Traana Technologies Private Limited, where the company will invest Rs. 13,76,95,140 for 8,91,000 equity shares of face value Rs. 10 each, representing 51% on a fully diluted basis. The third is Bhairav Robotics Private Limited, an associate of the company, where it will purchase 1,151 equity shares of face value Rs. 10 each, representing 5.67% of the paid-up share capital, from an existing shareholder for Rs. 50,01,095. The fourth is Aituring Technologies Private Limited, also an associate, where the company will purchase 833 equity shares of face value Rs. 10 each, representing 3.92% of the paid-up share capital, for Rs. 33,32,000. The fifth is Zen AI Systems Private Limited, where the company will purchase 999 equity shares of face value Rs. 10 each, representing 99.90% of the paid-up share capital, from its existing shareholders at face value, aggregating Rs. 9,990."
-      ],
-      "url": "https://t.co/rip3rgLm7o",
-      "source": "t.co",
-      "category": "具身智能",
-      "importance": 2,
-      "publishedAt": "2026-12-19T08:48:01Z"
-    },
-    {
-      "id": "1abc8c739ca3",
-      "title": "Innovaccer's $150M raise, Warburg's $740M OrbusNeich offer - Axios",
-      "summary": "# Health tech deals of the week. ## Venture Capital. • **Innovaccer**, an SF-based health data and AI company, raised $150m at around a $2.8b post-money valuation led by **Mubadala** and **Danaher**, ...",
-      "highlights": [
-        "# Health tech deals of the week. ## Venture Capital. • **Innovaccer**, an SF-based health data and AI company, raised $150m at around a $2.8b post-money valuation led by **Mubadala** and **Danaher**, per Axios Pro. Go deeper. • **Shine Fusion**, a Janesville, Wis.-based maker of medical isotopes, raised $180m in Series F funding led by **Fidelity** and **Deerfield Management**, per Axios Pro. It also secured $130m in debt. ##### What to read next."
-      ],
-      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/19/health-tech-deals-week-innovaccer-warburg",
-      "source": "axios.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-19T12:45:06Z"
-    },
-    {
-      "id": "3e5e24d14edf",
-      "title": "Databricks raises $4B, Launchpoint lands $45M, Renesas to buy Aras - Axios",
-      "summary": "# Enterprise software deals of the week. ## Venture Capital. • **Databricks** raised $4b at a $236b valuation. **TPG**, **Clearlake**, **JPMorgan**, and **T. Rowe Price** led, joined by a16z, Baillie ...",
-      "highlights": [
-        "# Enterprise software deals of the week. ## Venture Capital. • **Databricks** raised $4b at a $236b valuation. **TPG**, **Clearlake**, **JPMorgan**, and **T. Rowe Price** led, joined by a16z, Baillie Gifford, BDT & MSD Partners, BlackRock, CPP Investments, Capital Group, Coatue, Fidelity, Franklin Templeton, GIC, Insight Partners, Kinetic Partners, Lead Edge Capital, Premji Invest, Sixth Street, Summit Partners, Temasek, Thrive Capital, UC Investments, WCM Investment Management, and XN. • **Cyera**, an Israeli data security platform, raised $1b at a $20b valuation. **Cyberstarts** led, joined by Accel, Blackstone, Coatue, Evolution Equity, Goldman Sachs, Morgan Stanley, Sequoia Capital, and Temasek. ##### What to read next."
-      ],
-      "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/19/enterprise-software-deals-databricks-palo-alto",
-      "source": "axios.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-19T12:45:12Z"
-    },
-    {
-      "id": "26152551d919",
-      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027 - Robotics & Automation News",
-      "summary": "# Bessemer Venture Partners identifies three physical AI and robotics trends for 2027. **Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence...",
-      "highlights": [
-        "# Bessemer Venture Partners identifies three physical AI and robotics trends for 2027. **Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new capabilities and put them to productive use in commercial environments.**. Talia Goldberg, a partner at Bessemer, has identified three trends she expects to shape the sector over the next two years, from the types of robotics businesses likely to succeed to the physical constraints that could slow their expansion. Her predictions focus on commercial outcomes, the number of real-world robotic installations and the adoption of physical AI in relatively controlled business environments. Goldberg predicts that many of the current generation of physical AI technologies will move into their first operational installations in 2027, with commercial growth accelerating in 2028. These are predictions for the emerging generation of physical AI businesses rather than a suggestion that commercial robotics will begin in 2027."
-      ],
-      "url": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
-      "source": "roboticsandautomationnews.com",
-      "category": "具身智能",
-      "importance": 2,
-      "publishedAt": "2026-12-19T18:52:00Z"
-    }
-  ],
-  "today": [],
-  "week": [],
-  "month": [
-    {
-      "id": "96d27b382a4a",
-      "title": "Mistral 5 Nano and Flash Open-Weight Previews - CASRAI",
-      "summary": "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single ...",
-      "highlights": [
-        "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single Hopper GPU. Mistral AI released preview versions of Mistral 5 Nano and Mistral 5 Flash on December 17, 2026, two open-weight models it built with Nvidia. Nano has 95 billion parameters and runs on a single Nvidia Hopper GPU; Flash has 422 billion. In its announcement Mistral says Nano delivers “frontier-class intelligence at about 1/10th the size of the average frontier model”, while Flash “matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size”. The Decoder reports that the only open models to beat Flash on that index were Kimi K3.1 Pro with 47 points and DeepSeek V4.1 Flash 1214 with 41, which makes Flash the best-scoring open model built outside China, ahead of Amazon’s Ergo at 38."
-      ],
-      "url": "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026",
-      "source": "casrai.org",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T05:49:58Z"
-    },
-    {
-      "id": "f850a2c446db",
-      "title": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT - CASRAI",
-      "summary": "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI release...",
-      "highlights": [
-        "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI released GPT-Live-1.2 on December 18, 2026, a voice model that can watch a live camera feed or a shared phone screen while it listens and talks. It is now the default voice model for paid ChatGPT plans and is available to developers in the OpenAI API. For universities and research offices, the release raises practical questions about what a camera or screen shared with an AI assistant can expose, and gives accessibility teams a new tool to test. Version 1.2 extends that design to video: according to OpenAI, the model continuously processes speech and video frames from a phone camera or shared screen, decides when to speak, and hands harder reasoning to OpenAI’s frontier models. * **Who gets it in ChatGPT.** GPT-Live-1.2 is the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android."
-      ],
-      "url": "https://casrai.org/news/openai-gpt-live-1-2-live-video-screen-sharing-chatgpt-2026",
-      "source": "casrai.org",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T08:50:37Z"
-    },
-    {
-      "id": "ee4b6bd9ff51",
-      "title": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks - AI Weekly",
-      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft P...",
-      "highlights": [
-        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Microsoft advanced its post-quantum cryptography target to the end of 2027, pulling the deadline in two years from its June 2029 goal (and from an original 2033 target). CEO Satya Nadella cited recent disclosures from OpenAI and Anthropic that unreleased frontier models identified weaknesses in the mathematics underpinning current encryption, and the company has joined the Linux Foundation's Post-Quantum Cryptography Alliance. Original headline: Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
-      ],
-      "url": "https://aiweekly.co/alerts/microsoft-pulls-post-quantum-cryptography-deadline-to-end-of-2027-citing-ai",
-      "source": "aiweekly.co",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T09:28:23Z"
-    },
-    {
-      "id": "8685a562b043",
-      "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
-      "summary": "# 新一代AI大模型发布：技术架构与商业化落地全解析\n本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径。通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南。\n\n一、技术突破：新一代模型的核心架构创新  \n在AI大模型进入”万卡集群”训练时代后，某技术团队发布的最新模型通过三项关键架构创新实现性能跃升。首先...",
-      "highlights": [
-        "# 新一代AI大模型发布：技术架构与商业化落地全解析",
-        "本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径",
-        "通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南"
-      ],
-      "url": "https://intl.cloud.baidu.com/zh/article/9112920",
-      "source": "intl.cloud.baidu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-19T15:00:00Z"
-    },
-    {
-      "id": "2cf5ce62439a",
-      "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
-      "summary": "# 本周及近 30 天发布的新 AI 模型\n## 要点（截至 2026年11月16日）\n数据截至 2026年11月16日\n\n## 刚刚发布\n\n每个新模型的页面开头都有一个发布追踪：哪些第三方排行榜已给出分数、哪些还没有，以及它的价格和上下文窗口。旁边是发布时大家常搜的对比，从第一天起就已生成，早于模型获得 Index。\n* Gemini 4 Hydrogen2026年11月12日 · 第 16 名...",
-      "highlights": [
-        "# 本周及近 30 天发布的新 AI 模型",
-        "## 要点（截至 2026年11月16日）",
-        "数据截至 2026年11月16日"
-      ],
-      "url": "https://www.benchleader.com/zh/releases",
-      "source": "benchleader.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T00:00:00Z"
-    },
-    {
-      "id": "ec6bd663e5b8",
-      "title": "大模型排行榜（2026年11月）：顶尖 AI 模型 | BenchLeader",
-      "summary": "# 2026 大模型排行榜： 汇集所有基准测试的统一排名\n## 最适合编程\n编程专区：基准测试、智能体、套餐\n\n按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试。\n\n## 各价位最佳性价比\n\n所有模型的每美元质量\n\n按每百万 token 混合 API 价格分档，各档 BenchLeader Index 最高的模型。\n\n## 按场景划...",
-      "highlights": [
-        "# 2026 大模型排行榜： 汇集所有基准测试的统一排名",
-        "编程专区：基准测试、智能体、套餐",
-        "按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试"
-      ],
-      "url": "https://www.benchleader.com/zh",
-      "source": "benchleader.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T00:00:00Z"
-    },
-    {
-      "id": "0e924855e84e",
-      "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
-      "summary": "# AI前沿日报系统：从信源治理到信号评分的工程实践\n## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”\n1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”。但绝不全文抓取——只监控cs.AI、cs.LG、cs.CL三个分类下，被引用数&gt;3且提交时间距今&lt;72小时的新论文。为什么是72小时？因为arXiv存在“冷启动延迟”，真正有影...",
-      "highlights": [
-        "# AI前沿日报系统：从信源治理到信号评分的工程实践",
-        "## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”",
-        "1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”"
-      ],
-      "url": "https://www.csdn.net/detail/weixin_29035405/298128",
-      "source": "csdn.net",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T07:00:00Z"
-    },
-    {
-      "id": "ba6d1d3bf135",
-      "title": "This Week in AI: Meta’s Muse launch in India, Google’s $1 billion FTC settlement - Forbes India",
-      "summary": "## As AI agents reshape how we live and work, Anthropic expands Claude’s Indian language support, Google unveils Gemini Titanium to tackle cyber threats, and Meta faces scrutiny over agents on WhatsAp...",
-      "highlights": [
-        "## As AI agents reshape how we live and work, Anthropic expands Claude’s Indian language support, Google unveils Gemini Titanium to tackle cyber threats, and Meta faces scrutiny over agents on WhatsApp. Dec 19, 2026, 09:48 IST2 min. **Anthropic expands Claude’s voice support to five more Indian languages**. As part of the settlement, schools worldwide will be able to offer students a version of Google Search without AI Overviews, AI Mode or Google Lens. Until now, schools that wanted students to use Google Search had to accept the AI features built into the company’s search engine. Two days after blocking rival AI agents such as Instinct on WhatsApp in India, Meta launched its own AI agent, Muse, in the country on December 16. In India, Meta offers a free version of Muse and two paid plans priced at Rs 1,599 and Rs 8,999 a month."
-      ],
-      "url": "https://www.forbesindia.com/business/artificial-intelligence/this-week-in-ai-metas-muse-launch-in-india-googles-1-billion-ftc-settlement-photogallery/3001827",
-      "source": "forbesindia.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T04:23:54Z"
-    },
-    {
       "id": "3cd878e18162",
       "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week - CNET",
       "summary": "Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s and the broader tech scene.… Read full bio. We have new voic...",
@@ -534,21 +611,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-18T22:13:58Z"
-    },
-    {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nwww.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers [...] \n##...",
-      "highlights": [
-        "www.openai.com",
-        "Also known as: openai opco",
-        "Industry: Research Services"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-18T16:58:24Z"
     }
   ]
 }
