@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-22T04:31:28Z",
+  "updatedAt": "2026-12-22T13:01:52Z",
   "latest": [
-    {
-      "id": "0e924855e84e",
-      "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
-      "summary": "# AI前沿日报系统：从信源治理到信号评分的工程实践\n## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”\n1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”。但绝不全文抓取——只监控cs.AI、cs.LG、cs.CL三个分类下，被引用数&gt;3且提交时间距今&lt;72小时的新论文。为什么是72小时？因为arXiv存在“冷启动延迟”，真正有影...",
-      "highlights": [
-        "# AI前沿日报系统：从信源治理到信号评分的工程实践",
-        "## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”",
-        "1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”"
-      ],
-      "url": "https://www.csdn.net/detail/weixin_29035405/298128",
-      "source": "csdn.net",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T07:00:00Z"
-    },
     {
       "id": "7383a4616b4a",
       "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
@@ -163,21 +148,6 @@
       "publishedAt": "2026-12-21T17:46:31Z"
     },
     {
-      "id": "8fe8a331b33d",
-      "title": "Sterling raises $30M seed for AI stock research aimed at retail investors | Dealroom News",
-      "summary": "# Sterling raises $30M seed for AI stock research aimed at retail investors\nWhat's the deal? Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors...",
-      "highlights": [
-        "# Sterling raises $30M seed for AI stock research aimed at retail investors",
-        "What's the deal? Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors, has raised a $30 million seed round. The round, co-led by Lightspeed and Ribbit Capital with participation from DRW and Motive Partners, valued the company at $125 million post-money. [...] What's the endgame? Sterling compares its product to a personal hedge fund directed by text message. Investors write down their ideas and rules, and AI agents research companies, help build portfolios, and monitor risk.",
-        "Why now? Co-lead Lightspeed argues that, with enough data and compute, investment strategies that once required teams of professionals can reach far more people. Founder and chief executive officer Alek Safarov confirmed the $125 million post-money valuation to Axios. [...] The signal: A $30 million seed at a $125 million valuation is a notably large early-stage bet on AI-powered investing for individuals. It follows November's $20 million raise by Supertake, an AI platform that turns investors' ideas into stock portfolios — evidence that backers are funding products that move beyond research summaries toward portfolio construction and management."
-      ],
-      "url": "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors",
-      "source": "dealroom.co",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2026-12-20T07:30:58Z"
-    },
-    {
       "id": "c27696f94d7c",
       "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
       "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
@@ -190,6 +160,21 @@
       "category": "产品进展",
       "importance": 3,
       "publishedAt": "2026-12-21T03:00:00Z"
+    },
+    {
+      "id": "dcb3f1886f45",
+      "title": "具身智能的下一个故事：RSI正在走出实验室- AI",
+      "summary": "从技术概念到真实场景中的持续自我进化，中间还有多少距离？目前企业的探索走到了哪一步？要让机器人具备自主进化能力，又有哪些技术难题需要突破？",
+      "highlights": [
+        "从技术概念到真实场景中的持续自我进化，中间还有多少距离",
+        "目前企业的探索走到了哪一步",
+        "要让机器人具备自主进化能力，又有哪些技术难题需要突破"
+      ],
+      "url": "https://www.ebrun.com/20261222/731115.shtml",
+      "source": "ebrun.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-22T06:00:00Z"
     },
     {
       "id": "c6fa3fd19c83",
@@ -248,17 +233,49 @@
       "publishedAt": "2026-12-21T13:00:00Z"
     },
     {
-      "id": "4c968fc5cfba",
-      "title": "John Farnham Tribute Concert to Premiere on Seven - Variety Australia",
-      "summary": "# John Farnham Tribute Concert to Premiere on Seven. The Seven Network has confirmed it will premiere the recent John Farnham tribute concert from this past September in 2027. “The Songs of John Farnh...",
+      "id": "79c1945df9ed",
+      "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details - NBA.com",
+      "summary": "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Detail...",
       "highlights": [
-        "# John Farnham Tribute Concert to Premiere on Seven. The Seven Network has confirmed it will premiere the recent John Farnham tribute concert from this past September in 2027. “The Songs of John Farnham: A Living Legend – The Celebration Concert“, which took place at Melbourne’s Rod Laver Arena, will premiere on Seven and 7plus in 2027. *Rolling Stone AU/NZ*was at Rod Laver Arena for the concert alongside the other 14,000 concertgoers, which saw live sets from the likes of Keith Urban, Tina Arena, and Jimmy Barnes, as well as a livestreamed performance of “You’re the Voice” from Celine Dion. “It’s safe to say Farnham would’ve been bursting with pride and crying happy tears while viewing this all-star tribute concert from the comfort of his own home.”. The livestream of the concert in HOYTS cinemas across Australia was also a hit. Across just 50 screens, “The Songs of John Farnham” raked in $1.16 million at the box office and came in at No. 3 for the weekend overall."
+        "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details."
       ],
-      "url": "https://au.variety.com/2026/tv/news/john-farnham-tribute-concert-to-premiere-on-seven-43853/",
-      "source": "au.variety.com",
-      "category": "产品进展",
+      "url": "https://nba.com/lakers/game/0022600399",
+      "source": "nba.com",
+      "category": "行业话题",
       "importance": 2,
-      "publishedAt": "2026-12-20T08:32:27Z"
+      "publishedAt": "2026-12-22T03:00:00Z"
+    },
+    {
+      "id": "cdf7ecb774ba",
+      "title": "差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）",
+      "summary": "AI 光模組要光越強越好，QKD 要光越弱越好。 同樣用光通訊元件，差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4",
+      "highlights": [
+        "AI 光模組要光越強越好，QKD 要光越弱越好",
+        "同樣用光通訊元件，差別在接收端怎麼讀光",
+        "▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4"
+      ],
+      "url": "https://www.facebook.com/simpletechtrend/videos/ai-%E5%85%89%E6%A8%A1%E7%B5%84%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B7%E8%B6%8A%E5%A5%BDqkd-%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B1%E8%B6%8A%E5%A5%BD-%E5%90%8C%E6%A8%A3%E7%94%A8%E5%85%89%E9%80%9A%E8%A8%8A%E5%85%83%E4%BB%B6%E5%B7%AE%E5%88%A5%E5%9C%A8%E6%8E%A5%E6%94%B6%E7%AB%AF%E6%80%8E%E9%BA%BC%E8%AE%80%E5%85%89-%E5%96%AE%E5%85%89%E5%AD%90%E8%A8%88%E6%95%B8dv-qkd%E9%9D%A0%E5%96%AE%E5%85%89%E5%AD%90%E5%81%B5%E6%B8%AC%E5%99%A8snspd-%E6%95%88%E7%8E%87%E5%8F%AF%E8%B6%85%E9%81%8E-90%E8%A6%81%E5%86%B7%E5%88%B0%E7%B4%84-1/1899893117681225",
+      "source": "facebook.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-22T13:01:52Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "dcb3f1886f45",
+      "title": "具身智能的下一个故事：RSI正在走出实验室- AI",
+      "summary": "从技术概念到真实场景中的持续自我进化，中间还有多少距离？目前企业的探索走到了哪一步？要让机器人具备自主进化能力，又有哪些技术难题需要突破？",
+      "highlights": [
+        "从技术概念到真实场景中的持续自我进化，中间还有多少距离",
+        "目前企业的探索走到了哪一步",
+        "要让机器人具备自主进化能力，又有哪些技术难题需要突破"
+      ],
+      "url": "https://www.ebrun.com/20261222/731115.shtml",
+      "source": "ebrun.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-22T06:00:00Z"
     },
     {
       "id": "79c1945df9ed",
@@ -272,21 +289,21 @@
       "category": "行业话题",
       "importance": 2,
       "publishedAt": "2026-12-22T03:00:00Z"
-    }
-  ],
-  "today": [
+    },
     {
-      "id": "79c1945df9ed",
-      "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details - NBA.com",
-      "summary": "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Detail...",
+      "id": "cdf7ecb774ba",
+      "title": "差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）",
+      "summary": "AI 光模組要光越強越好，QKD 要光越弱越好。 同樣用光通訊元件，差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4",
       "highlights": [
-        "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details."
+        "AI 光模組要光越強越好，QKD 要光越弱越好",
+        "同樣用光通訊元件，差別在接收端怎麼讀光",
+        "▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4"
       ],
-      "url": "https://nba.com/lakers/game/0022600399",
-      "source": "nba.com",
+      "url": "https://www.facebook.com/simpletechtrend/videos/ai-%E5%85%89%E6%A8%A1%E7%B5%84%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B7%E8%B6%8A%E5%A5%BDqkd-%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B1%E8%B6%8A%E5%A5%BD-%E5%90%8C%E6%A8%A3%E7%94%A8%E5%85%89%E9%80%9A%E8%A8%8A%E5%85%83%E4%BB%B6%E5%B7%AE%E5%88%A5%E5%9C%A8%E6%8E%A5%E6%94%B6%E7%AB%AF%E6%80%8E%E9%BA%BC%E8%AE%80%E5%85%89-%E5%96%AE%E5%85%89%E5%AD%90%E8%A8%88%E6%95%B8dv-qkd%E9%9D%A0%E5%96%AE%E5%85%89%E5%AD%90%E5%81%B5%E6%B8%AC%E5%99%A8snspd-%E6%95%88%E7%8E%87%E5%8F%AF%E8%B6%85%E9%81%8E-90%E8%A6%81%E5%86%B7%E5%88%B0%E7%B4%84-1/1899893117681225",
+      "source": "facebook.com",
       "category": "行业话题",
       "importance": 2,
-      "publishedAt": "2026-12-22T03:00:00Z"
+      "publishedAt": "2026-12-22T13:01:52Z"
     }
   ],
   "week": [
@@ -423,6 +440,21 @@
       "publishedAt": "2026-12-21T03:00:00Z"
     },
     {
+      "id": "dcb3f1886f45",
+      "title": "具身智能的下一个故事：RSI正在走出实验室- AI",
+      "summary": "从技术概念到真实场景中的持续自我进化，中间还有多少距离？目前企业的探索走到了哪一步？要让机器人具备自主进化能力，又有哪些技术难题需要突破？",
+      "highlights": [
+        "从技术概念到真实场景中的持续自我进化，中间还有多少距离",
+        "目前企业的探索走到了哪一步",
+        "要让机器人具备自主进化能力，又有哪些技术难题需要突破"
+      ],
+      "url": "https://www.ebrun.com/20261222/731115.shtml",
+      "source": "ebrun.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-22T06:00:00Z"
+    },
+    {
       "id": "c6fa3fd19c83",
       "title": "Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
       "summary": "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"\n\n#MintPremium | The average post-money valuation of early-stage AI startups ...",
@@ -477,39 +509,24 @@
       "category": "行业话题",
       "importance": 2,
       "publishedAt": "2026-12-22T03:00:00Z"
+    },
+    {
+      "id": "cdf7ecb774ba",
+      "title": "差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）",
+      "summary": "AI 光模組要光越強越好，QKD 要光越弱越好。 同樣用光通訊元件，差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4",
+      "highlights": [
+        "AI 光模組要光越強越好，QKD 要光越弱越好",
+        "同樣用光通訊元件，差別在接收端怎麼讀光",
+        "▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4"
+      ],
+      "url": "https://www.facebook.com/simpletechtrend/videos/ai-%E5%85%89%E6%A8%A1%E7%B5%84%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B7%E8%B6%8A%E5%A5%BDqkd-%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B1%E8%B6%8A%E5%A5%BD-%E5%90%8C%E6%A8%A3%E7%94%A8%E5%85%89%E9%80%9A%E8%A8%8A%E5%85%83%E4%BB%B6%E5%B7%AE%E5%88%A5%E5%9C%A8%E6%8E%A5%E6%94%B6%E7%AB%AF%E6%80%8E%E9%BA%BC%E8%AE%80%E5%85%89-%E5%96%AE%E5%85%89%E5%AD%90%E8%A8%88%E6%95%B8dv-qkd%E9%9D%A0%E5%96%AE%E5%85%89%E5%AD%90%E5%81%B5%E6%B8%AC%E5%99%A8snspd-%E6%95%88%E7%8E%87%E5%8F%AF%E8%B6%85%E9%81%8E-90%E8%A6%81%E5%86%B7%E5%88%B0%E7%B4%84-1/1899893117681225",
+      "source": "facebook.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-22T13:01:52Z"
     }
   ],
   "month": [
-    {
-      "id": "2cf5ce62439a",
-      "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
-      "summary": "# 本周及近 30 天发布的新 AI 模型\n## 要点（截至 2026年11月16日）\n数据截至 2026年11月16日\n\n## 刚刚发布\n\n每个新模型的页面开头都有一个发布追踪：哪些第三方排行榜已给出分数、哪些还没有，以及它的价格和上下文窗口。旁边是发布时大家常搜的对比，从第一天起就已生成，早于模型获得 Index。\n* Gemini 4 Hydrogen2026年11月12日 · 第 16 名...",
-      "highlights": [
-        "# 本周及近 30 天发布的新 AI 模型",
-        "## 要点（截至 2026年11月16日）",
-        "数据截至 2026年11月16日"
-      ],
-      "url": "https://www.benchleader.com/zh/releases",
-      "source": "benchleader.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T00:00:00Z"
-    },
-    {
-      "id": "ec6bd663e5b8",
-      "title": "大模型排行榜（2026年11月）：顶尖 AI 模型 | BenchLeader",
-      "summary": "# 2026 大模型排行榜： 汇集所有基准测试的统一排名\n## 最适合编程\n编程专区：基准测试、智能体、套餐\n\n按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试。\n\n## 各价位最佳性价比\n\n所有模型的每美元质量\n\n按每百万 token 混合 API 价格分档，各档 BenchLeader Index 最高的模型。\n\n## 按场景划...",
-      "highlights": [
-        "# 2026 大模型排行榜： 汇集所有基准测试的统一排名",
-        "编程专区：基准测试、智能体、套餐",
-        "按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试"
-      ],
-      "url": "https://www.benchleader.com/zh",
-      "source": "benchleader.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T00:00:00Z"
-    },
     {
       "id": "0e924855e84e",
       "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
@@ -585,6 +602,66 @@
       "publishedAt": "2026-12-21T23:52:03Z"
     },
     {
+      "id": "8c9d095e6f23",
+      "title": "苹果、OpenAI等加速布局智能体 端侧AI落地提速",
+      "summary": "```\n①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署。OpenAI于12月14日发布桌面智能体Skydive。\n②明年是Personal AI落地的关键一年，会出现各类端侧AI设备。未来两三年智能体会深入C端场景和B端。\n```\n [...] 《科创板日报》12月21日讯（记者 黄心怡）近期，多家科技巨头正在密集研发智能体，并推进其在端侧落地。...",
+      "highlights": [
+        "①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署",
+        "OpenAI于12月14日发布桌面智能体Skydive",
+        "②明年是Personal AI落地的关键一年，会出现各类端侧AI设备"
+      ],
+      "url": "https://www.cls.cn/detail/2568246",
+      "source": "cls.cn",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T11:00:00Z"
+    },
+    {
+      "id": "efa549464a9f",
+      "title": "GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线",
+      "summary": "# GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线\n查看全部模型 →\n\n返回全部文章\n\nGLM-5.5 没有模型卡、没有 API 标识符、没有价格条目，也没有权重。在最后一次核查 Z.ai 各公开页面时情况如此，而在 2026 年 12 月 21 日——即 Ope​nAI 发布 GPT-Ada 的当天——情况依然如此。因此，这场头条对决实际上是两种不同性质的\"缺席\"之间的配对。G...",
+      "highlights": [
+        "# GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线",
+        "GLM-5.5 没有模型卡、没有 API 标识符、没有价格条目，也没有权重",
+        "在最后一次核查 Z.ai 各公开页面时情况如此，而在 2026 年 12 月 21 日——即 Ope​nAI 发布 GPT-Ada 的当天——情况依然如此"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-vs-glm-5-5",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T15:14:00Z"
+    },
+    {
+      "id": "2cf5ce62439a",
+      "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
+      "summary": "# 本周及近 30 天发布的新 AI 模型\n## 要点（截至 2026年11月16日）\n数据截至 2026年11月16日\n\n## 刚刚发布\n\n每个新模型的页面开头都有一个发布追踪：哪些第三方排行榜已给出分数、哪些还没有，以及它的价格和上下文窗口。旁边是发布时大家常搜的对比，从第一天起就已生成，早于模型获得 Index。\n* Gemini 4 Hydrogen2026年11月12日 · 第 16 名...",
+      "highlights": [
+        "# 本周及近 30 天发布的新 AI 模型",
+        "## 要点（截至 2026年11月16日）",
+        "数据截至 2026年11月16日"
+      ],
+      "url": "https://www.benchleader.com/zh/releases",
+      "source": "benchleader.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "ec6bd663e5b8",
+      "title": "大模型排行榜（2026年11月）：顶尖 AI 模型 | BenchLeader",
+      "summary": "# 2026 大模型排行榜： 汇集所有基准测试的统一排名\n## 最适合编程\n编程专区：基准测试、智能体、套餐\n\n按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试。\n\n## 各价位最佳性价比\n\n所有模型的每美元质量\n\n按每百万 token 混合 API 价格分档，各档 BenchLeader Index 最高的模型。\n\n## 按场景划...",
+      "highlights": [
+        "# 2026 大模型排行榜： 汇集所有基准测试的统一排名",
+        "编程专区：基准测试、智能体、套餐",
+        "按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试"
+      ],
+      "url": "https://www.benchleader.com/zh",
+      "source": "benchleader.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
       "id": "8685a562b043",
       "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
       "summary": "# 新一代AI大模型发布：技术架构与商业化落地全解析\n本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径。通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南。\n\n一、技术突破：新一代模型的核心架构创新  \n在AI大模型进入”万卡集群”训练时代后，某技术团队发布的最新模型通过三项关键架构创新实现性能跃升。首先...",
@@ -598,32 +675,6 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-19T15:00:00Z"
-    },
-    {
-      "id": "96d27b382a4a",
-      "title": "Mistral 5 Nano and Flash Open-Weight Previews - CASRAI",
-      "summary": "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single ...",
-      "highlights": [
-        "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single Hopper GPU. Mistral AI released preview versions of Mistral 5 Nano and Mistral 5 Flash on December 17, 2026, two open-weight models it built with Nvidia. Nano has 95 billion parameters and runs on a single Nvidia Hopper GPU; Flash has 422 billion. In its announcement Mistral says Nano delivers “frontier-class intelligence at about 1/10th the size of the average frontier model”, while Flash “matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size”. The Decoder reports that the only open models to beat Flash on that index were Kimi K3.1 Pro with 47 points and DeepSeek V4.1 Flash 1214 with 41, which makes Flash the best-scoring open model built outside China, ahead of Amazon’s Ergo at 38."
-      ],
-      "url": "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026",
-      "source": "casrai.org",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T05:49:58Z"
-    },
-    {
-      "id": "f850a2c446db",
-      "title": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT - CASRAI",
-      "summary": "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI release...",
-      "highlights": [
-        "# OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT. OpenAI released GPT-Live-1.2, a voice model that adds live video and screen sharing to ChatGPT and the API. OpenAI released GPT-Live-1.2 on December 18, 2026, a voice model that can watch a live camera feed or a shared phone screen while it listens and talks. It is now the default voice model for paid ChatGPT plans and is available to developers in the OpenAI API. For universities and research offices, the release raises practical questions about what a camera or screen shared with an AI assistant can expose, and gives accessibility teams a new tool to test. Version 1.2 extends that design to video: according to OpenAI, the model continuously processes speech and video frames from a phone camera or shared screen, decides when to speak, and hands harder reasoning to OpenAI’s frontier models. * **Who gets it in ChatGPT.** GPT-Live-1.2 is the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android."
-      ],
-      "url": "https://casrai.org/news/openai-gpt-live-1-2-live-video-screen-sharing-chatgpt-2026",
-      "source": "casrai.org",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T08:50:37Z"
     }
   ]
 }
