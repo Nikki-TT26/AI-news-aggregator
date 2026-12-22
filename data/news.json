@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-21T23:52:03Z",
+  "updatedAt": "2026-12-22T04:31:28Z",
   "latest": [
-    {
-      "id": "2cf5ce62439a",
-      "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
-      "summary": "# 本周及近 30 天发布的新 AI 模型\n## 要点（截至 2026年11月16日）\n数据截至 2026年11月16日\n\n## 刚刚发布\n\n每个新模型的页面开头都有一个发布追踪：哪些第三方排行榜已给出分数、哪些还没有，以及它的价格和上下文窗口。旁边是发布时大家常搜的对比，从第一天起就已生成，早于模型获得 Index。\n* Gemini 4 Hydrogen2026年11月12日 · 第 16 名...",
-      "highlights": [
-        "# 本周及近 30 天发布的新 AI 模型",
-        "## 要点（截至 2026年11月16日）",
-        "数据截至 2026年11月16日"
-      ],
-      "url": "https://www.benchleader.com/zh/releases",
-      "source": "benchleader.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T00:00:00Z"
-    },
-    {
-      "id": "ec6bd663e5b8",
-      "title": "大模型排行榜（2026年11月）：顶尖 AI 模型 | BenchLeader",
-      "summary": "# 2026 大模型排行榜： 汇集所有基准测试的统一排名\n## 最适合编程\n编程专区：基准测试、智能体、套餐\n\n按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试。\n\n## 各价位最佳性价比\n\n所有模型的每美元质量\n\n按每百万 token 混合 API 价格分档，各档 BenchLeader Index 最高的模型。\n\n## 按场景划...",
-      "highlights": [
-        "# 2026 大模型排行榜： 汇集所有基准测试的统一排名",
-        "编程专区：基准测试、智能体、套餐",
-        "按编程得分排名：综合 SWE-bench、LiveCodeBench、Terminal-Bench 等编程基准测试"
-      ],
-      "url": "https://www.benchleader.com/zh",
-      "source": "benchleader.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T00:00:00Z"
-    },
     {
       "id": "0e924855e84e",
       "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
@@ -106,17 +76,34 @@
       "publishedAt": "2026-12-21T23:52:03Z"
     },
     {
-      "id": "3f234f9ae2c0",
-      "title": "Anthropic's seven co-founders now hold about $37 billion each on paper - MLQ.ai",
-      "summary": "# Anthropic's seven co-founders now hold about $37 billion each on paper. * CTech put each co-founder's stake at about $36.8 billion to $37.3 billion, and the seven together at about $259.5 billion . ...",
+      "id": "8c9d095e6f23",
+      "title": "苹果、OpenAI等加速布局智能体 端侧AI落地提速",
+      "summary": "```\n①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署。OpenAI于12月14日发布桌面智能体Skydive。\n②明年是Personal AI落地的关键一年，会出现各类端侧AI设备。未来两三年智能体会深入C端场景和B端。\n```\n [...] 《科创板日报》12月21日讯（记者 黄心怡）近期，多家科技巨头正在密集研发智能体，并推进其在端侧落地。...",
       "highlights": [
-        "# Anthropic's seven co-founders now hold about $37 billion each on paper. * CTech put each co-founder's stake at about $36.8 billion to $37.3 billion, and the seven together at about $259.5 billion . * The prospectus listed each co-founder at 237.3 million to 240.8 million shares after the offering, after each sold 3,378,378 shares in the IPO . Anthropic's seven co-founders each hold a stake in the company worth about $37 billion after the stock's record close on Friday, Dec. 18, Israeli tech outlet CTech calculated on Dec. 19 . CTech applied Friday's close to the share counts in Anthropic's final IPO prospectus and put the seven stakes at about $259.5 billion combined, up roughly $97 billion from their value at the Nov. 19 first-day close of $97.17 . Each of the seven sold 3,378,378 shares in the IPO as selling stockholders, and each was listed at 3.1% to 3.2% of the Class A stock after the deal ."
+        "①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署",
+        "OpenAI于12月14日发布桌面智能体Skydive",
+        "②明年是Personal AI落地的关键一年，会出现各类端侧AI设备"
       ],
-      "url": "https://mlq.ai/news/anthropics-seven-co-founders-now-hold-about-37-billion-each-on-paper/",
-      "source": "mlq.ai",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-20T00:11:35Z"
+      "url": "https://www.cls.cn/detail/2568246",
+      "source": "cls.cn",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T11:00:00Z"
+    },
+    {
+      "id": "efa549464a9f",
+      "title": "GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线",
+      "summary": "# GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线\n查看全部模型 →\n\n返回全部文章\n\nGLM-5.5 没有模型卡、没有 API 标识符、没有价格条目，也没有权重。在最后一次核查 Z.ai 各公开页面时情况如此，而在 2026 年 12 月 21 日——即 Ope​nAI 发布 GPT-Ada 的当天——情况依然如此。因此，这场头条对决实际上是两种不同性质的\"缺席\"之间的配对。G...",
+      "highlights": [
+        "# GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线",
+        "GLM-5.5 没有模型卡、没有 API 标识符、没有价格条目，也没有权重",
+        "在最后一次核查 Z.ai 各公开页面时情况如此，而在 2026 年 12 月 21 日——即 Ope​nAI 发布 GPT-Ada 的当天——情况依然如此"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-vs-glm-5-5",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T15:14:00Z"
     },
     {
       "id": "b89dec8944ac",
@@ -131,21 +118,6 @@
       "category": "投并购",
       "importance": 4,
       "publishedAt": "2026-12-20T20:00:00Z"
-    },
-    {
-      "id": "67d56fc4b9fc",
-      "title": "֤ƽ̨ʵ֡ˡ_",
-      "summary": "ƽݽȻӦҵʵһ⣺GPT-6 AstraOpenAIGPT-6ϵͨôģͣͨôģԽԽǿģ͵Ĺ˾ûпռ䣿\n\nһʵͷݣGPT-5.5ھϵĳɹʽӽ0GPT-6 Astraڷ滷еƽɹԼ22%°汾ڲAgentΧߵ£ɹ71.8%GPT-6.3ڼеõ96֡ƽ˵Щ˵ͨôģھȷʵôҿ⣬ʵʱƵҲֱӿ˫ۡ [...] ƽԶʻȡ2009Waymoȸĸ˾AlphabetµԶʻ˾ʵL4·⣬ʮȥL4Զʻδءһӣԭʮ֣ʦߵ70ַǳ죬...",
-      "highlights": [
-        "ƽݽȻӦҵʵһ⣺GPT-6 AstraOpenAIGPT-6ϵͨôģͣͨôģԽԽǿģ͵Ĺ˾ûпռ䣿",
-        "һʵͷݣGPT-5.5ھϵĳɹʽӽ0GPT-6 Astraڷ滷еƽɹԼ22%°汾ڲAgentΧߵ£ɹ71.8%GPT-6.3ڼеõ96֡ƽ˵Щ˵ͨôģھȷʵôҿ⣬ʵʱƵҲֱӿ˫ۡ [...] ƽԶʻȡ2009Waymoȸĸ˾AlphabetµԶʻ˾ʵL4·⣬ʮȥL4Զʻδءһӣԭʮ֣ʦߵ70ַǳ죬70ߵ90֣ȻСҪŬ࣬ʱҲܸ˵2027Ƿǳؼһܴ꣬ʵ־ܵġChatGPTʱ̡ChatGPTʱ̡ܿƣҪ㼸ʵûʵãͨɹԽϸߣﵽ60%ңнϴûģûԼвҪģ͡ҪģƶҲܳܡ [...] 2027ҵ֣ƽжϣҵӭϴơ͡սʱ̡ɰܹؼܷʵʳйģءΪͻƵǷҵʵּʮ̨ϰ̨˳̬УǱݻչʾУҪ724Сʱҵɳҵ",
-        "ĿǰڱԹʼʵʵӦãʵĻˣˡƽ˵ֳ˱ƽ̨ƵУԱܣϣֱۻִ칤3.0λ˲װ񣬰оƬ롢ְװ綯˿ʹáСذװȡ"
-      ],
-      "url": "https://www.cnr.cn/bj/isue/20261220/t20261220_527910580.shtml",
-      "source": "cnr.cn",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-20T00:00:00Z"
     },
     {
       "id": "48765e033925",
@@ -261,140 +233,60 @@
       "category": "具身智能",
       "importance": 2,
       "publishedAt": "2026-12-20T23:00:00Z"
+    },
+    {
+      "id": "d6788ae0ce87",
+      "title": "LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria - Fierce Biotech",
+      "summary": "# LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria. (\"LongBio\" or the \"Company\", HKEX: 1779), a clinical-stage biotech comp...",
+      "highlights": [
+        "# LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria. (\"LongBio\" or the \"Company\", HKEX: 1779), a clinical-stage biotech company developing innovative biologics for allergic and complement-mediated autoimmune diseases, today announced the initiation of a Phase 3 head-to-head study of LP-003 versus omalizumab in chronic spontaneous urticaria (CSU). In a Phase 2 head-to-head study in chronic spontaneous urticaria (CSU) and Phase 3 study in seasonal allergic rhinitis (SAR), LP-003 demonstrated superior efficacy compared to omalizumab with a favorable safety profile and a convenient dosing regimen (fixed dose, independent of baseline IgE levels, with no loading dose required), providing encouraging clinical evidence for its further development in other IgE driven diseases, including CSU and other indications in allergy field. In a Phase 2 head-to-head study in CSU and Phase 3 SAR study, LP-003 demonstrated superior efficacy over omalizumab with favorable safety profile and convenient dosing (fixed dose regardless of patient’s baseline IgE, and no loading dose required), providing solid and encouraging clinical evidence for its further development and application for allergic patients worldwide."
+      ],
+      "url": "https://www.fiercebiotech.com/sponsored/longbio-announces-initiation-phase-3-head-head-study-lp-003-versus-omalizumab-chronic",
+      "source": "fiercebiotech.com",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-21T13:00:00Z"
+    },
+    {
+      "id": "4c968fc5cfba",
+      "title": "John Farnham Tribute Concert to Premiere on Seven - Variety Australia",
+      "summary": "# John Farnham Tribute Concert to Premiere on Seven. The Seven Network has confirmed it will premiere the recent John Farnham tribute concert from this past September in 2027. “The Songs of John Farnh...",
+      "highlights": [
+        "# John Farnham Tribute Concert to Premiere on Seven. The Seven Network has confirmed it will premiere the recent John Farnham tribute concert from this past September in 2027. “The Songs of John Farnham: A Living Legend – The Celebration Concert“, which took place at Melbourne’s Rod Laver Arena, will premiere on Seven and 7plus in 2027. *Rolling Stone AU/NZ*was at Rod Laver Arena for the concert alongside the other 14,000 concertgoers, which saw live sets from the likes of Keith Urban, Tina Arena, and Jimmy Barnes, as well as a livestreamed performance of “You’re the Voice” from Celine Dion. “It’s safe to say Farnham would’ve been bursting with pride and crying happy tears while viewing this all-star tribute concert from the comfort of his own home.”. The livestream of the concert in HOYTS cinemas across Australia was also a hit. Across just 50 screens, “The Songs of John Farnham” raked in $1.16 million at the box office and came in at No. 3 for the weekend overall."
+      ],
+      "url": "https://au.variety.com/2026/tv/news/john-farnham-tribute-concert-to-premiere-on-seven-43853/",
+      "source": "au.variety.com",
+      "category": "产品进展",
+      "importance": 2,
+      "publishedAt": "2026-12-20T08:32:27Z"
+    },
+    {
+      "id": "79c1945df9ed",
+      "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details - NBA.com",
+      "summary": "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Detail...",
+      "highlights": [
+        "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details."
+      ],
+      "url": "https://nba.com/lakers/game/0022600399",
+      "source": "nba.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-22T03:00:00Z"
     }
   ],
   "today": [
     {
-      "id": "c860ff7ecdac",
-      "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
-      "summary": "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体\n查看全部模型 →\n\n返回全部文章\n\nNex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash...",
+      "id": "79c1945df9ed",
+      "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details - NBA.com",
+      "summary": "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Detail...",
       "highlights": [
-        "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体",
-        "Nex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash-Next 构建——但公司网站上并未发布上线公告",
-        "Hugging Face 仓库创建于 2026 年 12 月 14 日，权重于 12 月 14 日至 15 日上传，GitHub 仓库于 12 月 16 日开放，而 Nex-IC 的托管 FP8 端点于 12 月 17 日出现在商业列表中，定价为每百万输入 token 0.60 美元、每百万输出 token 2.40 美元"
+        "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details."
       ],
-      "url": "https://www.orcarouter.ai/zh-CN/blog/nex-ic-chip-design-agent-release",
-      "source": "orcarouter.ai",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-21T08:53:11Z"
-    },
-    {
-      "id": "d8ed9618c302",
-      "title": "CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
-      "summary": "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"\n\n🤖 Washington tightens AI chip export controls. Anthropic restricts Cl...",
-      "highlights": [
-        "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
-        "🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal model, and a DeepMind researcher warns of an “AI Chernobyl”. Meanwhile, Hyundai ramps up its $10 billion AI data centre bet.",
-        "#ArtificialIntelligence #AIChips #Anthropic #OpenAI #GoogleDeepMind #Hyundai #CNBCTV18Digital [...] [Image: Video by CNBC-TV18 on December 21, 2026. May be a graphic of poster, magazine and text.]"
-      ],
-      "url": "https://www.instagram.com/reel/DhNT9gRoW05",
-      "source": "instagram.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-21T10:56:10Z"
-    },
-    {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nWebsite: www.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers ...",
-      "highlights": [
-        "Website: www.openai.com",
-        "Also known as: openai opco",
-        "Industry: Research Services"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-21T23:52:03Z"
-    },
-    {
-      "id": "48765e033925",
-      "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
-      "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
-      "highlights": [
-        "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么",
-        "## GPT-Ada 是基线，而非上限",
-        "这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强"
-      ],
-      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-successor-leak",
-      "source": "orcarouter.ai",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-21T21:50:20Z"
-    },
-    {
-      "id": "634e4e931da8",
-      "title": "Travel startup funding to hit another low in 2026? | PhocusWire",
-      "summary": "Travel startup funding to hit another low in 2026? News / Finance | Startups By Linda Fox | December 21, 2026 Share Artificial intelligence (AI) dealt travel startups a double whammy in 2026. Every re...",
-      "highlights": [
-        "Travel startup funding to hit another low in 2026? News / Finance | Startups By Linda Fox | December 21, 2026 Share Artificial intelligence (AI) dealt travel startups a double whammy in 2026. Every release from foundation platforms made founders question their business models while investors sought proven businesses. [...] Booking Holdings $100 million each to support its AI startups Lola and Vayo, was also newsworthy, although the investment comes with conditions around product development and market conditions. Pre-seed, seed and a plethora of smaller rounds were dotted throughout the year as investors hedged their bets with smaller checks across more businesses. Travel acquisition headlines In many ways, travel acquisitions made for a more interesting story in 2026. [...] Other noteworthy transactions in the travel space in 2026 Open AI acquires AI travel agent Odessia Omio to acquire Rail Europe Juniper Group acquires Deem from Travelport Choice Hotels acquires RV travel company Harvest Hosts for $130M Ixigo to acquire controlling stake in Yatra for $104M American Express GBT Booking Holdings CarTrawler Expedia Group Mews Tiqets Artificial Intelligence Finance Hot 25 Travel Startups Phocuswright Research Airline Investments"
-      ],
-      "url": "https://www.phocuswire.com/news/finance/travel-startup-funding-hit-another-low-2026",
-      "source": "phocuswire.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-21T05:00:00Z"
-    },
-    {
-      "id": "0f90c6f18b2f",
-      "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit – GeekWire",
-      "summary": "The Crimson Ray logo above the logo for Splunk, a Cisco company\n\nCrimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.\n\nCisco has acquired the AI security startu...",
-      "highlights": [
-        "The Crimson Ray logo above the logo for Splunk, a Cisco company",
-        "Crimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.",
-        "Cisco has acquired the AI security startup, founded in June of this year by longtime Seattle-area engineering leader Karim Fanous and Bay Area tech veterans Amol Kabe and Adityashankar Kini. The company is based in Los Altos, Calif. Its team is joining Cisco’s Splunk business unit. Financial terms weren’t disclosed. [...] Crimson Ray never publicly launched, at least not with any fanfare, but it wasn’t just a prototype. PitchBook lists the startup as generating revenue, with six employees and no outside funding on record before the deal."
-      ],
-      "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit",
-      "source": "geekwire.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-21T17:46:31Z"
-    },
-    {
-      "id": "c27696f94d7c",
-      "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
-      "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
-      "highlights": [
-        "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路",
-        "智能体（Agent）因具备工具调用与自主决策能力"
-      ],
-      "url": "https://www.csdn.net/detail/weixin_29053067/303339",
-      "source": "csdn.net",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-21T03:00:00Z"
-    },
-    {
-      "id": "c6fa3fd19c83",
-      "title": "Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
-      "summary": "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"\n\n#MintPremium | The average post-money valuation of early-stage AI startups ...",
-      "highlights": [
-        "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
-        "#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025, rising from $15.65 million to $50.54 million. Funding for early-stage startups doubled to $1.86 billion from $929 million over the same period.",
-        "✍️ Nabodita Ganguly [...]"
-      ],
-      "url": "https://www.facebook.com/mint.live/posts/mintpremium-the-average-post-money-valuation-of-early-stage-ai-startups-has-more/1650068680496179",
-      "source": "facebook.com",
-      "category": "投并购",
+      "url": "https://nba.com/lakers/game/0022600399",
+      "source": "nba.com",
+      "category": "行业话题",
       "importance": 2,
-      "publishedAt": "2026-12-21T03:44:13Z"
-    },
-    {
-      "id": "665eb0222fd6",
-      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
-      "summary": "It’s been a big year for startup M&A, at least when it comes to dollars spent.\n\nAcquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crun...",
-      "highlights": [
-        "It’s been a big year for startup M&A, at least when it comes to dollars spent.",
-        "Acquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crunchbase data. That’s a 40.5% jump from nearly $228 billion in M&A deal value in 2025 and a 183% jump from $113.1 billion in 2024. [...]",
-        "# Bigger checks, similar deal counts"
-      ],
-      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026",
-      "source": "news.crunchbase.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-21T12:00:37Z"
+      "publishedAt": "2026-12-22T03:00:00Z"
     }
   ],
   "week": [
@@ -444,6 +336,36 @@
       "publishedAt": "2026-12-21T23:52:03Z"
     },
     {
+      "id": "8c9d095e6f23",
+      "title": "苹果、OpenAI等加速布局智能体 端侧AI落地提速",
+      "summary": "```\n①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署。OpenAI于12月14日发布桌面智能体Skydive。\n②明年是Personal AI落地的关键一年，会出现各类端侧AI设备。未来两三年智能体会深入C端场景和B端。\n```\n [...] 《科创板日报》12月21日讯（记者 黄心怡）近期，多家科技巨头正在密集研发智能体，并推进其在端侧落地。...",
+      "highlights": [
+        "①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署",
+        "OpenAI于12月14日发布桌面智能体Skydive",
+        "②明年是Personal AI落地的关键一年，会出现各类端侧AI设备"
+      ],
+      "url": "https://www.cls.cn/detail/2568246",
+      "source": "cls.cn",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T11:00:00Z"
+    },
+    {
+      "id": "efa549464a9f",
+      "title": "GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线",
+      "summary": "# GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线\n查看全部模型 →\n\n返回全部文章\n\nGLM-5.5 没有模型卡、没有 API 标识符、没有价格条目，也没有权重。在最后一次核查 Z.ai 各公开页面时情况如此，而在 2026 年 12 月 21 日——即 Ope​nAI 发布 GPT-Ada 的当天——情况依然如此。因此，这场头条对决实际上是两种不同性质的\"缺席\"之间的配对。G...",
+      "highlights": [
+        "# GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线",
+        "GLM-5.5 没有模型卡、没有 API 标识符、没有价格条目，也没有权重",
+        "在最后一次核查 Z.ai 各公开页面时情况如此，而在 2026 年 12 月 21 日——即 Ope​nAI 发布 GPT-Ada 的当天——情况依然如此"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-vs-glm-5-5",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T15:14:00Z"
+    },
+    {
       "id": "48765e033925",
       "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
       "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
@@ -529,24 +451,35 @@
       "category": "投并购",
       "importance": 2,
       "publishedAt": "2026-12-21T12:00:37Z"
+    },
+    {
+      "id": "d6788ae0ce87",
+      "title": "LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria - Fierce Biotech",
+      "summary": "# LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria. (\"LongBio\" or the \"Company\", HKEX: 1779), a clinical-stage biotech comp...",
+      "highlights": [
+        "# LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria. (\"LongBio\" or the \"Company\", HKEX: 1779), a clinical-stage biotech company developing innovative biologics for allergic and complement-mediated autoimmune diseases, today announced the initiation of a Phase 3 head-to-head study of LP-003 versus omalizumab in chronic spontaneous urticaria (CSU). In a Phase 2 head-to-head study in chronic spontaneous urticaria (CSU) and Phase 3 study in seasonal allergic rhinitis (SAR), LP-003 demonstrated superior efficacy compared to omalizumab with a favorable safety profile and a convenient dosing regimen (fixed dose, independent of baseline IgE levels, with no loading dose required), providing encouraging clinical evidence for its further development in other IgE driven diseases, including CSU and other indications in allergy field. In a Phase 2 head-to-head study in CSU and Phase 3 SAR study, LP-003 demonstrated superior efficacy over omalizumab with favorable safety profile and convenient dosing (fixed dose regardless of patient’s baseline IgE, and no loading dose required), providing solid and encouraging clinical evidence for its further development and application for allergic patients worldwide."
+      ],
+      "url": "https://www.fiercebiotech.com/sponsored/longbio-announces-initiation-phase-3-head-head-study-lp-003-versus-omalizumab-chronic",
+      "source": "fiercebiotech.com",
+      "category": "前沿理论",
+      "importance": 2,
+      "publishedAt": "2026-12-21T13:00:00Z"
+    },
+    {
+      "id": "79c1945df9ed",
+      "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details - NBA.com",
+      "summary": "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Detail...",
+      "highlights": [
+        "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details."
+      ],
+      "url": "https://nba.com/lakers/game/0022600399",
+      "source": "nba.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-22T03:00:00Z"
     }
   ],
   "month": [
-    {
-      "id": "8685a562b043",
-      "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
-      "summary": "# 新一代AI大模型发布：技术架构与商业化落地全解析\n本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径。通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南。\n\n一、技术突破：新一代模型的核心架构创新  \n在AI大模型进入”万卡集群”训练时代后，某技术团队发布的最新模型通过三项关键架构创新实现性能跃升。首先...",
-      "highlights": [
-        "# 新一代AI大模型发布：技术架构与商业化落地全解析",
-        "本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径",
-        "通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南"
-      ],
-      "url": "https://intl.cloud.baidu.com/zh/article/9112920",
-      "source": "intl.cloud.baidu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-19T15:00:00Z"
-    },
     {
       "id": "2cf5ce62439a",
       "title": "新 AI 模型发布（2026年11月）：日期、价格与分数 | BenchLeader",
@@ -622,6 +555,51 @@
       "publishedAt": "2026-12-21T08:53:11Z"
     },
     {
+      "id": "d8ed9618c302",
+      "title": "CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
+      "summary": "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"\n\n🤖 Washington tightens AI chip export controls. Anthropic restricts Cl...",
+      "highlights": [
+        "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
+        "🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal model, and a DeepMind researcher warns of an “AI Chernobyl”. Meanwhile, Hyundai ramps up its $10 billion AI data centre bet.",
+        "#ArtificialIntelligence #AIChips #Anthropic #OpenAI #GoogleDeepMind #Hyundai #CNBCTV18Digital [...] [Image: Video by CNBC-TV18 on December 21, 2026. May be a graphic of poster, magazine and text.]"
+      ],
+      "url": "https://www.instagram.com/reel/DhNT9gRoW05",
+      "source": "instagram.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-21T10:56:10Z"
+    },
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nWebsite: www.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers ...",
+      "highlights": [
+        "Website: www.openai.com",
+        "Also known as: openai opco",
+        "Industry: Research Services"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-21T23:52:03Z"
+    },
+    {
+      "id": "8685a562b043",
+      "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
+      "summary": "# 新一代AI大模型发布：技术架构与商业化落地全解析\n本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径。通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南。\n\n一、技术突破：新一代模型的核心架构创新  \n在AI大模型进入”万卡集群”训练时代后，某技术团队发布的最新模型通过三项关键架构创新实现性能跃升。首先...",
+      "highlights": [
+        "# 新一代AI大模型发布：技术架构与商业化落地全解析",
+        "本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径",
+        "通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南"
+      ],
+      "url": "https://intl.cloud.baidu.com/zh/article/9112920",
+      "source": "intl.cloud.baidu.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-19T15:00:00Z"
+    },
+    {
       "id": "96d27b382a4a",
       "title": "Mistral 5 Nano and Flash Open-Weight Previews - CASRAI",
       "summary": "# Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia. Mistral released Mistral 5 Nano and Flash as open-weight previews built with Nvidia, with Nano running on a single ...",
@@ -646,32 +624,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-19T08:50:37Z"
-    },
-    {
-      "id": "ee4b6bd9ff51",
-      "title": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks - AI Weekly",
-      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft P...",
-      "highlights": [
-        "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Microsoft advanced its post-quantum cryptography target to the end of 2027, pulling the deadline in two years from its June 2029 goal (and from an original 2033 target). CEO Satya Nadella cited recent disclosures from OpenAI and Anthropic that unreleased frontier models identified weaknesses in the mathematics underpinning current encryption, and the company has joined the Linux Foundation's Post-Quantum Cryptography Alliance. Original headline: Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks. Track only the AI that matters to you Your own agent, watching your companies and topics. We use essential cookies to keep the site working (login, form security). With your permission, we also use analytics cookies to understand how you use the site."
-      ],
-      "url": "https://aiweekly.co/alerts/microsoft-pulls-post-quantum-cryptography-deadline-to-end-of-2027-citing-ai",
-      "source": "aiweekly.co",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T09:28:23Z"
-    },
-    {
-      "id": "ba6d1d3bf135",
-      "title": "This Week in AI: Meta’s Muse launch in India, Google’s $1 billion FTC settlement - Forbes India",
-      "summary": "## As AI agents reshape how we live and work, Anthropic expands Claude’s Indian language support, Google unveils Gemini Titanium to tackle cyber threats, and Meta faces scrutiny over agents on WhatsAp...",
-      "highlights": [
-        "## As AI agents reshape how we live and work, Anthropic expands Claude’s Indian language support, Google unveils Gemini Titanium to tackle cyber threats, and Meta faces scrutiny over agents on WhatsApp. Dec 19, 2026, 09:48 IST2 min. **Anthropic expands Claude’s voice support to five more Indian languages**. As part of the settlement, schools worldwide will be able to offer students a version of Google Search without AI Overviews, AI Mode or Google Lens. Until now, schools that wanted students to use Google Search had to accept the AI features built into the company’s search engine. Two days after blocking rival AI agents such as Instinct on WhatsApp in India, Meta launched its own AI agent, Muse, in the country on December 16. In India, Meta offers a free version of Muse and two paid plans priced at Rs 1,599 and Rs 8,999 a month."
-      ],
-      "url": "https://www.forbesindia.com/business/artificial-intelligence/this-week-in-ai-metas-muse-launch-in-india-googles-1-billion-ftc-settlement-photogallery/3001827",
-      "source": "forbesindia.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-19T04:23:54Z"
     }
   ]
 }
