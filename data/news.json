@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-22T13:01:52Z",
+  "updatedAt": "2026-12-22T22:33:38Z",
   "latest": [
-    {
-      "id": "7383a4616b4a",
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "summary": "# OpenAI shows the AI self-optimization potential Anthropic warned about\nOpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that...",
-      "highlights": [
-        "# OpenAI shows the AI self-optimization potential Anthropic warned about",
-        "OpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours. To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data. According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation. [...] Etched is developing a specialized AI chip, an ASIC called Sohu. Unlike Nvidia's GPUs, which can handle a wide range of tasks, Sohu is built to do one thing: run models based on the transformer architecture, which powers language models like GPT and Kimi K3. [...] In other tests, OpenAI says its models also improved the performance of systems that had already been optimized for Etched chips. With Kimi K3, they boosted per-chip input processing throughput by 14.2 percent over 30 hours, compared with a version that experts and AI had optimized together. With Deepseek-V3.1, they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel."
-      ],
-      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
-      "source": "the-decoder.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-20T13:58:05Z"
-    },
     {
       "id": "c860ff7ecdac",
       "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
@@ -91,18 +77,19 @@
       "publishedAt": "2026-12-21T15:14:00Z"
     },
     {
-      "id": "b89dec8944ac",
-      "title": "一级市场融资速递解读：从30起事件看资本流向与投资趋势",
-      "summary": "融资速递作为一级市场的结构化快照，通过记录投资、收购和IPO事件，反映资本流动趋势。其核心原理在于聚合公开数据，帮助从业者快速扫描市场动态，技术价值是提升信息",
+      "id": "f9dc90624b09",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "summary": "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities\nImage 3\n\nAnthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabili...",
       "highlights": [
-        "融资速递作为一级市场的结构化快照，通过记录投资、收购和IPO事件，反映资本流动趋势",
-        "其核心原理在于聚合公开数据，帮助从业者快速扫描市场动态，技术价值是提升信息"
+        "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+        "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.",
+        "Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. [...]"
       ],
-      "url": "https://www.csdn.net/detail/webblog_85473159/75447",
-      "source": "csdn.net",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-20T20:00:00Z"
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "thehackernews.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-22T17:42:41Z"
     },
     {
       "id": "48765e033925",
@@ -259,9 +246,69 @@
       "category": "行业话题",
       "importance": 2,
       "publishedAt": "2026-12-22T13:01:52Z"
+    },
+    {
+      "id": "97a51f993fdd",
+      "title": "AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計與先進封裝。 • M4 已完成百萬門級專用加速器的物理版圖設計，在兩種 FPGA 平台驗證，4,920 萬組測試結果與參考模型逐位元一致。 • 加速器原型已承擔 H3 影片模型的部分推理計算，MiniMax 稱初步實現 AI 輔助設計硬件、專用硬件反哺 AI 推理的閉環。 相片來源：MiniMax",
+      "summary": "Home New thread Search Messages Activity Profile Insights Log in More Thread 4.5K views unwirehk Mini Max 2h AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計...",
+      "highlights": [
+        "Home New thread Search Messages Activity Profile Insights Log in More Thread 4.5K views unwirehk Mini Max 2h AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計與先進封裝",
+        "• M4 已完成百萬門級專用加速器的物理版圖設計，在兩種 FPGA 平台驗證，4,920 萬組測試結果與參考模型逐位元一致",
+        "• 加速器原型已承擔 H3 影片模型的部分推理計算，MiniMax 稱初步實現 AI 輔助設計硬件、專用硬件反哺 AI 推理的閉環"
+      ],
+      "url": "https://www.threads.com/@unwirehk/post/DhPlvlDEbQB/ai-%E8%A8%AD%E8%A8%88%E6%99%B6%E7%89%87-%E5%86%8D%E5%8F%8D%E5%93%BA-ai-%E6%8E%A8%E7%90%86-minimax-%E4%BB%8A%E6%97%A5%E5%AE%A3%E5%B8%83%E8%88%87%E8%8F%AF%E5%A4%A7%E4%B9%9D%E5%A4%A9%E6%A6%82%E5%80%AB%E9%9B%BB%E5%AD%90%E9%B4%BB%E8%8A%AF%E5%BE%AE%E7%B4%8D%E8%8A%AF%E5%92%8C%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%8F%8A-eda-%E5%9C%8B%E5%89%B5%E4%B8%AD%E5%BF%83%E9%81%94%E6%88%90%E6%88%B0%E7%95%A5%E5%90%88%E4%BD%9C%E8%A6%86%E8%93%8B%E6%99%B6%E7%89%87%E8%A8%AD%E8%A8%88%E6%99%BA%E8%83%BD%E9%AB%94%E6%A8%A1%E6%93%AC%E5%8F%8A%E6%95%B8%E5%AD%97%E6%99%B6%E7%89%87",
+      "source": "threads.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-22T08:00:00Z"
+    },
+    {
+      "id": "7830f414cb40",
+      "title": "BEAMSTART on Instagram: \"Startup acquisitions reached record dollar levels this year driven largely by demand for artificial …\"",
+      "summary": "The number of deals stayed roughly steady around 2500 acquisitions worldwide.\n\nFounders now see that only companies with proven AI technology or strong teams command premium prices.\n\nNon-AI startups m...",
+      "highlights": [
+        "The number of deals stayed roughly steady around 2500 acquisitions worldwide.",
+        "Founders now see that only companies with proven AI technology or strong teams command premium prices.",
+        "Non-AI startups may find fewer exit options unless they add unique value in other sectors."
+      ],
+      "url": "https://www.instagram.com/p/DhOXMVwjEQR",
+      "source": "instagram.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-21T20:42:52Z"
+    },
+    {
+      "id": "0dce1ae64ef5",
+      "title": "BEAMSTART on Facebook: \"Startup acquisitions reached record dollar levels this year driven largely by demand for artificial …\"",
+      "summary": "# BEAMSTART on Facebook: \"Startup acquisitions reached record dollar levels this year driven largely by demand for artificial …\"\n\nStartup acquisitions reached record dollar levels this year driven lar...",
+      "highlights": [
+        "# BEAMSTART on Facebook: \"Startup acquisitions reached record dollar levels this year driven largely by demand for artificial …\"",
+        "Startup acquisitions reached record dollar levels this year driven largely by demand for artificial intelligence assets.",
+        "Buyers spent over 320 billion dollars on venture-backed companies by mid-December according to available data."
+      ],
+      "url": "https://www.facebook.com/beamstart/posts/startup-acquisitions-reached-record-dollar-levels-this-year-driven-largely-by-de/1792675392861369",
+      "source": "facebook.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-21T20:42:42Z"
     }
   ],
   "today": [
+    {
+      "id": "f9dc90624b09",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "summary": "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities\nImage 3\n\nAnthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabili...",
+      "highlights": [
+        "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+        "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.",
+        "Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. [...]"
+      ],
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "thehackernews.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-22T17:42:41Z"
+    },
     {
       "id": "dcb3f1886f45",
       "title": "具身智能的下一个故事：RSI正在走出实验室- AI",
@@ -304,6 +351,21 @@
       "category": "行业话题",
       "importance": 2,
       "publishedAt": "2026-12-22T13:01:52Z"
+    },
+    {
+      "id": "97a51f993fdd",
+      "title": "AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計與先進封裝。 • M4 已完成百萬門級專用加速器的物理版圖設計，在兩種 FPGA 平台驗證，4,920 萬組測試結果與參考模型逐位元一致。 • 加速器原型已承擔 H3 影片模型的部分推理計算，MiniMax 稱初步實現 AI 輔助設計硬件、專用硬件反哺 AI 推理的閉環。 相片來源：MiniMax",
+      "summary": "Home New thread Search Messages Activity Profile Insights Log in More Thread 4.5K views unwirehk Mini Max 2h AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計...",
+      "highlights": [
+        "Home New thread Search Messages Activity Profile Insights Log in More Thread 4.5K views unwirehk Mini Max 2h AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計與先進封裝",
+        "• M4 已完成百萬門級專用加速器的物理版圖設計，在兩種 FPGA 平台驗證，4,920 萬組測試結果與參考模型逐位元一致",
+        "• 加速器原型已承擔 H3 影片模型的部分推理計算，MiniMax 稱初步實現 AI 輔助設計硬件、專用硬件反哺 AI 推理的閉環"
+      ],
+      "url": "https://www.threads.com/@unwirehk/post/DhPlvlDEbQB/ai-%E8%A8%AD%E8%A8%88%E6%99%B6%E7%89%87-%E5%86%8D%E5%8F%8D%E5%93%BA-ai-%E6%8E%A8%E7%90%86-minimax-%E4%BB%8A%E6%97%A5%E5%AE%A3%E5%B8%83%E8%88%87%E8%8F%AF%E5%A4%A7%E4%B9%9D%E5%A4%A9%E6%A6%82%E5%80%AB%E9%9B%BB%E5%AD%90%E9%B4%BB%E8%8A%AF%E5%BE%AE%E7%B4%8D%E8%8A%AF%E5%92%8C%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%8F%8A-eda-%E5%9C%8B%E5%89%B5%E4%B8%AD%E5%BF%83%E9%81%94%E6%88%90%E6%88%B0%E7%95%A5%E5%90%88%E4%BD%9C%E8%A6%86%E8%93%8B%E6%99%B6%E7%89%87%E8%A8%AD%E8%A8%88%E6%99%BA%E8%83%BD%E9%AB%94%E6%A8%A1%E6%93%AC%E5%8F%8A%E6%95%B8%E5%AD%97%E6%99%B6%E7%89%87",
+      "source": "threads.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-22T08:00:00Z"
     }
   ],
   "week": [
@@ -381,6 +443,21 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-21T15:14:00Z"
+    },
+    {
+      "id": "f9dc90624b09",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "summary": "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities\nImage 3\n\nAnthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabili...",
+      "highlights": [
+        "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+        "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.",
+        "Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. [...]"
+      ],
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "thehackernews.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-22T17:42:41Z"
     },
     {
       "id": "48765e033925",
@@ -509,39 +586,9 @@
       "category": "行业话题",
       "importance": 2,
       "publishedAt": "2026-12-22T03:00:00Z"
-    },
-    {
-      "id": "cdf7ecb774ba",
-      "title": "差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）",
-      "summary": "AI 光模組要光越強越好，QKD 要光越弱越好。 同樣用光通訊元件，差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4",
-      "highlights": [
-        "AI 光模組要光越強越好，QKD 要光越弱越好",
-        "同樣用光通訊元件，差別在接收端怎麼讀光",
-        "▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4"
-      ],
-      "url": "https://www.facebook.com/simpletechtrend/videos/ai-%E5%85%89%E6%A8%A1%E7%B5%84%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B7%E8%B6%8A%E5%A5%BDqkd-%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B1%E8%B6%8A%E5%A5%BD-%E5%90%8C%E6%A8%A3%E7%94%A8%E5%85%89%E9%80%9A%E8%A8%8A%E5%85%83%E4%BB%B6%E5%B7%AE%E5%88%A5%E5%9C%A8%E6%8E%A5%E6%94%B6%E7%AB%AF%E6%80%8E%E9%BA%BC%E8%AE%80%E5%85%89-%E5%96%AE%E5%85%89%E5%AD%90%E8%A8%88%E6%95%B8dv-qkd%E9%9D%A0%E5%96%AE%E5%85%89%E5%AD%90%E5%81%B5%E6%B8%AC%E5%99%A8snspd-%E6%95%88%E7%8E%87%E5%8F%AF%E8%B6%85%E9%81%8E-90%E8%A6%81%E5%86%B7%E5%88%B0%E7%B4%84-1/1899893117681225",
-      "source": "facebook.com",
-      "category": "行业话题",
-      "importance": 2,
-      "publishedAt": "2026-12-22T13:01:52Z"
     }
   ],
   "month": [
-    {
-      "id": "0e924855e84e",
-      "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
-      "summary": "# AI前沿日报系统：从信源治理到信号评分的工程实践\n## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”\n1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”。但绝不全文抓取——只监控cs.AI、cs.LG、cs.CL三个分类下，被引用数&gt;3且提交时间距今&lt;72小时的新论文。为什么是72小时？因为arXiv存在“冷启动延迟”，真正有影...",
-      "highlights": [
-        "# AI前沿日报系统：从信源治理到信号评分的工程实践",
-        "## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”",
-        "1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”"
-      ],
-      "url": "https://www.csdn.net/detail/weixin_29035405/298128",
-      "source": "csdn.net",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-20T07:00:00Z"
-    },
     {
       "id": "7383a4616b4a",
       "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
@@ -630,6 +677,21 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-21T15:14:00Z"
+    },
+    {
+      "id": "0e924855e84e",
+      "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
+      "summary": "# AI前沿日报系统：从信源治理到信号评分的工程实践\n## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”\n1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”。但绝不全文抓取——只监控cs.AI、cs.LG、cs.CL三个分类下，被引用数&gt;3且提交时间距今&lt;72小时的新论文。为什么是72小时？因为arXiv存在“冷启动延迟”，真正有影...",
+      "highlights": [
+        "# AI前沿日报系统：从信源治理到信号评分的工程实践",
+        "## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”",
+        "1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”"
+      ],
+      "url": "https://www.csdn.net/detail/weixin_29035405/298128",
+      "source": "csdn.net",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-20T07:00:00Z"
     },
     {
       "id": "2cf5ce62439a",
