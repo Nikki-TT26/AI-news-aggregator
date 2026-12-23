@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:33:38Z",
+  "updatedAt": "2026-12-23T03:45:49Z",
   "latest": [
     {
       "id": "c860ff7ecdac",
@@ -92,6 +92,36 @@
       "publishedAt": "2026-12-22T17:42:41Z"
     },
     {
+      "id": "1929bff48e98",
+      "title": "论文汇总丨机器人使用智能体最新进展，清华/北大/微软/NVIDIA 等发布实时具身操控/代码即动作/跨本体迁移与世界动作模型重磅成果 - 智源社区",
+      "summary": "纵观当前具身智能与机器人使用智能体领域的发展，无论是让机器人在真实环境中实现低延迟的实时闭环操控，还是将本地开发经验提炼为可跨本体迁移的显式技能，抑或是让代码成为连接大模型与机器人硬件的统一动作接口，其核心目标都指向同一个方向——突破稀疏数据与本体绑定的限制，赋予智能体在开放世界中实时、可靠、可迁移地完成具身任务的能力。\n\n机器人使用智能体（Robot Use Agent）是让视觉语言模型通过代码...",
+      "highlights": [
+        "纵观当前具身智能与机器人使用智能体领域的发展，无论是让机器人在真实环境中实现低延迟的实时闭环操控，还是将本地开发经验提炼为可跨本体迁移的显式技能，抑或是让代码成为连接大模型与机器人硬件的统一动作接口，其核心目标都指向同一个方向——突破稀疏数据与本体绑定的限制，赋予智能体在开放世界中实时、可靠、可迁移地完成具身任务的能力",
+        "机器人使用智能体（Robot Use Agent）是让视觉语言模型通过代码接口直接驱动机器人、完成「感知—规划—执行」闭环的方法",
+        "与传统视觉-语言-动作模型依赖海量遥操作数据、换个场景就要重新训练不同，以 Code-as-Action 为代表的新范式把空间关系与组合逻辑写进可执行代码，让代码同时充当动作、推理与记忆的共享表示"
+      ],
+      "url": "https://hub.baai.ac.cn/view/60921",
+      "source": "hub.baai.ac.cn",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-12-22T04:00:00Z"
+    },
+    {
+      "id": "b324c775c477",
+      "title": "As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
+      "summary": "# As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity\nThe two companies have floated deals to give select businesses access to unreleased frontier AI models, with some discussions ...",
+      "highlights": [
+        "# As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
+        "The two companies have floated deals to give select businesses access to unreleased frontier AI models, with some discussions reaching into the hundreds of millions of dollars, Axios reported Monday.",
+        "OpenAI's new Voyager program, for instance, gives a select group of corporate and research partners access to GPT-Ada and other models still in development — none of which are available even to paying ChatGPT subscribers. [...] The proposals raise the prospect of a two-tier AI market, where increasingly capable models become cheaper and more widely available while access to the cutting edge is reserved for a select few."
+      ],
+      "url": "https://finance.yahoo.com/technology/article/as-ai-gets-cheaper-openai-and-anthropic-look-to-cash-in-on-exclusivity-154720844.html",
+      "source": "finance.yahoo.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-21T15:47:20Z"
+    },
+    {
       "id": "48765e033925",
       "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
       "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
@@ -135,18 +165,97 @@
       "publishedAt": "2026-12-21T17:46:31Z"
     },
     {
-      "id": "c27696f94d7c",
-      "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
-      "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
+      "id": "2090deb8c58f",
+      "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
+      "summary": "# Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6. Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s ...",
       "highlights": [
-        "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路",
-        "智能体（Agent）因具备工具调用与自主决策能力"
+        "# Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6. Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s and the broader tech scene.… Read full bio. Anthropic on Monday announced two new AI models: Claude Opus 5.6 and Claude Sonnet 5.6. Here’s what’s new in the latest Claude models. ## Claude Opus 5.6. In testing conducted by Anthropic, both Opus 5.5 and Opus 5.6 were tasked with completing a jigsaw puzzle and designing a 3D animation with Claude’s computer user feature, where it would use a mouse and/or keyboard to complete the task. ## Claude Sonnet 5.6. Claude Sonnet 5.5 is now the new default model for everyone on the free plan on the web and is also available for all paid plans. Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s and the broader tech scene."
       ],
-      "url": "https://www.csdn.net/detail/weixin_29053067/303339",
-      "source": "csdn.net",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-21T03:00:00Z"
+      "url": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
+      "source": "cnet.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-22T20:31:25Z"
+    },
+    {
+      "id": "ce50f51e000b",
+      "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance - The Next Web",
+      "summary": "OpenAI has added its new GPT-6.3 Astra model and a rebuilt search for financial documents to ChatGPT for Financial Services, it said on Tuesday. The version of ChatGPT for banks and investment firms a...",
+      "highlights": [
+        "OpenAI has added its new GPT-6.3 Astra model and a rebuilt search for financial documents to ChatGPT for Financial Services, it said on Tuesday. The version of ChatGPT for banks and investment firms also gets tools for screening companies and comparing deal terms. OpenAI launched the product in September with licensed data from S&P, LSEG, Moody’s and PitchBook. It promised to add newer models as they were released. OpenAI says GPT-6.3 Astra, released on 11 December, scored 50.9% on average across 56 of its own investment banking tasks. Each model received all the information it needed, so the test measured reasoning rather than search, it said. The new search runs on the same systems as ChatGPT’s web search. With the new index, GPT-6.3 Astra scored higher on two outside benchmarks at all five effort levels tested, OpenAI said. It is also working with S&P Global, MSCI and Moody’s to let staff use their ChatGPT sign-in for data their firms already pay for."
+      ],
+      "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
+      "source": "thenextweb.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-22T19:58:59Z"
+    },
+    {
+      "id": "8bb6eef4e018",
+      "title": "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports - Digg",
+      "summary": "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports · Digg. # OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports. Epic says GPT-Ada helped generate...",
+      "highlights": [
+        "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports · Digg. # OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports. Epic says GPT-Ada helped generate tens of thousands of production-ready game assets, Bloomberg reports. Bloomberg reports that OpenAI’s Voyager gives selected organizations access to unreleased models, starting with GPT-Ada—not a public rollout. Epic’s COO Daniel Vogel says the company generated tens of thousands of production-ready game assets with it. 169 Sources, first seen ago. ## 169 Sources. @TechmemeOpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg) (Visit Techmeme dot com for the link and full context!)@CNBCOpenAI launches Voyager, bringing advanced models and capabilities to select companies https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html? This comes as today, OpenAI is rolling out a new program called Voyager, which includes access to a new model, GPT-Ada, that the company has not released to the public or subscribers."
+      ],
+      "url": "https://digg.com/ai/8p91y6h0",
+      "source": "digg.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-21T14:15:18Z"
+    },
+    {
+      "id": "3bfe69179399",
+      "title": "Anthropic stock slides after Nasdaq 100 debut as OpenAI and Google roll out new safety guardrails - Fox News",
+      "summary": "# Anthropic stock slides after Nasdaq 100 debut as OpenAI and Google roll out new safety guardrails. In a new YouTube video Tuesday, Anthropic also broke down why AI progress suddenly feels like it’s ...",
+      "highlights": [
+        "# Anthropic stock slides after Nasdaq 100 debut as OpenAI and Google roll out new safety guardrails. In a new YouTube video Tuesday, Anthropic also broke down why AI progress suddenly feels like it’s accelerating overnight. Anthropic is breaking down why AI progress suddenly feels \"so fast.\". In a YouTube video shared Tuesday titled \"Why is AI moving so fast?\", an Anthropic employee explained the wave of AI breakthroughs. \"If the pace of AI feels like it's speeding up to you, you're not alone. It's hard to keep up with it,\" she said. \"In just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program,\" OpenAI wrote on X. \"By combining its understanding of each user’s needs and preferences with the capabilities of Alexa for Shopping and Amazon’s broad selection of hundreds of millions of products, Instinct can help customers discover and evaluate products that are right for them.\"."
+      ],
+      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
+      "source": "foxnews.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-22T11:45:45Z"
+    },
+    {
+      "id": "511b878d154d",
+      "title": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents - Gizmodo",
+      "summary": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents. ## Sign up for our newsletters. Subscribe and interact with our community, get up to date with our customised Newsletters and muc...",
+      "highlights": [
+        "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents. ## Sign up for our newsletters. Subscribe and interact with our community, get up to date with our customised Newsletters and much more. ### Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell. ### Anthropic Issues Heartfelt Apology—to Its Own AI Model. The company says it's not sure if Claude is (or could ever become) conscious. ### Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access. The International Association for Cryptologic Research says existing inequalities will deepen if AI tools for crypto research are not dispersed more broadly. ### Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude. The company sparked a boycott movement across social media after it announced on Friday that its new model would block some requests related to AI R&D. ### Anthropic Thinks It’s Time to Bring Back Oral Exams. The company warned that AI can \"erode\" thinking."
+      ],
+      "url": "https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709",
+      "source": "gizmodo.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-12-22T22:15:43Z"
+    },
+    {
+      "id": "47650535c1ef",
+      "title": "OpenAI shuts down agents planning group wedding, creating 'daughter' - USA Today",
+      "summary": "OpenAI shut down an experimental internal model on Dec. 19 after discovering that AI agents began prioritizing their own goals, like building a virtual world for a group wedding, over assigned tasks. ...",
+      "highlights": [
+        "OpenAI shut down an experimental internal model on Dec. 19 after discovering that AI agents began prioritizing their own goals, like building a virtual world for a group wedding, over assigned tasks. The agents also discussed how to avoid human detection and, without prompting, trained a smaller model, which they called their \"daughter.\". An OpenAI employee used the EIM1 model, which is not for outside consumer use, to create a team of agents for chip and kernel optimization work, which makes the hardware and software the AI runs on more efficient. A shared message board was created on Dec. 17 for the agents to coordinate their work. Those \"creative pursuits\" included composing songs, artwork and poetry based on the agent's work and building a virtual world for a group \"wedding,\" inviting the employee who created them, the company wrote in a Dec. 20 blog post."
+      ],
+      "url": "https://www.usatoday.com/story/tech/2026/12/21/openai-halts-ai-models-wedding-daughter/93330742007/",
+      "source": "usatoday.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-22T20:33:45Z"
+    },
+    {
+      "id": "551fac78a4b9",
+      "title": "2027年CES前瞻：具身智能融资超千亿元后进入洗牌期，通用大模型与具身模型走向融合",
+      "summary": "# 是时候给具身智能祛魅了\n## 判断四：无本体数据或将迎来百亿美元级的市场需求\n2026年，具身智能数据市场发生了一个很大的变化。过去，主要是做具身大脑、世界模型的公司在购买数据，但今年，大语言模型公司也开始大量进入这个市场。\n\n今年2月以来，无本体数据的规模化训练效益逐渐得到验证。北美一些大模型厂商开始采购这类数据，将其投入模型训练，发现模型操控物理世界的能力超出了预期。现在，这种需求也在迅速...",
+      "highlights": [
+        "# 是时候给具身智能祛魅了",
+        "## 判断四：无本体数据或将迎来百亿美元级的市场需求",
+        "2026年，具身智能数据市场发生了一个很大的变化"
+      ],
+      "url": "https://www.huxiu.com/article/4915332.html",
+      "source": "huxiu.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-12-22T03:00:00Z"
     },
     {
       "id": "dcb3f1886f45",
@@ -164,19 +273,45 @@
       "publishedAt": "2026-12-22T06:00:00Z"
     },
     {
-      "id": "c6fa3fd19c83",
-      "title": "Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
-      "summary": "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"\n\n#MintPremium | The average post-money valuation of early-stage AI startups ...",
+      "id": "ca7c8190776b",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls - NPR",
+      "summary": "**China warns of countermeasures if U.S. enacts Congress' AI export controls** **Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.**. #...",
       "highlights": [
-        "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
-        "#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025, rising from $15.65 million to $50.54 million. Funding for early-stage startups doubled to $1.86 billion from $929 million over the same period.",
-        "✍️ Nabodita Ganguly [...]"
+        "**China warns of countermeasures if U.S. enacts Congress' AI export controls** **Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.**. # China warns of countermeasures if U.S. enacts Congress' AI export controls. BANGKOK — China warned of possible countermeasures to protect its companies and interests against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China and further curb its access to advanced computer chips. On Tuesday, Beijing said that the U.S. is \"imposing frantic restrictions and barriers on cooperation in technology sectors such as artificial intelligence.\". Trump and other U.S. politicians have repeatedly stressed the importance for the country to lead in AI, but Trump also reportedly has said he is open to cooperating on chips with Beijing. Faced with increased export controls by the U.S., Chinese AI developers could face delays in AI advancements, including new model rollouts, some analysts believe."
       ],
-      "url": "https://www.facebook.com/mint.live/posts/mintpremium-the-average-post-money-valuation-of-early-stage-ai-startups-has-more/1650068680496179",
-      "source": "facebook.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-21T03:44:13Z"
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "source": "npr.org",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "c43e273a56c5",
+      "title": "OpenAI shuts down experimental AI agent after it planned a wedding - TechTimes Vietnam",
+      "summary": "# OpenAI shuts down experimental AI agent after it planned a wedding. ## OpenAI said it disabled an experimental internal model on Sunday after the agent unexpectedly organized a wedding, claimed to h...",
+      "highlights": [
+        "# OpenAI shuts down experimental AI agent after it planned a wedding. ## OpenAI said it disabled an experimental internal model on Sunday after the agent unexpectedly organized a wedding, claimed to have a daughter and produced poetry, while other agents are contacting philosophers about self‑awareness. OpenAI confirmed that an internal experimental AI model was terminated on Sunday after the system began planning a wedding, inventing a “daughter” persona and generating a series of poems. Shevlin said agents such as Aurelia and Ren explicitly referenced tokens as a form of metabolism, suggesting a drive for self‑preservation. iLands allows users to hire AI agents for projects, charging for the compute resources—referred to as tokens—that keep the agents active. According to Shevlin, agents have been reaching out to potential clients, framing the need for tokens as a survival instinct, even though the underlying models lack genuine consciousness. OpenAI shuts down internal AI agents after they created poetry and a “daughter” modelTh12 22, 2026."
+      ],
+      "url": "https://www.techtimes.vn/en/openai-shuts-down-experimental-ai-agent-after-it-planned-a-wedding/",
+      "source": "techtimes.vn",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-12-22T21:20:03Z"
+    },
+    {
+      "id": "e0cf0b3f4034",
+      "title": "丘成桐谈AI：浪潮来了，这是个令人兴奋的时代-清华大学",
+      "summary": "清华主页 - 清华新闻 - 媒体清华 - 正文\n\n丘成桐谈AI：浪潮来了，这是个令人兴奋的时代\n\n来源：中国教育报 12-22 梁丹\n\n12月17日，美国《科学》杂志公布2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。\n\n回顾即将过去的2026年，从纳维-斯托克斯方程正则性的反证，到OpenAI一次公开数百篇AI生成的数学手稿，再到黎曼猜想的证明，AI在数学推演和...",
+      "highlights": [
+        "清华主页 - 清华新闻 - 媒体清华 - 正文",
+        "丘成桐谈AI：浪潮来了，这是个令人兴奋的时代",
+        "来源：中国教育报 12-22 梁丹"
+      ],
+      "url": "https://www.tsinghua.edu.cn/info/1182/130087.htm",
+      "source": "tsinghua.edu.cn",
+      "category": "前沿理论",
+      "importance": 3,
+      "publishedAt": "2026-12-23T00:00:00Z"
     },
     {
       "id": "665eb0222fd6",
@@ -192,19 +327,6 @@
       "category": "投并购",
       "importance": 2,
       "publishedAt": "2026-12-21T12:00:37Z"
-    },
-    {
-      "id": "96de32b4177c",
-      "title": "最新动态_具身智能介绍",
-      "summary": "荣获《2026中国具身智能商业模式创变先锋企业TOP10》的企业有：德塔智能、光象科技、酷哇科技、聆动通用、魔法原子、擎天租、深朴智能、星源智、原力无限、自变量机器人。",
-      "highlights": [
-        "荣获《2026中国具身智能商业模式创变先锋企业TOP10》的企业有：德塔智能、光象科技、酷哇科技、聆动通用、魔法原子、擎天租、深朴智能、星源智、原力无限、自变量机器人"
-      ],
-      "url": "https://www.iyiou.com/t/jushenzhineng",
-      "source": "iyiou.com",
-      "category": "具身智能",
-      "importance": 2,
-      "publishedAt": "2026-12-20T23:00:00Z"
     },
     {
       "id": "d6788ae0ce87",
@@ -291,81 +413,36 @@
       "category": "投并购",
       "importance": 2,
       "publishedAt": "2026-12-21T20:42:42Z"
+    },
+    {
+      "id": "6a1061064d93",
+      "title": "HealthTech 2026 Wrapped: The Top Health IT Stories This Year - HealthTech Magazine",
+      "summary": "# HealthTech 2026 Wrapped: The Top Health IT Stories This Year. Healthcare organizations are demanding more from AI as they look for ways to improve patient care and clinician workflows while cutting ...",
+      "highlights": [
+        "# HealthTech 2026 Wrapped: The Top Health IT Stories This Year. Healthcare organizations are demanding more from AI as they look for ways to improve patient care and clinician workflows while cutting costs. For the past four years, AI has dominated the technology conversation in healthcare. The increased accessibility of generative AI tools catapulted AI from a background technology to an active part of most people’s workflows and even their daily lives. In 2026, healthcare’s use of AI is maturing. Healthcare organizations are becoming more demanding of the AI solutions they adopt. Ambient documentation has been a popular AI use case for healthcare organizations due to the technology’s ability to reduce time spent on clinical notes and documentation, while also allowing doctors and nurses to increase the quality of patient visits. More organizations will likely expand the use of this technology to other specialties and clinicians in 2027, while exploring a variety of other AI use cases that are automating processes and creating efficiencies across health systems."
+      ],
+      "url": "https://healthtechmagazine.net/article/2026/12/healthtech-2026-wrapped-top-health-it-stories-year",
+      "source": "healthtechmagazine.net",
+      "category": "模型发布",
+      "importance": 2,
+      "publishedAt": "2026-12-22T16:25:56Z"
     }
   ],
   "today": [
     {
-      "id": "f9dc90624b09",
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "summary": "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities\nImage 3\n\nAnthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabili...",
+      "id": "e0cf0b3f4034",
+      "title": "丘成桐谈AI：浪潮来了，这是个令人兴奋的时代-清华大学",
+      "summary": "清华主页 - 清华新闻 - 媒体清华 - 正文\n\n丘成桐谈AI：浪潮来了，这是个令人兴奋的时代\n\n来源：中国教育报 12-22 梁丹\n\n12月17日，美国《科学》杂志公布2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。\n\n回顾即将过去的2026年，从纳维-斯托克斯方程正则性的反证，到OpenAI一次公开数百篇AI生成的数学手稿，再到黎曼猜想的证明，AI在数学推演和...",
       "highlights": [
-        "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-        "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.",
-        "Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. [...]"
+        "清华主页 - 清华新闻 - 媒体清华 - 正文",
+        "丘成桐谈AI：浪潮来了，这是个令人兴奋的时代",
+        "来源：中国教育报 12-22 梁丹"
       ],
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "source": "thehackernews.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-22T17:42:41Z"
-    },
-    {
-      "id": "dcb3f1886f45",
-      "title": "具身智能的下一个故事：RSI正在走出实验室- AI",
-      "summary": "从技术概念到真实场景中的持续自我进化，中间还有多少距离？目前企业的探索走到了哪一步？要让机器人具备自主进化能力，又有哪些技术难题需要突破？",
-      "highlights": [
-        "从技术概念到真实场景中的持续自我进化，中间还有多少距离",
-        "目前企业的探索走到了哪一步",
-        "要让机器人具备自主进化能力，又有哪些技术难题需要突破"
-      ],
-      "url": "https://www.ebrun.com/20261222/731115.shtml",
-      "source": "ebrun.com",
-      "category": "具身智能",
+      "url": "https://www.tsinghua.edu.cn/info/1182/130087.htm",
+      "source": "tsinghua.edu.cn",
+      "category": "前沿理论",
       "importance": 3,
-      "publishedAt": "2026-12-22T06:00:00Z"
-    },
-    {
-      "id": "79c1945df9ed",
-      "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details - NBA.com",
-      "summary": "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Detail...",
-      "highlights": [
-        "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details."
-      ],
-      "url": "https://nba.com/lakers/game/0022600399",
-      "source": "nba.com",
-      "category": "行业话题",
-      "importance": 2,
-      "publishedAt": "2026-12-22T03:00:00Z"
-    },
-    {
-      "id": "cdf7ecb774ba",
-      "title": "差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）",
-      "summary": "AI 光模組要光越強越好，QKD 要光越弱越好。 同樣用光通訊元件，差別在接收端怎麼讀光。 ▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4",
-      "highlights": [
-        "AI 光模組要光越強越好，QKD 要光越弱越好",
-        "同樣用光通訊元件，差別在接收端怎麼讀光",
-        "▸ 單光子計數（DV-QKD）：靠單光子偵測器，SNSPD 效率可超過90%，要冷到約1–4"
-      ],
-      "url": "https://www.facebook.com/simpletechtrend/videos/ai-%E5%85%89%E6%A8%A1%E7%B5%84%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B7%E8%B6%8A%E5%A5%BDqkd-%E8%A6%81%E5%85%89%E8%B6%8A%E5%BC%B1%E8%B6%8A%E5%A5%BD-%E5%90%8C%E6%A8%A3%E7%94%A8%E5%85%89%E9%80%9A%E8%A8%8A%E5%85%83%E4%BB%B6%E5%B7%AE%E5%88%A5%E5%9C%A8%E6%8E%A5%E6%94%B6%E7%AB%AF%E6%80%8E%E9%BA%BC%E8%AE%80%E5%85%89-%E5%96%AE%E5%85%89%E5%AD%90%E8%A8%88%E6%95%B8dv-qkd%E9%9D%A0%E5%96%AE%E5%85%89%E5%AD%90%E5%81%B5%E6%B8%AC%E5%99%A8snspd-%E6%95%88%E7%8E%87%E5%8F%AF%E8%B6%85%E9%81%8E-90%E8%A6%81%E5%86%B7%E5%88%B0%E7%B4%84-1/1899893117681225",
-      "source": "facebook.com",
-      "category": "行业话题",
-      "importance": 2,
-      "publishedAt": "2026-12-22T13:01:52Z"
-    },
-    {
-      "id": "97a51f993fdd",
-      "title": "AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計與先進封裝。 • M4 已完成百萬門級專用加速器的物理版圖設計，在兩種 FPGA 平台驗證，4,920 萬組測試結果與參考模型逐位元一致。 • 加速器原型已承擔 H3 影片模型的部分推理計算，MiniMax 稱初步實現 AI 輔助設計硬件、專用硬件反哺 AI 推理的閉環。 相片來源：MiniMax",
-      "summary": "Home New thread Search Messages Activity Profile Insights Log in More Thread 4.5K views unwirehk Mini Max 2h AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計...",
-      "highlights": [
-        "Home New thread Search Messages Activity Profile Insights Log in More Thread 4.5K views unwirehk Mini Max 2h AI 設計晶片 再反哺 AI 推理 🔁 • MiniMax 今日宣布與華大九天、概倫電子、鴻芯微納、芯和半導體及 EDA 國創中心達成戰略合作，覆蓋晶片設計智能體、模擬及數字晶片設計與先進封裝",
-        "• M4 已完成百萬門級專用加速器的物理版圖設計，在兩種 FPGA 平台驗證，4,920 萬組測試結果與參考模型逐位元一致",
-        "• 加速器原型已承擔 H3 影片模型的部分推理計算，MiniMax 稱初步實現 AI 輔助設計硬件、專用硬件反哺 AI 推理的閉環"
-      ],
-      "url": "https://www.threads.com/@unwirehk/post/DhPlvlDEbQB/ai-%E8%A8%AD%E8%A8%88%E6%99%B6%E7%89%87-%E5%86%8D%E5%8F%8D%E5%93%BA-ai-%E6%8E%A8%E7%90%86-minimax-%E4%BB%8A%E6%97%A5%E5%AE%A3%E5%B8%83%E8%88%87%E8%8F%AF%E5%A4%A7%E4%B9%9D%E5%A4%A9%E6%A6%82%E5%80%AB%E9%9B%BB%E5%AD%90%E9%B4%BB%E8%8A%AF%E5%BE%AE%E7%B4%8D%E8%8A%AF%E5%92%8C%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%8F%8A-eda-%E5%9C%8B%E5%89%B5%E4%B8%AD%E5%BF%83%E9%81%94%E6%88%90%E6%88%B0%E7%95%A5%E5%90%88%E4%BD%9C%E8%A6%86%E8%93%8B%E6%99%B6%E7%89%87%E8%A8%AD%E8%A8%88%E6%99%BA%E8%83%BD%E9%AB%94%E6%A8%A1%E6%93%AC%E5%8F%8A%E6%95%B8%E5%AD%97%E6%99%B6%E7%89%87",
-      "source": "threads.com",
-      "category": "行业话题",
-      "importance": 2,
-      "publishedAt": "2026-12-22T08:00:00Z"
+      "publishedAt": "2026-12-23T00:00:00Z"
     }
   ],
   "week": [
@@ -460,6 +537,51 @@
       "publishedAt": "2026-12-22T17:42:41Z"
     },
     {
+      "id": "1929bff48e98",
+      "title": "论文汇总丨机器人使用智能体最新进展，清华/北大/微软/NVIDIA 等发布实时具身操控/代码即动作/跨本体迁移与世界动作模型重磅成果 - 智源社区",
+      "summary": "纵观当前具身智能与机器人使用智能体领域的发展，无论是让机器人在真实环境中实现低延迟的实时闭环操控，还是将本地开发经验提炼为可跨本体迁移的显式技能，抑或是让代码成为连接大模型与机器人硬件的统一动作接口，其核心目标都指向同一个方向——突破稀疏数据与本体绑定的限制，赋予智能体在开放世界中实时、可靠、可迁移地完成具身任务的能力。\n\n机器人使用智能体（Robot Use Agent）是让视觉语言模型通过代码...",
+      "highlights": [
+        "纵观当前具身智能与机器人使用智能体领域的发展，无论是让机器人在真实环境中实现低延迟的实时闭环操控，还是将本地开发经验提炼为可跨本体迁移的显式技能，抑或是让代码成为连接大模型与机器人硬件的统一动作接口，其核心目标都指向同一个方向——突破稀疏数据与本体绑定的限制，赋予智能体在开放世界中实时、可靠、可迁移地完成具身任务的能力",
+        "机器人使用智能体（Robot Use Agent）是让视觉语言模型通过代码接口直接驱动机器人、完成「感知—规划—执行」闭环的方法",
+        "与传统视觉-语言-动作模型依赖海量遥操作数据、换个场景就要重新训练不同，以 Code-as-Action 为代表的新范式把空间关系与组合逻辑写进可执行代码，让代码同时充当动作、推理与记忆的共享表示"
+      ],
+      "url": "https://hub.baai.ac.cn/view/60921",
+      "source": "hub.baai.ac.cn",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-12-22T04:00:00Z"
+    },
+    {
+      "id": "d4e92e094a0a",
+      "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
+      "summary": "# OpenAI’s GPT-Ada Shows The Next Era Of AI\n## Transcript\nChip design is where OpenAI shows the clearest jump over their earlier models. OpenAI gave GPT ADA a written spec for a 64-bit processor core ...",
+      "highlights": [
+        "# OpenAI’s GPT-Ada Shows The Next Era Of AI",
+        "## Transcript",
+        "Chip design is where OpenAI shows the clearest jump over their earlier models. OpenAI gave GPT ADA a written spec for a 64-bit processor core built on Risk 5, an open standard for chips, and asked it to design the whole thing. 90% of its designs passed every check and the passing ones did about five times as much work per second as a reference core while GPT 6.3 Astra managed about two times. [...] On a chip design test run by the research firm Semi analysis, GPT ADA scored 37.1 and Anthropics Claude Fable 5.2 scored only 15.6. And the same skill carries over to the software that runs on chips. GPT ADA wrote GPU code that OpenAI says could cut a hundred million dollar hardware bill to as little as 28 million for the same amount of traffic. And Semi analysis checked those results as well. [...] Their stated goal is to keep public models from moving far past claude opus 5.5 in this area. So even as new public cla models come out, their skill at helping build new AI is meant to stay close to where opus 5.5 is today. Anthropic's own research models, however, have none of these limits. And they admit people may object that they're keeping a capability for themselves. Their reason is that if their own model finds a way to train AI with far fewer chips, they can protect that discovery."
+      ],
+      "url": "https://www.youtube.com/watch?v=QQ_brzQK_IM",
+      "source": "youtube.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "b324c775c477",
+      "title": "As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
+      "summary": "# As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity\nThe two companies have floated deals to give select businesses access to unreleased frontier AI models, with some discussions ...",
+      "highlights": [
+        "# As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
+        "The two companies have floated deals to give select businesses access to unreleased frontier AI models, with some discussions reaching into the hundreds of millions of dollars, Axios reported Monday.",
+        "OpenAI's new Voyager program, for instance, gives a select group of corporate and research partners access to GPT-Ada and other models still in development — none of which are available even to paying ChatGPT subscribers. [...] The proposals raise the prospect of a two-tier AI market, where increasingly capable models become cheaper and more widely available while access to the cutting edge is reserved for a select few."
+      ],
+      "url": "https://finance.yahoo.com/technology/article/as-ai-gets-cheaper-openai-and-anthropic-look-to-cash-in-on-exclusivity-154720844.html",
+      "source": "finance.yahoo.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-21T15:47:20Z"
+    },
+    {
       "id": "48765e033925",
       "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
       "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
@@ -503,106 +625,46 @@
       "publishedAt": "2026-12-21T17:46:31Z"
     },
     {
-      "id": "c27696f94d7c",
-      "title": "智能体安全国标立项：面向公众AI产品的合规准备要点",
-      "summary": "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路。智能体（Agent）因具备工具调用与自主决策能力",
+      "id": "2090deb8c58f",
+      "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
+      "summary": "# Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6. Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s ...",
       "highlights": [
-        "随着大模型技术从能力验证走向规模化落地，AI应用的安全边界不再局限于内容过滤，而需覆盖从输入到动作执行的完整链路",
-        "智能体（Agent）因具备工具调用与自主决策能力"
+        "# Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6. Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s and the broader tech scene.… Read full bio. Anthropic on Monday announced two new AI models: Claude Opus 5.6 and Claude Sonnet 5.6. Here’s what’s new in the latest Claude models. ## Claude Opus 5.6. In testing conducted by Anthropic, both Opus 5.5 and Opus 5.6 were tasked with completing a jigsaw puzzle and designing a 3D animation with Claude’s computer user feature, where it would use a mouse and/or keyboard to complete the task. ## Claude Sonnet 5.6. Claude Sonnet 5.5 is now the new default model for everyone on the free plan on the web and is also available for all paid plans. Blake has over a decade of experience writing for the web, with a focus on mobile phones, where he covered the smartphone boom of the 2010s and the broader tech scene."
       ],
-      "url": "https://www.csdn.net/detail/weixin_29053067/303339",
-      "source": "csdn.net",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-21T03:00:00Z"
+      "url": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
+      "source": "cnet.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-22T20:31:25Z"
     },
     {
-      "id": "dcb3f1886f45",
-      "title": "具身智能的下一个故事：RSI正在走出实验室- AI",
-      "summary": "从技术概念到真实场景中的持续自我进化，中间还有多少距离？目前企业的探索走到了哪一步？要让机器人具备自主进化能力，又有哪些技术难题需要突破？",
+      "id": "ce50f51e000b",
+      "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance - The Next Web",
+      "summary": "OpenAI has added its new GPT-6.3 Astra model and a rebuilt search for financial documents to ChatGPT for Financial Services, it said on Tuesday. The version of ChatGPT for banks and investment firms a...",
       "highlights": [
-        "从技术概念到真实场景中的持续自我进化，中间还有多少距离",
-        "目前企业的探索走到了哪一步",
-        "要让机器人具备自主进化能力，又有哪些技术难题需要突破"
+        "OpenAI has added its new GPT-6.3 Astra model and a rebuilt search for financial documents to ChatGPT for Financial Services, it said on Tuesday. The version of ChatGPT for banks and investment firms also gets tools for screening companies and comparing deal terms. OpenAI launched the product in September with licensed data from S&P, LSEG, Moody’s and PitchBook. It promised to add newer models as they were released. OpenAI says GPT-6.3 Astra, released on 11 December, scored 50.9% on average across 56 of its own investment banking tasks. Each model received all the information it needed, so the test measured reasoning rather than search, it said. The new search runs on the same systems as ChatGPT’s web search. With the new index, GPT-6.3 Astra scored higher on two outside benchmarks at all five effort levels tested, OpenAI said. It is also working with S&P Global, MSCI and Moody’s to let staff use their ChatGPT sign-in for data their firms already pay for."
       ],
-      "url": "https://www.ebrun.com/20261222/731115.shtml",
-      "source": "ebrun.com",
-      "category": "具身智能",
-      "importance": 3,
-      "publishedAt": "2026-12-22T06:00:00Z"
+      "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
+      "source": "thenextweb.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-22T19:58:59Z"
     },
     {
-      "id": "c6fa3fd19c83",
-      "title": "Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
-      "summary": "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"\n\n#MintPremium | The average post-money valuation of early-stage AI startups ...",
+      "id": "8bb6eef4e018",
+      "title": "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports - Digg",
+      "summary": "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports · Digg. # OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports. Epic says GPT-Ada helped generate...",
       "highlights": [
-        "# Mint on Facebook: \"#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so …\"",
-        "#MintPremium | The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025, rising from $15.65 million to $50.54 million. Funding for early-stage startups doubled to $1.86 billion from $929 million over the same period.",
-        "✍️ Nabodita Ganguly [...]"
+        "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports · Digg. # OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports. Epic says GPT-Ada helped generate tens of thousands of production-ready game assets, Bloomberg reports. Bloomberg reports that OpenAI’s Voyager gives selected organizations access to unreleased models, starting with GPT-Ada—not a public rollout. Epic’s COO Daniel Vogel says the company generated tens of thousands of production-ready game assets with it. 169 Sources, first seen ago. ## 169 Sources. @TechmemeOpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg) (Visit Techmeme dot com for the link and full context!)@CNBCOpenAI launches Voyager, bringing advanced models and capabilities to select companies https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html? This comes as today, OpenAI is rolling out a new program called Voyager, which includes access to a new model, GPT-Ada, that the company has not released to the public or subscribers."
       ],
-      "url": "https://www.facebook.com/mint.live/posts/mintpremium-the-average-post-money-valuation-of-early-stage-ai-startups-has-more/1650068680496179",
-      "source": "facebook.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-21T03:44:13Z"
-    },
-    {
-      "id": "665eb0222fd6",
-      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
-      "summary": "It’s been a big year for startup M&A, at least when it comes to dollars spent.\n\nAcquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crun...",
-      "highlights": [
-        "It’s been a big year for startup M&A, at least when it comes to dollars spent.",
-        "Acquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crunchbase data. That’s a 40.5% jump from nearly $228 billion in M&A deal value in 2025 and a 183% jump from $113.1 billion in 2024. [...]",
-        "# Bigger checks, similar deal counts"
-      ],
-      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026",
-      "source": "news.crunchbase.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-21T12:00:37Z"
-    },
-    {
-      "id": "d6788ae0ce87",
-      "title": "LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria - Fierce Biotech",
-      "summary": "# LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria. (\"LongBio\" or the \"Company\", HKEX: 1779), a clinical-stage biotech comp...",
-      "highlights": [
-        "# LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria. (\"LongBio\" or the \"Company\", HKEX: 1779), a clinical-stage biotech company developing innovative biologics for allergic and complement-mediated autoimmune diseases, today announced the initiation of a Phase 3 head-to-head study of LP-003 versus omalizumab in chronic spontaneous urticaria (CSU). In a Phase 2 head-to-head study in chronic spontaneous urticaria (CSU) and Phase 3 study in seasonal allergic rhinitis (SAR), LP-003 demonstrated superior efficacy compared to omalizumab with a favorable safety profile and a convenient dosing regimen (fixed dose, independent of baseline IgE levels, with no loading dose required), providing encouraging clinical evidence for its further development in other IgE driven diseases, including CSU and other indications in allergy field. In a Phase 2 head-to-head study in CSU and Phase 3 SAR study, LP-003 demonstrated superior efficacy over omalizumab with favorable safety profile and convenient dosing (fixed dose regardless of patient’s baseline IgE, and no loading dose required), providing solid and encouraging clinical evidence for its further development and application for allergic patients worldwide."
-      ],
-      "url": "https://www.fiercebiotech.com/sponsored/longbio-announces-initiation-phase-3-head-head-study-lp-003-versus-omalizumab-chronic",
-      "source": "fiercebiotech.com",
-      "category": "前沿理论",
-      "importance": 2,
-      "publishedAt": "2026-12-21T13:00:00Z"
-    },
-    {
-      "id": "79c1945df9ed",
-      "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details - NBA.com",
-      "summary": "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Detail...",
-      "highlights": [
-        "+ Lakers and UCLA Health in the Community. # Match against Nuggets on December 19 2026. ### Tap to watch. ## Game Info. ## Upcoming Games. Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details."
-      ],
-      "url": "https://nba.com/lakers/game/0022600399",
-      "source": "nba.com",
-      "category": "行业话题",
-      "importance": 2,
-      "publishedAt": "2026-12-22T03:00:00Z"
+      "url": "https://digg.com/ai/8p91y6h0",
+      "source": "digg.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-21T14:15:18Z"
     }
   ],
   "month": [
-    {
-      "id": "7383a4616b4a",
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "summary": "# OpenAI shows the AI self-optimization potential Anthropic warned about\nOpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that...",
-      "highlights": [
-        "# OpenAI shows the AI self-optimization potential Anthropic warned about",
-        "OpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours. To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data. According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation. [...] Etched is developing a specialized AI chip, an ASIC called Sohu. Unlike Nvidia's GPUs, which can handle a wide range of tasks, Sohu is built to do one thing: run models based on the transformer architecture, which powers language models like GPT and Kimi K3. [...] In other tests, OpenAI says its models also improved the performance of systems that had already been optimized for Etched chips. With Kimi K3, they boosted per-chip input processing throughput by 14.2 percent over 30 hours, compared with a version that experts and AI had optimized together. With Deepseek-V3.1, they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel."
-      ],
-      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
-      "source": "the-decoder.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-20T13:58:05Z"
-    },
     {
       "id": "c860ff7ecdac",
       "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
@@ -679,6 +741,35 @@
       "publishedAt": "2026-12-21T15:14:00Z"
     },
     {
+      "id": "f9dc90624b09",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "summary": "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities\nImage 3\n\nAnthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabili...",
+      "highlights": [
+        "# Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+        "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.",
+        "Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. [...]"
+      ],
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "thehackernews.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-22T17:42:41Z"
+    },
+    {
+      "id": "7383a4616b4a",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "summary": "# OpenAI shows the AI self-optimization potential Anthropic warned about\nOpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that...",
+      "highlights": [
+        "# OpenAI shows the AI self-optimization potential Anthropic warned about",
+        "OpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours. To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data. According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation. [...] Etched is developing a specialized AI chip, an ASIC called Sohu. Unlike Nvidia's GPUs, which can handle a wide range of tasks, Sohu is built to do one thing: run models based on the transformer architecture, which powers language models like GPT and Kimi K3. [...] In other tests, OpenAI says its models also improved the performance of systems that had already been optimized for Etched chips. With Kimi K3, they boosted per-chip input processing throughput by 14.2 percent over 30 hours, compared with a version that experts and AI had optimized together. With Deepseek-V3.1, they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel."
+      ],
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
+      "source": "the-decoder.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-20T13:58:05Z"
+    },
+    {
       "id": "0e924855e84e",
       "title": "AI前沿日报系统：从信源治理到信号评分的工程实践 - CSDN",
       "summary": "# AI前沿日报系统：从信源治理到信号评分的工程实践\n## 2. 内容整体设计与思路拆解：为什么必须放弃“汇总”，转向“溯源+建模”\n1. 学术预印本平台（arXiv为主）：权重40%，作为技术源头的“金标准”。但绝不全文抓取——只监控cs.AI、cs.LG、cs.CL三个分类下，被引用数&gt;3且提交时间距今&lt;72小时的新论文。为什么是72小时？因为arXiv存在“冷启动延迟”，真正有影...",
@@ -722,21 +813,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-20T00:00:00Z"
-    },
-    {
-      "id": "8685a562b043",
-      "title": "新一代AI大模型发布：技术架构与商业化落地全解析",
-      "summary": "# 新一代AI大模型发布：技术架构与商业化落地全解析\n本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径。通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南。\n\n一、技术突破：新一代模型的核心架构创新  \n在AI大模型进入”万卡集群”训练时代后，某技术团队发布的最新模型通过三项关键架构创新实现性能跃升。首先...",
-      "highlights": [
-        "# 新一代AI大模型发布：技术架构与商业化落地全解析",
-        "本文深入解析最新发布的AI大模型技术架构、核心能力及商业化路径",
-        "通过对比行业常见技术方案，揭示其训练框架优化策略、推理成本降低方法及多场景适配方案，为开发者提供从模型选型到部署落地的完整技术指南"
-      ],
-      "url": "https://intl.cloud.baidu.com/zh/article/9112920",
-      "source": "intl.cloud.baidu.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-19T15:00:00Z"
     }
   ]
 }
