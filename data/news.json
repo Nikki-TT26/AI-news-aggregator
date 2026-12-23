@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:46:37Z",
+  "updatedAt": "2026-12-23T22:20:36Z",
   "latest": [
     {
       "id": "1b4845e24fa3",
@@ -15,21 +15,6 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-21T23:52:03Z"
-    },
-    {
-      "id": "efa549464a9f",
-      "title": "GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线",
-      "summary": "# GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线\n查看全部模型 →\n\n返回全部文章\n\nGLM-5.5 没有模型卡、没有 API 标识符、没有价格条目，也没有权重。在最后一次核查 Z.ai 各公开页面时情况如此，而在 2026 年 12 月 21 日——即 Ope​nAI 发布 GPT-Ada 的当天——情况依然如此。因此，这场头条对决实际上是两种不同性质的\"缺席\"之间的配对。G...",
-      "highlights": [
-        "# GPT-Ada 对比 GLM-5.5：一个仅限邀请，一个尚未上线",
-        "GLM-5.5 没有模型卡、没有 API 标识符、没有价格条目，也没有权重",
-        "在最后一次核查 Z.ai 各公开页面时情况如此，而在 2026 年 12 月 21 日——即 Ope​nAI 发布 GPT-Ada 的当天——情况依然如此"
-      ],
-      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-vs-glm-5-5",
-      "source": "orcarouter.ai",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-21T15:14:00Z"
     },
     {
       "id": "f9dc90624b09",
@@ -62,21 +47,6 @@
       "publishedAt": "2026-12-22T04:00:00Z"
     },
     {
-      "id": "b324c775c477",
-      "title": "As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
-      "summary": "# As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity\nThe two companies have floated deals to give select businesses access to unreleased frontier AI models, with some discussions ...",
-      "highlights": [
-        "# As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
-        "The two companies have floated deals to give select businesses access to unreleased frontier AI models, with some discussions reaching into the hundreds of millions of dollars, Axios reported Monday.",
-        "OpenAI's new Voyager program, for instance, gives a select group of corporate and research partners access to GPT-Ada and other models still in development — none of which are available even to paying ChatGPT subscribers. [...] The proposals raise the prospect of a two-tier AI market, where increasingly capable models become cheaper and more widely available while access to the cutting edge is reserved for a select few."
-      ],
-      "url": "https://finance.yahoo.com/technology/article/as-ai-gets-cheaper-openai-and-anthropic-look-to-cash-in-on-exclusivity-154720844.html",
-      "source": "finance.yahoo.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-21T15:47:20Z"
-    },
-    {
       "id": "3de696ff0539",
       "title": "OpenAI Confirms 10,000-Scale Agent Training Project Has Been Stalled for Six Weeks - 36Kr",
       "summary": "# OpenAI has revealed that its 10,000-scale agent training has been stalled for six weeks. The hard braking model was triggered 41 times in 3 months. Over the past three months, OpenAI's mainline cutt...",
@@ -105,21 +75,6 @@
       "publishedAt": "2026-12-23T09:00:00Z"
     },
     {
-      "id": "b02a470a700b",
-      "title": "盘点2026：人类拼尽全力，AI却成了年度最大赢家-36氪",
-      "summary": "# 盘点2026：人类拼尽全力，AI却成了年度最大赢家\n这一年，人类科学家做成的事也不少：最难治的癌症有了新药，乙肝患者有了停药的可能，物理学家找了半个世纪的粒子有了最有力的证据，人类时隔54年又飞到了月球附近。\n\n这些成果里，有不少都和中国有关。\n\n今年这份盘点，8项属于人类，头一项属于AI。这一项里其实打包了无数突破，放在往年，随便挑一个都能独占头条。\n\n## AI平推数学，人类跟不上\n\nIm...",
-      "highlights": [
-        "# 盘点2026：人类拼尽全力，AI却成了年度最大赢家",
-        "这一年，人类科学家做成的事也不少：最难治的癌症有了新药，乙肝患者有了停药的可能，物理学家找了半个世纪的粒子有了最有力的证据，人类时隔54年又飞到了月球附近",
-        "这些成果里，有不少都和中国有关"
-      ],
-      "url": "https://m.36kr.com/p/4123340421025801",
-      "source": "m.36kr.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-21T22:00:00Z"
-    },
-    {
       "id": "2981a0f803d5",
       "title": "OpenAI, Anthropic pump out new models despite rising dangers of AI | TechTarget",
       "summary": "On Monday, both OpenAI and Anthropic introduced new models, even after revealing details of how some of their most powerful models are becoming more difficult to control. [...] OpenAI released GPT-Ada...",
@@ -132,36 +87,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-22T16:33:36Z"
-    },
-    {
-      "id": "48765e033925",
-      "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
-      "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
-      "highlights": [
-        "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么",
-        "## GPT-Ada 是基线，而非上限",
-        "这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强"
-      ],
-      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-successor-leak",
-      "source": "orcarouter.ai",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-21T21:50:20Z"
-    },
-    {
-      "id": "0f90c6f18b2f",
-      "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit – GeekWire",
-      "summary": "The Crimson Ray logo above the logo for Splunk, a Cisco company\n\nCrimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.\n\nCisco has acquired the AI security startu...",
-      "highlights": [
-        "The Crimson Ray logo above the logo for Splunk, a Cisco company",
-        "Crimson Ray skipped the part where a startup comes out of stealth before it gets snapped up.",
-        "Cisco has acquired the AI security startup, founded in June of this year by longtime Seattle-area engineering leader Karim Fanous and Bay Area tech veterans Amol Kabe and Adityashankar Kini. The company is based in Los Altos, Calif. Its team is joining Cisco’s Splunk business unit. Financial terms weren’t disclosed. [...] Crimson Ray never publicly launched, at least not with any fanfare, but it wasn’t just a prototype. PitchBook lists the startup as generating revenue, with six employees and no outside funding on record before the deal."
-      ],
-      "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit",
-      "source": "geekwire.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-21T17:46:31Z"
     },
     {
       "id": "2090deb8c58f",
@@ -188,19 +113,6 @@
       "category": "模型发布",
       "importance": 4,
       "publishedAt": "2026-12-22T19:58:59Z"
-    },
-    {
-      "id": "8bb6eef4e018",
-      "title": "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports - Digg",
-      "summary": "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports · Digg. # OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports. Epic says GPT-Ada helped generate...",
-      "highlights": [
-        "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports · Digg. # OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports. Epic says GPT-Ada helped generate tens of thousands of production-ready game assets, Bloomberg reports. Bloomberg reports that OpenAI’s Voyager gives selected organizations access to unreleased models, starting with GPT-Ada—not a public rollout. Epic’s COO Daniel Vogel says the company generated tens of thousands of production-ready game assets with it. 169 Sources, first seen ago. ## 169 Sources. @TechmemeOpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg) (Visit Techmeme dot com for the link and full context!)@CNBCOpenAI launches Voyager, bringing advanced models and capabilities to select companies https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html? This comes as today, OpenAI is rolling out a new program called Voyager, which includes access to a new model, GPT-Ada, that the company has not released to the public or subscribers."
-      ],
-      "url": "https://digg.com/ai/8p91y6h0",
-      "source": "digg.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-21T14:15:18Z"
     },
     {
       "id": "3bfe69179399",
@@ -296,20 +208,6 @@
       "category": "产品进展",
       "importance": 4,
       "publishedAt": "2026-12-23T04:00:00Z"
-    },
-    {
-      "id": "f4764614bec9",
-      "title": "Real-time security oversight for autonomous AI agents — Google DeepMind",
-      "summary": "It already protects tens of millions of live internal developer actions at Google, and we’ve begun an initial rollout for individuals in Google Antigravity’s Auto mode—starting with key actions like r...",
-      "highlights": [
-        "It already protects tens of millions of live internal developer actions at Google, and we’ve begun an initial rollout for individuals in Google Antigravity’s Auto mode—starting with key actions like running commands and accessing web links—as well as for code execution in the Gemini app.",
-        "Across live deployment, adversarial testing, and third-party evaluations, the security oversight agent cuts successful attacks while keeping workflows moving: [...] Even before introducing this security oversight agent, Google had already built a range of defense-in-depth protections for AI agents, guided by our AI Control Roadmap. Across our agentic systems, those layers include model-level safeguards, AI-based monitoring across multiple layers, isolation and sandboxing, data loss prevention policies, and identity and access controls—tailored to each product's architecture. [...] Together, these checks make up the broader security oversight agent—evaluated end to end in our testing, and rolling out gradually across select internal and external products."
-      ],
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "source": "deepmind.google",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-21T14:00:00Z"
     },
     {
       "id": "c611f34a4dc1",
@@ -418,6 +316,86 @@
       "category": "具身智能",
       "importance": 3,
       "publishedAt": "2026-12-23T11:38:30Z"
+    },
+    {
+      "id": "518e29a79b51",
+      "title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou - CleanTechnica",
+      "summary": "# XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou. * XPENG YOYO opens its Level 4 Robotaxi service to the public in designated areas of Guangzhou, China. * XPENG YOYO and XPENG’s AI c...",
+      "highlights": [
+        "# XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou. * XPENG YOYO opens its Level 4 Robotaxi service to the public in designated areas of Guangzhou, China. * XPENG YOYO and XPENG’s AI cars share a full-stack in-house-developed Physical AI technology foundation supporting both Level 2 driver assistance and Level 4 autonomous driving. * XPENG is in discussions with multiple global mobility platforms to explore a turnkey Robotaxi deployment model through local partnerships. (“XPENG” or the “Company,” NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, today announced that XPENG YOYO, its Level 4 Robotaxi mobility service, is now open to the public in designated areas of Guangzhou, China. The launch of public Robotaxi services in Guangzhou establishes XPENG’s first real-world operating model for such services, laying the groundwork for future global deployment and extending the application of its Physical AI technology from AI cars to mobility services and technology solutions."
+      ],
+      "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
+      "source": "cleantechnica.com",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-12-23T01:56:39Z"
+    },
+    {
+      "id": "f54d693e28bb",
+      "title": "Self-driving push helps transform daily life - China Daily",
+      "summary": "#### China Edition. #### Global Edition. * China Daily Global E-Paper. * #### Policies concerning expats, foreign enterprises in November 2026. #### China Daily. GUANGZHOU — In Huangpu district of Gua...",
+      "highlights": [
+        "#### China Edition. #### Global Edition. * China Daily Global E-Paper. * #### Policies concerning expats, foreign enterprises in November 2026. #### China Daily. GUANGZHOU — In Huangpu district of Guangzhou, South China's Guangdong province, a robotaxi is just a few clicks away on the Didi app. The technology is shifting from demonstration to commercial application. Apollo Go has launched a driverless \"self-drive tour\" service in South China's Hainan province, Pony.ai has extended its service to Shenzhen Bao'an International Airport, and self-driving buses have begun operating in cities including Hangzhou and Guiyang. What would have been regarded as a novelty just a few years ago is enjoying commercial success in multiple Chinese cities and becoming part of people's daily lives. A first-half 2026 survey by the China Federation of Logistics and Purchasing found that the number of such vehicles nationwide had exceeded 55,000, nearly double that of the same period of 2025."
+      ],
+      "url": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b1e7de4b03ebf851a3e04.html",
+      "source": "chinadaily.com.cn",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "c5dcd539ecfa",
+      "title": "XPeng first Chinese automaker to launch self-developed robotaxi service - China Daily",
+      "summary": "#### China Edition. #### Global Edition. * China Daily Global E-Paper. * #### Policies concerning expats, foreign enterprises in November 2026. XPeng has opened its robotaxi service to the public in G...",
+      "highlights": [
+        "#### China Edition. #### Global Edition. * China Daily Global E-Paper. * #### Policies concerning expats, foreign enterprises in November 2026. XPeng has opened its robotaxi service to the public in Guangzhou, Guangdong province, with both the vehicle and self-driving system entirely developed in-house. Earlier robotaxi projects in China typically involve autonomous driving technology companies including Pony.ai working with carmakers, such as GAC, SAIC as well as BAIC. Under its proposed business model, XPeng would provide vehicle platforms, autonomous driving software and continuously upgradeable AI capabilities, while local partners would manage fleets and daily operations. The company said it was in discussions with several global mobility platforms to explore a partnership model that would allow local operators to deploy its robotaxi services with a ready-made technology and vehicle package. XPeng plans to unveil its first robotaxi model designed specifically for the consumer market, the YOYO-01, in 2027. * #### Policies concerning expats, foreign enterprises in October 2026."
+      ],
+      "url": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b6f8fe4b03ebf851a3fe0.html",
+      "source": "chinadaily.com.cn",
+      "category": "模型发布",
+      "importance": 3,
+      "publishedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "ce4a79880b82",
+      "title": "From 5 Cities to 15: How Waymo Scaled in 2026 - CleanTechnica",
+      "summary": "In 2026, we brought fully autonomous transportation to millions more people in more places. We’re closing out the year celebrating that progress, what it means for our riders, and how it sets Waymo up...",
+      "highlights": [
+        "In 2026, we brought fully autonomous transportation to millions more people in more places. We’re closing out the year celebrating that progress, what it means for our riders, and how it sets Waymo up to become an even better transportation option. We’ll dive deeper into all of this when our co-CEO, Tekedra Mawakana, takes the stage to keynote CES in January 2027 to provide a closer look at our vision for the future of autonomous driving technology. This year, we **invested in thousands of new jobs across the U.S.** with our operating partners to help scale and service our fleet—from positions assembling and integrating the Waymo Driver on the factory floor, to fleet servicing and management roles in depots and charging centers across the U.S. As we expand into new cities, we’re investing in the local facilities, fleet infrastructure, and operations needed to support the service, and building relationships with community organizations to understand their transportation challenges."
+      ],
+      "url": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/",
+      "source": "cleantechnica.com",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-23T04:57:42Z"
+    },
+    {
+      "id": "640687450110",
+      "title": "Pony.ai, Verne and Uber plan Berlin robotaxi service - Automotive World",
+      "summary": "Pony.ai, Verne and Uber plan Berlin robotaxi service. Toyota’s Motomachi plant to become ‘Factory of the Future’. Toyota to take a third of Cellcentric after EU approval. “Our goal is to help stakehol...",
+      "highlights": [
+        "Pony.ai, Verne and Uber plan Berlin robotaxi service. Toyota’s Motomachi plant to become ‘Factory of the Future’. Toyota to take a third of Cellcentric after EU approval. “Our goal is to help stakeholders understand the future of mobility.”. Home › News › Pony.ai, Verne and Uber plan Berlin robotaxi service. The Berlin robotaxi plan shows how operators, technology developers and ride-hailing apps are sharing the work of expansion. Pony.ai, Verne and Uber plan to launch a Berlin robotaxi service, with non-commercial testing expected to begin in early 2027. The move takes Pony.ai into Germany for the first time and makes the capital the third European city in which the three companies are working together, after Zagreb and Manchester. Verne has secured a nationwide level 4 testing permit from Germany’s Federal Motor Transport Authority, covering public road tests with Pony.ai’s seventh-generation vehicles. The service will be available through both the Verne and Uber apps. https://www.automotiveworld.com/news/pony-ai-verne-and-uber-plan-berlin-robotaxi-service/."
+      ],
+      "url": "https://www.automotiveworld.com/news/pony-ai-verne-and-uber-plan-berlin-robotaxi-service/",
+      "source": "automotiveworld.com",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-23T06:30:02Z"
+    },
+    {
+      "id": "106afd6c55d4",
+      "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+      "summary": "Last year, there were four months in which artificial intelligence startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.\n\nAI’s sha...",
+      "highlights": [
+        "Last year, there were four months in which artificial intelligence startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.",
+        "AI’s share of global venture funding ranged from a high of 92% in February to a low of 56% in March, per Crunchbase data for the first 11 months of 2026. [...]",
+        "# Bigger checks on the way out, too"
+      ],
+      "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data",
+      "source": "news.crunchbase.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-23T12:00:37Z"
     }
   ],
   "today": [
@@ -608,39 +586,24 @@
       "category": "具身智能",
       "importance": 2,
       "publishedAt": "2026-12-23T06:30:02Z"
+    },
+    {
+      "id": "106afd6c55d4",
+      "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+      "summary": "Last year, there were four months in which artificial intelligence startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.\n\nAI’s sha...",
+      "highlights": [
+        "Last year, there were four months in which artificial intelligence startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.",
+        "AI’s share of global venture funding ranged from a high of 92% in February to a low of 56% in March, per Crunchbase data for the first 11 months of 2026. [...]",
+        "# Bigger checks on the way out, too"
+      ],
+      "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data",
+      "source": "news.crunchbase.com",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2026-12-23T12:00:37Z"
     }
   ],
   "week": [
-    {
-      "id": "c860ff7ecdac",
-      "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
-      "summary": "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体\n查看全部模型 →\n\n返回全部文章\n\nNex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash...",
-      "highlights": [
-        "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体",
-        "Nex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash-Next 构建——但公司网站上并未发布上线公告",
-        "Hugging Face 仓库创建于 2026 年 12 月 14 日，权重于 12 月 14 日至 15 日上传，GitHub 仓库于 12 月 16 日开放，而 Nex-IC 的托管 FP8 端点于 12 月 17 日出现在商业列表中，定价为每百万输入 token 0.60 美元、每百万输出 token 2.40 美元"
-      ],
-      "url": "https://www.orcarouter.ai/zh-CN/blog/nex-ic-chip-design-agent-release",
-      "source": "orcarouter.ai",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-21T08:53:11Z"
-    },
-    {
-      "id": "d8ed9618c302",
-      "title": "CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
-      "summary": "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"\n\n🤖 Washington tightens AI chip export controls. Anthropic restricts Cl...",
-      "highlights": [
-        "# CNBC-TV18 on Instagram: \"🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal…\"",
-        "🤖 Washington tightens AI chip export controls. Anthropic restricts Claude, OpenAI pauses an internal model, and a DeepMind researcher warns of an “AI Chernobyl”. Meanwhile, Hyundai ramps up its $10 billion AI data centre bet.",
-        "#ArtificialIntelligence #AIChips #Anthropic #OpenAI #GoogleDeepMind #Hyundai #CNBCTV18Digital [...] [Image: Video by CNBC-TV18 on December 21, 2026. May be a graphic of poster, magazine and text.]"
-      ],
-      "url": "https://www.instagram.com/reel/DhNT9gRoW05",
-      "source": "instagram.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-21T10:56:10Z"
-    },
     {
       "id": "1b4845e24fa3",
       "title": "OpenAI",
@@ -655,21 +618,6 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-21T23:52:03Z"
-    },
-    {
-      "id": "8c9d095e6f23",
-      "title": "苹果、OpenAI等加速布局智能体 端侧AI落地提速",
-      "summary": "```\n①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署。OpenAI于12月14日发布桌面智能体Skydive。\n②明年是Personal AI落地的关键一年，会出现各类端侧AI设备。未来两三年智能体会深入C端场景和B端。\n```\n [...] 《科创板日报》12月21日讯（记者 黄心怡）近期，多家科技巨头正在密集研发智能体，并推进其在端侧落地。...",
-      "highlights": [
-        "①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署",
-        "OpenAI于12月14日发布桌面智能体Skydive",
-        "②明年是Personal AI落地的关键一年，会出现各类端侧AI设备"
-      ],
-      "url": "https://www.cls.cn/detail/2568246",
-      "source": "cls.cn",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-21T11:00:00Z"
     },
     {
       "id": "efa549464a9f",
@@ -732,21 +680,6 @@
       "publishedAt": "2026-12-21T15:47:20Z"
     },
     {
-      "id": "d4e92e094a0a",
-      "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
-      "summary": "# OpenAI’s GPT-Ada Shows The Next Era Of AI\n## Transcript\nChip design is where OpenAI shows the clearest jump over their earlier models. OpenAI gave GPT ADA a written spec for a 64-bit processor core ...",
-      "highlights": [
-        "# OpenAI’s GPT-Ada Shows The Next Era Of AI",
-        "## Transcript",
-        "Chip design is where OpenAI shows the clearest jump over their earlier models. OpenAI gave GPT ADA a written spec for a 64-bit processor core built on Risk 5, an open standard for chips, and asked it to design the whole thing. 90% of its designs passed every check and the passing ones did about five times as much work per second as a reference core while GPT 6.3 Astra managed about two times. [...] On a chip design test run by the research firm Semi analysis, GPT ADA scored 37.1 and Anthropics Claude Fable 5.2 scored only 15.6. And the same skill carries over to the software that runs on chips. GPT ADA wrote GPU code that OpenAI says could cut a hundred million dollar hardware bill to as little as 28 million for the same amount of traffic. And Semi analysis checked those results as well. [...] Their stated goal is to keep public models from moving far past claude opus 5.5 in this area. So even as new public cla models come out, their skill at helping build new AI is meant to stay close to where opus 5.5 is today. Anthropic's own research models, however, have none of these limits. And they admit people may object that they're keeping a capability for themselves. Their reason is that if their own model finds a way to train AI with far fewer chips, they can protect that discovery."
-      ],
-      "url": "https://www.youtube.com/watch?v=QQ_brzQK_IM",
-      "source": "youtube.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-21T00:00:00Z"
-    },
-    {
       "id": "3de696ff0539",
       "title": "OpenAI Confirms 10,000-Scale Agent Training Project Has Been Stalled for Six Weeks - 36Kr",
       "summary": "# OpenAI has revealed that its 10,000-scale agent training has been stalled for six weeks. The hard braking model was triggered 41 times in 3 months. Over the past three months, OpenAI's mainline cutt...",
@@ -758,21 +691,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-23T09:21:00Z"
-    },
-    {
-      "id": "f1c7ff6edff1",
-      "title": "字节跳动自研AI芯片：算力基建的业务驱动型重构 - CSDN",
-      "summary": "# 字节跳动自研AI芯片：算力基建的业务驱动型重构\n## 1. 项目本质：不是“造芯”宣言，而是算力基建的底层重构\n字节跳动推进自研 AI 芯片项目——这八个字背后，没有发布会、没有芯片命名、没有流片照片，但整个中国互联网技术圈都在重新校准自己的算力认知坐标。我从2016年就在某头部内容平台做推荐系统工程，亲历过三次大规模算力升级：第一次是把Hadoop集群迁到Spark；第二次是GPU服务器从K...",
-      "highlights": [
-        "# 字节跳动自研AI芯片：算力基建的业务驱动型重构",
-        "## 1. 项目本质：不是“造芯”宣言，而是算力基建的底层重构",
-        "字节跳动推进自研 AI 芯片项目——这八个字背后，没有发布会、没有芯片命名、没有流片照片，但整个中国互联网技术圈都在重新校准自己的算力认知坐标"
-      ],
-      "url": "https://www.csdn.net/detail/webblog_88386887/12105",
-      "source": "csdn.net",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-21T12:00:00Z"
     },
     {
       "id": "d10466560b3c",
@@ -819,23 +737,6 @@
       "publishedAt": "2026-12-22T16:33:36Z"
     },
     {
-      "id": "48765e033925",
-      "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
-      "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
-      "highlights": [
-        "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么",
-        "## GPT-Ada 是基线，而非上限",
-        "这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强"
-      ],
-      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-successor-leak",
-      "source": "orcarouter.ai",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-21T21:50:20Z"
-    }
-  ],
-  "month": [
-    {
       "id": "c860ff7ecdac",
       "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
       "summary": "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体\n查看全部模型 →\n\n返回全部文章\n\nNex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash...",
@@ -866,21 +767,6 @@
       "publishedAt": "2026-12-21T10:56:10Z"
     },
     {
-      "id": "1b4845e24fa3",
-      "title": "OpenAI",
-      "summary": "# OpenAI\nWebsite: www.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers ...",
-      "highlights": [
-        "Website: www.openai.com",
-        "Also known as: openai opco",
-        "Industry: Research Services"
-      ],
-      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
-      "source": "tavily.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-21T23:52:03Z"
-    },
-    {
       "id": "8c9d095e6f23",
       "title": "苹果、OpenAI等加速布局智能体 端侧AI落地提速",
       "summary": "```\n①苹果发布招聘信息称，公司正在打造运行于手机上的“新一代智能体”，并计划面向全球最大规模用户群部署。OpenAI于12月14日发布桌面智能体Skydive。\n②明年是Personal AI落地的关键一年，会出现各类端侧AI设备。未来两三年智能体会深入C端场景和B端。\n```\n [...] 《科创板日报》12月21日讯（记者 黄心怡）近期，多家科技巨头正在密集研发智能体，并推进其在端侧落地。...",
@@ -894,6 +780,68 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-21T11:00:00Z"
+    },
+    {
+      "id": "d4e92e094a0a",
+      "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
+      "summary": "# OpenAI’s GPT-Ada Shows The Next Era Of AI\n## Transcript\nChip design is where OpenAI shows the clearest jump over their earlier models. OpenAI gave GPT ADA a written spec for a 64-bit processor core ...",
+      "highlights": [
+        "# OpenAI’s GPT-Ada Shows The Next Era Of AI",
+        "## Transcript",
+        "Chip design is where OpenAI shows the clearest jump over their earlier models. OpenAI gave GPT ADA a written spec for a 64-bit processor core built on Risk 5, an open standard for chips, and asked it to design the whole thing. 90% of its designs passed every check and the passing ones did about five times as much work per second as a reference core while GPT 6.3 Astra managed about two times. [...] On a chip design test run by the research firm Semi analysis, GPT ADA scored 37.1 and Anthropics Claude Fable 5.2 scored only 15.6. And the same skill carries over to the software that runs on chips. GPT ADA wrote GPU code that OpenAI says could cut a hundred million dollar hardware bill to as little as 28 million for the same amount of traffic. And Semi analysis checked those results as well. [...] Their stated goal is to keep public models from moving far past claude opus 5.5 in this area. So even as new public cla models come out, their skill at helping build new AI is meant to stay close to where opus 5.5 is today. Anthropic's own research models, however, have none of these limits. And they admit people may object that they're keeping a capability for themselves. Their reason is that if their own model finds a way to train AI with far fewer chips, they can protect that discovery."
+      ],
+      "url": "https://www.youtube.com/watch?v=QQ_brzQK_IM",
+      "source": "youtube.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "f1c7ff6edff1",
+      "title": "字节跳动自研AI芯片：算力基建的业务驱动型重构 - CSDN",
+      "summary": "# 字节跳动自研AI芯片：算力基建的业务驱动型重构\n## 1. 项目本质：不是“造芯”宣言，而是算力基建的底层重构\n字节跳动推进自研 AI 芯片项目——这八个字背后，没有发布会、没有芯片命名、没有流片照片，但整个中国互联网技术圈都在重新校准自己的算力认知坐标。我从2016年就在某头部内容平台做推荐系统工程，亲历过三次大规模算力升级：第一次是把Hadoop集群迁到Spark；第二次是GPU服务器从K...",
+      "highlights": [
+        "# 字节跳动自研AI芯片：算力基建的业务驱动型重构",
+        "## 1. 项目本质：不是“造芯”宣言，而是算力基建的底层重构",
+        "字节跳动推进自研 AI 芯片项目——这八个字背后，没有发布会、没有芯片命名、没有流片照片，但整个中国互联网技术圈都在重新校准自己的算力认知坐标"
+      ],
+      "url": "https://www.csdn.net/detail/webblog_88386887/12105",
+      "source": "csdn.net",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-21T12:00:00Z"
+    },
+    {
+      "id": "48765e033925",
+      "title": "GPT-Ada 继任者泄露：OpenAI 的系统卡说了什么",
+      "summary": "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么\n## GPT-Ada 是基线，而非上限\n这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强。\n\n## 还有什么仍然未知\n\n• 名称 — O​penAI 尚未公布名称；“GPT-Ada 的继任者”只是一种描述，并非 O​penAI 的产品名称。\n\n• 身份——被测试的模型究竟是 GP...",
+      "highlights": [
+        "# GPT-Ada 的继任者：OpenAI 的系统卡究竟说了什么",
+        "## GPT-Ada 是基线，而非上限",
+        "这些是 GPT-Ada 的分数，而非第 2.2.6.3 节所述模型的分数，且后继模型仅被描述为能力更强"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/gpt-ada-successor-leak",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-21T21:50:20Z"
+    }
+  ],
+  "month": [
+    {
+      "id": "1b4845e24fa3",
+      "title": "OpenAI",
+      "summary": "# OpenAI\nWebsite: www.openai.com\nAlso known as: openai opco\nIndustry: Research Services\nHeadquarters: San Francisco, CA, United States\nLinkedIn: www.linkedin.com/company/openai · 12,235,245 followers ...",
+      "highlights": [
+        "Website: www.openai.com",
+        "Also known as: openai opco",
+        "Industry: Research Services"
+      ],
+      "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+      "source": "tavily.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-21T23:52:03Z"
     },
     {
       "id": "efa549464a9f",
@@ -956,33 +904,76 @@
       "publishedAt": "2026-12-21T15:47:20Z"
     },
     {
-      "id": "d4e92e094a0a",
-      "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
-      "summary": "# OpenAI’s GPT-Ada Shows The Next Era Of AI\n## Transcript\nChip design is where OpenAI shows the clearest jump over their earlier models. OpenAI gave GPT ADA a written spec for a 64-bit processor core ...",
+      "id": "3de696ff0539",
+      "title": "OpenAI Confirms 10,000-Scale Agent Training Project Has Been Stalled for Six Weeks - 36Kr",
+      "summary": "# OpenAI has revealed that its 10,000-scale agent training has been stalled for six weeks. The hard braking model was triggered 41 times in 3 months. Over the past three months, OpenAI's mainline cutt...",
       "highlights": [
-        "# OpenAI’s GPT-Ada Shows The Next Era Of AI",
-        "## Transcript",
-        "Chip design is where OpenAI shows the clearest jump over their earlier models. OpenAI gave GPT ADA a written spec for a 64-bit processor core built on Risk 5, an open standard for chips, and asked it to design the whole thing. 90% of its designs passed every check and the passing ones did about five times as much work per second as a reference core while GPT 6.3 Astra managed about two times. [...] On a chip design test run by the research firm Semi analysis, GPT ADA scored 37.1 and Anthropics Claude Fable 5.2 scored only 15.6. And the same skill carries over to the software that runs on chips. GPT ADA wrote GPU code that OpenAI says could cut a hundred million dollar hardware bill to as little as 28 million for the same amount of traffic. And Semi analysis checked those results as well. [...] Their stated goal is to keep public models from moving far past claude opus 5.5 in this area. So even as new public cla models come out, their skill at helping build new AI is meant to stay close to where opus 5.5 is today. Anthropic's own research models, however, have none of these limits. And they admit people may object that they're keeping a capability for themselves. Their reason is that if their own model finds a way to train AI with far fewer chips, they can protect that discovery."
+        "# OpenAI has revealed that its 10,000-scale agent training has been stalled for six weeks. The hard braking model was triggered 41 times in 3 months. Over the past three months, OpenAI's mainline cutting-edge model training has been forcibly paused at least **41 times**. In contrast, Company A that was the first to call for slowing down and made the biggest fuss has now successfully completed the largest IPO in history, reaping huge profits on the Nasdaq. To be fair, this large-scale agent experiment that OpenAI voluntarily halted was originally one of their most impressive technical breakthroughs this year. During the suspension period, even when OpenAI was in its highlight moment of releasing hundreds of AI mathematical achievements in early October, this ace agent team was still banned from operating. In addition to revealing that it cut off its ace experiment, OpenAI also publicly released a desensitized internal cutting-edge reinforcement learning safety case for the first time this time."
       ],
-      "url": "https://www.youtube.com/watch?v=QQ_brzQK_IM",
-      "source": "youtube.com",
+      "url": "https://eu.36kr.com/en/p/4124469257425156",
+      "source": "eu.36kr.com",
       "category": "模型发布",
       "importance": 5,
-      "publishedAt": "2026-12-21T00:00:00Z"
+      "publishedAt": "2026-12-23T09:21:00Z"
     },
     {
-      "id": "7383a4616b4a",
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "summary": "# OpenAI shows the AI self-optimization potential Anthropic warned about\nOpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that...",
+      "id": "d10466560b3c",
+      "title": "2026年IPO热潮：最大的交易并非最大赢家 - moomoo 社区",
+      "summary": "表现同样参差不齐。Anthropic的亮眼首秀为市场提供了支撑，而其他许多新上市公司则举步维艰，部分拟发行人也推迟了上市计划。科技行业的IPO活动仍相对低迷，传统软件和SaaS企业面临人工智能颠覆带来的估值压力。相比之下，制药与生命科学板块则呈现出更为强劲的复苏态势。\n\n仅有98宗IPO融资规模超过5,000万美元，而2021年这一数字超过400宗。剔除Anthropic后，新上市股票的加权平均跌...",
       "highlights": [
-        "# OpenAI shows the AI self-optimization potential Anthropic warned about",
-        "OpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours. To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data. According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation. [...] Etched is developing a specialized AI chip, an ASIC called Sohu. Unlike Nvidia's GPUs, which can handle a wide range of tasks, Sohu is built to do one thing: run models based on the transformer architecture, which powers language models like GPT and Kimi K3. [...] In other tests, OpenAI says its models also improved the performance of systems that had already been optimized for Etched chips. With Kimi K3, they boosted per-chip input processing throughput by 14.2 percent over 30 hours, compared with a version that experts and AI had optimized together. With Deepseek-V3.1, they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel."
+        "Anthropic的亮眼首秀为市场提供了支撑，而其他许多新上市公司则举步维艰，部分拟发行人也推迟了上市计划",
+        "科技行业的IPO活动仍相对低迷，传统软件和SaaS企业面临人工智能颠覆带来的估值压力",
+        "相比之下，制药与生命科学板块则呈现出更为强劲的复苏态势"
       ],
-      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
-      "source": "the-decoder.com",
-      "category": "芯片硬件",
+      "url": "https://www.moomoo.com/hans/community/feed/2026-s-ipo-boom-the-biggest-deals-weren-t-the-117834894475270",
+      "source": "moomoo.com",
+      "category": "投并购",
       "importance": 5,
-      "publishedAt": "2026-12-20T13:58:05Z"
+      "publishedAt": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "b02a470a700b",
+      "title": "盘点2026：人类拼尽全力，AI却成了年度最大赢家-36氪",
+      "summary": "# 盘点2026：人类拼尽全力，AI却成了年度最大赢家\n这一年，人类科学家做成的事也不少：最难治的癌症有了新药，乙肝患者有了停药的可能，物理学家找了半个世纪的粒子有了最有力的证据，人类时隔54年又飞到了月球附近。\n\n这些成果里，有不少都和中国有关。\n\n今年这份盘点，8项属于人类，头一项属于AI。这一项里其实打包了无数突破，放在往年，随便挑一个都能独占头条。\n\n## AI平推数学，人类跟不上\n\nIm...",
+      "highlights": [
+        "# 盘点2026：人类拼尽全力，AI却成了年度最大赢家",
+        "这一年，人类科学家做成的事也不少：最难治的癌症有了新药，乙肝患者有了停药的可能，物理学家找了半个世纪的粒子有了最有力的证据，人类时隔54年又飞到了月球附近",
+        "这些成果里，有不少都和中国有关"
+      ],
+      "url": "https://m.36kr.com/p/4123340421025801",
+      "source": "m.36kr.com",
+      "category": "前沿理论",
+      "importance": 5,
+      "publishedAt": "2026-12-21T22:00:00Z"
+    },
+    {
+      "id": "2981a0f803d5",
+      "title": "OpenAI, Anthropic pump out new models despite rising dangers of AI | TechTarget",
+      "summary": "On Monday, both OpenAI and Anthropic introduced new models, even after revealing details of how some of their most powerful models are becoming more difficult to control. [...] OpenAI released GPT-Ada...",
+      "highlights": [
+        "On Monday, both OpenAI and Anthropic introduced new models, even after revealing details of how some of their most powerful models are becoming more difficult to control. [...] OpenAI released GPT-Ada, a new model in the vendor's Voyager program for select researchers and companies, designed for multi-step technical engineering across chip design, robotics, GPU code and software engineering. It also introduced GPT-6.2 Cyber for Daybreak Red customers. The model is built to find bugs and red-team its own patches. [...] Anthropic, meanwhile, introduced Claude Opus 5.6 and Sonnet 5.6, describing the former as its \"most intelligent Opus model yet\" and the latest Sonnet model as being \"a smarter, more dependable \\[version] for everyday coding, agents and knowledge work at scale.\"",
+        "The new models debuted as both vendors acknowledged the evolving risks stemming from their ongoing development of AI."
+      ],
+      "url": "https://www.techtarget.com/news/openai-anthropic-pump-out-new-models-despite-rising-dangers-of-ai/886662",
+      "source": "techtarget.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-22T16:33:36Z"
+    },
+    {
+      "id": "c860ff7ecdac",
+      "title": "Nex-IC：7490亿参数的芯片设计智能体，MIT 权重，基础价格的两倍",
+      "summary": "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体\n查看全部模型 →\n\n返回全部文章\n\nNex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash...",
+      "highlights": [
+        "# Nex-IC：Nex-AGI 的 749B 开放权重芯片设计智能体",
+        "Nex-AGI 本周上传了两款面向半导体工程的开源权重模型——Nex-IC，这是一个基于 DeepSeek-V4.1-Flash-1017 构建的 7490 亿参数多模态智能体模型，以及其较小的同系列模型 Nex-IC-Flash，后者拥有 1800 亿参数，基于 Qwen3.8-Flash-Next 构建——但公司网站上并未发布上线公告",
+        "Hugging Face 仓库创建于 2026 年 12 月 14 日，权重于 12 月 14 日至 15 日上传，GitHub 仓库于 12 月 16 日开放，而 Nex-IC 的托管 FP8 端点于 12 月 17 日出现在商业列表中，定价为每百万输入 token 0.60 美元、每百万输出 token 2.40 美元"
+      ],
+      "url": "https://www.orcarouter.ai/zh-CN/blog/nex-ic-chip-design-agent-release",
+      "source": "orcarouter.ai",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-21T08:53:11Z"
     }
   ]
 }
