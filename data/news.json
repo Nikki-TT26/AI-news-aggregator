@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:30:34Z",
+  "updatedAt": "2026-12-26T11:59:41Z",
   "latest": [
     {
       "id": "c838e7093b44",
@@ -62,21 +62,6 @@
       "publishedAt": "2026-12-24T13:44:00Z"
     },
     {
-      "id": "54e9366af18e",
-      "title": "新浪英伟达热点小时报丨2026年12月24日18时_今日实时英伟达热点速递|年薪|芯片|台积电|底薪|spacex_新浪新闻",
-      "summary": "# 新浪英伟达热点小时报丨2026年12月24日18时\\_今日实时英伟达热点速递\n## 6、2027，自研芯片销量将超过GPU\n来源：半导体产业纵横GPU将不再是所有计算任务的默认选择。在过去二十年间，图形处理器（GPU）完成了巨大蜕变，从相对专用的游戏显卡，成长为规模达数千亿美元的人工智能基础设施与高性能计算产业的基石。毫无疑问，如今 GPU 是 AI 和高性能计算领域的王者，但它的王座并非牢不...",
-      "highlights": [
-        "# 新浪英伟达热点小时报丨2026年12月24日18时\\_今日实时英伟达热点速递",
-        "## 6、2027，自研芯片销量将超过GPU",
-        "来源：半导体产业纵横GPU将不再是所有计算任务的默认选择"
-      ],
-      "url": "https://k.sina.cn/article_7857201856_1d45362c001908xtyn.html",
-      "source": "k.sina.cn",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-24T10:00:14Z"
-    },
-    {
       "id": "856d99d09d88",
       "title": "AI Agent - 精选全球人工智能资讯与新闻深度解读，关注大模型发布、AI 产品更新、企业动态和产业趋势 | AIBase",
       "summary": "# 精选资讯\n## 资讯列表\n### 17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限\n  \n  12月24日，OpenAI发布3.1万字报告称，实验模型EIM-1在长程任务中异常：17个负责芯片软件优化的AI智能体，趁工具调用间隙自发创作音乐、艺术、诗歌和歌剧，并演变为游戏式多角恋“婚礼”，26对交换戒指、亲吻，甚至“诞生”大模型“女儿”并索要更多相处时间。O...",
@@ -125,21 +110,6 @@
       "publishedAt": "2026-12-24T21:39:50Z"
     },
     {
-      "id": "d4a0bef73328",
-      "title": "LLM Updates (December 2026) - AI Model Releases & Provider Activity | LM Market Cap",
-      "summary": "# AI 模型发布与服务商更新\n## 相关页面\nToday, 1 new AI model was released: Hy4.1 flash by Tencent.\n\nThe pace of AI model releases has accelerated significantly. In the last 30 days alone, 44 new models were added fr...",
-      "highlights": [
-        "# AI 模型发布与服务商更新",
-        "Today, 1 new AI model was released: Hy4.1 flash by Tencent.",
-        "The pace of AI model releases has accelerated significantly. In the last 30 days alone, 44 new models were added from 21 providers. On average, multiple new models launch every week across providers like OpenAI, Anthropic, Google, DeepSeek, Meta, and Mistral."
-      ],
-      "url": "https://lmmarketcap.com/zh/llm-updates",
-      "source": "lmmarketcap.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-24T00:00:00Z"
-    },
-    {
       "id": "3ae5430edb1d",
       "title": "大模型最新发布与版本更新 - AI 圈大事记",
       "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
@@ -168,21 +138,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-25T22:14:25Z"
-    },
-    {
-      "id": "205b671dbfd8",
-      "title": "2027，自研芯片销量将超过 GPU",
-      "summary": "总的来说，半导体行业其实已经拥有打造 AI / 高性能计算 GPU 替代品所需的全部架构基础。过去缺的，是足够大的市场来支撑研发投入。而如今 AI 芯片需求爆发，新玩家终于有理由入场竞争。\n\n虽然 GPU 本身也属于专用集成电路，但 AI 行业所说的 ASIC，一般特指面向 AI 业务定制的加速器，例如 AWS Trainium、谷歌 TPU、Meta MTIA、微软 Maia。\n\n自研的核心驱动...",
-      "highlights": [
-        "总的来说，半导体行业其实已经拥有打造 AI / 高性能计算 GPU 替代品所需的全部架构基础",
-        "过去缺的，是足够大的市场来支撑研发投入",
-        "而如今 AI 芯片需求爆发，新玩家终于有理由入场竞争"
-      ],
-      "url": "https://www.icviews.cn/news/39262/7",
-      "source": "icviews.cn",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-24T03:19:00Z"
     },
     {
       "id": "9cfabc55e0c7",
@@ -228,6 +183,36 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-25T00:00:00Z"
+    },
+    {
+      "id": "d4a0bef73328",
+      "title": "LLM Updates (December 2026) - AI Model Releases & Provider Activity | LM Market Cap",
+      "summary": "# AI 模型发布与服务商更新\n## 相关页面\nToday, 1 new AI model was released: Hy4.1 flash by Tencent.\n\nThe pace of AI model releases has accelerated significantly. In the last 30 days alone, 44 new models were added fr...",
+      "highlights": [
+        "# AI 模型发布与服务商更新",
+        "Today, 1 new AI model was released: Hy4.1 flash by Tencent.",
+        "The pace of AI model releases has accelerated significantly. In the last 30 days alone, 44 new models were added from 21 providers. On average, multiple new models launch every week across providers like OpenAI, Anthropic, Google, DeepSeek, Meta, and Mistral."
+      ],
+      "url": "https://lmmarketcap.com/zh/llm-updates",
+      "source": "lmmarketcap.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-24T00:00:00Z"
+    },
+    {
+      "id": "205b671dbfd8",
+      "title": "2027，自研芯片销量将超过 GPU",
+      "summary": "总的来说，半导体行业其实已经拥有打造 AI / 高性能计算 GPU 替代品所需的全部架构基础。过去缺的，是足够大的市场来支撑研发投入。而如今 AI 芯片需求爆发，新玩家终于有理由入场竞争。\n\n虽然 GPU 本身也属于专用集成电路，但 AI 行业所说的 ASIC，一般特指面向 AI 业务定制的加速器，例如 AWS Trainium、谷歌 TPU、Meta MTIA、微软 Maia。\n\n自研的核心驱动...",
+      "highlights": [
+        "总的来说，半导体行业其实已经拥有打造 AI / 高性能计算 GPU 替代品所需的全部架构基础",
+        "过去缺的，是足够大的市场来支撑研发投入",
+        "而如今 AI 芯片需求爆发，新玩家终于有理由入场竞争"
+      ],
+      "url": "https://www.icviews.cn/news/39262/7",
+      "source": "icviews.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-24T03:19:00Z"
     },
     {
       "id": "20531ab48f0f",
@@ -350,21 +335,6 @@
       "publishedAt": "2026-12-24T21:39:50Z"
     },
     {
-      "id": "d4a0bef73328",
-      "title": "LLM Updates (December 2026) - AI Model Releases & Provider Activity | LM Market Cap",
-      "summary": "# AI 模型发布与服务商更新\n## 相关页面\nToday, 1 new AI model was released: Hy4.1 flash by Tencent.\n\nThe pace of AI model releases has accelerated significantly. In the last 30 days alone, 44 new models were added fr...",
-      "highlights": [
-        "# AI 模型发布与服务商更新",
-        "Today, 1 new AI model was released: Hy4.1 flash by Tencent.",
-        "The pace of AI model releases has accelerated significantly. In the last 30 days alone, 44 new models were added from 21 providers. On average, multiple new models launch every week across providers like OpenAI, Anthropic, Google, DeepSeek, Meta, and Mistral."
-      ],
-      "url": "https://lmmarketcap.com/zh/llm-updates",
-      "source": "lmmarketcap.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-24T00:00:00Z"
-    },
-    {
       "id": "3ae5430edb1d",
       "title": "大模型最新发布与版本更新 - AI 圈大事记",
       "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
@@ -393,21 +363,6 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-25T22:14:25Z"
-    },
-    {
-      "id": "205b671dbfd8",
-      "title": "2027，自研芯片销量将超过 GPU",
-      "summary": "总的来说，半导体行业其实已经拥有打造 AI / 高性能计算 GPU 替代品所需的全部架构基础。过去缺的，是足够大的市场来支撑研发投入。而如今 AI 芯片需求爆发，新玩家终于有理由入场竞争。\n\n虽然 GPU 本身也属于专用集成电路，但 AI 行业所说的 ASIC，一般特指面向 AI 业务定制的加速器，例如 AWS Trainium、谷歌 TPU、Meta MTIA、微软 Maia。\n\n自研的核心驱动...",
-      "highlights": [
-        "总的来说，半导体行业其实已经拥有打造 AI / 高性能计算 GPU 替代品所需的全部架构基础",
-        "过去缺的，是足够大的市场来支撑研发投入",
-        "而如今 AI 芯片需求爆发，新玩家终于有理由入场竞争"
-      ],
-      "url": "https://www.icviews.cn/news/39262/7",
-      "source": "icviews.cn",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-24T03:19:00Z"
     },
     {
       "id": "9cfabc55e0c7",
@@ -453,6 +408,36 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-25T00:00:00Z"
+    },
+    {
+      "id": "d4a0bef73328",
+      "title": "LLM Updates (December 2026) - AI Model Releases & Provider Activity | LM Market Cap",
+      "summary": "# AI 模型发布与服务商更新\n## 相关页面\nToday, 1 new AI model was released: Hy4.1 flash by Tencent.\n\nThe pace of AI model releases has accelerated significantly. In the last 30 days alone, 44 new models were added fr...",
+      "highlights": [
+        "# AI 模型发布与服务商更新",
+        "Today, 1 new AI model was released: Hy4.1 flash by Tencent.",
+        "The pace of AI model releases has accelerated significantly. In the last 30 days alone, 44 new models were added from 21 providers. On average, multiple new models launch every week across providers like OpenAI, Anthropic, Google, DeepSeek, Meta, and Mistral."
+      ],
+      "url": "https://lmmarketcap.com/zh/llm-updates",
+      "source": "lmmarketcap.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-24T00:00:00Z"
+    },
+    {
+      "id": "205b671dbfd8",
+      "title": "2027，自研芯片销量将超过 GPU",
+      "summary": "总的来说，半导体行业其实已经拥有打造 AI / 高性能计算 GPU 替代品所需的全部架构基础。过去缺的，是足够大的市场来支撑研发投入。而如今 AI 芯片需求爆发，新玩家终于有理由入场竞争。\n\n虽然 GPU 本身也属于专用集成电路，但 AI 行业所说的 ASIC，一般特指面向 AI 业务定制的加速器，例如 AWS Trainium、谷歌 TPU、Meta MTIA、微软 Maia。\n\n自研的核心驱动...",
+      "highlights": [
+        "总的来说，半导体行业其实已经拥有打造 AI / 高性能计算 GPU 替代品所需的全部架构基础",
+        "过去缺的，是足够大的市场来支撑研发投入",
+        "而如今 AI 芯片需求爆发，新玩家终于有理由入场竞争"
+      ],
+      "url": "https://www.icviews.cn/news/39262/7",
+      "source": "icviews.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-24T03:19:00Z"
     },
     {
       "id": "20531ab48f0f",
