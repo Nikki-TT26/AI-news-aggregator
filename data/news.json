@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:12:17Z",
+  "updatedAt": "2026-12-27T21:37:13Z",
   "latest": [
     {
       "id": "3ae5430edb1d",
@@ -30,6 +30,51 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-25T22:14:25Z"
+    },
+    {
+      "id": "f536b57e0fa5",
+      "title": "AI日报 | 2026年12月26日：马斯克称SpaceX用22万块GB300约20天训练3.6万亿参数模型，自研C/C++软件提效 - AI工具猫",
+      "summary": "# AI日报 / 2026年12月26日：马斯克称SpaceX用22万块GB300约20天训练3.6万亿参数模型，自研C/C++软件提效 - AI工具猫\n## 核心要闻\n- 算力格局新变量：前沿实验室算力协议约 43.86GW；AI 已能在仿真中设计 RISC-V CPU 核；二手 GPU 市场暗流涌动。摩根大通统计全球主要前沿 AI 实验室已公开宣布、计划 2026 年及以后落地的算力合作协议总...",
+      "highlights": [
+        "# AI日报 / 2026年12月26日：马斯克称SpaceX用22万块GB300约20天训练3.6万亿参数模型，自研C/C++软件提效 - AI工具猫",
+        "- 算力格局新变量：前沿实验室算力协议约 43.86GW；AI 已能在仿真中设计 RISC-V CPU 核；二手 GPU 市场暗流涌动",
+        "摩根大通统计全球主要前沿 AI 实验室已公开宣布、计划 2026 年及以后落地的算力合作协议总规模约 43.86GW，英伟达 GPU 以 12.11GW、28% 居首，博通定制芯片、AMD、亚马逊 Trainium、谷歌 TPU 分列其后"
+      ],
+      "url": "https://www.aiwyp.com/news/ai-daily-2026-12-26-sunrise",
+      "source": "aiwyp.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-26T00:00:00Z"
+    },
+    {
+      "id": "00a8abb9acb7",
+      "title": "并购、硬科技、AI、人才迁徙……十大关键词回望2026证券业 - 21财经",
+      "summary": "# 并购、硬科技、AI、人才迁徙……十大关键词回望2026证券业\n来源：券商中国\n\n对中国证券业而言，2026年是冷暖分化十分明显的一年。\n\n分化体现在时间维度上。上半年A股交投活跃，两融规模持续攀升，券商自营乘着科技行情收获颇丰；下半年主要指数震荡回调，投资者观望情绪升温，券商展业难度骤增。\n\n分化也体现在投资者感受上。近年来券商业绩持续高增长，但券商板块股价长期偏弱，跑输大盘。\n\n分化同样体现...",
+      "highlights": [
+        "# 并购、硬科技、AI、人才迁徙……十大关键词回望2026证券业",
+        "对中国证券业而言，2026年是冷暖分化十分明显的一年",
+        "上半年A股交投活跃，两融规模持续攀升，券商自营乘着科技行情收获颇丰；下半年主要指数震荡回调，投资者观望情绪升温，券商展业难度骤增"
+      ],
+      "url": "https://m.21jingji.com/article/20261226/herald/a97f6a488d903e408b17880cfaa4a4b0.html",
+      "source": "m.21jingji.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-26T01:26:50Z"
+    },
+    {
+      "id": "ae13bc0a9523",
+      "title": "Nvidia-backed AI labs are working on their own chips",
+      "summary": "# Key points\nOpenAI, Microsoft (MSFT), and Meta (META) plan to put more of their own AI chips to work in 2027, potentially taking some sales from Nvidia (NVDA).\n\nOpenAI’s chip, developed with Broadcom...",
+      "highlights": [
+        "# Key points",
+        "OpenAI, Microsoft (MSFT), and Meta (META) plan to put more of their own AI chips to work in 2027, potentially taking some sales from Nvidia (NVDA).",
+        "OpenAI’s chip, developed with Broadcom (AVGO), is already shipping. Anthropic (ANT) is further behind: it’s building a team to design chips for Claude but hasn’t announced a chip of its own. [...]"
+      ],
+      "url": "https://aistockwire.com/blog/nvidia-nvda-openai-anthropic-own-ai-chips-circular-deals-december-2026",
+      "source": "aistockwire.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-26T01:31:55Z"
     }
   ],
   "today": [],
