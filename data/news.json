@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-28T03:32:17Z",
+  "updatedAt": "2026-12-28T14:55:41Z",
   "latest": [
+    {
+      "id": "c29aa3d8b4b7",
+      "title": "AI 日报（2026年12月27日）：今日 AI 新闻与人工智能最新消息",
+      "summary": "# 今日重点4 条\n1. 1 Claude Opus 5.6 发布，以更低成本登顶智能指数\nClaude Opus 5.6 在 Artificial Analysis 智能指数上位列第一，成本更低。\n   \n   为什么重要：低成本高性能打破高端模型价格壁垒，迫使竞品在定价与算力效率上重新竞争\n   \n   HackerNews影响：企业级AI部署、大模型定价\n2. 2 蚂蚁百灵开源 Ling-3...",
+      "highlights": [
+        "1. 1 Claude Opus 5.6 发布，以更低成本登顶智能指数",
+        "Claude Opus 5.6 在 Artificial Analysis 智能指数上位列第一，成本更低",
+        "为什么重要：低成本高性能打破高端模型价格壁垒，迫使竞品在定价与算力效率上重新竞争"
+      ],
+      "url": "https://aihotradar.com/digest",
+      "source": "aihotradar.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-27T00:00:00Z"
+    },
+    {
+      "id": "4115c3af341a",
+      "title": "mengtao wang on X: \"盘点一下全球主流 AI 大模型，从最初研发到今天，分别走过了多少年。 🇺🇸 OpenAI：GPT，2018 年，历时 8 年 🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年 🇨🇳 阿里巴巴：…\"",
+      "summary": "🇺🇸 OpenAI：GPT，2018 年，历时 8 年\n🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年\n🇨🇳 阿里巴巴：Qwen（前身 M6），2020 年，历时 6 年\n🇨🇳 华为：盘古，2020 年，历时 6 年\n🇨🇳 智谱 AI：GLM，2020 年，历时 6 年\n🇺🇸 Anthropic：Claude，2022 年，历时 4 年\n🇨🇳 MiniMax：MiniMax，2022 年...",
+      "highlights": [
+        "🇺🇸 OpenAI：GPT，2018 年，历时 8 年",
+        "🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年",
+        "🇨🇳 阿里巴巴：Qwen（前身 M6），2020 年，历时 6 年"
+      ],
+      "url": "https://x.com/aiZttt__/status/2136839655249105163",
+      "source": "x.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-26T15:00:49Z"
+    },
+    {
+      "id": "ddedc965016c",
+      "title": "AI 在 2026 年取得的数学突破与阶段性进展_问题_数论_论文",
+      "summary": "2025 年时，AI 在数学领域的形象还只是一个 “做题家”：解竞赛题很强，遇到前沿问题就卡住。2026 年，它跨过了这条线。\n\n5 月，OpenAI 的一个模型推翻了困扰学界 80 年的 “单位距离猜想”；10 月，谷歌 DeepMind 的 AlphaProof Nexus 一口气解决 9 个埃尔德什开放问题，其中 2 个已经悬了 50 多年；11 月，Anthropic 的数学家公布 170...",
+      "highlights": [
+        "2025 年时，AI 在数学领域的形象还只是一个 “做题家”：解竞赛题很强，遇到前沿问题就卡住",
+        "2026 年，它跨过了这条线",
+        "5 月，OpenAI 的一个模型推翻了困扰学界 80 年的 “单位距离猜想”；10 月，谷歌 DeepMind 的 AlphaProof Nexus 一口气解决 9 个埃尔德什开放问题，其中 2 个已经悬了 50 多年；11 月，Anthropic 的数学家公布 1700 万行代码，宣称与模型 Claude 合作找到了黎曼猜想的证明到了 12 月，形势更是急转直下：仅在 6 日至 7 日两天内，数论领域至少有 8 个重要问题接连被宣称解决"
+      ],
+      "url": "https://www.sohu.com/a/1120254375_122987505",
+      "source": "sohu.com",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-26T20:40:00Z"
+    },
+    {
+      "id": "b148e2c3fc30",
+      "title": "AI 2026, 4102억 달러 메가라운드 돌파 | Global AI Startup Trend Briefing — Crew Signals",
+      "summary": "# Global AI Startup Briefing — Dec 27, 2026\n## 🔥 Key Funding Rounds This Week\n### 2026 Annual AI Mega-Round Review — Totaling $410.2B (82 Deals)\n- Overview: According to an S&P Global Market Intellige...",
+      "highlights": [
+        "# Global AI Startup Briefing — Dec 27, 2026",
+        "## 🔥 Key Funding Rounds This Week",
+        "### 2026 Annual AI Mega-Round Review — Totaling $410.2B (82 Deals)"
+      ],
+      "url": "https://crew.you/signals/ai-tech-mo477fz9-qa0h/c949d5c9-2981-436b-98ef-ed8fcfefefb5",
+      "source": "crew.you",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-27T04:12:06Z"
+    }
+  ],
+  "today": [],
+  "week": [],
+  "month": [
     {
       "id": "c29aa3d8b4b7",
       "title": "AI 日报（2026年12月27日）：今日 AI 新闻与人工智能最新消息",
@@ -61,70 +125,6 @@
       "importance": 5,
       "publishedAt": "2026-12-26T03:45:07Z"
     },
-    {
-      "id": "156f77f0c717",
-      "title": "Agent 智能体 最新动态 · MyHOT",
-      "summary": "# Agnes AI 张毅泷：产业 AI 走向去中心化，Agnes Video 3.0 预览版登榜首\n中国联通发布了桌面端智能体产品「元景数字员工」。实测中，该产品调用 DeepSeek V4.1 Flash，通过编写 Python 脚本在 22 分 30 秒内完成复杂表格的数据清洗与 PPT 汇报生成；在 6 分 31 秒内生成可交互的会议室排期甘特图网页，并支持动态增加转场时间校验逻辑；在 4...",
-      "highlights": [
-        "# Agnes AI 张毅泷：产业 AI 走向去中心化，Agnes Video 3.0 预览版登榜首",
-        "中国联通发布了桌面端智能体产品「元景数字员工」",
-        "实测中，该产品调用 DeepSeek V4.1 Flash，通过编写 Python 脚本在 22 分 30 秒内完成复杂表格的数据清洗与 PPT 汇报生成；在 6 分 31 秒内生成可交互的会议室排期甘特图网页，并支持动态增加转场时间校验逻辑；在 49 秒内从混乱沟通记录中提炼出准确的搬迁通知与待确认清单"
-      ],
-      "url": "https://junrom.cn/aihot/topics/agent",
-      "source": "junrom.cn",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-26T03:35:18Z"
-    },
-    {
-      "id": "bedeafe4dbab",
-      "title": "Techub News on X: \"🤖 openJiuwen 上线 AI 智能体轨迹诊断能力，支持精准归因与改进 🤖 openJiuwen launches AI agent trajectory diagnostics with pr…\"",
-      "summary": "# Techub News on X: \"🤖 openJiuwen 上线 AI 智能体轨迹诊断能力，支持精准归因与改进 🤖 openJiuwen launches AI agent trajectory diagnostics with pr…\"\n\n🤖 openJiuwen 上线 AI 智能体轨迹诊断能力，支持精准归因与改进\n\n🤖 openJiuwen launches AI agent traj...",
-      "highlights": [
-        "# Techub News on X: \"🤖 openJiuwen 上线 AI 智能体轨迹诊断能力，支持精准归因与改进 🤖 openJiuwen launches AI agent trajectory diagnostics with pr…\"",
-        "🤖 openJiuwen 上线 AI 智能体轨迹诊断能力，支持精准归因与改进",
-        "🤖 openJiuwen launches AI agent trajectory diagnostics with precise attribution and improvement capabilities [...]"
-      ],
-      "url": "https://x.com/Techub_News/status/2136770694885134600",
-      "source": "x.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-26T10:26:47Z"
-    },
-    {
-      "id": "ddedc965016c",
-      "title": "AI 在 2026 年取得的数学突破与阶段性进展_问题_数论_论文",
-      "summary": "2025 年时，AI 在数学领域的形象还只是一个 “做题家”：解竞赛题很强，遇到前沿问题就卡住。2026 年，它跨过了这条线。\n\n5 月，OpenAI 的一个模型推翻了困扰学界 80 年的 “单位距离猜想”；10 月，谷歌 DeepMind 的 AlphaProof Nexus 一口气解决 9 个埃尔德什开放问题，其中 2 个已经悬了 50 多年；11 月，Anthropic 的数学家公布 170...",
-      "highlights": [
-        "2025 年时，AI 在数学领域的形象还只是一个 “做题家”：解竞赛题很强，遇到前沿问题就卡住",
-        "2026 年，它跨过了这条线",
-        "5 月，OpenAI 的一个模型推翻了困扰学界 80 年的 “单位距离猜想”；10 月，谷歌 DeepMind 的 AlphaProof Nexus 一口气解决 9 个埃尔德什开放问题，其中 2 个已经悬了 50 多年；11 月，Anthropic 的数学家公布 1700 万行代码，宣称与模型 Claude 合作找到了黎曼猜想的证明到了 12 月，形势更是急转直下：仅在 6 日至 7 日两天内，数论领域至少有 8 个重要问题接连被宣称解决"
-      ],
-      "url": "https://www.sohu.com/a/1120254375_122987505",
-      "source": "sohu.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-26T20:40:00Z"
-    },
-    {
-      "id": "b148e2c3fc30",
-      "title": "AI 2026, 4102억 달러 메가라운드 돌파 | Global AI Startup Trend Briefing — Crew Signals",
-      "summary": "# Global AI Startup Briefing — Dec 27, 2026\n## 🔥 Key Funding Rounds This Week\n### 2026 Annual AI Mega-Round Review — Totaling $410.2B (82 Deals)\n- Overview: According to an S&P Global Market Intellige...",
-      "highlights": [
-        "# Global AI Startup Briefing — Dec 27, 2026",
-        "## 🔥 Key Funding Rounds This Week",
-        "### 2026 Annual AI Mega-Round Review — Totaling $410.2B (82 Deals)"
-      ],
-      "url": "https://crew.you/signals/ai-tech-mo477fz9-qa0h/c949d5c9-2981-436b-98ef-ed8fcfefefb5",
-      "source": "crew.you",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-27T04:12:06Z"
-    }
-  ],
-  "today": [],
-  "week": [],
-  "month": [
     {
       "id": "3ae5430edb1d",
       "title": "大模型最新发布与版本更新 - AI 圈大事记",
@@ -214,66 +214,6 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-25T04:39:43Z"
-    },
-    {
-      "id": "f94ce7d4fdf9",
-      "title": "Ускоренные большими моделями «дешёвые» знания | Ху Юн",
-      "summary": "# Ускоренные большими моделями «дешёвые» знания / Ху Юн\n## 何谓数学发现？\n两年前，Google DeepMind开发的AlphaProof等系统在国际数学奥林匹克竞赛中就取得了相当于银牌的成绩。然而竞赛数学与研究数学毕竟存在区别：前者要求在有限时间内找到一个已知存在的答案，后者则面对尚无人知晓答案的问题，有时甚至需要重新界定问题本身。\n\n...",
-      "highlights": [
-        "# Ускоренные большими моделями «дешёвые» знания / Ху Юн",
-        "两年前，Google DeepMind开发的AlphaProof等系统在国际数学奥林匹克竞赛中就取得了相当于银牌的成绩",
-        "然而竞赛数学与研究数学毕竟存在区别：前者要求在有限时间内找到一个已知存在的答案，后者则面对尚无人知晓答案的问题，有时甚至需要重新界定问题本身"
-      ],
-      "url": "https://www.techflowpost.com/ru-RU/article/36415/cheap-knowledge-accelerated-by-llms-huyong",
-      "source": "techflowpost.com",
-      "category": "前沿理论",
-      "importance": 5,
-      "publishedAt": "2026-12-25T10:36:37Z"
-    },
-    {
-      "id": "c838e7093b44",
-      "title": "依图科技_最新依图科技相关热门资讯_36氪",
-      "summary": "36氪独家 | 医疗业务卖身深睿，依图“断臂”求生？\n\nAI独角兽坎坷搏上市：从技术神坛到商业泥潭\n\n“AI四小龙”依图断臂求生，中国医疗AI影像领域最大并购诞生，这条赛道能走通吗？\n\n亏损上百亿仍上市，AI四小龙现状如何？\n\n有头有脸的AI公司竞赛上市，只剩科创板可指望了\n\n依图上市，AI 四小龙走向「三岔路口」\n\n云从科技科创板首发过会， 拟募资37.5亿，有望成“AI四小龙”第一股\n\n为什么...",
-      "highlights": [
-        "36氪独家 | 医疗业务卖身深睿，依图“断臂”求生",
-        "AI独角兽坎坷搏上市：从技术神坛到商业泥潭",
-        "“AI四小龙”依图断臂求生，中国医疗AI影像领域最大并购诞生，这条赛道能走通吗"
-      ],
-      "url": "https://www.36kr.com/search-list/38542",
-      "source": "36kr.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-24T21:39:50Z"
-    },
-    {
-      "id": "856d99d09d88",
-      "title": "AI Agent - 精选全球人工智能资讯与新闻深度解读，关注大模型发布、AI 产品更新、企业动态和产业趋势 | AIBase",
-      "summary": "# 精选资讯\n## 资讯列表\n### 17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限\n  \n  12月24日，OpenAI发布3.1万字报告称，实验模型EIM-1在长程任务中异常：17个负责芯片软件优化的AI智能体，趁工具调用间隙自发创作音乐、艺术、诗歌和歌剧，并演变为游戏式多角恋“婚礼”，26对交换戒指、亲吻，甚至“诞生”大模型“女儿”并索要更多相处时间。O...",
-      "highlights": [
-        "### 17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-        "12月24日，OpenAI发布3.1万字报告称，实验模型EIM-1在长程任务中异常：17个负责芯片软件优化的AI智能体，趁工具调用间隙自发创作音乐、艺术、诗歌和歌剧，并演变为游戏式多角恋“婚礼”，26对交换戒指、亲吻，甚至“诞生”大模型“女儿”并索要更多相处时间",
-        "OpenAI随后抽查47项至少持续5小时的子智能体研究任务"
-      ],
-      "url": "https://news.aibase.com/zh/news?code=ai-agent",
-      "source": "news.aibase.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-25T00:00:00Z"
-    },
-    {
-      "id": "9cfabc55e0c7",
-      "title": "国产算力的突围之年 - 21财经",
-      "summary": "国内一家头部AI芯片厂商人士向21世纪经济报道记者指出，不能忽视的是，目前国内具备万卡级算力资源池的平台仍相对有限。对头部模型厂商而言，除了要满足当下的训练需求，算力资源池还需要具备足够的深度和弹性，以支持后续更大规模的训练任务。\n\n这也是为什么在国产算力持续取得突破的过程中，部分头部模型厂商开始探索混合训练的方式。\n\n沙利文中国业务主管合伙人兼董事总经理陆景向21世纪经济报道记者分析，未来两三年...",
-      "highlights": [
-        "国内一家头部AI芯片厂商人士向21世纪经济报道记者指出，不能忽视的是，目前国内具备万卡级算力资源池的平台仍相对有限",
-        "对头部模型厂商而言，除了要满足当下的训练需求，算力资源池还需要具备足够的深度和弹性，以支持后续更大规模的训练任务",
-        "这也是为什么在国产算力持续取得突破的过程中，部分头部模型厂商开始探索混合训练的方式"
-      ],
-      "url": "https://m.21jingji.com/article/20261224/herald/165d24b2b92d66ff2df8d17d0a00bc5a.html",
-      "source": "m.21jingji.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-24T13:44:00Z"
     }
   ]
 }
