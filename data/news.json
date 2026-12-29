@@ -1,50 +1,20 @@
 {
-  "updatedAt": "2026-12-28T14:55:41Z",
+  "updatedAt": "2026-12-29T01:19:00Z",
   "latest": [
     {
-      "id": "c29aa3d8b4b7",
-      "title": "AI 日报（2026年12月27日）：今日 AI 新闻与人工智能最新消息",
-      "summary": "# 今日重点4 条\n1. 1 Claude Opus 5.6 发布，以更低成本登顶智能指数\nClaude Opus 5.6 在 Artificial Analysis 智能指数上位列第一，成本更低。\n   \n   为什么重要：低成本高性能打破高端模型价格壁垒，迫使竞品在定价与算力效率上重新竞争\n   \n   HackerNews影响：企业级AI部署、大模型定价\n2. 2 蚂蚁百灵开源 Ling-3...",
+      "id": "8f1b331e6319",
+      "title": "AI大模型新版本发布：性能跃升与计费模式创新",
+      "summary": "# AI大模型新版本发布：性能跃升与计费模式创新\n本文深入解析某开源AI大模型新版本的核心能力升级，涵盖模型架构优化、多模态生成突破及动态计费机制设计。开发者可了解如何通过思维链特征识别模型版本，企业用户可掌握成本优化策略与典型应用场景，为AI技术选型与资源规划提供决策依据。\n\n### 一、版本迭代与技术突破：从灰度测试到正式发布\n\n某开源AI大模型历经三个月技术沉淀，终于迎来V4正式版发布窗口期...",
       "highlights": [
-        "1. 1 Claude Opus 5.6 发布，以更低成本登顶智能指数",
-        "Claude Opus 5.6 在 Artificial Analysis 智能指数上位列第一，成本更低",
-        "为什么重要：低成本高性能打破高端模型价格壁垒，迫使竞品在定价与算力效率上重新竞争"
+        "# AI大模型新版本发布：性能跃升与计费模式创新",
+        "本文深入解析某开源AI大模型新版本的核心能力升级，涵盖模型架构优化、多模态生成突破及动态计费机制设计",
+        "开发者可了解如何通过思维链特征识别模型版本，企业用户可掌握成本优化策略与典型应用场景，为AI技术选型与资源规划提供决策依据"
       ],
-      "url": "https://aihotradar.com/digest",
-      "source": "aihotradar.com",
-      "category": "模型发布",
+      "url": "https://intl.cloud.baidu.com/zh/article/8755998",
+      "source": "intl.cloud.baidu.com",
+      "category": "产品进展",
       "importance": 5,
-      "publishedAt": "2026-12-27T00:00:00Z"
-    },
-    {
-      "id": "4115c3af341a",
-      "title": "mengtao wang on X: \"盘点一下全球主流 AI 大模型，从最初研发到今天，分别走过了多少年。 🇺🇸 OpenAI：GPT，2018 年，历时 8 年 🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年 🇨🇳 阿里巴巴：…\"",
-      "summary": "🇺🇸 OpenAI：GPT，2018 年，历时 8 年\n🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年\n🇨🇳 阿里巴巴：Qwen（前身 M6），2020 年，历时 6 年\n🇨🇳 华为：盘古，2020 年，历时 6 年\n🇨🇳 智谱 AI：GLM，2020 年，历时 6 年\n🇺🇸 Anthropic：Claude，2022 年，历时 4 年\n🇨🇳 MiniMax：MiniMax，2022 年...",
-      "highlights": [
-        "🇺🇸 OpenAI：GPT，2018 年，历时 8 年",
-        "🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年",
-        "🇨🇳 阿里巴巴：Qwen（前身 M6），2020 年，历时 6 年"
-      ],
-      "url": "https://x.com/aiZttt__/status/2136839655249105163",
-      "source": "x.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-26T15:00:49Z"
-    },
-    {
-      "id": "ddedc965016c",
-      "title": "AI 在 2026 年取得的数学突破与阶段性进展_问题_数论_论文",
-      "summary": "2025 年时，AI 在数学领域的形象还只是一个 “做题家”：解竞赛题很强，遇到前沿问题就卡住。2026 年，它跨过了这条线。\n\n5 月，OpenAI 的一个模型推翻了困扰学界 80 年的 “单位距离猜想”；10 月，谷歌 DeepMind 的 AlphaProof Nexus 一口气解决 9 个埃尔德什开放问题，其中 2 个已经悬了 50 多年；11 月，Anthropic 的数学家公布 170...",
-      "highlights": [
-        "2025 年时，AI 在数学领域的形象还只是一个 “做题家”：解竞赛题很强，遇到前沿问题就卡住",
-        "2026 年，它跨过了这条线",
-        "5 月，OpenAI 的一个模型推翻了困扰学界 80 年的 “单位距离猜想”；10 月，谷歌 DeepMind 的 AlphaProof Nexus 一口气解决 9 个埃尔德什开放问题，其中 2 个已经悬了 50 多年；11 月，Anthropic 的数学家公布 1700 万行代码，宣称与模型 Claude 合作找到了黎曼猜想的证明到了 12 月，形势更是急转直下：仅在 6 日至 7 日两天内，数论领域至少有 8 个重要问题接连被宣称解决"
-      ],
-      "url": "https://www.sohu.com/a/1120254375_122987505",
-      "source": "sohu.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-26T20:40:00Z"
+      "publishedAt": "2026-12-27T03:00:00Z"
     },
     {
       "id": "b148e2c3fc30",
@@ -60,10 +30,132 @@
       "category": "产品进展",
       "importance": 4,
       "publishedAt": "2026-12-27T04:12:06Z"
+    },
+    {
+      "id": "ce076008b2a5",
+      "title": "知識蒸餾所 by Fox Lui on Facebook: \"OpenAI 最新讓模型憑一份規格書從零設計出 64 位元處理器核心，更把五星期晶片驗證壓縮至一日內。 三年前我公開預判專用晶片 ASIC 必成主流，如今最後一道護城河也被拆掉了。 很多人看新聞只擔心…\"",
+      "summary": "三年前全市場盲目崇拜通用 GPU 一卡打天下，我當時反覆提出一個常識。大模型訓練期固然靠通用晶片大力出奇蹟，但當算法定型進入全天候推理階段，算力就變成每分每秒的電費成本。砍掉多餘通用功能、專為自家模型度身訂造的 ASIC，每瓦每元性價比必然勝過通用方案。博通最新單季 AI 晶片收入暴增 245% 至 223 億美元，把美國五大模型商悉數綁定，正是第一波鐵證。\n\n過去雲巨頭與模型商想自研 ASIC ...",
+      "highlights": [
+        "三年前全市場盲目崇拜通用 GPU 一卡打天下，我當時反覆提出一個常識",
+        "大模型訓練期固然靠通用晶片大力出奇蹟，但當算法定型進入全天候推理階段，算力就變成每分每秒的電費成本",
+        "砍掉多餘通用功能、專為自家模型度身訂造的 ASIC，每瓦每元性價比必然勝過通用方案"
+      ],
+      "url": "https://www.facebook.com/knowledgedistillery/posts/openai-%E6%9C%80%E6%96%B0%E8%AE%93%E6%A8%A1%E5%9E%8B%E6%86%91%E4%B8%80%E4%BB%BD%E8%A6%8F%E6%A0%BC%E6%9B%B8%E5%BE%9E%E9%9B%B6%E8%A8%AD%E8%A8%88%E5%87%BA-64-%E4%BD%8D%E5%85%83%E8%99%95%E7%90%86%E5%99%A8%E6%A0%B8%E5%BF%83%E6%9B%B4%E6%8A%8A%E4%BA%94%E6%98%9F%E6%9C%9F%E6%99%B6%E7%89%87%E9%A9%97%E8%AD%89%E5%A3%93%E7%B8%AE%E8%87%B3%E4%B8%80%E6%97%A5%E5%85%A7-%E4%B8%89%E5%B9%B4%E5%89%8D%E6%88%91%E5%85%AC%E9%96%8B%E9%A0%90%E5%88%A4%E5%B0%88%E7%94%A8%E6%99%B6%E7%89%87-asic-%E5%BF%85%E6%88%90%E4%B8%BB%E6%B5%81%E5%A6%82%E4%BB%8A%E6%9C%80%E5%BE%8C%E4%B8%80%E9%81%93%E8%AD%B7%E5%9F%8E/1836755858452677",
+      "source": "facebook.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-27T03:50:55Z"
+    },
+    {
+      "id": "d2fab03ad57b",
+      "title": "AI能写论文却难判价值，科研品味到底指什么_搜狐网",
+      "summary": "# AI能写论文却难判价值，科研品味到底指什么\n大力财经\n\n大力财经\n\n在普林斯顿大学计算机科学系助理教授刘壮看来，AI 在几个小时里生成一篇论文已经不算难事，但一项研究究竟能走多远，常常要等十年甚至几十年才能看得更清楚。\n\n他把现实世界称为一个规模巨大的模拟器。论文发表后，其他研究者能否独立复现结果，方法能否迁移到不同任务和场景，能否带来新的科学发现，又能否变成技术和产品，最终改善生活并产生经济...",
+      "highlights": [
+        "# AI能写论文却难判价值，科研品味到底指什么",
+        "在普林斯顿大学计算机科学系助理教授刘壮看来，AI 在几个小时里生成一篇论文已经不算难事，但一项研究究竟能走多远，常常要等十年甚至几十年才能看得更清楚",
+        "他把现实世界称为一个规模巨大的模拟器"
+      ],
+      "url": "https://m.sohu.com/a/1120364170_211762?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-27T08:17:37Z"
+    },
+    {
+      "id": "bb80539d5f13",
+      "title": "齊克用-全方位財富管理 on Facebook: \"AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成 AI新聞摘要 1.摩根大通指出，主要AI實驗室2026年後部署協議規模約43.86GW，輝達GPU占12.11GW、28%居首。 …\"",
+      "summary": "隨著全球科技巨頭加速投入自研人工智慧（AI）晶片，AI算力市場正逐漸擺脫輝達(NVDA-US) 一家獨大的局面。摩根大通(JPM-US) 最新報告指出，在全球主要AI實驗室已公開宣布、預計於2026年及之後部署的算力合作協議中，輝達GPU占比僅28%，反觀博通(AVGO-US) 客製化AI晶片、亞馬遜(AMZN-US) Trainium及Google(GOOGL-US) TPU等方案合計占比已超過...",
+      "highlights": [
+        "隨著全球科技巨頭加速投入自研人工智慧（AI）晶片，AI算力市場正逐漸擺脫輝達(NVDA-US) 一家獨大的局面",
+        "摩根大通(JPM-US) 最新報告指出，在全球主要AI實驗室已公開宣布、預計於2026年及之後部署的算力合作協議中，輝達GPU占比僅28%，反觀博通(AVGO-US) 客製化AI晶片、亞馬遜(AMZN-US) Trainium及Google(GOOGL-US) TPU等方案合計占比已超過5成",
+        "摩根大通近日發布2026年12月版《AI Tracker》報告，統計全球主要尖端AI實驗室公開宣布的算力合作協議"
+      ],
+      "url": "https://www.facebook.com/ckwm1/posts/ai%E7%AE%97%E5%8A%9B%E7%89%88%E5%9C%96%E6%B4%97%E7%89%8C%E5%B0%8F%E6%91%A9%E8%BC%9D%E9%81%94%E5%90%88%E4%BD%9C%E5%8D%A0%E6%AF%94%E5%83%8528asic%E6%96%B9%E6%A1%88%E5%90%88%E8%A8%88%E9%80%BE5%E6%88%90-ai%E6%96%B0%E8%81%9E%E6%91%98%E8%A6%81-1%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E6%8C%87%E5%87%BA%E4%B8%BB%E8%A6%81ai%E5%AF%A6%E9%A9%97%E5%AE%A42026%E5%B9%B4%E5%BE%8C%E9%83%A8%E7%BD%B2%E5%8D%94%E8%AD%B0%E8%A6%8F%E6%A8%A1%E7%B4%844386gw%E8%BC%9D%E9%81%94gpu%E5%8D%A0121/1718612886716207",
+      "source": "facebook.com",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-27T03:34:12Z"
+    },
+    {
+      "id": "d67d512c1db7",
+      "title": "Agent 智能体 最新动态与精选 | AI 热点雷达",
+      "summary": "# Agent 智能体\n## 最新精选第 141–160 条 · 共 1463 条\n### 12月24日星期四· 18 条\n- HackerNews评分 80Oncebitten 上线：让 AI 编码代理学习错误与纠正规则Show HN: Oncebitten – helps agents learn from errors and corrections\nShow HN介绍了Oncebitten...",
+      "highlights": [
+        "# Agent 智能体",
+        "## 最新精选第 141–160 条 · 共 1463 条",
+        "### 12月24日星期四· 18 条"
+      ],
+      "url": "https://aihotradar.com/topics/agent?page=8",
+      "source": "aihotradar.com",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-29T01:19:08Z"
+    },
+    {
+      "id": "4b628cc680a3",
+      "title": "Artificial intelligence - Crunchbase News",
+      "summary": "# Artificial Intelligence News\n## Frequently Asked Questions\n### What is AI?",
+      "highlights": [
+        "# Artificial Intelligence News",
+        "## Frequently Asked Questions",
+        "### What is AI?"
+      ],
+      "url": "https://news.crunchbase.com/sections/ai?pages=9",
+      "source": "news.crunchbase.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-28T12:00:34Z"
     }
   ],
-  "today": [],
-  "week": [],
+  "today": [
+    {
+      "id": "d67d512c1db7",
+      "title": "Agent 智能体 最新动态与精选 | AI 热点雷达",
+      "summary": "# Agent 智能体\n## 最新精选第 141–160 条 · 共 1463 条\n### 12月24日星期四· 18 条\n- HackerNews评分 80Oncebitten 上线：让 AI 编码代理学习错误与纠正规则Show HN: Oncebitten – helps agents learn from errors and corrections\nShow HN介绍了Oncebitten...",
+      "highlights": [
+        "# Agent 智能体",
+        "## 最新精选第 141–160 条 · 共 1463 条",
+        "### 12月24日星期四· 18 条"
+      ],
+      "url": "https://aihotradar.com/topics/agent?page=8",
+      "source": "aihotradar.com",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-29T01:19:08Z"
+    }
+  ],
+  "week": [
+    {
+      "id": "d67d512c1db7",
+      "title": "Agent 智能体 最新动态与精选 | AI 热点雷达",
+      "summary": "# Agent 智能体\n## 最新精选第 141–160 条 · 共 1463 条\n### 12月24日星期四· 18 条\n- HackerNews评分 80Oncebitten 上线：让 AI 编码代理学习错误与纠正规则Show HN: Oncebitten – helps agents learn from errors and corrections\nShow HN介绍了Oncebitten...",
+      "highlights": [
+        "# Agent 智能体",
+        "## 最新精选第 141–160 条 · 共 1463 条",
+        "### 12月24日星期四· 18 条"
+      ],
+      "url": "https://aihotradar.com/topics/agent?page=8",
+      "source": "aihotradar.com",
+      "category": "产品进展",
+      "importance": 3,
+      "publishedAt": "2026-12-29T01:19:08Z"
+    },
+    {
+      "id": "4b628cc680a3",
+      "title": "Artificial intelligence - Crunchbase News",
+      "summary": "# Artificial Intelligence News\n## Frequently Asked Questions\n### What is AI?",
+      "highlights": [
+        "# Artificial Intelligence News",
+        "## Frequently Asked Questions",
+        "### What is AI?"
+      ],
+      "url": "https://news.crunchbase.com/sections/ai?pages=9",
+      "source": "news.crunchbase.com",
+      "category": "行业话题",
+      "importance": 2,
+      "publishedAt": "2026-12-28T12:00:34Z"
+    }
+  ],
   "month": [
     {
       "id": "c29aa3d8b4b7",
