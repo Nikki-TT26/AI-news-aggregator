@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:03:06Z",
+  "updatedAt": "2026-12-29T22:53:44Z",
   "latest": [
     {
       "id": "80651c07a519",
@@ -76,21 +76,6 @@
       "publishedAt": "2026-12-28T17:13:26Z"
     },
     {
-      "id": "2f7642af49e8",
-      "title": "Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels | ZeroHedge",
-      "summary": "# Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels\n## Funding The Competition\nBoth labs have been lining up alternatives to Nvidia's chips. OpenAI unveiled its own chip wi...",
-      "highlights": [
-        "# Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels",
-        "## Funding The Competition",
-        "Both labs have been lining up alternatives to Nvidia's chips. OpenAI unveiled its own chip with chipmaker Broadcom in June and reportedly plans to buy Google's as well. Anthropic has signed up for multiple gigawatts of computing capacity on Google chips starting in 2027. Nvidia expects the major frontier labs to supply about 15% of its data center sales this fiscal year."
-      ],
-      "url": "https://www.zerohedge.com/ai/jensens-revenge-nvidia-coming-openai-and-anthropic-both-barrels",
-      "source": "zerohedge.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-27T20:50:00Z"
-    },
-    {
       "id": "51eff54d3fc3",
       "title": "物理AI时代，最“上道”的车企出现了-36氪",
       "summary": "# 物理AI时代，最“上道”的车企出现了\n## 物理 AI 洪流，冲掉旧组织的「墙」\n第三堵墙，智能汽车与具身智能之间的组织墙，建立物理 AI 研发基座。\n\n一套技术体系可以支撑智能汽车自动驾驶，同样，它也可以支持人形机器人自主执行任务。\n\n至少特斯拉、小鹏、理想在这点上都已形成共识：\n\n特斯拉打造的 FSD V14 不止能驱动 L2+智驾，还包括更高阶的 Robotaxi，以及 Optimus ...",
@@ -104,6 +89,21 @@
       "category": "具身智能",
       "importance": 4,
       "publishedAt": "2026-12-28T13:07:33Z"
+    },
+    {
+      "id": "241f0aee496d",
+      "title": "具身智能，开始当消费品卖了-36氪",
+      "summary": "# 具身智能，开始当消费品卖了\n## 第一代个人机器人没打算先干家务\n启元机器人官方给出的规格里，启元Q1身高约88厘米，重约15公斤，被定义为全球首个小尺寸全身力控人形机器人。团队把QDD准直驱关节压缩到不到一个鸡蛋大，同时保住完整的力控和高响应能力，整机体积和重量做到主流人形机器人的八分之一。它能折叠，塞进双肩包就能带走。外观结构件全面开源，用户可以3D打印自己的外壳，也可以换模块化的头。7月...",
+      "highlights": [
+        "# 具身智能，开始当消费品卖了",
+        "## 第一代个人机器人没打算先干家务",
+        "启元机器人官方给出的规格里，启元Q1身高约88厘米，重约15公斤，被定义为全球首个小尺寸全身力控人形机器人"
+      ],
+      "url": "http://www.36kr.com/p/3952295622524040",
+      "source": "36kr.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-12-28T18:00:46Z"
     },
     {
       "id": "d67d512c1db7",
@@ -274,6 +274,21 @@
       "publishedAt": "2026-12-28T13:07:33Z"
     },
     {
+      "id": "241f0aee496d",
+      "title": "具身智能，开始当消费品卖了-36氪",
+      "summary": "# 具身智能，开始当消费品卖了\n## 第一代个人机器人没打算先干家务\n启元机器人官方给出的规格里，启元Q1身高约88厘米，重约15公斤，被定义为全球首个小尺寸全身力控人形机器人。团队把QDD准直驱关节压缩到不到一个鸡蛋大，同时保住完整的力控和高响应能力，整机体积和重量做到主流人形机器人的八分之一。它能折叠，塞进双肩包就能带走。外观结构件全面开源，用户可以3D打印自己的外壳，也可以换模块化的头。7月...",
+      "highlights": [
+        "# 具身智能，开始当消费品卖了",
+        "## 第一代个人机器人没打算先干家务",
+        "启元机器人官方给出的规格里，启元Q1身高约88厘米，重约15公斤，被定义为全球首个小尺寸全身力控人形机器人"
+      ],
+      "url": "http://www.36kr.com/p/3952295622524040",
+      "source": "36kr.com",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-12-28T18:00:46Z"
+    },
+    {
       "id": "d67d512c1db7",
       "title": "Agent 智能体 最新动态与精选 | AI 热点雷达",
       "summary": "# Agent 智能体\n## 最新精选第 141–160 条 · 共 1463 条\n### 12月24日星期四· 18 条\n- HackerNews评分 80Oncebitten 上线：让 AI 编码代理学习错误与纠正规则Show HN: Oncebitten – helps agents learn from errors and corrections\nShow HN介绍了Oncebitten...",
@@ -336,6 +351,95 @@
   ],
   "month": [
     {
+      "id": "80651c07a519",
+      "title": "2026年12月最新AI应用与技术盘点：大模型、AI Agent与视频生成全面提速摘要：2026年12月，AI行业不再只 - 掘金",
+      "summary": "> 摘要：2026年12月，AI行业不再只比参数大小，而是转向推理效率、长任务稳定性、工具调用和真实场景落地。本文盘点本月值得开发者关注的最新模型、AI应用和关键技术，并给出选型建议。\n\n2026年12月的AI发布节奏非常密集。短短三周内，OpenAI、Anthropic、Google、月之暗面、DeepSeek、阿里、智谱等厂商相继发布新模型或新应用。变化也很明显：模型竞争的重点，已经从“谁参数...",
+      "highlights": [
+        "> 摘要：2026年12月，AI行业不再只比参数大小，而是转向推理效率、长任务稳定性、工具调用和真实场景落地",
+        "本文盘点本月值得开发者关注的最新模型、AI应用和关键技术，并给出选型建议",
+        "2026年12月的AI发布节奏非常密集"
+      ],
+      "url": "https://juejin.cn/post/7724179305326166026",
+      "source": "juejin.cn",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-28T09:42:25Z"
+    },
+    {
+      "id": "30a721d06244",
+      "title": "北京移动千卡级智算中心首月满载，国产GPU加速切入大模型训练|摩尔|算力|gpu_网易订阅",
+      "summary": "21世纪经济报道 彭新\n\n国产算力厂商在大模型推理市场打开局面后，技术门槛更高的大模型训练市场正成为其进一步拓展的重点方向。\n\n12月27日，摩尔线程披露，由其与北京移动共建的千卡级“京芯”智算中心已于今年11月投运，一期采用摩尔线程MTT S5000 GPU，部署1500P AI算力，该集群上线首月即实现满载运行，其中训练任务负载占比达65%，目前已服务教育、能源、电力、互联网等多个行业客户。\n...",
+      "highlights": [
+        "21世纪经济报道 彭新",
+        "国产算力厂商在大模型推理市场打开局面后，技术门槛更高的大模型训练市场正成为其进一步拓展的重点方向",
+        "12月27日，摩尔线程披露，由其与北京移动共建的千卡级“京芯”智算中心已于今年11月投运，一期采用摩尔线程MTT S5000 GPU，部署1500P AI算力，该集群上线首月即实现满载运行，其中训练任务负载占比达65%，目前已服务教育、能源、电力、互联网等多个行业客户"
+      ],
+      "url": "https://www.163.com/dy/article/LF8F3UJS05199NPP.html",
+      "source": "163.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-28T08:02:06Z"
+    },
+    {
+      "id": "5c509852ddcf",
+      "title": "AI资讯日报 2026年12月28日 | 何夕2077",
+      "summary": "# AI资讯日报｜2026年12月28日\n本期AI资讯汇总2026年12月28日的产品更新、前沿研究、行业趋势与开源项目，帮助读者快速了解当天的重要动态。\n\n> \"\n\n## 今日摘要\n\n`OpenAI数学仓库声称攻克BSD猜想，仍待独立同行验证 DeepSeek开放局部图片搜索，智能体视觉检索降至千次5元 Ling-3.3-flash保持参数规模，跨应用完成度升至78.7% Astra视频压缩机制...",
+      "highlights": [
+        "# AI资讯日报｜2026年12月28日",
+        "本期AI资讯汇总2026年12月28日的产品更新、前沿研究、行业趋势与开源项目，帮助读者快速了解当天的重要动态",
+        "`OpenAI数学仓库声称攻克BSD猜想，仍待独立同行验证 DeepSeek开放局部图片搜索，智能体视觉检索降至千次5元 Ling-3.3-flash保持参数规模，跨应用完成度升至78.7% Astra视频压缩机制遭还原，32×32网格可能遗漏关键变化 企业智能体走向权限治理、可核验交付与历史故障预防` [...]"
+      ],
+      "url": "https://hex2077.dev/docs/2026-12/2026-12-28",
+      "source": "hex2077.dev",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-28T00:00:00Z"
+    },
+    {
+      "id": "5d041e9afcb0",
+      "title": "Nvidia Plans AI Models to Rival Chip Customers",
+      "summary": "# Nvidia Plans AI Models That Compete With Its Chip Customers\n## Nvidia Plans Specialized Models\n\"One model attacking us should be defended by swarms of free models,\" Huang said.\n\n## Customers Pursue ...",
+      "highlights": [
+        "# Nvidia Plans AI Models That Compete With Its Chip Customers",
+        "## Nvidia Plans Specialized Models",
+        "\"One model attacking us should be defended by swarms of free models,\" Huang said."
+      ],
+      "url": "https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron",
+      "source": "journalarta.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-28T13:52:05Z"
+    },
+    {
+      "id": "0678827d1bda",
+      "title": "Nvidia Plans Frontier AI Models, Rivaling Its Customers",
+      "summary": "# Why customers matter here\nSome big buyers are also reducing their reliance on Nvidia. OpenAI unveiled a chip developed with Broadcom in June, and Anthropic has signed for multiple gigawatts of compu...",
+      "highlights": [
+        "# Why customers matter here",
+        "Some big buyers are also reducing their reliance on Nvidia. OpenAI unveiled a chip developed with Broadcom in June, and Anthropic has signed for multiple gigawatts of computing capacity using Google chips starting in 2027. Nvidia expects major frontier labs to account for about 15% of its data center sales this fiscal year.[\\[3\\]](#fn-3)"
+      ],
+      "url": "https://thebostonreport.com/2026/12/28/nvidia-frontier-ai-model-company-nemotron-4",
+      "source": "thebostonreport.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-28T17:13:26Z"
+    },
+    {
+      "id": "2f7642af49e8",
+      "title": "Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels | ZeroHedge",
+      "summary": "# Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels\n## Funding The Competition\nBoth labs have been lining up alternatives to Nvidia's chips. OpenAI unveiled its own chip wi...",
+      "highlights": [
+        "# Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels",
+        "## Funding The Competition",
+        "Both labs have been lining up alternatives to Nvidia's chips. OpenAI unveiled its own chip with chipmaker Broadcom in June and reportedly plans to buy Google's as well. Anthropic has signed up for multiple gigawatts of computing capacity on Google chips starting in 2027. Nvidia expects the major frontier labs to supply about 15% of its data center sales this fiscal year."
+      ],
+      "url": "https://www.zerohedge.com/ai/jensens-revenge-nvidia-coming-openai-and-anthropic-both-barrels",
+      "source": "zerohedge.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-27T20:50:00Z"
+    },
+    {
       "id": "8f1b331e6319",
       "title": "AI大模型新版本发布：性能跃升与计费模式创新",
       "summary": "# AI大模型新版本发布：性能跃升与计费模式创新\n本文深入解析某开源AI大模型新版本的核心能力升级，涵盖模型架构优化、多模态生成突破及动态计费机制设计。开发者可了解如何通过思维链特征识别模型版本，企业用户可掌握成本优化策略与典型应用场景，为AI技术选型与资源规划提供决策依据。\n\n### 一、版本迭代与技术突破：从灰度测试到正式发布\n\n某开源AI大模型历经三个月技术沉淀，终于迎来V4正式版发布窗口期...",
@@ -394,96 +498,6 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-26T14:33:52Z"
-    },
-    {
-      "id": "7bd62179653c",
-      "title": "People Who Are Really Serious About AI Should Make Their Own Hardware - DEV Community",
-      "summary": "# The renters: OpenAI and Anthropic\nTo be fair, OpenAI has started climbing. In October 2025, it announced a partnership with Broadcom to deploy 10 gigawatts of custom AI accelerators, with deployment...",
-      "highlights": [
-        "# The renters: OpenAI and Anthropic",
-        "To be fair, OpenAI has started climbing. In October 2025, it announced a partnership with Broadcom to deploy 10 gigawatts of custom AI accelerators, with deployment expected to start in the second half of 2026 (The Verge). In June 2026, it unveiled Jalapeño, its first custom inference chip, designed with Broadcom, with initial deployment planned by the end of 2026 (OpenAI). [...] So OpenAI isn't ignoring hardware. But it's late: Google announced its TPU in 2016, and OpenAI's first chip came in 2026. It's partner-built, with Broadcom doing the silicon implementation. And it's inference only, so training still leans on Nvidia (TechCrunch). That's step one, a decade after the leaders.",
-        "Anthropic is even more of a renter, by design. It describes its compute strategy as using three chip platforms: Google's TPUs, Amazon's Trainium, and Nvidia's GPUs ([Anthropic](h"
-      ],
-      "url": "https://dev.to/sahinboydas/people-who-are-really-serious-about-ai-should-make-their-own-hardware-1een",
-      "source": "dev.to",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-26T03:45:07Z"
-    },
-    {
-      "id": "3ae5430edb1d",
-      "title": "大模型最新发布与版本更新 - AI 圈大事记",
-      "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
-      "highlights": [
-        "# 模型：大模型发布与版本更新",
-        "## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景",
-        "法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署"
-      ],
-      "url": "https://bigolab.com/news/c/ai-models",
-      "source": "bigolab.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-25T22:14:25Z"
-    },
-    {
-      "id": "babb517c5673",
-      "title": "多款前沿AI模型密集发布 OpenAI GPT-Ada领衔 - 今日发现 | 淘AI·通义千问助手",
-      "summary": "# 多款前沿AI模型密集发布 OpenAI GPT-Ada领衔\n多款前沿AI模型密集发布 OpenAI GPT-Ada领衔\n\n2026年12月21日至23日，全球AI模型领域密集发布。OpenAI推出GPT-Ada并启动Voyager计划，月之暗面上线Kimi K3.2 Flash将输出价格降至8元/百万token。具身智能与Agent应用加速落地，Figure AI公布400台机器人协同训练设施...",
-      "highlights": [
-        "# 多款前沿AI模型密集发布 OpenAI GPT-Ada领衔",
-        "多款前沿AI模型密集发布 OpenAI GPT-Ada领衔",
-        "2026年12月21日至23日，全球AI模型领域密集发布"
-      ],
-      "url": "https://bot.taobao.com/tool-today_discovery/detail/26c84c7aa66a656f6470ac7daa73bae8.html",
-      "source": "bot.taobao.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-25T22:14:25Z"
-    },
-    {
-      "id": "f536b57e0fa5",
-      "title": "AI日报 | 2026年12月26日：马斯克称SpaceX用22万块GB300约20天训练3.6万亿参数模型，自研C/C++软件提效 - AI工具猫",
-      "summary": "# AI日报 / 2026年12月26日：马斯克称SpaceX用22万块GB300约20天训练3.6万亿参数模型，自研C/C++软件提效 - AI工具猫\n## 核心要闻\n- 算力格局新变量：前沿实验室算力协议约 43.86GW；AI 已能在仿真中设计 RISC-V CPU 核；二手 GPU 市场暗流涌动。摩根大通统计全球主要前沿 AI 实验室已公开宣布、计划 2026 年及以后落地的算力合作协议总...",
-      "highlights": [
-        "# AI日报 / 2026年12月26日：马斯克称SpaceX用22万块GB300约20天训练3.6万亿参数模型，自研C/C++软件提效 - AI工具猫",
-        "- 算力格局新变量：前沿实验室算力协议约 43.86GW；AI 已能在仿真中设计 RISC-V CPU 核；二手 GPU 市场暗流涌动",
-        "摩根大通统计全球主要前沿 AI 实验室已公开宣布、计划 2026 年及以后落地的算力合作协议总规模约 43.86GW，英伟达 GPU 以 12.11GW、28% 居首，博通定制芯片、AMD、亚马逊 Trainium、谷歌 TPU 分列其后"
-      ],
-      "url": "https://www.aiwyp.com/news/ai-daily-2026-12-26-sunrise",
-      "source": "aiwyp.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-26T00:00:00Z"
-    },
-    {
-      "id": "00a8abb9acb7",
-      "title": "并购、硬科技、AI、人才迁徙……十大关键词回望2026证券业 - 21财经",
-      "summary": "# 并购、硬科技、AI、人才迁徙……十大关键词回望2026证券业\n来源：券商中国\n\n对中国证券业而言，2026年是冷暖分化十分明显的一年。\n\n分化体现在时间维度上。上半年A股交投活跃，两融规模持续攀升，券商自营乘着科技行情收获颇丰；下半年主要指数震荡回调，投资者观望情绪升温，券商展业难度骤增。\n\n分化也体现在投资者感受上。近年来券商业绩持续高增长，但券商板块股价长期偏弱，跑输大盘。\n\n分化同样体现...",
-      "highlights": [
-        "# 并购、硬科技、AI、人才迁徙……十大关键词回望2026证券业",
-        "对中国证券业而言，2026年是冷暖分化十分明显的一年",
-        "上半年A股交投活跃，两融规模持续攀升，券商自营乘着科技行情收获颇丰；下半年主要指数震荡回调，投资者观望情绪升温，券商展业难度骤增"
-      ],
-      "url": "https://m.21jingji.com/article/20261226/herald/a97f6a488d903e408b17880cfaa4a4b0.html",
-      "source": "m.21jingji.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-26T01:26:50Z"
-    },
-    {
-      "id": "ae13bc0a9523",
-      "title": "Nvidia-backed AI labs are working on their own chips",
-      "summary": "# Key points\nOpenAI, Microsoft (MSFT), and Meta (META) plan to put more of their own AI chips to work in 2027, potentially taking some sales from Nvidia (NVDA).\n\nOpenAI’s chip, developed with Broadcom...",
-      "highlights": [
-        "# Key points",
-        "OpenAI, Microsoft (MSFT), and Meta (META) plan to put more of their own AI chips to work in 2027, potentially taking some sales from Nvidia (NVDA).",
-        "OpenAI’s chip, developed with Broadcom (AVGO), is already shipping. Anthropic (ANT) is further behind: it’s building a team to design chips for Claude but hasn’t announced a chip of its own. [...]"
-      ],
-      "url": "https://aistockwire.com/blog/nvidia-nvda-openai-anthropic-own-ai-chips-circular-deals-december-2026",
-      "source": "aistockwire.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-26T01:31:55Z"
     }
   ]
 }
