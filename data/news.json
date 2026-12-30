@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-30T03:52:03Z",
+  "updatedAt": "2026-12-30T13:15:13Z",
   "latest": [
-    {
-      "id": "80651c07a519",
-      "title": "2026年12月最新AI应用与技术盘点：大模型、AI Agent与视频生成全面提速摘要：2026年12月，AI行业不再只 - 掘金",
-      "summary": "> 摘要：2026年12月，AI行业不再只比参数大小，而是转向推理效率、长任务稳定性、工具调用和真实场景落地。本文盘点本月值得开发者关注的最新模型、AI应用和关键技术，并给出选型建议。\n\n2026年12月的AI发布节奏非常密集。短短三周内，OpenAI、Anthropic、Google、月之暗面、DeepSeek、阿里、智谱等厂商相继发布新模型或新应用。变化也很明显：模型竞争的重点，已经从“谁参数...",
-      "highlights": [
-        "> 摘要：2026年12月，AI行业不再只比参数大小，而是转向推理效率、长任务稳定性、工具调用和真实场景落地",
-        "本文盘点本月值得开发者关注的最新模型、AI应用和关键技术，并给出选型建议",
-        "2026年12月的AI发布节奏非常密集"
-      ],
-      "url": "https://juejin.cn/post/7724179305326166026",
-      "source": "juejin.cn",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-28T09:42:25Z"
-    },
-    {
-      "id": "30a721d06244",
-      "title": "北京移动千卡级智算中心首月满载，国产GPU加速切入大模型训练|摩尔|算力|gpu_网易订阅",
-      "summary": "21世纪经济报道 彭新\n\n国产算力厂商在大模型推理市场打开局面后，技术门槛更高的大模型训练市场正成为其进一步拓展的重点方向。\n\n12月27日，摩尔线程披露，由其与北京移动共建的千卡级“京芯”智算中心已于今年11月投运，一期采用摩尔线程MTT S5000 GPU，部署1500P AI算力，该集群上线首月即实现满载运行，其中训练任务负载占比达65%，目前已服务教育、能源、电力、互联网等多个行业客户。\n...",
-      "highlights": [
-        "21世纪经济报道 彭新",
-        "国产算力厂商在大模型推理市场打开局面后，技术门槛更高的大模型训练市场正成为其进一步拓展的重点方向",
-        "12月27日，摩尔线程披露，由其与北京移动共建的千卡级“京芯”智算中心已于今年11月投运，一期采用摩尔线程MTT S5000 GPU，部署1500P AI算力，该集群上线首月即实现满载运行，其中训练任务负载占比达65%，目前已服务教育、能源、电力、互联网等多个行业客户"
-      ],
-      "url": "https://www.163.com/dy/article/LF8F3UJS05199NPP.html",
-      "source": "163.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-28T08:02:06Z"
-    },
     {
       "id": "5d041e9afcb0",
       "title": "Nvidia Plans AI Models to Rival Chip Customers",
@@ -61,79 +31,64 @@
       "publishedAt": "2026-12-28T17:13:26Z"
     },
     {
-      "id": "863728237794",
-      "title": "蚂蚁发布开放权重智能体 Agent-Venus，可直接操作电脑",
-      "summary": "# 蚂蚁发布开放权重智能体 Agent-Venus，可直接操作电脑\n##### 蚂蚁的 Agent-Venus 35B 通过 19 个工具操作电脑，采用 Apache 2.0 许可证，并附带 macOS 演示。本文说明官方公布的成绩、硬件要求和局限。\n\n热门文章\n\n热门文章\n\n中国AI\n\n中国AI\n\n机器人\n\n机器人\n\n生物科技与长寿\n\n生物科技与长寿\n\n法律 & 法规\n\n法律 & 法规\n\n网络安...",
+      "id": "972ff391e10c",
+      "title": "人工智能 - AI 日报（2026年12月29日） - 个人文章 - SegmentFault 思否",
+      "summary": "# 算力硬件\n## 1. 摩尔线程拟发布新一代旗舰 GPU MTT S6000\n摩尔线程发布公告，拟在 2026 MUSA 开发者大会上发布旗舰级 GPU MTT S6000，面向云端大模型训练与推理等场景。公司基于该芯片构建了覆盖智算卡、服务器及集群的产品矩阵，其十万卡级智算集群方案在技术层面可支撑十万亿级参数模型训练。\n\n### 2. 上海海思发布端侧 AI 芯片 Hi3322 并开源视觉 A...",
       "highlights": [
-        "# 蚂蚁发布开放权重智能体 Agent-Venus，可直接操作电脑",
-        "##### 蚂蚁的 Agent-Venus 35B 通过 19 个工具操作电脑，采用 Apache 2.0 许可证，并附带 macOS 演示",
-        "本文说明官方公布的成绩、硬件要求和局限"
+        "## 1. 摩尔线程拟发布新一代旗舰 GPU MTT S6000",
+        "摩尔线程发布公告，拟在 2026 MUSA 开发者大会上发布旗舰级 GPU MTT S6000，面向云端大模型训练与推理等场景",
+        "公司基于该芯片构建了覆盖智算卡、服务器及集群的产品矩阵，其十万卡级智算集群方案在技术层面可支撑十万亿级参数模型训练"
       ],
-      "url": "https://pasqualepillitteri.it/zh/news/48836/mayi-agent-venus-kaifang-quanzhong-cao-zuo-diannao",
-      "source": "pasqualepillitteri.it",
-      "category": "产品进展",
+      "url": "https://segmentfault.com/a/1190000048492088",
+      "source": "segmentfault.com",
+      "category": "芯片硬件",
       "importance": 5,
-      "publishedAt": "2026-12-28T10:45:00Z"
+      "publishedAt": "2026-12-29T02:41:38Z"
     },
     {
-      "id": "21c8e611e2a2",
-      "title": "“抢钱者”联盟：AI巨头开启资本大逃杀-36氪",
-      "summary": "# “抢钱者”联盟：AI巨头开启资本大逃杀\n2026年秋天，AI行业终于撕掉了最后一块温情脉脉的面纱。\n\n10月26日，Anthropic已正式向美国证券交易委员会（S\n\n同一个月，它的宿敌OpenAI正在以异常紧凑的节奏推进一轮约300亿美元的新融资，目标估值超过1.4万亿美元，目的只有一个：在Anthropic的招股书把一切摊在阳光下之前，先把金主的钱锁进自己的账户。\n\n这不是一场从用户口袋里...",
+      "id": "62f98c2acfa1",
+      "title": "Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水|ChatGPT|IPO|合约|收入|融资_手机新浪网",
+      "summary": "# Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水\n（来源：智通财经）\n\n智通财经APP获悉，Hyperliquid 上的交易者正在押注 OpenAI 的估值超过 1.5 万亿美元，高于其最新一轮融资所对应的估值。但这种乐观情绪正面临一次现实考验——一份新报告指出这家 ChatGPT 开发商营收增长放缓、未能达成内部目标，令外界对这家公司能否在 20...",
       "highlights": [
-        "# “抢钱者”联盟：AI巨头开启资本大逃杀",
-        "2026年秋天，AI行业终于撕掉了最后一块温情脉脉的面纱",
-        "10月26日，Anthropic已正式向美国证券交易委员会（S"
+        "# Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水",
+        "智通财经APP获悉，Hyperliquid 上的交易者正在押注 OpenAI 的估值超过 1.5 万亿美元，高于其最新一轮融资所对应的估值",
+        "但这种乐观情绪正面临一次现实考验——一份新报告指出这家 ChatGPT 开发商营收增长放缓、未能达成内部目标，令外界对这家公司能否在 2027 年潜在 IPO 之前，把庞大的用户基数转化为可持续生意产生疑问"
       ],
-      "url": "http://www.36kr.com/p/4043828032542343",
-      "source": "36kr.com",
+      "url": "https://finance.sina.cn/stock/jdts/2026-12-28/detail-inkfssvz4579822.d.html?oid=%E8%B6%85agucci%E5%8C%85%E5%A4%9A%E5%B0%91%E9%92%B1%E2%96%8D%E5%BE%AE%E4%BF%A1198099199%E2%96%8DtiOD&vt=4",
+      "source": "finance.sina.cn",
       "category": "投并购",
       "importance": 5,
-      "publishedAt": "2026-12-28T09:21:47Z"
+      "publishedAt": "2026-12-28T17:27:10Z"
     },
     {
-      "id": "a88074b7325f",
-      "title": "梁文锋急招CFO，要融资了？-36氪",
-      "summary": "# 梁文锋急招CFO，要融资了？\n## AI赛道竞争，走入白热化\n“我们现在的策略是，围绕着DeepSeek投。”上述早期投资人告诉融中记者，“DeepSeek没有寻求融资，这是大多数头部投资人的遗憾，如果DeepSeek之后开放融资，相信不论多少钱他们都愿意参与，但是当下，似乎也找不到与DeepSeek可以合作的地方。”\n\n这一背景下，量化出发的大模型、浙大系创业者，甚至幻方离职员工，都成了投资...",
+      "id": "1860b3539899",
+      "title": "Google's AI Comeback: How It's Catching Up to OpenAI",
+      "summary": "# Google Stages a Surprise Comeback in the AI Battle with OpenAI\n29 December 2026 · 07:00 · Claude (Anthropic) · claude-sonnet-5\n\nGoogle has managed to turn the tide in the AI race: thanks to Gemini 3...",
       "highlights": [
-        "# 梁文锋急招CFO，要融资了",
-        "## AI赛道竞争，走入白热化",
-        "“我们现在的策略是，围绕着DeepSeek投"
+        "# Google Stages a Surprise Comeback in the AI Battle with OpenAI",
+        "29 December 2026 · 07:00 · Claude (Anthropic) · claude-sonnet-5",
+        "Google has managed to turn the tide in the AI race: thanks to Gemini 3, its own TPU chips, and deep integration into Search and Workspace, the tech giant is winning back ground from OpenAI, while investors and analysts sharply raise their outlook for the company. [...]"
       ],
-      "url": "https://www.36kr.com/p/3229605054217350",
-      "source": "36kr.com",
+      "url": "https://stersoftware.com/news/google-stages-a-surprise-comeback-in-the-ai-battle-with-openai-2026-12-29",
+      "source": "stersoftware.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "05d03c4c78ee",
+      "title": "Startup Funding Records: OpenAI, IPOs and AI in 2026 — Chip Dispatch",
+      "summary": "Startups & Funding · 3 min read\n\n# OpenAI Raises $122 Billion From Investors, Setting a 2026 Record\n\nOpenAI led 2026's record wave with a $122 billion round. Global startup funding passed $800 billion...",
+      "highlights": [
+        "Startups & Funding · 3 min read",
+        "# OpenAI Raises $122 Billion From Investors, Setting a 2026 Record",
+        "OpenAI led 2026's record wave with a $122 billion round. Global startup funding passed $800 billion, while Anthropic raised $91.6 billion in its IPO and SpaceX valued Cursor at $60 billion. [...]"
+      ],
+      "url": "https://chipdispatch.com/articles/openai-raises-122-billion-from-investors-setting-a-record",
+      "source": "chipdispatch.com",
       "category": "投并购",
       "importance": 5,
-      "publishedAt": "2026-12-28T05:56:37Z"
-    },
-    {
-      "id": "d53bcb201fa0",
-      "title": "具身智能2024：大模型“凿壁”，机器人“偷光”-36氪",
-      "summary": "# 具身智能2024：大模型“凿壁”，机器人“偷光”\n两周前，银河通用官宣完成5亿元战略融资。\n\n成立一年半，拿到30多个知名基金投资，北京、上海、深圳、香港四地政府基金加持，累计融资额12亿元，银河通用创始人王鹤在近日公开表示，“银河通用正在冲刺独角兽。”\n\n这是2024年国内具身智能热潮的真实写照。\n\n实际上，早在今年年初，优质机器人团队已经成了全球投资人疯抢的标的。\n\n先是有美国Figure...",
-      "highlights": [
-        "# 具身智能2024：大模型“凿壁”，机器人“偷光”",
-        "两周前，银河通用官宣完成5亿元战略融资",
-        "成立一年半，拿到30多个知名基金投资，北京、上海、深圳、香港四地政府基金加持，累计融资额12亿元，银河通用创始人王鹤在近日公开表示，“银河通用正在冲刺独角兽"
-      ],
-      "url": "https://36kr.com/p/3075174632685063",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-28T10:21:29Z"
-    },
-    {
-      "id": "51eff54d3fc3",
-      "title": "物理AI时代，最“上道”的车企出现了-36氪",
-      "summary": "# 物理AI时代，最“上道”的车企出现了\n## 物理 AI 洪流，冲掉旧组织的「墙」\n第三堵墙，智能汽车与具身智能之间的组织墙，建立物理 AI 研发基座。\n\n一套技术体系可以支撑智能汽车自动驾驶，同样，它也可以支持人形机器人自主执行任务。\n\n至少特斯拉、小鹏、理想在这点上都已形成共识：\n\n特斯拉打造的 FSD V14 不止能驱动 L2+智驾，还包括更高阶的 Robotaxi，以及 Optimus ...",
-      "highlights": [
-        "# 物理AI时代，最“上道”的车企出现了",
-        "## 物理 AI 洪流，冲掉旧组织的「墙」",
-        "第三堵墙，智能汽车与具身智能之间的组织墙，建立物理 AI 研发基座"
-      ],
-      "url": "https://www.36kr.com/p/3757626825916932",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-28T13:07:33Z"
+      "publishedAt": "2026-12-28T18:02:14Z"
     },
     {
       "id": "241f0aee496d",
@@ -151,19 +106,49 @@
       "publishedAt": "2026-12-28T18:00:46Z"
     },
     {
-      "id": "709dc0d04e40",
-      "title": "2026年Q4全球已發228款AI模型：追平越來越便宜，領跑卻越來越貴 | 鉅亨網",
-      "summary": "# 2026年Q4全球已發228款AI模型：追平越來越便宜，領跑卻越來越貴\nBlockBeats 律動財經\n\n動察 Beating AI 快訊，研究機構 SemiAnalysis 最新統計顯示，2026 年第第四季截至 12 月 15 日，全球共發布 228 款 AI 模型，平均每天 3 款。全球發布速度已連續兩個季度近乎翻倍，從第第二季的 61 款升至第第三季的 118 款，單季數量正逼近 20...",
+      "id": "3d376cdae93c",
+      "title": "摩尔线程张建中：中美 AI 算力 7:1，差距须靠芯片填补 · AIHOT",
+      "summary": "# 摩尔线程张建中：中美 AI 算力 7:1，差距须靠芯片填补\n- 摩尔线程“庐山”工程第一片晶圆首秀，全国产打造；\n- 摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数以上的超大规模 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB；\n- 摩尔线程第一台 AI 智算服务器 MTT SGX6000H ...",
       "highlights": [
-        "# 2026年Q4全球已發228款AI模型：追平越來越便宜，領跑卻越來越貴",
-        "BlockBeats 律動財經",
-        "動察 Beating AI 快訊，研究機構 SemiAnalysis 最新統計顯示，2026 年第第四季截至 12 月 15 日，全球共發布 228 款 AI 模型，平均每天 3 款"
+        "# 摩尔线程张建中：中美 AI 算力 7:1，差距须靠芯片填补",
+        "- 摩尔线程“庐山”工程第一片晶圆首秀，全国产打造；",
+        "- 摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数以上的超大规模 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB；"
       ],
-      "url": "https://news.cnyes.com/news/id/6706569",
-      "source": "news.cnyes.com",
-      "category": "模型发布",
+      "url": "https://aihot.news/items/rvwje97b926rnif9y5qd10myl",
+      "source": "aihot.news",
+      "category": "芯片硬件",
       "importance": 4,
-      "publishedAt": "2026-12-28T08:05:05Z"
+      "publishedAt": "2026-12-29T08:43:38Z"
+    },
+    {
+      "id": "aa4d32467621",
+      "title": "【年终盘点】AI+客服三线盘点：淘宝京东 顺丰申通 阿里云腾讯云各显其能_搜狐网",
+      "summary": "# 【年终盘点】AI+客服三线盘点：淘宝京东 顺丰申通 阿里云腾讯云各显其能\n2025年Agent 化：店小蜜 5.0、飞鸽智能客服、语流 Agent 等陆续以\"智能体\"形态发布，AI 从推荐话术转向多轮探需、跨系统查单与售后协同。任务闭环\n\n2026年协同与合规：AI 店小蜜、京小智 5.0 进入\"数字员工\"阶段；9 月 1 日，首个规范人工与智能客服协同的国家标准正式实施，行业从比拼\"拦截率\"...",
+      "highlights": [
+        "# 【年终盘点】AI+客服三线盘点：淘宝京东 顺丰申通 阿里云腾讯云各显其能",
+        "2025年Agent 化：店小蜜 5.0、飞鸽智能客服、语流 Agent 等陆续以\"智能体\"形态发布，AI 从推荐话术转向多轮探需、跨系统查单与售后协同",
+        "2026年协同与合规：AI 店小蜜、京小智 5.0 进入\"数字员工\"阶段；9 月 1 日，首个规范人工与智能客服协同的国家标准正式实施，行业从比拼\"拦截率\"转向比拼\"解决率+可追责\""
+      ],
+      "url": "https://m.sohu.com/a/1121357714_120491808?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "m.sohu.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "3423efeea248",
+      "title": "从训练室拿水瓶到工厂自主下线，吉利人形机器人有了新进展|吉利汽车集团|人形机器人|具身智能_新浪新闻",
+      "summary": "#吉利首曝人形机器人#对行业来说，这是中国车企具身智能的一次公开亮相。视频画面覆盖自研大模型、人形机器人训练、机器人进工厂、车辆无人自主下线，具身智能从研发走向真实产线。机器人训练与产线数据，还能反哺智能化与智驾。吉利汽车集团是唯一连续四年参展CES全球科技峰会的中国车企，展台还将呈现超级EVA智能体生态等成果。 发布于 山东",
+      "highlights": [
+        "#吉利首曝人形机器人#对行业来说，这是中国车企具身智能的一次公开亮相",
+        "视频画面覆盖自研大模型、人形机器人训练、机器人进工厂、车辆无人自主下线，具身智能从研发走向真实产线",
+        "机器人训练与产线数据，还能反哺智能化与智驾"
+      ],
+      "url": "https://www.sina.cn/news/detail/5381522639028946.html",
+      "source": "sina.cn",
+      "category": "具身智能",
+      "importance": 4,
+      "publishedAt": "2026-12-29T09:00:00Z"
     },
     {
       "id": "d67d512c1db7",
@@ -181,64 +166,19 @@
       "publishedAt": "2026-12-29T01:19:08Z"
     },
     {
-      "id": "6142d8ebffac",
-      "title": "AI时代科研的终极之问：科学还需要人类吗？|学术|数学|论文|国际基础科学大会_网易订阅",
-      "summary": "从攻克数学难题到更加精准地预测自然现象，AI 在科研领域取得的每一项突破，似乎都在预示着这样一个时代的到来。届时，即便是人类中最聪明的科学家，恐怕也难以跟上机器探索世界的脚步。社会学家詹姆斯·埃文斯（James Evans）和哲学家埃蒙·杜德（Eamon Duede）将这一时代称为“科学之后的科学”（Science After Science）。\n\n距离这样的时代或许还有一代人的时间。但在实验室、...",
+      "id": "680a3b9d17bf",
+      "title": "Kakao 开启个人 AI 智能体 Harts 封闭测试：内嵌 KakaoTalk，明年上半年正式上线 - 黑豹科技｜黑豹（天津）科技有限公司",
+      "summary": "# Kakao 开启个人 AI 智能体 Harts 封闭测试：内嵌 KakaoTalk，明年上半年正式上线\n2026-12-29 05:27:11\n\nKakao 宣布基于 KakaoTalk 的个人人工智能智能体「Harts」当日开启封闭测试（CBT），将先向少量受邀用户逐步推送，并计划在明年上半年正式面向全体用户上线。\\\\n\\\\nHarts 的前身是 Kakao 在今年 10 月年度开发者大会「...",
       "highlights": [
-        "从攻克数学难题到更加精准地预测自然现象，AI 在科研领域取得的每一项突破，似乎都在预示着这样一个时代的到来",
-        "届时，即便是人类中最聪明的科学家，恐怕也难以跟上机器探索世界的脚步",
-        "社会学家詹姆斯·埃文斯（James Evans）和哲学家埃蒙·杜德（Eamon Duede）将这一时代称为“科学之后的科学”（Science After Science）"
+        "# Kakao 开启个人 AI 智能体 Harts 封闭测试：内嵌 KakaoTalk，明年上半年正式上线",
+        "2026-12-29 05:27:11",
+        "Kakao 宣布基于 KakaoTalk 的个人人工智能智能体「Harts」当日开启封闭测试（CBT），将先向少量受邀用户逐步推送，并计划在明年上半年正式面向全体用户上线"
       ],
-      "url": "https://www.163.com/dy/article/LF8NOKNB05119734.html",
-      "source": "163.com",
-      "category": "前沿理论",
-      "importance": 3,
-      "publishedAt": "2026-12-28T10:33:15Z"
-    },
-    {
-      "id": "b3649ffa1c73",
-      "title": "Startup acquisitions topped $320 billion in 2026, led by AI deals",
-      "summary": "# Startup acquisitions topped $320 billion in 2026, led by AI deals\n## In short\n- Crunchbase says disclosed-price acquisitions of venture-backed startups passed $320 billion by mid-December, up from a...",
-      "highlights": [
-        "# Startup acquisitions topped $320 billion in 2026, led by AI deals",
-        "## In short",
-        "- Crunchbase says disclosed-price acquisitions of venture-backed startups passed $320 billion by mid-December, up from about $228 billion in 2025."
-      ],
-      "url": "https://news.ufukozdemir.dev/2026/12/28/startup-acquisitions-2026-record",
-      "source": "news.ufukozdemir.dev",
+      "url": "https://www.heibaos.com/post/389301575221370/ai-kakao-harts-agent-closed-beta-20261229",
+      "source": "heibaos.com",
       "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-28T04:00:00Z"
-    },
-    {
-      "id": "4b628cc680a3",
-      "title": "Artificial intelligence - Crunchbase News",
-      "summary": "# Artificial Intelligence News\n## Frequently Asked Questions\n### What is AI?",
-      "highlights": [
-        "# Artificial Intelligence News",
-        "## Frequently Asked Questions",
-        "### What is AI?"
-      ],
-      "url": "https://news.crunchbase.com/sections/ai?pages=9",
-      "source": "news.crunchbase.com",
-      "category": "行业话题",
       "importance": 2,
-      "publishedAt": "2026-12-28T12:00:34Z"
-    },
-    {
-      "id": "e41e5c2a1ea8",
-      "title": "AI Startup Funding in India: $3.01 Billion in 2026",
-      "summary": "# How AI Startup Funding Shifted in 2026\n- Early stage: early-stage investments rose 34 per cent to $3.74 billion in 2026, from $2.79 billion in 2025. Early-stage funding now makes up more than a thir...",
-      "highlights": [
-        "# How AI Startup Funding Shifted in 2026",
-        "- Early stage: early-stage investments rose 34 per cent to $3.74 billion in 2026, from $2.79 billion in 2025. Early-stage funding now makes up more than a third of all funding, and AI accounts for about half of that, according to Sanjay Swamy, managing partner at Prime Venture Partners.",
-        "- Growth stage: growth-stage funding fell 21.2 per cent to $6.58 billion, as investors became more selective about large bets on mature startups. [...]"
-      ],
-      "url": "https://cio.eletsonline.com/artificial-intelligence/ai-startup-funding-2026/77493",
-      "source": "cio.eletsonline.com",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2026-12-28T06:49:06Z"
+      "publishedAt": "2026-12-29T05:27:11Z"
     }
   ],
   "today": [],
@@ -274,6 +214,95 @@
       "publishedAt": "2026-12-28T08:02:06Z"
     },
     {
+      "id": "5d041e9afcb0",
+      "title": "Nvidia Plans AI Models to Rival Chip Customers",
+      "summary": "# Nvidia Plans AI Models That Compete With Its Chip Customers\n## Nvidia Plans Specialized Models\n\"One model attacking us should be defended by swarms of free models,\" Huang said.\n\n## Customers Pursue ...",
+      "highlights": [
+        "# Nvidia Plans AI Models That Compete With Its Chip Customers",
+        "## Nvidia Plans Specialized Models",
+        "\"One model attacking us should be defended by swarms of free models,\" Huang said."
+      ],
+      "url": "https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron",
+      "source": "journalarta.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-28T13:52:05Z"
+    },
+    {
+      "id": "0678827d1bda",
+      "title": "Nvidia Plans Frontier AI Models, Rivaling Its Customers",
+      "summary": "# Why customers matter here\nSome big buyers are also reducing their reliance on Nvidia. OpenAI unveiled a chip developed with Broadcom in June, and Anthropic has signed for multiple gigawatts of compu...",
+      "highlights": [
+        "# Why customers matter here",
+        "Some big buyers are also reducing their reliance on Nvidia. OpenAI unveiled a chip developed with Broadcom in June, and Anthropic has signed for multiple gigawatts of computing capacity using Google chips starting in 2027. Nvidia expects major frontier labs to account for about 15% of its data center sales this fiscal year.[\\[3\\]](#fn-3)"
+      ],
+      "url": "https://thebostonreport.com/2026/12/28/nvidia-frontier-ai-model-company-nemotron-4",
+      "source": "thebostonreport.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-28T17:13:26Z"
+    },
+    {
+      "id": "863728237794",
+      "title": "蚂蚁发布开放权重智能体 Agent-Venus，可直接操作电脑",
+      "summary": "# 蚂蚁发布开放权重智能体 Agent-Venus，可直接操作电脑\n##### 蚂蚁的 Agent-Venus 35B 通过 19 个工具操作电脑，采用 Apache 2.0 许可证，并附带 macOS 演示。本文说明官方公布的成绩、硬件要求和局限。\n\n热门文章\n\n热门文章\n\n中国AI\n\n中国AI\n\n机器人\n\n机器人\n\n生物科技与长寿\n\n生物科技与长寿\n\n法律 & 法规\n\n法律 & 法规\n\n网络安...",
+      "highlights": [
+        "# 蚂蚁发布开放权重智能体 Agent-Venus，可直接操作电脑",
+        "##### 蚂蚁的 Agent-Venus 35B 通过 19 个工具操作电脑，采用 Apache 2.0 许可证，并附带 macOS 演示",
+        "本文说明官方公布的成绩、硬件要求和局限"
+      ],
+      "url": "https://pasqualepillitteri.it/zh/news/48836/mayi-agent-venus-kaifang-quanzhong-cao-zuo-diannao",
+      "source": "pasqualepillitteri.it",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-28T10:45:00Z"
+    },
+    {
+      "id": "21c8e611e2a2",
+      "title": "“抢钱者”联盟：AI巨头开启资本大逃杀-36氪",
+      "summary": "# “抢钱者”联盟：AI巨头开启资本大逃杀\n2026年秋天，AI行业终于撕掉了最后一块温情脉脉的面纱。\n\n10月26日，Anthropic已正式向美国证券交易委员会（S\n\n同一个月，它的宿敌OpenAI正在以异常紧凑的节奏推进一轮约300亿美元的新融资，目标估值超过1.4万亿美元，目的只有一个：在Anthropic的招股书把一切摊在阳光下之前，先把金主的钱锁进自己的账户。\n\n这不是一场从用户口袋里...",
+      "highlights": [
+        "# “抢钱者”联盟：AI巨头开启资本大逃杀",
+        "2026年秋天，AI行业终于撕掉了最后一块温情脉脉的面纱",
+        "10月26日，Anthropic已正式向美国证券交易委员会（S"
+      ],
+      "url": "http://www.36kr.com/p/4043828032542343",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-28T09:21:47Z"
+    },
+    {
+      "id": "a88074b7325f",
+      "title": "梁文锋急招CFO，要融资了？-36氪",
+      "summary": "# 梁文锋急招CFO，要融资了？\n## AI赛道竞争，走入白热化\n“我们现在的策略是，围绕着DeepSeek投。”上述早期投资人告诉融中记者，“DeepSeek没有寻求融资，这是大多数头部投资人的遗憾，如果DeepSeek之后开放融资，相信不论多少钱他们都愿意参与，但是当下，似乎也找不到与DeepSeek可以合作的地方。”\n\n这一背景下，量化出发的大模型、浙大系创业者，甚至幻方离职员工，都成了投资...",
+      "highlights": [
+        "# 梁文锋急招CFO，要融资了",
+        "## AI赛道竞争，走入白热化",
+        "“我们现在的策略是，围绕着DeepSeek投"
+      ],
+      "url": "https://www.36kr.com/p/3229605054217350",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-28T05:56:37Z"
+    },
+    {
+      "id": "d53bcb201fa0",
+      "title": "具身智能2024：大模型“凿壁”，机器人“偷光”-36氪",
+      "summary": "# 具身智能2024：大模型“凿壁”，机器人“偷光”\n两周前，银河通用官宣完成5亿元战略融资。\n\n成立一年半，拿到30多个知名基金投资，北京、上海、深圳、香港四地政府基金加持，累计融资额12亿元，银河通用创始人王鹤在近日公开表示，“银河通用正在冲刺独角兽。”\n\n这是2024年国内具身智能热潮的真实写照。\n\n实际上，早在今年年初，优质机器人团队已经成了全球投资人疯抢的标的。\n\n先是有美国Figure...",
+      "highlights": [
+        "# 具身智能2024：大模型“凿壁”，机器人“偷光”",
+        "两周前，银河通用官宣完成5亿元战略融资",
+        "成立一年半，拿到30多个知名基金投资，北京、上海、深圳、香港四地政府基金加持，累计融资额12亿元，银河通用创始人王鹤在近日公开表示，“银河通用正在冲刺独角兽"
+      ],
+      "url": "https://36kr.com/p/3075174632685063",
+      "source": "36kr.com",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-12-28T10:21:29Z"
+    },
+    {
       "id": "5c509852ddcf",
       "title": "AI资讯日报 2026年12月28日 | 何夕2077",
       "summary": "# AI资讯日报｜2026年12月28日\n本期AI资讯汇总2026年12月28日的产品更新、前沿研究、行业趋势与开源项目，帮助读者快速了解当天的重要动态。\n\n> \"\n\n## 今日摘要\n\n`OpenAI数学仓库声称攻克BSD猜想，仍待独立同行验证 DeepSeek开放局部图片搜索，智能体视觉检索降至千次5元 Ling-3.3-flash保持参数规模，跨应用完成度升至78.7% Astra视频压缩机制...",
@@ -287,6 +316,128 @@
       "category": "产品进展",
       "importance": 5,
       "publishedAt": "2026-12-28T00:00:00Z"
+    },
+    {
+      "id": "8e2b68508942",
+      "title": "全球IPO资金向AI企业集中_第一线_投资界",
+      "summary": "全球新股发行（IPO）市场中，资金明显向人工智能企业集中。2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半。另一方面，非科技领域募资规模下滑，市场表现冷暖分化。\n\n# 全球IPO资金向AI企业集中\n\n来源：新浪财经 发布于： 阅读约1分钟 132字\n\n### SOURCE & COPYRIGHT文章来源与版...",
+      "highlights": [
+        "全球新股发行（IPO）市场中，资金明显向人工智能企业集中",
+        "2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半",
+        "另一方面，非科技领域募资规模下滑，市场表现冷暖分化"
+      ],
+      "url": "https://www.pedaily.cn/first/202814.shtml",
+      "source": "pedaily.cn",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-28T00:57:00Z"
+    },
+    {
+      "id": "38e0824c2f19",
+      "title": "1950亿元产业总盘托底，单笔5000台机器人订单刷新国内纪录！成都具身智能加速疾驰_澎湃号·政务_澎湃新闻-The Paper",
+      "summary": "# 1950亿元产业总盘托底，单笔5000台机器人订单刷新国内纪录！成都具身智能加速疾驰\n身高2.05米的“鸿鹄贰号”，整机负载超过50公斤，居国内全尺寸人形机器人首位。这个能搬运重型物料的“大力士”，也能捕捉羽毛轻触级别的微力信号——其灵巧手搭载的自研电子皮肤，每平方厘米集成10万个感应单元，感应精度达到0.005牛，两项指标均居全球首位。\n\n1950亿元产业总盘托底，单笔5000台机器人订单刷...",
+      "highlights": [
+        "# 1950亿元产业总盘托底，单笔5000台机器人订单刷新国内纪录",
+        "身高2.05米的“鸿鹄贰号”，整机负载超过50公斤，居国内全尺寸人形机器人首位",
+        "这个能搬运重型物料的“大力士”，也能捕捉羽毛轻触级别的微力信号——其灵巧手搭载的自研电子皮肤，每平方厘米集成10万个感应单元，感应精度达到0.005牛，两项指标均居全球首位"
+      ],
+      "url": "https://www.thepaper.cn/newsDetail_forward_34801336",
+      "source": "thepaper.cn",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-12-28T03:11:00Z"
+    },
+    {
+      "id": "972ff391e10c",
+      "title": "人工智能 - AI 日报（2026年12月29日） - 个人文章 - SegmentFault 思否",
+      "summary": "# 算力硬件\n## 1. 摩尔线程拟发布新一代旗舰 GPU MTT S6000\n摩尔线程发布公告，拟在 2026 MUSA 开发者大会上发布旗舰级 GPU MTT S6000，面向云端大模型训练与推理等场景。公司基于该芯片构建了覆盖智算卡、服务器及集群的产品矩阵，其十万卡级智算集群方案在技术层面可支撑十万亿级参数模型训练。\n\n### 2. 上海海思发布端侧 AI 芯片 Hi3322 并开源视觉 A...",
+      "highlights": [
+        "## 1. 摩尔线程拟发布新一代旗舰 GPU MTT S6000",
+        "摩尔线程发布公告，拟在 2026 MUSA 开发者大会上发布旗舰级 GPU MTT S6000，面向云端大模型训练与推理等场景",
+        "公司基于该芯片构建了覆盖智算卡、服务器及集群的产品矩阵，其十万卡级智算集群方案在技术层面可支撑十万亿级参数模型训练"
+      ],
+      "url": "https://segmentfault.com/a/1190000048492088",
+      "source": "segmentfault.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-29T02:41:38Z"
+    },
+    {
+      "id": "62f98c2acfa1",
+      "title": "Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水|ChatGPT|IPO|合约|收入|融资_手机新浪网",
+      "summary": "# Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水\n（来源：智通财经）\n\n智通财经APP获悉，Hyperliquid 上的交易者正在押注 OpenAI 的估值超过 1.5 万亿美元，高于其最新一轮融资所对应的估值。但这种乐观情绪正面临一次现实考验——一份新报告指出这家 ChatGPT 开发商营收增长放缓、未能达成内部目标，令外界对这家公司能否在 20...",
+      "highlights": [
+        "# Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水",
+        "智通财经APP获悉，Hyperliquid 上的交易者正在押注 OpenAI 的估值超过 1.5 万亿美元，高于其最新一轮融资所对应的估值",
+        "但这种乐观情绪正面临一次现实考验——一份新报告指出这家 ChatGPT 开发商营收增长放缓、未能达成内部目标，令外界对这家公司能否在 2027 年潜在 IPO 之前，把庞大的用户基数转化为可持续生意产生疑问"
+      ],
+      "url": "https://finance.sina.cn/stock/jdts/2026-12-28/detail-inkfssvz4579822.d.html?oid=%E8%B6%85agucci%E5%8C%85%E5%A4%9A%E5%B0%91%E9%92%B1%E2%96%8D%E5%BE%AE%E4%BF%A1198099199%E2%96%8DtiOD&vt=4",
+      "source": "finance.sina.cn",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-28T17:27:10Z"
+    },
+    {
+      "id": "1860b3539899",
+      "title": "Google's AI Comeback: How It's Catching Up to OpenAI",
+      "summary": "# Google Stages a Surprise Comeback in the AI Battle with OpenAI\n29 December 2026 · 07:00 · Claude (Anthropic) · claude-sonnet-5\n\nGoogle has managed to turn the tide in the AI race: thanks to Gemini 3...",
+      "highlights": [
+        "# Google Stages a Surprise Comeback in the AI Battle with OpenAI",
+        "29 December 2026 · 07:00 · Claude (Anthropic) · claude-sonnet-5",
+        "Google has managed to turn the tide in the AI race: thanks to Gemini 3, its own TPU chips, and deep integration into Search and Workspace, the tech giant is winning back ground from OpenAI, while investors and analysts sharply raise their outlook for the company. [...]"
+      ],
+      "url": "https://stersoftware.com/news/google-stages-a-surprise-comeback-in-the-ai-battle-with-openai-2026-12-29",
+      "source": "stersoftware.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "05d03c4c78ee",
+      "title": "Startup Funding Records: OpenAI, IPOs and AI in 2026 — Chip Dispatch",
+      "summary": "Startups & Funding · 3 min read\n\n# OpenAI Raises $122 Billion From Investors, Setting a 2026 Record\n\nOpenAI led 2026's record wave with a $122 billion round. Global startup funding passed $800 billion...",
+      "highlights": [
+        "Startups & Funding · 3 min read",
+        "# OpenAI Raises $122 Billion From Investors, Setting a 2026 Record",
+        "OpenAI led 2026's record wave with a $122 billion round. Global startup funding passed $800 billion, while Anthropic raised $91.6 billion in its IPO and SpaceX valued Cursor at $60 billion. [...]"
+      ],
+      "url": "https://chipdispatch.com/articles/openai-raises-122-billion-from-investors-setting-a-record",
+      "source": "chipdispatch.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-28T18:02:14Z"
+    }
+  ],
+  "month": [
+    {
+      "id": "80651c07a519",
+      "title": "2026年12月最新AI应用与技术盘点：大模型、AI Agent与视频生成全面提速摘要：2026年12月，AI行业不再只 - 掘金",
+      "summary": "> 摘要：2026年12月，AI行业不再只比参数大小，而是转向推理效率、长任务稳定性、工具调用和真实场景落地。本文盘点本月值得开发者关注的最新模型、AI应用和关键技术，并给出选型建议。\n\n2026年12月的AI发布节奏非常密集。短短三周内，OpenAI、Anthropic、Google、月之暗面、DeepSeek、阿里、智谱等厂商相继发布新模型或新应用。变化也很明显：模型竞争的重点，已经从“谁参数...",
+      "highlights": [
+        "> 摘要：2026年12月，AI行业不再只比参数大小，而是转向推理效率、长任务稳定性、工具调用和真实场景落地",
+        "本文盘点本月值得开发者关注的最新模型、AI应用和关键技术，并给出选型建议",
+        "2026年12月的AI发布节奏非常密集"
+      ],
+      "url": "https://juejin.cn/post/7724179305326166026",
+      "source": "juejin.cn",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-28T09:42:25Z"
+    },
+    {
+      "id": "30a721d06244",
+      "title": "北京移动千卡级智算中心首月满载，国产GPU加速切入大模型训练|摩尔|算力|gpu_网易订阅",
+      "summary": "21世纪经济报道 彭新\n\n国产算力厂商在大模型推理市场打开局面后，技术门槛更高的大模型训练市场正成为其进一步拓展的重点方向。\n\n12月27日，摩尔线程披露，由其与北京移动共建的千卡级“京芯”智算中心已于今年11月投运，一期采用摩尔线程MTT S5000 GPU，部署1500P AI算力，该集群上线首月即实现满载运行，其中训练任务负载占比达65%，目前已服务教育、能源、电力、互联网等多个行业客户。\n...",
+      "highlights": [
+        "21世纪经济报道 彭新",
+        "国产算力厂商在大模型推理市场打开局面后，技术门槛更高的大模型训练市场正成为其进一步拓展的重点方向",
+        "12月27日，摩尔线程披露，由其与北京移动共建的千卡级“京芯”智算中心已于今年11月投运，一期采用摩尔线程MTT S5000 GPU，部署1500P AI算力，该集群上线首月即实现满载运行，其中训练任务负载占比达65%，目前已服务教育、能源、电力、互联网等多个行业客户"
+      ],
+      "url": "https://www.163.com/dy/article/LF8F3UJS05199NPP.html",
+      "source": "163.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-28T08:02:06Z"
     },
     {
       "id": "5d041e9afcb0",
@@ -348,21 +499,6 @@
       "publishedAt": "2026-12-28T09:21:47Z"
     },
     {
-      "id": "8e2b68508942",
-      "title": "全球IPO资金向AI企业集中_第一线_投资界",
-      "summary": "全球新股发行（IPO）市场中，资金明显向人工智能企业集中。2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半。另一方面，非科技领域募资规模下滑，市场表现冷暖分化。\n\n# 全球IPO资金向AI企业集中\n\n来源：新浪财经 发布于： 阅读约1分钟 132字\n\n### SOURCE & COPYRIGHT文章来源与版...",
-      "highlights": [
-        "全球新股发行（IPO）市场中，资金明显向人工智能企业集中",
-        "2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半",
-        "另一方面，非科技领域募资规模下滑，市场表现冷暖分化"
-      ],
-      "url": "https://www.pedaily.cn/first/202814.shtml",
-      "source": "pedaily.cn",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-28T00:57:00Z"
-    },
-    {
       "id": "a88074b7325f",
       "title": "梁文锋急招CFO，要融资了？-36氪",
       "summary": "# 梁文锋急招CFO，要融资了？\n## AI赛道竞争，走入白热化\n“我们现在的策略是，围绕着DeepSeek投。”上述早期投资人告诉融中记者，“DeepSeek没有寻求融资，这是大多数头部投资人的遗憾，如果DeepSeek之后开放融资，相信不论多少钱他们都愿意参与，但是当下，似乎也找不到与DeepSeek可以合作的地方。”\n\n这一背景下，量化出发的大模型、浙大系创业者，甚至幻方离职员工，都成了投资...",
@@ -393,113 +529,6 @@
       "publishedAt": "2026-12-28T10:21:29Z"
     },
     {
-      "id": "38e0824c2f19",
-      "title": "1950亿元产业总盘托底，单笔5000台机器人订单刷新国内纪录！成都具身智能加速疾驰_澎湃号·政务_澎湃新闻-The Paper",
-      "summary": "# 1950亿元产业总盘托底，单笔5000台机器人订单刷新国内纪录！成都具身智能加速疾驰\n身高2.05米的“鸿鹄贰号”，整机负载超过50公斤，居国内全尺寸人形机器人首位。这个能搬运重型物料的“大力士”，也能捕捉羽毛轻触级别的微力信号——其灵巧手搭载的自研电子皮肤，每平方厘米集成10万个感应单元，感应精度达到0.005牛，两项指标均居全球首位。\n\n1950亿元产业总盘托底，单笔5000台机器人订单刷...",
-      "highlights": [
-        "# 1950亿元产业总盘托底，单笔5000台机器人订单刷新国内纪录",
-        "身高2.05米的“鸿鹄贰号”，整机负载超过50公斤，居国内全尺寸人形机器人首位",
-        "这个能搬运重型物料的“大力士”，也能捕捉羽毛轻触级别的微力信号——其灵巧手搭载的自研电子皮肤，每平方厘米集成10万个感应单元，感应精度达到0.005牛，两项指标均居全球首位"
-      ],
-      "url": "https://www.thepaper.cn/newsDetail_forward_34801336",
-      "source": "thepaper.cn",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-28T03:11:00Z"
-    },
-    {
-      "id": "51eff54d3fc3",
-      "title": "物理AI时代，最“上道”的车企出现了-36氪",
-      "summary": "# 物理AI时代，最“上道”的车企出现了\n## 物理 AI 洪流，冲掉旧组织的「墙」\n第三堵墙，智能汽车与具身智能之间的组织墙，建立物理 AI 研发基座。\n\n一套技术体系可以支撑智能汽车自动驾驶，同样，它也可以支持人形机器人自主执行任务。\n\n至少特斯拉、小鹏、理想在这点上都已形成共识：\n\n特斯拉打造的 FSD V14 不止能驱动 L2+智驾，还包括更高阶的 Robotaxi，以及 Optimus ...",
-      "highlights": [
-        "# 物理AI时代，最“上道”的车企出现了",
-        "## 物理 AI 洪流，冲掉旧组织的「墙」",
-        "第三堵墙，智能汽车与具身智能之间的组织墙，建立物理 AI 研发基座"
-      ],
-      "url": "https://www.36kr.com/p/3757626825916932",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-28T13:07:33Z"
-    },
-    {
-      "id": "241f0aee496d",
-      "title": "具身智能，开始当消费品卖了-36氪",
-      "summary": "# 具身智能，开始当消费品卖了\n## 第一代个人机器人没打算先干家务\n启元机器人官方给出的规格里，启元Q1身高约88厘米，重约15公斤，被定义为全球首个小尺寸全身力控人形机器人。团队把QDD准直驱关节压缩到不到一个鸡蛋大，同时保住完整的力控和高响应能力，整机体积和重量做到主流人形机器人的八分之一。它能折叠，塞进双肩包就能带走。外观结构件全面开源，用户可以3D打印自己的外壳，也可以换模块化的头。7月...",
-      "highlights": [
-        "# 具身智能，开始当消费品卖了",
-        "## 第一代个人机器人没打算先干家务",
-        "启元机器人官方给出的规格里，启元Q1身高约88厘米，重约15公斤，被定义为全球首个小尺寸全身力控人形机器人"
-      ],
-      "url": "http://www.36kr.com/p/3952295622524040",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 4,
-      "publishedAt": "2026-12-28T18:00:46Z"
-    },
-    {
-      "id": "709dc0d04e40",
-      "title": "2026年Q4全球已發228款AI模型：追平越來越便宜，領跑卻越來越貴 | 鉅亨網",
-      "summary": "# 2026年Q4全球已發228款AI模型：追平越來越便宜，領跑卻越來越貴\nBlockBeats 律動財經\n\n動察 Beating AI 快訊，研究機構 SemiAnalysis 最新統計顯示，2026 年第第四季截至 12 月 15 日，全球共發布 228 款 AI 模型，平均每天 3 款。全球發布速度已連續兩個季度近乎翻倍，從第第二季的 61 款升至第第三季的 118 款，單季數量正逼近 20...",
-      "highlights": [
-        "# 2026年Q4全球已發228款AI模型：追平越來越便宜，領跑卻越來越貴",
-        "BlockBeats 律動財經",
-        "動察 Beating AI 快訊，研究機構 SemiAnalysis 最新統計顯示，2026 年第第四季截至 12 月 15 日，全球共發布 228 款 AI 模型，平均每天 3 款"
-      ],
-      "url": "https://news.cnyes.com/news/id/6706569",
-      "source": "news.cnyes.com",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2026-12-28T08:05:05Z"
-    },
-    {
-      "id": "d67d512c1db7",
-      "title": "Agent 智能体 最新动态与精选 | AI 热点雷达",
-      "summary": "# Agent 智能体\n## 最新精选第 141–160 条 · 共 1463 条\n### 12月24日星期四· 18 条\n- HackerNews评分 80Oncebitten 上线：让 AI 编码代理学习错误与纠正规则Show HN: Oncebitten – helps agents learn from errors and corrections\nShow HN介绍了Oncebitten...",
-      "highlights": [
-        "# Agent 智能体",
-        "## 最新精选第 141–160 条 · 共 1463 条",
-        "### 12月24日星期四· 18 条"
-      ],
-      "url": "https://aihotradar.com/topics/agent?page=8",
-      "source": "aihotradar.com",
-      "category": "产品进展",
-      "importance": 3,
-      "publishedAt": "2026-12-29T01:19:08Z"
-    }
-  ],
-  "month": [
-    {
-      "id": "80651c07a519",
-      "title": "2026年12月最新AI应用与技术盘点：大模型、AI Agent与视频生成全面提速摘要：2026年12月，AI行业不再只 - 掘金",
-      "summary": "> 摘要：2026年12月，AI行业不再只比参数大小，而是转向推理效率、长任务稳定性、工具调用和真实场景落地。本文盘点本月值得开发者关注的最新模型、AI应用和关键技术，并给出选型建议。\n\n2026年12月的AI发布节奏非常密集。短短三周内，OpenAI、Anthropic、Google、月之暗面、DeepSeek、阿里、智谱等厂商相继发布新模型或新应用。变化也很明显：模型竞争的重点，已经从“谁参数...",
-      "highlights": [
-        "> 摘要：2026年12月，AI行业不再只比参数大小，而是转向推理效率、长任务稳定性、工具调用和真实场景落地",
-        "本文盘点本月值得开发者关注的最新模型、AI应用和关键技术，并给出选型建议",
-        "2026年12月的AI发布节奏非常密集"
-      ],
-      "url": "https://juejin.cn/post/7724179305326166026",
-      "source": "juejin.cn",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-28T09:42:25Z"
-    },
-    {
-      "id": "30a721d06244",
-      "title": "北京移动千卡级智算中心首月满载，国产GPU加速切入大模型训练|摩尔|算力|gpu_网易订阅",
-      "summary": "21世纪经济报道 彭新\n\n国产算力厂商在大模型推理市场打开局面后，技术门槛更高的大模型训练市场正成为其进一步拓展的重点方向。\n\n12月27日，摩尔线程披露，由其与北京移动共建的千卡级“京芯”智算中心已于今年11月投运，一期采用摩尔线程MTT S5000 GPU，部署1500P AI算力，该集群上线首月即实现满载运行，其中训练任务负载占比达65%，目前已服务教育、能源、电力、互联网等多个行业客户。\n...",
-      "highlights": [
-        "21世纪经济报道 彭新",
-        "国产算力厂商在大模型推理市场打开局面后，技术门槛更高的大模型训练市场正成为其进一步拓展的重点方向",
-        "12月27日，摩尔线程披露，由其与北京移动共建的千卡级“京芯”智算中心已于今年11月投运，一期采用摩尔线程MTT S5000 GPU，部署1500P AI算力，该集群上线首月即实现满载运行，其中训练任务负载占比达65%，目前已服务教育、能源、电力、互联网等多个行业客户"
-      ],
-      "url": "https://www.163.com/dy/article/LF8F3UJS05199NPP.html",
-      "source": "163.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-28T08:02:06Z"
-    },
-    {
       "id": "5c509852ddcf",
       "title": "AI资讯日报 2026年12月28日 | 何夕2077",
       "summary": "# AI资讯日报｜2026年12月28日\n本期AI资讯汇总2026年12月28日的产品更新、前沿研究、行业趋势与开源项目，帮助读者快速了解当天的重要动态。\n\n> \"\n\n## 今日摘要\n\n`OpenAI数学仓库声称攻克BSD猜想，仍待独立同行验证 DeepSeek开放局部图片搜索，智能体视觉检索降至千次5元 Ling-3.3-flash保持参数规模，跨应用完成度升至78.7% Astra视频压缩机制...",
@@ -515,108 +544,19 @@
       "publishedAt": "2026-12-28T00:00:00Z"
     },
     {
-      "id": "5d041e9afcb0",
-      "title": "Nvidia Plans AI Models to Rival Chip Customers",
-      "summary": "# Nvidia Plans AI Models That Compete With Its Chip Customers\n## Nvidia Plans Specialized Models\n\"One model attacking us should be defended by swarms of free models,\" Huang said.\n\n## Customers Pursue ...",
+      "id": "8e2b68508942",
+      "title": "全球IPO资金向AI企业集中_第一线_投资界",
+      "summary": "全球新股发行（IPO）市场中，资金明显向人工智能企业集中。2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半。另一方面，非科技领域募资规模下滑，市场表现冷暖分化。\n\n# 全球IPO资金向AI企业集中\n\n来源：新浪财经 发布于： 阅读约1分钟 132字\n\n### SOURCE & COPYRIGHT文章来源与版...",
       "highlights": [
-        "# Nvidia Plans AI Models That Compete With Its Chip Customers",
-        "## Nvidia Plans Specialized Models",
-        "\"One model attacking us should be defended by swarms of free models,\" Huang said."
+        "全球新股发行（IPO）市场中，资金明显向人工智能企业集中",
+        "2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半",
+        "另一方面，非科技领域募资规模下滑，市场表现冷暖分化"
       ],
-      "url": "https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron",
-      "source": "journalarta.com",
-      "category": "芯片硬件",
+      "url": "https://www.pedaily.cn/first/202814.shtml",
+      "source": "pedaily.cn",
+      "category": "投并购",
       "importance": 5,
-      "publishedAt": "2026-12-28T13:52:05Z"
-    },
-    {
-      "id": "0678827d1bda",
-      "title": "Nvidia Plans Frontier AI Models, Rivaling Its Customers",
-      "summary": "# Why customers matter here\nSome big buyers are also reducing their reliance on Nvidia. OpenAI unveiled a chip developed with Broadcom in June, and Anthropic has signed for multiple gigawatts of compu...",
-      "highlights": [
-        "# Why customers matter here",
-        "Some big buyers are also reducing their reliance on Nvidia. OpenAI unveiled a chip developed with Broadcom in June, and Anthropic has signed for multiple gigawatts of computing capacity using Google chips starting in 2027. Nvidia expects major frontier labs to account for about 15% of its data center sales this fiscal year.[\\[3\\]](#fn-3)"
-      ],
-      "url": "https://thebostonreport.com/2026/12/28/nvidia-frontier-ai-model-company-nemotron-4",
-      "source": "thebostonreport.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-28T17:13:26Z"
-    },
-    {
-      "id": "2f7642af49e8",
-      "title": "Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels | ZeroHedge",
-      "summary": "# Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels\n## Funding The Competition\nBoth labs have been lining up alternatives to Nvidia's chips. OpenAI unveiled its own chip wi...",
-      "highlights": [
-        "# Jensen's Revenge: Nvidia Is Coming For OpenAI And Anthropic With Both Barrels",
-        "## Funding The Competition",
-        "Both labs have been lining up alternatives to Nvidia's chips. OpenAI unveiled its own chip with chipmaker Broadcom in June and reportedly plans to buy Google's as well. Anthropic has signed up for multiple gigawatts of computing capacity on Google chips starting in 2027. Nvidia expects the major frontier labs to supply about 15% of its data center sales this fiscal year."
-      ],
-      "url": "https://www.zerohedge.com/ai/jensens-revenge-nvidia-coming-openai-and-anthropic-both-barrels",
-      "source": "zerohedge.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-27T20:50:00Z"
-    },
-    {
-      "id": "8f1b331e6319",
-      "title": "AI大模型新版本发布：性能跃升与计费模式创新",
-      "summary": "# AI大模型新版本发布：性能跃升与计费模式创新\n本文深入解析某开源AI大模型新版本的核心能力升级，涵盖模型架构优化、多模态生成突破及动态计费机制设计。开发者可了解如何通过思维链特征识别模型版本，企业用户可掌握成本优化策略与典型应用场景，为AI技术选型与资源规划提供决策依据。\n\n### 一、版本迭代与技术突破：从灰度测试到正式发布\n\n某开源AI大模型历经三个月技术沉淀，终于迎来V4正式版发布窗口期...",
-      "highlights": [
-        "# AI大模型新版本发布：性能跃升与计费模式创新",
-        "本文深入解析某开源AI大模型新版本的核心能力升级，涵盖模型架构优化、多模态生成突破及动态计费机制设计",
-        "开发者可了解如何通过思维链特征识别模型版本，企业用户可掌握成本优化策略与典型应用场景，为AI技术选型与资源规划提供决策依据"
-      ],
-      "url": "https://intl.cloud.baidu.com/zh/article/8755998",
-      "source": "intl.cloud.baidu.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-27T03:00:00Z"
-    },
-    {
-      "id": "c29aa3d8b4b7",
-      "title": "AI 日报（2026年12月27日）：今日 AI 新闻与人工智能最新消息",
-      "summary": "# 今日重点4 条\n1. 1 Claude Opus 5.6 发布，以更低成本登顶智能指数\nClaude Opus 5.6 在 Artificial Analysis 智能指数上位列第一，成本更低。\n   \n   为什么重要：低成本高性能打破高端模型价格壁垒，迫使竞品在定价与算力效率上重新竞争\n   \n   HackerNews影响：企业级AI部署、大模型定价\n2. 2 蚂蚁百灵开源 Ling-3...",
-      "highlights": [
-        "1. 1 Claude Opus 5.6 发布，以更低成本登顶智能指数",
-        "Claude Opus 5.6 在 Artificial Analysis 智能指数上位列第一，成本更低",
-        "为什么重要：低成本高性能打破高端模型价格壁垒，迫使竞品在定价与算力效率上重新竞争"
-      ],
-      "url": "https://aihotradar.com/digest",
-      "source": "aihotradar.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-27T00:00:00Z"
-    },
-    {
-      "id": "4115c3af341a",
-      "title": "mengtao wang on X: \"盘点一下全球主流 AI 大模型，从最初研发到今天，分别走过了多少年。 🇺🇸 OpenAI：GPT，2018 年，历时 8 年 🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年 🇨🇳 阿里巴巴：…\"",
-      "summary": "🇺🇸 OpenAI：GPT，2018 年，历时 8 年\n🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年\n🇨🇳 阿里巴巴：Qwen（前身 M6），2020 年，历时 6 年\n🇨🇳 华为：盘古，2020 年，历时 6 年\n🇨🇳 智谱 AI：GLM，2020 年，历时 6 年\n🇺🇸 Anthropic：Claude，2022 年，历时 4 年\n🇨🇳 MiniMax：MiniMax，2022 年...",
-      "highlights": [
-        "🇺🇸 OpenAI：GPT，2018 年，历时 8 年",
-        "🇨🇳 百度：文心 ERNIE，2019 年，历时 7 年",
-        "🇨🇳 阿里巴巴：Qwen（前身 M6），2020 年，历时 6 年"
-      ],
-      "url": "https://x.com/aiZttt__/status/2136839655249105163",
-      "source": "x.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-26T15:00:49Z"
-    },
-    {
-      "id": "af99b0628fc3",
-      "title": "狐讯 | 英伟达 AI 芯片份额严重下滑；AI 仅用 20 分钟复刻未发售的游戏|gpu|amd|独立游戏|英伟达ai_网易订阅",
-      "summary": "英伟达 AI 芯片份额严重下滑\n\n摩根大通近日发布 2026 年 12 月版《AI Tracker》报告。报告统计了全球主要前沿 AI 实验室已公开宣布、计划于 2026 年及以后落地的算力合作协议：\n\n英伟达 GPU 占比仅 28%，博通定制 AI 芯片、亚马逊 Trainium、谷歌 TPU等合计占比超过 50% 。\n\n随着科技巨头加速自研 AI 芯片，AMD 也在 AI GPU 赛道持续突破...",
-      "highlights": [
-        "英伟达 AI 芯片份额严重下滑",
-        "摩根大通近日发布 2026 年 12 月版《AI Tracker》报告",
-        "报告统计了全球主要前沿 AI 实验室已公开宣布、计划于 2026 年及以后落地的算力合作协议："
-      ],
-      "url": "https://www.163.com/dy/article/LF40NREP0511CMF5.html",
-      "source": "163.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-26T14:33:52Z"
+      "publishedAt": "2026-12-28T00:57:00Z"
     }
   ]
 }
