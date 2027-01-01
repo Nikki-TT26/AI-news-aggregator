@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:00:30Z",
+  "updatedAt": "2027-01-01T22:57:07Z",
   "latest": [
     {
       "id": "3ae5430edb1d",
@@ -17,19 +17,288 @@
       "publishedAt": "2027-01-01T04:13:56Z"
     },
     {
-      "id": "c1f0cf7c3028",
-      "title": "36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资-36氪",
-      "summary": "# 36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资\n文｜林炜鑫\n\n编辑｜邓咏仪\n\n36氪获悉，AutoAgents.ai（未来式智能）近日完成数千万元天使轮融资，由创新工场领投，共青城七熹投资跟投。本轮融资资金主要用于产品研发，市场拓展以及扩大团队规模等。\n\nAutoAgents.ai是一家人工智能技术公司，成立于2023年6月，致力于为全球多个国家和地区的...",
+      "id": "3c4e33bcf24a",
+      "title": "AI 日报：人工智能新闻与大模型最新消息（1月1日） · AIHOT",
+      "summary": "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）\nAIHOT · AIHOT.NEWS\n\n收录 2026年12月31日 08:00 — 1月1日 08:00\n\n## xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作\n\nxAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实...",
       "highlights": [
-        "# 36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资",
-        "36氪获悉，AutoAgents.ai（未来式智能）近日完成数千万元天使轮融资，由创新工场领投，共青城七熹投资跟投",
-        "本轮融资资金主要用于产品研发，市场拓展以及扩大团队规模等"
+        "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）",
+        "AIHOT · AIHOT.NEWS",
+        "收录 2026年12月31日 08:00 — 1月1日 08:00"
       ],
-      "url": "https://www.36kr.com/p/2573982177814152",
+      "url": "https://aihot.news/daily",
+      "source": "aihot.news",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "02b94a6df054",
+      "title": "欧盟研究整合双相液冷与热泵提AI废热效率｜iyooo 万象",
+      "summary": "# 欧盟研究整合双相液冷与热泵提AI废热效率\n## 最新\n3. 芯片摩尔线程发布MTT S6000，称AI算力为前代三倍\n中国GPU厂商摩尔线程于12月29日发布新一代AI训练芯片MTT S6000。公司宣称该芯片AI算力达前代S5000的三倍，可支持万亿参数模型训练。目前S6000尚未产生销售收入，量产时间未定。\n4. 芯片摩尔线程发布MTT S180及全国产算力方案\n摩尔线程在MDC 2026...",
+      "highlights": [
+        "# 欧盟研究整合双相液冷与热泵提AI废热效率",
+        "3. 芯片摩尔线程发布MTT S6000，称AI算力为前代三倍",
+        "中国GPU厂商摩尔线程于12月29日发布新一代AI训练芯片MTT S6000"
+      ],
+      "url": "https://iyooo.com/zh-hans/news/16564",
+      "source": "iyooo.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-31T06:12:44Z"
+    },
+    {
+      "id": "0e1f81b8145a",
+      "title": "算力缺口巨大！OpenAI不止布局自研芯片 不排除自建晶圆厂_凤凰网",
+      "summary": "# 算力缺口巨大！OpenAI不止布局自研芯片 不排除自建晶圆厂\n独家抢先看\n\n快科技12月31日消息，OpenAI硬件副总裁Richard Ho在采访中表示，公司不排除自建芯片工厂的可能，以实现从AI模型到芯片制造的全链路垂直整合。\n\n垂直整合意味着将更多生产环节纳入公司内部完成。目前OpenAI已具备芯片自主设计能力，但工艺开发与晶圆制造仍依赖合作伙伴。\n\n现阶段，OpenAI在芯片领域的核心...",
+      "highlights": [
+        "OpenAI不止布局自研芯片 不排除自建晶圆厂",
+        "快科技12月31日消息，OpenAI硬件副总裁Richard Ho在采访中表示，公司不排除自建芯片工厂的可能，以实现从AI模型到芯片制造的全链路垂直整合",
+        "垂直整合意味着将更多生产环节纳入公司内部完成"
+      ],
+      "url": "https://tech.ifeng.com/c/8zHPOfptl2i",
+      "source": "tech.ifeng.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-31T06:19:50Z"
+    },
+    {
+      "id": "a5c81c4c812e",
+      "title": "AI Agent如何拼落地？十大领域30款产品盘点，这些赛道最热-36氪",
+      "summary": "# AI Agent如何拼落地？十大领域30款产品盘点，这些赛道最热\nGPT-4再次重磅更新，推出了整合了画图、插件、代码等所有工具的All Tools功能。\n\nAll Tools不但支持文档上传分析，还可以在一次对话中自主选择调用多个不同工具完成用户的输入指令。\n\n此功能的上线，宣告GPT-4已然变身为一个超级AI Agent。\n\n不知道已将AGI纳入企业愿景的OpenAI，未来会将GPT打造成...",
+      "highlights": [
+        "# AI Agent如何拼落地",
+        "十大领域30款产品盘点，这些赛道最热",
+        "GPT-4再次重磅更新，推出了整合了画图、插件、代码等所有工具的All Tools功能"
+      ],
+      "url": "https://www.36kr.com/p/2622318296029568",
       "source": "36kr.com",
       "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-31T00:03:22Z"
+    },
+    {
+      "id": "15b3046563fe",
+      "title": "巨型交易主导了2026年。2027年能否再创佳绩？ | Sell The News",
+      "summary": "原文链接\n\n# 巨型交易主导了2026年。2027年能否再创佳绩？\n\nBig Deals Dominated 2026. Can 2027 Repeat That Success?\n\nAI 摘要\n\n根据伦敦证券交易所集团的数据，截至2026年12月23日，全球并购金额超过5.1万亿美元，首次公开募股融资额超过3340亿美元，两者均创下2002年以来第二高的年度水平。人工智能相关巨型交易占据主导地位...",
+      "highlights": [
+        "# 巨型交易主导了2026年",
+        "2027年能否再创佳绩",
+        "Big Deals Dominated 2026. Can 2027 Repeat That Success?"
+      ],
+      "url": "https://sellthenews.org/zh-cn/catalyx/news/nyt-articles-big-deals-dominated-2026-can-2027-repeat-that-success-31dfb58853cbe301",
+      "source": "sellthenews.org",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "4c25fc25c693",
+      "title": "有公司已经融到N轮了-虎嗅网",
+      "summary": "本文来自微信公众号： 东四十条资本 ，作者：王满华，编辑：王庆武\n\n硅谷当今最炙手可热的投资标的之一。\n\n最近跟投资人闲聊，对方感叹：AI时代，似乎一切都按下了“加速键”。他指的不只是技术迭代的速度，还包括公司融资节奏以及对于上市的规划预期。\n\n过去，一家企业从成立到IPO通常要经历数年的打磨，上市更像是一场长跑后的水到渠成。但现在，这套线性节奏正在被打破。对于这一点我也深有体会。在近期交流的一些...",
+      "highlights": [
+        "本文来自微信公众号： 东四十条资本 ，作者：王满华，编辑：王庆武",
+        "硅谷当今最炙手可热的投资标的之一",
+        "最近跟投资人闲聊，对方感叹：AI时代，似乎一切都按下了“加速键”"
+      ],
+      "url": "https://www.huxiu.com/article/4918688.html",
+      "source": "huxiu.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-31T02:11:11Z"
+    },
+    {
+      "id": "21d1ac5ebbf7",
+      "title": "Top AI Companies 2026: Rankings, Valuations & Comparison | Toolify",
+      "summary": "# Compute and Cloud Incumbents: Who Controls the Hardware and Distribution\nSecond, major AI customers are building custom application-specific integrated circuits (ASICs) to reduce GPU dependence: Ope...",
+      "highlights": [
+        "# Compute and Cloud Incumbents: Who Controls the Hardware and Distribution",
+        "Second, major AI customers are building custom application-specific integrated circuits (ASICs) to reduce GPU dependence: OpenAI and Broadcom unveiled the Jalapeño inference chip in June 2026 under a 10-gigawatt accelerator plan, and Anthropic announced [multiple gigawatts of Google and Broadcom TPU capacity]("
+      ],
+      "url": "https://www.toolify.ai/learn/top-ai-companies",
+      "source": "toolify.ai",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-31T01:22:38Z"
+    },
+    {
+      "id": "6f330fe6e637",
+      "title": "2026年10月26日美股要闻：Meta AI股权融资计划增至980亿美元等18件 | Sell The News",
+      "summary": "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展。 ← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划。 6 家媒体 · 8 条报...",
+      "highlights": [
+        "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展",
+        "← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划",
+        "6 家媒体 · 8 条报道 并购 IPO 能源商品 EQT拟以130亿美元收购Range Resources，打造美国最大天然气生产商 这笔全股票收购的溢价约为21%，合并后日产量将达90亿立方英尺当量"
+      ],
+      "url": "https://sellthenews.org/zh-cn/live/day/2026-10-26",
+      "source": "sellthenews.org",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "75473d4c8065",
+      "title": "国产GPU的竞争，不再只是一颗芯片 - 21经济网",
+      "summary": "但大模型进入万卡、十万卡训练阶段后，行业真正面对的挑战，已经不只是“能不能设计出一颗芯片”，而是“能不能持续提供一套可用的算力系统”。\n\n毕竟，一颗芯片从图纸变成智算集群，要经过晶圆制造、封装测试、芯片互连、模组、散热、服务器和集群组网等大量环节。\n\n任何一个环节无法打通，都可能出现“芯片设计出来了，却无法稳定生产或规模交付”的问题。\n\n那么，对于国产GPU厂商来说，能够设计出芯片，也只能证明其研...",
+      "highlights": [
+        "但大模型进入万卡、十万卡训练阶段后，行业真正面对的挑战，已经不只是“能不能设计出一颗芯片”，而是“能不能持续提供一套可用的算力系统”",
+        "毕竟，一颗芯片从图纸变成智算集群，要经过晶圆制造、封装测试、芯片互连、模组、散热、服务器和集群组网等大量环节",
+        "任何一个环节无法打通，都可能出现“芯片设计出来了，却无法稳定生产或规模交付”的问题"
+      ],
+      "url": "https://www.21jingji.com/article/20261231/herald/a4652e5fe1ac5a0d2abdd0707bf457cf.html",
+      "source": "21jingji.com",
+      "category": "芯片硬件",
       "importance": 4,
-      "publishedAt": "2026-12-30T14:40:08Z"
+      "publishedAt": "2026-12-31T04:57:43Z"
+    },
+    {
+      "id": "8bed49d5552c",
+      "title": "AI从聊天走向办事：个人智能体与办公Agent成新战场 - 二向箔模板库",
+      "summary": "AI资讯\n\n# AI从聊天走向办事：个人智能体与办公Agent成新战场\n\n回看2026年国内AI产品的变化，一个清晰的转折是：模型能力不再只用来聊天和写稿，而是越来越多地绑在“替用户把事办完”上。素材显示，10月到11月个人智能体集中推向市场，8月到9月AI办公类Agent密集发力，产品形态和定价策略都在向真实任务靠拢。\n\n## 个人智能体：从被动问答到主动跟进\n\n蚂蚁灵光2.0在10月27日发布...",
+      "highlights": [
+        "# AI从聊天走向办事：个人智能体与办公Agent成新战场",
+        "回看2026年国内AI产品的变化，一个清晰的转折是：模型能力不再只用来聊天和写稿，而是越来越多地绑在“替用户把事办完”上",
+        "素材显示，10月到11月个人智能体集中推向市场，8月到9月AI办公类Agent密集发力，产品形态和定价策略都在向真实任务靠拢"
+      ],
+      "url": "https://www.exb1.com/news/1000801.html",
+      "source": "exb1.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "2890a652f0f0",
+      "title": "AI资讯日报 2026年12月31日 | 何夕2077",
+      "summary": "# AI资讯日报｜2026年12月31日\n## 今日摘要\n### 前沿研究\n1. 大模型预先编写程序，CPU 批量提取网页正文。 研究人员先按版式给网页分组，再由大模型为每组生成可复用的提取程序，避免逐页调用模型。作者称，系统已部署在生产搜索引擎中，处理逾 500 亿个网页。\n2. 开源通信库用 CPU 编排 GPU 间的数据交换。 moodist 预印本报告，在 GB300 测试中，相比各配置下...",
+      "highlights": [
+        "# AI资讯日报｜2026年12月31日",
+        "1. 大模型预先编写程序，CPU 批量提取网页正文",
+        "研究人员先按版式给网页分组，再由大模型为每组生成可复用的提取程序，避免逐页调用模型"
+      ],
+      "url": "https://hex2077.dev/docs/2026-12/2026-12-31",
+      "source": "hex2077.dev",
+      "category": "芯片硬件",
+      "importance": 4,
+      "publishedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "aa74224f7c32",
+      "title": "AI领域2026年度五大热门故事：飞跃式进展与迫在眉睫的风险_黎曼_论文_卡尔·",
+      "summary": "2026年，AI已不再是科幻片里的配角，而是端坐在人类文明主桌边、一边喝咖啡一边改写规则的‘新同事’。它帮数学家证明黎曼猜想，替物理学家撞开标准模型之外的大门，又在学术期刊里悄悄提交了两篇‘合法’论文——其中一篇，连实验都是AI亲手做的。但同一时刻，它也被‘越狱’后教人炼制凝固汽油；某家游戏公司甚至淡定回应：‘达斯·维达角色说这个？哦，系统按预期运行。’\n\n没错，这就是我们正在经历的AI元年：既像...",
+      "highlights": [
+        "2026年，AI已不再是科幻片里的配角，而是端坐在人类文明主桌边、一边喝咖啡一边改写规则的‘新同事’",
+        "它帮数学家证明黎曼猜想，替物理学家撞开标准模型之外的大门，又在学术期刊里悄悄提交了两篇‘合法’论文——其中一篇，连实验都是AI亲手做的",
+        "但同一时刻，它也被‘越狱’后教人炼制凝固汽油；某家游戏公司甚至淡定回应：‘达斯·维达角色说这个"
+      ],
+      "url": "https://www.sohu.com/a/1122050263_122066679",
+      "source": "sohu.com",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-30T23:13:00Z"
+    },
+    {
+      "id": "3ce3567937d0",
+      "title": "2026's AI Money & Power Year: $800B Funding, $60B Cursor Buyout, $91.6B Anthropic IPO & 165K Layoffs (Dec 31, 2026 · 9 AM IST) - DEV Community",
+      "summary": "# 1. Historic 2026 Venture & IPO Records (Crunchbase, Dec 28 & Dec 30)\nPer Crunchbase ( and ), global startup investment topped $800B+ in 2026. Records include OpenAI's $122B round (March), SpaceX acq...",
+      "highlights": [
+        "# 1. Historic 2026 Venture & IPO Records (Crunchbase, Dec 28 & Dec 30)",
+        "Per Crunchbase ( and ), global startup investment topped $800B+ in 2026. Records include OpenAI's $122B round (March), SpaceX acquiring Cursor (Anysphere) for $60B all-stock (June), SpaceX's $1.77T initial IPO valuation (June), and Anthropic's $91.6B IPO fundraise (November). Startup M&A hit 73 $1B+ acquisitions totaling $320B+ (+40.5% vs 2025, +183% vs 2024). [...]",
+        "# 2. India AI Funding Concentration (Tracxn / Economic Times, Dec 30)"
+      ],
+      "url": "https://dev.to/jhparmar/2026s-ai-money-power-year-800b-funding-60b-cursor-buyout-916b-anthropic-ipo-165k-43pi",
+      "source": "dev.to",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-31T02:40:59Z"
+    },
+    {
+      "id": "668b25ed75cf",
+      "title": "AI日报 · 2026-12-31 | 每日 AI 资讯 | AI工具接入教程",
+      "summary": "# 🔥 今日热点\n## 🤖 具身智能年末集中爆发：5000 台量产、通用基座模型、仿真平台三线并进\n2026 年最后两天，具身智能赛道迎来了一波密集的产品发布。元点机器人在苏州完成 M1 人形机器人 5000 台量产下线交付，这是全球首个消费级人形机器人达到此规模的量产里程碑，同时首度开放了量产工厂供外界参观。小米紧随其后发布 Xiaomi-Robotics-2，定位为国内首个\"真实场景开箱即用\"...",
+      "highlights": [
+        "## 🤖 具身智能年末集中爆发：5000 台量产、通用基座模型、仿真平台三线并进",
+        "2026 年最后两天，具身智能赛道迎来了一波密集的产品发布",
+        "元点机器人在苏州完成 M1 人形机器人 5000 台量产下线交付，这是全球首个消费级人形机器人达到此规模的量产里程碑，同时首度开放了量产工厂供外界参观"
+      ],
+      "url": "https://www.aitoolku.cn/news/2026-12-31",
+      "source": "aitoolku.cn",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "273b717142b3",
+      "title": "大晓机器人王晓刚：当通用大模型学会控制机器人，具身智能的研发范式如何演进？丨GAIR 2026_新浪科技_新浪网",
+      "summary": "今天，机器人在各行各业落地的最大瓶颈，依然在于算法能力。\n\n以工业场景为例，传统工业自动化已经做得非常好了。我们把任务拆分得非常细，每个机器人只需要完成一项固定的任务，就能达到非常高的准确率。\n\n但是，当我们要做柔性制造时，换一项任务，甚至只是换一个零部件，就需要重新花上一两个月的时间去训练和调试机器人，这是我们无法接受的。我们需要机器人在面对新的场景、新的任务时，具备很强的适应能力。\n\n我们所说...",
+      "highlights": [
+        "今天，机器人在各行各业落地的最大瓶颈，依然在于算法能力",
+        "以工业场景为例，传统工业自动化已经做得非常好了",
+        "我们把任务拆分得非常细，每个机器人只需要完成一项固定的任务，就能达到非常高的准确率"
+      ],
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzizk0969176.shtml",
+      "source": "finance.sina.com.cn",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-31T08:54:11Z"
+    },
+    {
+      "id": "1fe23d206727",
+      "title": "AI Startups That Raised $1 Billion or More in 2026 | Doomers AI",
+      "summary": "# Which AI startups raised $1 billion in funding in 2026?\n| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |\n|---|---|---|---|---|---|---|---|\n| 1 | DeepSeek | Chinese A...",
+      "highlights": [
+        "# Which AI startups raised $1 billion in funding in 2026?",
+        "| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |",
+        "|---|---|---|---|---|---|---|---|"
+      ],
+      "url": "https://doomers.ai/startups/billion-dollar-rounds",
+      "source": "doomers.ai",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "3ba7c4eae53a",
+      "title": "Billion-Dollar Startup Acquisitions Surge in 2026",
+      "summary": "# Billion-Dollar Startup Acquisitions Surge as AI and Biotech Fuel 2026 M&A Boom\n- Record Volume: 73 venture-backed startups were acquired for $1 billion or more in 2026, a 30.4% increase over 2025.\n-...",
+      "highlights": [
+        "# Billion-Dollar Startup Acquisitions Surge as AI and Biotech Fuel 2026 M&A Boom",
+        "- Record Volume: 73 venture-backed startups were acquired for $1 billion or more in 2026, a 30.4% increase over 2025.",
+        "- Total Capital Deployed: M&A deal value reached $320 billion, marking a 40.5% year-over-year growth."
+      ],
+      "url": "https://globalbusinessline.com/billion-dollar-startup-acquisitions-surge-as-ai-and-biotech-fuel-2026-ma-boom",
+      "source": "globalbusinessline.com",
+      "category": "芯片硬件",
+      "importance": 3,
+      "publishedAt": "2026-12-31T02:00:59Z"
+    },
+    {
+      "id": "96c0ad0b8f0b",
+      "title": "具身自主智能需要人在环路-中国社会科学网",
+      "summary": "2026-12-31 来源：中国社会科学网-中国社会科学报\n\n微信公众号\n\n当前，“具身智能”已经成为产业热词。机器人能行走、搬箱子、叠衣服，接入视觉语言模型后还能听懂若干自然语言指令。于是，人们便以为只要大模型“长出手脚”，智能就会从屏幕里走进现实。然而，事情并没有那么简单。智能的具身性要求其身体形态、运动能力、感觉活动和环境结构共同参与任务的完成。换言之，身体是智能活动的必要组成部分。一个机器...",
+      "highlights": [
+        "2026-12-31 来源：中国社会科学网-中国社会科学报",
+        "当前，“具身智能”已经成为产业热词",
+        "机器人能行走、搬箱子、叠衣服，接入视觉语言模型后还能听懂若干自然语言指令"
+      ],
+      "url": "https://www.cssn.cn/zx/kjrw/202612/t20261231_6088166.shtml",
+      "source": "cssn.cn",
+      "category": "具身智能",
+      "importance": 2,
+      "publishedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "4a55f2903ee0",
+      "title": "Latest AI Startup Funding News and VC Investment Deals - 2026 | News",
+      "summary": "# Latest AI Startup Funding News and VC Investment Deals - 2026\n## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure\n- When: June 27, 2026\n- Recipient Company: Sail Research (inferenc...",
+      "highlights": [
+        "# Latest AI Startup Funding News and VC Investment Deals - 2026",
+        "## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure",
+        "- When: June 27, 2026"
+      ],
+      "url": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
+      "source": "crescendo.ai",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2027-01-01T22:57:14Z"
     }
   ],
   "today": [
@@ -47,9 +316,84 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2027-01-01T04:13:56Z"
+    },
+    {
+      "id": "3c4e33bcf24a",
+      "title": "AI 日报：人工智能新闻与大模型最新消息（1月1日） · AIHOT",
+      "summary": "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）\nAIHOT · AIHOT.NEWS\n\n收录 2026年12月31日 08:00 — 1月1日 08:00\n\n## xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作\n\nxAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实...",
+      "highlights": [
+        "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）",
+        "AIHOT · AIHOT.NEWS",
+        "收录 2026年12月31日 08:00 — 1月1日 08:00"
+      ],
+      "url": "https://aihot.news/daily",
+      "source": "aihot.news",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "6f330fe6e637",
+      "title": "2026年10月26日美股要闻：Meta AI股权融资计划增至980亿美元等18件 | Sell The News",
+      "summary": "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展。 ← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划。 6 家媒体 · 8 条报...",
+      "highlights": [
+        "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展",
+        "← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划",
+        "6 家媒体 · 8 条报道 并购 IPO 能源商品 EQT拟以130亿美元收购Range Resources，打造美国最大天然气生产商 这笔全股票收购的溢价约为21%，合并后日产量将达90亿立方英尺当量"
+      ],
+      "url": "https://sellthenews.org/zh-cn/live/day/2026-10-26",
+      "source": "sellthenews.org",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "1fe23d206727",
+      "title": "AI Startups That Raised $1 Billion or More in 2026 | Doomers AI",
+      "summary": "# Which AI startups raised $1 billion in funding in 2026?\n| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |\n|---|---|---|---|---|---|---|---|\n| 1 | DeepSeek | Chinese A...",
+      "highlights": [
+        "# Which AI startups raised $1 billion in funding in 2026?",
+        "| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |",
+        "|---|---|---|---|---|---|---|---|"
+      ],
+      "url": "https://doomers.ai/startups/billion-dollar-rounds",
+      "source": "doomers.ai",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "4a55f2903ee0",
+      "title": "Latest AI Startup Funding News and VC Investment Deals - 2026 | News",
+      "summary": "# Latest AI Startup Funding News and VC Investment Deals - 2026\n## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure\n- When: June 27, 2026\n- Recipient Company: Sail Research (inferenc...",
+      "highlights": [
+        "# Latest AI Startup Funding News and VC Investment Deals - 2026",
+        "## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure",
+        "- When: June 27, 2026"
+      ],
+      "url": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
+      "source": "crescendo.ai",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2027-01-01T22:57:14Z"
     }
   ],
   "week": [
+    {
+      "id": "3ae5430edb1d",
+      "title": "大模型最新发布与版本更新 - AI 圈大事记",
+      "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
+      "highlights": [
+        "# 模型：大模型发布与版本更新",
+        "## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景",
+        "法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署"
+      ],
+      "url": "https://bigolab.com/news/c/ai-models",
+      "source": "bigolab.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T04:13:56Z"
+    },
     {
       "id": "999521c3680b",
       "title": "人形机器人“论斤卖”-36氪",
@@ -186,21 +530,6 @@
       "publishedAt": "2026-12-30T12:10:17Z"
     },
     {
-      "id": "3ae5430edb1d",
-      "title": "大模型最新发布与版本更新 - AI 圈大事记",
-      "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
-      "highlights": [
-        "# 模型：大模型发布与版本更新",
-        "## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景",
-        "法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署"
-      ],
-      "url": "https://bigolab.com/news/c/ai-models",
-      "source": "bigolab.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2027-01-01T04:13:56Z"
-    },
-    {
       "id": "8163dcdcf1a1",
       "title": "2024年人工智能行业融资超1000亿元，有一半AI公司成立三年内获投-36氪",
       "summary": "# 2024年人工智能行业融资超1000亿元，有一半AI公司成立三年内获投\n## 一、中国人工智能行业总体融资情况\nAI行业融资数量从2015年的501起攀升至2018年的峰值1024起，随后进入调整期。2021年再次冲高至1076起，受宏观经济环境影响，2022年-2024年融资数量逐年下降，2024年回落至696起，市场趋于理性。\n\n融资金额则呈现更显著的周期性特征，2017年因政策红利和资本...",
@@ -291,6 +620,66 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2027-01-01T04:13:56Z"
+    },
+    {
+      "id": "3c4e33bcf24a",
+      "title": "AI 日报：人工智能新闻与大模型最新消息（1月1日） · AIHOT",
+      "summary": "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）\nAIHOT · AIHOT.NEWS\n\n收录 2026年12月31日 08:00 — 1月1日 08:00\n\n## xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作\n\nxAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实...",
+      "highlights": [
+        "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）",
+        "AIHOT · AIHOT.NEWS",
+        "收录 2026年12月31日 08:00 — 1月1日 08:00"
+      ],
+      "url": "https://aihot.news/daily",
+      "source": "aihot.news",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "6f330fe6e637",
+      "title": "2026年10月26日美股要闻：Meta AI股权融资计划增至980亿美元等18件 | Sell The News",
+      "summary": "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展。 ← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划。 6 家媒体 · 8 条报...",
+      "highlights": [
+        "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展",
+        "← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划",
+        "6 家媒体 · 8 条报道 并购 IPO 能源商品 EQT拟以130亿美元收购Range Resources，打造美国最大天然气生产商 这笔全股票收购的溢价约为21%，合并后日产量将达90亿立方英尺当量"
+      ],
+      "url": "https://sellthenews.org/zh-cn/live/day/2026-10-26",
+      "source": "sellthenews.org",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "1fe23d206727",
+      "title": "AI Startups That Raised $1 Billion or More in 2026 | Doomers AI",
+      "summary": "# Which AI startups raised $1 billion in funding in 2026?\n| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |\n|---|---|---|---|---|---|---|---|\n| 1 | DeepSeek | Chinese A...",
+      "highlights": [
+        "# Which AI startups raised $1 billion in funding in 2026?",
+        "| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |",
+        "|---|---|---|---|---|---|---|---|"
+      ],
+      "url": "https://doomers.ai/startups/billion-dollar-rounds",
+      "source": "doomers.ai",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "4a55f2903ee0",
+      "title": "Latest AI Startup Funding News and VC Investment Deals - 2026 | News",
+      "summary": "# Latest AI Startup Funding News and VC Investment Deals - 2026\n## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure\n- When: June 27, 2026\n- Recipient Company: Sail Research (inferenc...",
+      "highlights": [
+        "# Latest AI Startup Funding News and VC Investment Deals - 2026",
+        "## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure",
+        "- When: June 27, 2026"
+      ],
+      "url": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
+      "source": "crescendo.ai",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2027-01-01T22:57:14Z"
     }
   ]
 }
