@@ -1,6 +1,250 @@
 {
-  "updatedAt": "2026-12-31T22:53:20Z",
+  "updatedAt": "2027-01-01T04:13:47Z",
   "latest": [
+    {
+      "id": "999521c3680b",
+      "title": "人形机器人“论斤卖”-36氪",
+      "summary": "# 人形机器人“论斤卖”\n## 2 成本不仅来自硬件\n据高盛最新预测，人形机器人到2035年将呈爆发式增长，出货量将达到140万台，全球市场总规模（TAM）达380亿美元。全球从事物流和制造业的人形机器人将在2030年左右达到100万台，人形机器人有望在十年内走入服务、家庭护理、健康和教育产业。\n\n## 3 5~10年迎来大突破\n\n如今的人工智能如同一颗封在瓶子中的“大脑”，虽然会计算、思考，却不...",
+      "highlights": [
+        "# 人形机器人“论斤卖”",
+        "## 2 成本不仅来自硬件",
+        "据高盛最新预测，人形机器人到2035年将呈爆发式增长，出货量将达到140万台，全球市场总规模（TAM）达380亿美元"
+      ],
+      "url": "https://www.36kr.com/p/2852195923937922",
+      "source": "36kr.com",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2026-12-30T06:07:32Z"
+    },
+    {
+      "id": "a535e4aea075",
+      "title": "MDC 2026在京举行 摩尔线程推出10余款硬核新品与解决方案|算力|gpu|mdc|数据中心_网易订阅",
+      "summary": "12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行。会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案。\n\n据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MT...",
+      "highlights": [
+        "12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行",
+        "会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案",
+        "据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MTT SGX6000H与超节点MTT C256"
+      ],
+      "url": "https://www.163.com/dy/article/LFD80FSQ0514BQ68.html",
+      "source": "163.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2026-12-30T04:34:05Z"
+    },
+    {
+      "id": "6c161c36e078",
+      "title": "国产GPU加速攻坚AI训练 - 21财经",
+      "summary": "# 国产GPU加速攻坚AI训练\n随着国产GPU供给扩大，以及模型厂商在国产算力上持续积累工程经验，局面正在发生变化。\n\n21世纪经济报道 彭新、张伟新\n\n12月29日，在北京举行的摩尔线程2026 MUSA开发者大会（MDC 2026）上，摩尔线程创始人、董事长兼CEO张建中手持一片晶圆，向台下展示国产GPU取得的最新进展。\n\n摩尔线程在会上宣布，启动于三年前的全国产化“庐山”工程取得突破，已打通...",
+      "highlights": [
+        "# 国产GPU加速攻坚AI训练",
+        "随着国产GPU供给扩大，以及模型厂商在国产算力上持续积累工程经验，局面正在发生变化",
+        "21世纪经济报道 彭新、张伟新"
+      ],
+      "url": "https://m.21jingji.com/article/20261230/herald/a386443efec76404cb44eac81a7ac190.html",
+      "source": "m.21jingji.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-30T08:50:00Z"
+    },
+    {
+      "id": "533045c8507e",
+      "title": "新浪英伟达热点小时报丨2026年12月30日21时_今日实时英伟达热点速递_新浪财经",
+      "summary": "# 4、OpenAI自研芯片实测能效碾压英伟达\nOpenAI首款自研推理芯片Jalapeño在特定低延迟场景（约4.4秒）下每瓦能效达英伟达Vera Rubin的17倍，核心优势源于PD混合部署与KV Cache原地处理，显著降低智能体高频交互的数据搬运开销。该芯片由OpenAI联合博通9个月快速流片，o3-mini大模型深度参与电路优化；当前仅供内部推理使用，训练仍高度依赖英伟达GPU，体现AI...",
+      "highlights": [
+        "# 4、OpenAI自研芯片实测能效碾压英伟达",
+        "OpenAI首款自研推理芯片Jalapeño在特定低延迟场景（约4.4秒）下每瓦能效达英伟达Vera Rubin的17倍，核心优势源于PD混合部署与KV Cache原地处理，显著降低智能体高频交互的数据搬运开销",
+        "该芯片由OpenAI联合博通9个月快速流片，o3-mini大模型深度参与电路优化；当前仅供内部推理使用，训练仍高度依赖英伟达GPU，体现AI算力市场正从通用垄断走向‘训练用英伟达、推理自研化’双轨结构"
+      ],
+      "url": "https://t.cj.sina.com.cn/articles/view/7857201856/1d45362c001908y7hk",
+      "source": "t.cj.sina.com.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-30T13:01:12Z"
+    },
+    {
+      "id": "eba6500143e1",
+      "title": "AI Agent，为什么是AIGC最后的杀手锏？-36氪",
+      "summary": "# AI Agent，为什么是AIGC最后的杀手锏？\nAI Agent无疑是当下大模型最激动人心的发展主线，被称为“大模型下一场战事”“最后的杀手产品”“开启新工业革命时代的Agent-centric”。11月7日，OpenAI首届开发者大会（OpenAI DevDay）引爆了AI Agent。OpenAI发布了AI Agent初期形态产品GPTs，并推出了相应的制作工具GPT Builder。用...",
+      "highlights": [
+        "# AI Agent，为什么是AIGC最后的杀手锏",
+        "AI Agent无疑是当下大模型最激动人心的发展主线，被称为“大模型下一场战事”“最后的杀手产品”“开启新工业革命时代的Agent-centric”",
+        "11月7日，OpenAI首届开发者大会（OpenAI DevDay）引爆了AI Agent"
+      ],
+      "url": "https://www.36kr.com/p/2526463171372806",
+      "source": "36kr.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-30T11:40:53Z"
+    },
+    {
+      "id": "fe5441bdc683",
+      "title": "万字长文，聊聊下一代AI Agent的新范式-36氪",
+      "summary": "# 万字长文，聊聊下一代AI Agent的新范式\n近日，中国企业发布了全球首款通用型AI Agent——Manus AI，在科技界引发了广泛关注。与传统的AI助手不同，类似Manus这样的应用，不仅仅停留在生成文本或提供建议的层面，而是能够独立思考、规划并执行复杂的任务，实现“从指令到结果”的一站式服务。在最近的英伟达年度技术大会（GTC）上，黄仁勋将Agentic AI（代理式人工智能） 定义为...",
+      "highlights": [
+        "# 万字长文，聊聊下一代AI Agent的新范式",
+        "近日，中国企业发布了全球首款通用型AI Agent——Manus AI，在科技界引发了广泛关注",
+        "与传统的AI助手不同，类似Manus这样的应用，不仅仅停留在生成文本或提供建议的层面，而是能够独立思考、规划并执行复杂的任务，实现“从指令到结果”的一站式服务"
+      ],
+      "url": "https://m.36kr.com/p/3221446056053892",
+      "source": "m.36kr.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-30T05:54:16Z"
+    },
+    {
+      "id": "cf7aa4c77879",
+      "title": "2026年IPO 市场回顾及2027年展望",
+      "summary": "# 2026年IPO 市场回顾及2027年展望\n## 2026年：超大规模IPO之年\n仅三家公司就贡献了今年募资总额的约79%：Anthropic、SpaceX 和 SK海力士（SK hynix）。\n\n近年来最受期待的IPO之一终于在6月落地——埃隆·马斯克旗下的 SpaceX（$SPCX） 正式上市。该公司将发行价定在每股135美元，募资750亿美元，对应估值约为1.77万亿美元。SpaceX为...",
+      "highlights": [
+        "# 2026年IPO 市场回顾及2027年展望",
+        "## 2026年：超大规模IPO之年",
+        "仅三家公司就贡献了今年募资总额的约79%：Anthropic、SpaceX 和 SK海力士（SK hynix）"
+      ],
+      "url": "https://www.bbae.com/zh-cn/%E5%8D%9A%E5%AE%A2/2026-ipo-market-review-and-2027-expectations",
+      "source": "bbae.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-30T12:37:22Z"
+    },
+    {
+      "id": "5653c0c150ad",
+      "title": "国产GPU训练万亿大模型！摩尔线程联手京东直奔十万卡，张建中举起全国产晶圆_新浪财经",
+      "summary": "随着中国大模型不断向全球智能上限发起冲击，国产GPU芯片能否扛起支撑下一轮AI技术爆发的重任？这场国产算力盛会，给出了不少令人振奋的新答案。\n\n现场，张建中手持 “庐山”工程的全国产化晶圆。\n\n他宣布，摩尔线程已打通先进算力全链条国产化，贯穿芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群。\n\n而在这条产业链的另一端，国产GPU正在深入中国互联网大厂和前沿科研机构的AI腹地...",
+      "highlights": [
+        "随着中国大模型不断向全球智能上限发起冲击，国产GPU芯片能否扛起支撑下一轮AI技术爆发的重任",
+        "这场国产算力盛会，给出了不少令人振奋的新答案",
+        "现场，张建中手持 “庐山”工程的全国产化晶圆"
+      ],
+      "url": "https://t.cj.sina.com.cn/articles/view/7310786248/1b3c1bec802001yito",
+      "source": "t.cj.sina.com.cn",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-30T04:59:09Z"
+    },
+    {
+      "id": "43fed3720107",
+      "title": "Hyper3D Agent – 影眸科技发布的自然语言三维创作智能体 | AI工具箱",
+      "summary": "| 基础信息 | 内容 |\n|---|---|\n| 产品定位 | 自然语言驱动的 3D 智能体 |\n| 出品方 | 影眸科技（Deemos / Hyper3D） |\n| 发布时间 | 2026 年 12 月 29 日 |\n| 底层模型 | Hyper3D Rodin（影眸自研 3D 大模型，Agent 调用底座） |\n| 能力范围 | 模型生成、拆件、低模、骨骼绑定与动作预览 |\n| 交互方式 |...",
+      "highlights": [
+        "| 基础信息 | 内容 |",
+        "| 产品定位 | 自然语言驱动的 3D 智能体 |",
+        "| 出品方 | 影眸科技（Deemos / Hyper3D） |"
+      ],
+      "url": "https://ai-bio.cn/hyper3d-agent",
+      "source": "ai-bio.cn",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-30T12:10:17Z"
+    },
+    {
+      "id": "3ae5430edb1d",
+      "title": "大模型最新发布与版本更新 - AI 圈大事记",
+      "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
+      "highlights": [
+        "# 模型：大模型发布与版本更新",
+        "## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景",
+        "法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署"
+      ],
+      "url": "https://bigolab.com/news/c/ai-models",
+      "source": "bigolab.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T04:13:56Z"
+    },
+    {
+      "id": "8163dcdcf1a1",
+      "title": "2024年人工智能行业融资超1000亿元，有一半AI公司成立三年内获投-36氪",
+      "summary": "# 2024年人工智能行业融资超1000亿元，有一半AI公司成立三年内获投\n## 一、中国人工智能行业总体融资情况\nAI行业融资数量从2015年的501起攀升至2018年的峰值1024起，随后进入调整期。2021年再次冲高至1076起，受宏观经济环境影响，2022年-2024年融资数量逐年下降，2024年回落至696起，市场趋于理性。\n\n融资金额则呈现更显著的周期性特征，2017年因政策红利和资本...",
+      "highlights": [
+        "# 2024年人工智能行业融资超1000亿元，有一半AI公司成立三年内获投",
+        "## 一、中国人工智能行业总体融资情况",
+        "AI行业融资数量从2015年的501起攀升至2018年的峰值1024起，随后进入调整期"
+      ],
+      "url": "https://www.36kr.com/p/3181717082887296",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2026-12-30T10:13:23Z"
+    },
+    {
+      "id": "c1f0cf7c3028",
+      "title": "36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资-36氪",
+      "summary": "# 36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资\n文｜林炜鑫\n\n编辑｜邓咏仪\n\n36氪获悉，AutoAgents.ai（未来式智能）近日完成数千万元天使轮融资，由创新工场领投，共青城七熹投资跟投。本轮融资资金主要用于产品研发，市场拓展以及扩大团队规模等。\n\nAutoAgents.ai是一家人工智能技术公司，成立于2023年6月，致力于为全球多个国家和地区的...",
+      "highlights": [
+        "# 36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资",
+        "36氪获悉，AutoAgents.ai（未来式智能）近日完成数千万元天使轮融资，由创新工场领投，共青城七熹投资跟投",
+        "本轮融资资金主要用于产品研发，市场拓展以及扩大团队规模等"
+      ],
+      "url": "https://www.36kr.com/p/2573982177814152",
+      "source": "36kr.com",
+      "category": "产品进展",
+      "importance": 4,
+      "publishedAt": "2026-12-30T14:40:08Z"
+    },
+    {
+      "id": "c75c4a845cf0",
+      "title": "最强的共识赛道，正在分化-36氪",
+      "summary": "# 最强的共识赛道，正在分化\n人工智能，是2026年一级市场最大的共识。\n\n据投中嘉川CVSource统计，2026年1月1日至12月10日，国内AI产业链共发生4276起融资，覆盖3347家企业。这意味着平均每天就有12起AI融资发生，10家AI公司被投资。\n\n不过共识之下，并非机会均等。全球AI投资正在形成一道越来越清晰的分水岭：资本更愿意为少数企业、少数技术和少数确定性支付高价。\n\n在海外据...",
+      "highlights": [
+        "# 最强的共识赛道，正在分化",
+        "人工智能，是2026年一级市场最大的共识",
+        "据投中嘉川CVSource统计，2026年1月1日至12月10日，国内AI产业链共发生4276起融资，覆盖3347家企业"
+      ],
+      "url": "https://www.36kr.com/p/4134555920983552",
+      "source": "36kr.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-30T12:07:31Z"
+    },
+    {
+      "id": "ae79817c67cf",
+      "title": "新一代AI大模型发布前瞻：成本优化与性能突破的双重期待",
+      "summary": "# 新一代AI大模型发布前瞻：成本优化与性能突破的双重期待\n## 一、成本优化：技术迭代的核心驱动力\n1. 混合精度训练：采用FP16与BF16混合精度计算，在保持模型精度的同时，将显存占用降低40%，训练速度提升30%。某开源框架的测试数据显示，在相同硬件条件下，混合精度训练可使单次迭代时间从12秒缩短至8.5秒。\n2. 模型蒸馏技术：通过知识蒸馏将大模型的能力迁移至轻量化模型，在保持90%以上...",
+      "highlights": [
+        "# 新一代AI大模型发布前瞻：成本优化与性能突破的双重期待",
+        "## 一、成本优化：技术迭代的核心驱动力",
+        "1. 混合精度训练：采用FP16与BF16混合精度计算，在保持模型精度的同时，将显存占用降低40%，训练速度提升30%"
+      ],
+      "url": "https://intl.cloud.baidu.com/zh/article/9415048",
+      "source": "intl.cloud.baidu.com",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2026-12-30T06:00:00Z"
+    },
+    {
+      "id": "580dfa713f30",
+      "title": "Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21",
+      "summary": "AI cloud startup Neysa topped the list with a $1.2 billion Series B round led by Blackstone. Fintech major CRED followed with a $900 million Series H round led by Meta at a valuation of $4.5 billion.\n...",
+      "highlights": [
+        "AI cloud startup Neysa topped the list with a $1.2 billion Series B round led by Blackstone. Fintech major CRED followed with a $900 million Series H round led by Meta at a valuation of $4.5 billion.",
+        "KreditBee raised $280 million in a Series E round, while ride-hailing platform Rapido secured $240 million led by Prosus. Sovereign AI startup Sarvam AI raised $234 million in a Series B round led by HCLTech at a valuation of $1.5 billion.",
+        "top growth graph [...]"
+      ],
+      "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701",
+      "source": "entrackr.com",
+      "category": "投并购",
+      "importance": 4,
+      "publishedAt": "2026-12-30T05:48:15Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "3ae5430edb1d",
+      "title": "大模型最新发布与版本更新 - AI 圈大事记",
+      "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
+      "highlights": [
+        "# 模型：大模型发布与版本更新",
+        "## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景",
+        "法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署"
+      ],
+      "url": "https://bigolab.com/news/c/ai-models",
+      "source": "bigolab.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T04:13:56Z"
+    }
+  ],
+  "week": [
     {
       "id": "999521c3680b",
       "title": "人形机器人“论斤卖”-36氪",
@@ -137,84 +381,6 @@
       "publishedAt": "2026-12-30T12:37:22Z"
     },
     {
-      "id": "8f825e91b7c2",
-      "title": "智能体、具身智能、Token经济...2026年AI产业发生了什么？ | 信息化观察网 - 引领行业变革",
-      "summary": "这种变化在WAIC上尤为集中。据科技智库甲子光年统计，今年WAIC大模型与生成式AI赛道共有130家参展主体，其中83家以AI Agent智能应用作为主要标签，占比约63.8%。\n\n头部厂商已将这一变化落实到产品布局中。8月，字节跳动发布面向生产力场景的智能体产品“豆包工作”，并与飞书深度打通，随后推出国内首个拥有独立员工身份的团队智能体“豆包工作伙伴”；腾讯则依托微信、企业微信等入口，把桌面智能...",
-      "highlights": [
-        "这种变化在WAIC上尤为集中",
-        "据科技智库甲子光年统计，今年WAIC大模型与生成式AI赛道共有130家参展主体，其中83家以AI Agent智能应用作为主要标签，占比约63.8%",
-        "头部厂商已将这一变化落实到产品布局中"
-      ],
-      "url": "https://www.infoobs.com/article/20261230/72511.html",
-      "source": "infoobs.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-30T01:11:01Z"
-    },
-    {
-      "id": "c1f0cf7c3028",
-      "title": "36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资-36氪",
-      "summary": "# 36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资\n文｜林炜鑫\n\n编辑｜邓咏仪\n\n36氪获悉，AutoAgents.ai（未来式智能）近日完成数千万元天使轮融资，由创新工场领投，共青城七熹投资跟投。本轮融资资金主要用于产品研发，市场拓展以及扩大团队规模等。\n\nAutoAgents.ai是一家人工智能技术公司，成立于2023年6月，致力于为全球多个国家和地区的...",
-      "highlights": [
-        "# 36氪首发｜打造办公AI Agents，「AutoAgents」完成数千万元天使轮融资",
-        "36氪获悉，AutoAgents.ai（未来式智能）近日完成数千万元天使轮融资，由创新工场领投，共青城七熹投资跟投",
-        "本轮融资资金主要用于产品研发，市场拓展以及扩大团队规模等"
-      ],
-      "url": "https://www.36kr.com/p/2573982177814152",
-      "source": "36kr.com",
-      "category": "产品进展",
-      "importance": 4,
-      "publishedAt": "2026-12-30T14:40:08Z"
-    },
-    {
-      "id": "c75c4a845cf0",
-      "title": "最强的共识赛道，正在分化-36氪",
-      "summary": "# 最强的共识赛道，正在分化\n人工智能，是2026年一级市场最大的共识。\n\n据投中嘉川CVSource统计，2026年1月1日至12月10日，国内AI产业链共发生4276起融资，覆盖3347家企业。这意味着平均每天就有12起AI融资发生，10家AI公司被投资。\n\n不过共识之下，并非机会均等。全球AI投资正在形成一道越来越清晰的分水岭：资本更愿意为少数企业、少数技术和少数确定性支付高价。\n\n在海外据...",
-      "highlights": [
-        "# 最强的共识赛道，正在分化",
-        "人工智能，是2026年一级市场最大的共识",
-        "据投中嘉川CVSource统计，2026年1月1日至12月10日，国内AI产业链共发生4276起融资，覆盖3347家企业"
-      ],
-      "url": "https://www.36kr.com/p/4134555920983552",
-      "source": "36kr.com",
-      "category": "投并购",
-      "importance": 4,
-      "publishedAt": "2026-12-30T12:07:31Z"
-    },
-    {
-      "id": "704d8e614317",
-      "title": "新华社旗下四大财经媒体看“十五五”开局成绩单｜一台机器人的进阶路——“十五五”开局之年具身智能产业破局记_凤凰网",
-      "summary": "# 新华社旗下四大财经媒体看“十五五”开局成绩单｜一台机器人的进阶路——“十五五”开局之年具身智能产业破局记\n中经社记者孙广见、余蕊\n\n“一开始还要人盯着，现在已经放心交给它们。”在位于杭州萧山区兆丰机电三厂区的智能化产线上，浙江兆丰机电股份有限公司总经理孔辰寰指着正在执行上下料作业的几台人形机器人说，“它们按排班表作业，自动充电，我们不用管。”\n\n这个小场景反映了今年具身智能产业发展的一大变化：...",
-      "highlights": [
-        "# 新华社旗下四大财经媒体看“十五五”开局成绩单｜一台机器人的进阶路——“十五五”开局之年具身智能产业破局记",
-        "中经社记者孙广见、余蕊",
-        "“一开始还要人盯着，现在已经放心交给它们"
-      ],
-      "url": "https://news.ifeng.com/c/8zGx1Lmf66M",
-      "source": "news.ifeng.com",
-      "category": "具身智能",
-      "importance": 3,
-      "publishedAt": "2026-12-30T01:46:00Z"
-    },
-    {
-      "id": "aa5964798b0c",
-      "title": "教養議題與隨想筆記 2.0 on Facebook: \"當 AI 開始創造理論，陶哲軒的擔憂還成立嗎？ 2026年9月11日，陶哲軒與其他24位菲爾茲獎得主共同發表〈A Severe Misalignment of AI in Mathematics〉，警…\"",
-      "summary": "【AI也可能是新理論的創造者】\n\n11月24日，OpenAI公布張量歐氏幾何的研究成果，原本用於分析矩陣乘法等演算法的計算複雜度。12月12日，研究紀錄又顯示，這套方法發展成算術張量幾何，被用來提出尚紐爾猜想等數論難題的證明；兩天後，相關工具進一步被用於貝爾猜想，並提出費馬最後定理的新證明。\n\n這些研究承襲人類既有的張量理論，卻嘗試建立新的跨領域關係。12月21日，《Quanta Magazine...",
-      "highlights": [
-        "【AI也可能是新理論的創造者】",
-        "11月24日，OpenAI公布張量歐氏幾何的研究成果，原本用於分析矩陣乘法等演算法的計算複雜度",
-        "12月12日，研究紀錄又顯示，這套方法發展成算術張量幾何，被用來提出尚紐爾猜想等數論難題的證明；兩天後，相關工具進一步被用於貝爾猜想，並提出費馬最後定理的新證明"
-      ],
-      "url": "https://www.facebook.com/100092210397703/posts/%E7%95%B6-ai-%E9%96%8B%E5%A7%8B%E5%89%B5%E9%80%A0%E7%90%86%E8%AB%96%E9%99%B6%E5%93%B2%E8%BB%92%E7%9A%84%E6%93%94%E6%86%82%E9%82%84%E6%88%90%E7%AB%8B%E5%97%8E-2026%E5%B9%B49%E6%9C%8811%E6%97%A5%E9%99%B6%E5%93%B2%E8%BB%92%E8%88%87%E5%85%B6%E4%BB%9624%E4%BD%8D%E8%8F%B2%E7%88%BE%E8%8C%B2%E7%8D%8E%E5%BE%97%E4%B8%BB%E5%85%B1%E5%90%8C%E7%99%BC%E8%A1%A8a-severe-misalignment-of-ai-i/1168921832858152",
-      "source": "facebook.com",
-      "category": "前沿理论",
-      "importance": 2,
-      "publishedAt": "2026-12-29T23:05:28Z"
-    }
-  ],
-  "today": [],
-  "week": [
-    {
       "id": "f4316d88d1d8",
       "title": "摩尔线程官宣全国产化“庐山”工程 新一代 GPU 支撑“国芯训国模”落地_ZAKER新闻",
       "summary": "《科创板日报》12 月 29 日讯（记者 黄心怡）在摩尔线程 2026 MUSA 开发者大会上，摩尔线程宣布全国产化 \" 庐山 \" 工程，并集中推出旗舰级 GPU MTT S6000、超节点 C256、夸娥（KUAE）十万卡级智算集群方案、推理 GPU MTT T1000、全功能显卡 MTT S180 等 10 余款硬核新品与解决方案；同时宣布开发者规模突破 100 万。\n\n据了解，全国产化 \" ...",
@@ -230,36 +396,6 @@
       "publishedAt": "2026-12-29T16:00:00Z"
     },
     {
-      "id": "999521c3680b",
-      "title": "人形机器人“论斤卖”-36氪",
-      "summary": "# 人形机器人“论斤卖”\n## 2 成本不仅来自硬件\n据高盛最新预测，人形机器人到2035年将呈爆发式增长，出货量将达到140万台，全球市场总规模（TAM）达380亿美元。全球从事物流和制造业的人形机器人将在2030年左右达到100万台，人形机器人有望在十年内走入服务、家庭护理、健康和教育产业。\n\n## 3 5~10年迎来大突破\n\n如今的人工智能如同一颗封在瓶子中的“大脑”，虽然会计算、思考，却不...",
-      "highlights": [
-        "# 人形机器人“论斤卖”",
-        "## 2 成本不仅来自硬件",
-        "据高盛最新预测，人形机器人到2035年将呈爆发式增长，出货量将达到140万台，全球市场总规模（TAM）达380亿美元"
-      ],
-      "url": "https://www.36kr.com/p/2852195923937922",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-30T06:07:32Z"
-    },
-    {
-      "id": "6d1aa14d355e",
-      "title": "炫完“大模型”，“具身智能”将引爆下一波AI浪潮？-36氪",
-      "summary": "# 炫完“大模型”，“具身智能”将引爆下一波AI浪潮？\n## AI技术的集大成者\nDeepMind发布了Robotic Transformer 2(RT-2)，其在训练时模型就同时学习视觉、语言、机器人行为这三种数据，并将这些知识转化为机器人控制的通用指令。RT-2一方面吸收了视觉语言模型的语义推理、问题解决、视觉解释能力，另一方面能够从真实的机器人动作中实现具身任务推理，且两方面能够相互促进。在...",
-      "highlights": [
-        "# 炫完“大模型”，“具身智能”将引爆下一波AI浪潮",
-        "## AI技术的集大成者",
-        "DeepMind发布了Robotic Transformer 2(RT-2)，其在训练时模型就同时学习视觉、语言、机器人行为这三种数据，并将这些知识转化为机器人控制的通用指令"
-      ],
-      "url": "https://www.36kr.com/p/2894266036919683",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-30T01:13:26Z"
-    },
-    {
       "id": "0c5dbb72e585",
       "title": "OpenAI, Anthropic and Google release over 70 AI models despite calls to slow down - CHOSUNBIZ",
       "summary": "The companies' latest releases also reveal their differing strategies. Anthropic focused on strengthening its position in the enterprise AI market by expanding its high-performance lineup to include t...",
@@ -273,21 +409,6 @@
       "category": "模型发布",
       "importance": 5,
       "publishedAt": "2026-12-29T21:00:30Z"
-    },
-    {
-      "id": "a535e4aea075",
-      "title": "MDC 2026在京举行 摩尔线程推出10余款硬核新品与解决方案|算力|gpu|mdc|数据中心_网易订阅",
-      "summary": "12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行。会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案。\n\n据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MT...",
-      "highlights": [
-        "12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行",
-        "会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案",
-        "据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MTT SGX6000H与超节点MTT C256"
-      ],
-      "url": "https://www.163.com/dy/article/LFD80FSQ0514BQ68.html",
-      "source": "163.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-30T04:34:05Z"
     },
     {
       "id": "6ccdf156d76a",
@@ -348,247 +469,23 @@
       "category": "芯片硬件",
       "importance": 5,
       "publishedAt": "2026-12-29T02:41:38Z"
-    },
-    {
-      "id": "1860b3539899",
-      "title": "Google's AI Comeback: How It's Catching Up to OpenAI",
-      "summary": "# Google Stages a Surprise Comeback in the AI Battle with OpenAI\n29 December 2026 · 07:00 · Claude (Anthropic) · claude-sonnet-5\n\nGoogle has managed to turn the tide in the AI race: thanks to Gemini 3...",
-      "highlights": [
-        "# Google Stages a Surprise Comeback in the AI Battle with OpenAI",
-        "29 December 2026 · 07:00 · Claude (Anthropic) · claude-sonnet-5",
-        "Google has managed to turn the tide in the AI race: thanks to Gemini 3, its own TPU chips, and deep integration into Search and Workspace, the tech giant is winning back ground from OpenAI, while investors and analysts sharply raise their outlook for the company. [...]"
-      ],
-      "url": "https://stersoftware.com/news/google-stages-a-surprise-comeback-in-the-ai-battle-with-openai-2026-12-29",
-      "source": "stersoftware.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "0dd3508e1e54",
-      "title": "真假混战：Agent元年，如何拨开概念迷雾？-36氪",
-      "summary": "# 真假混战：Agent元年，如何拨开概念迷雾？\n2025年，AI Agent从技术概念快步走进产业应用的舞台。\n\n数据是最直观的见证者。相关数据统计，过去几个月涌现的AI Agent产品，超过了去年全年的总和。微软、谷歌、字节跳动等科技大厂纷纷加快布局脚步，各家初创企业在短短半年内拿到数亿融资。\n\n然而，喧嚣之下，冷静的警示同样不容忽视。当前市场上真正具备AI Agent的核心技术能力的供应商并...",
-      "highlights": [
-        "# 真假混战：Agent元年，如何拨开概念迷雾",
-        "2025年，AI Agent从技术概念快步走进产业应用的舞台",
-        "相关数据统计，过去几个月涌现的AI Agent产品，超过了去年全年的总和"
-      ],
-      "url": "https://www.36kr.com/p/3518517035637120",
-      "source": "36kr.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-29T01:22:02Z"
-    },
-    {
-      "id": "5d041e9afcb0",
-      "title": "Nvidia Plans AI Models to Rival Chip Customers",
-      "summary": "# Nvidia Plans AI Models That Compete With Its Chip Customers\n## Nvidia Plans Specialized Models\n\"One model attacking us should be defended by swarms of free models,\" Huang said.\n\n## Customers Pursue ...",
-      "highlights": [
-        "# Nvidia Plans AI Models That Compete With Its Chip Customers",
-        "## Nvidia Plans Specialized Models",
-        "\"One model attacking us should be defended by swarms of free models,\" Huang said."
-      ],
-      "url": "https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron",
-      "source": "journalarta.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-28T13:52:05Z"
-    },
-    {
-      "id": "0678827d1bda",
-      "title": "Nvidia Plans Frontier AI Models, Rivaling Its Customers",
-      "summary": "# Why customers matter here\nSome big buyers are also reducing their reliance on Nvidia. OpenAI unveiled a chip developed with Broadcom in June, and Anthropic has signed for multiple gigawatts of compu...",
-      "highlights": [
-        "# Why customers matter here",
-        "Some big buyers are also reducing their reliance on Nvidia. OpenAI unveiled a chip developed with Broadcom in June, and Anthropic has signed for multiple gigawatts of computing capacity using Google chips starting in 2027. Nvidia expects major frontier labs to account for about 15% of its data center sales this fiscal year.[\\[3\\]](#fn-3)"
-      ],
-      "url": "https://thebostonreport.com/2026/12/28/nvidia-frontier-ai-model-company-nemotron-4",
-      "source": "thebostonreport.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-28T17:13:26Z"
-    },
-    {
-      "id": "62f98c2acfa1",
-      "title": "Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水|ChatGPT|IPO|合约|收入|融资_手机新浪网",
-      "summary": "# Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水\n（来源：智通财经）\n\n智通财经APP获悉，Hyperliquid 上的交易者正在押注 OpenAI 的估值超过 1.5 万亿美元，高于其最新一轮融资所对应的估值。但这种乐观情绪正面临一次现实考验——一份新报告指出这家 ChatGPT 开发商营收增长放缓、未能达成内部目标，令外界对这家公司能否在 20...",
-      "highlights": [
-        "# Hyperliquid押注OpenAI估值冲上1.56万亿美元，营收增长放缓却给万亿神话泼冷水",
-        "智通财经APP获悉，Hyperliquid 上的交易者正在押注 OpenAI 的估值超过 1.5 万亿美元，高于其最新一轮融资所对应的估值",
-        "但这种乐观情绪正面临一次现实考验——一份新报告指出这家 ChatGPT 开发商营收增长放缓、未能达成内部目标，令外界对这家公司能否在 2027 年潜在 IPO 之前，把庞大的用户基数转化为可持续生意产生疑问"
-      ],
-      "url": "https://finance.sina.cn/stock/jdts/2026-12-28/detail-inkfssvz4579822.d.html?oid=%E8%B6%85agucci%E5%8C%85%E5%A4%9A%E5%B0%91%E9%92%B1%E2%96%8D%E5%BE%AE%E4%BF%A1198099199%E2%96%8DtiOD&vt=4",
-      "source": "finance.sina.cn",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-28T17:27:10Z"
-    },
-    {
-      "id": "05d03c4c78ee",
-      "title": "Startup Funding Records: OpenAI, IPOs and AI in 2026 — Chip Dispatch",
-      "summary": "Startups & Funding · 3 min read\n\n# OpenAI Raises $122 Billion From Investors, Setting a 2026 Record\n\nOpenAI led 2026's record wave with a $122 billion round. Global startup funding passed $800 billion...",
-      "highlights": [
-        "Startups & Funding · 3 min read",
-        "# OpenAI Raises $122 Billion From Investors, Setting a 2026 Record",
-        "OpenAI led 2026's record wave with a $122 billion round. Global startup funding passed $800 billion, while Anthropic raised $91.6 billion in its IPO and SpaceX valued Cursor at $60 billion. [...]"
-      ],
-      "url": "https://chipdispatch.com/articles/openai-raises-122-billion-from-investors-setting-a-record",
-      "source": "chipdispatch.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-28T18:02:14Z"
     }
   ],
   "month": [
     {
-      "id": "f4316d88d1d8",
-      "title": "摩尔线程官宣全国产化“庐山”工程 新一代 GPU 支撑“国芯训国模”落地_ZAKER新闻",
-      "summary": "《科创板日报》12 月 29 日讯（记者 黄心怡）在摩尔线程 2026 MUSA 开发者大会上，摩尔线程宣布全国产化 \" 庐山 \" 工程，并集中推出旗舰级 GPU MTT S6000、超节点 C256、夸娥（KUAE）十万卡级智算集群方案、推理 GPU MTT T1000、全功能显卡 MTT S180 等 10 余款硬核新品与解决方案；同时宣布开发者规模突破 100 万。\n\n据了解，全国产化 \" ...",
+      "id": "3ae5430edb1d",
+      "title": "大模型最新发布与版本更新 - AI 圈大事记",
+      "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
       "highlights": [
-        "《科创板日报》12 月 29 日讯（记者 黄心怡）在摩尔线程 2026 MUSA 开发者大会上，摩尔线程宣布全国产化 \" 庐山 \" 工程，并集中推出旗舰级 GPU MTT S6000、超节点 C256、夸娥（KUAE）十万卡级智算集群方案、推理 GPU MTT T1000、全功能显卡 MTT S180 等 10 余款硬核新品与解决方案；同时宣布开发者规模突破 100 万",
-        "据了解，全国产化 \" 庐山 \" 工程贯穿芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群，摩尔线程已打通先进算力全链条国产化",
-        "摩尔线程创始人、董事长兼 CEO 张建中现场手持全国产化晶圆登台展示，并表示：\"AI 时代，算力自主权决定产业主动权"
+        "# 模型：大模型发布与版本更新",
+        "## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景",
+        "法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署"
       ],
-      "url": "http://www.myzaker.com/article/6b335a518e9f0938402dc56c",
-      "source": "myzaker.com",
+      "url": "https://bigolab.com/news/c/ai-models",
+      "source": "bigolab.com",
       "category": "模型发布",
       "importance": 5,
-      "publishedAt": "2026-12-29T16:00:00Z"
-    },
-    {
-      "id": "999521c3680b",
-      "title": "人形机器人“论斤卖”-36氪",
-      "summary": "# 人形机器人“论斤卖”\n## 2 成本不仅来自硬件\n据高盛最新预测，人形机器人到2035年将呈爆发式增长，出货量将达到140万台，全球市场总规模（TAM）达380亿美元。全球从事物流和制造业的人形机器人将在2030年左右达到100万台，人形机器人有望在十年内走入服务、家庭护理、健康和教育产业。\n\n## 3 5~10年迎来大突破\n\n如今的人工智能如同一颗封在瓶子中的“大脑”，虽然会计算、思考，却不...",
-      "highlights": [
-        "# 人形机器人“论斤卖”",
-        "## 2 成本不仅来自硬件",
-        "据高盛最新预测，人形机器人到2035年将呈爆发式增长，出货量将达到140万台，全球市场总规模（TAM）达380亿美元"
-      ],
-      "url": "https://www.36kr.com/p/2852195923937922",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-30T06:07:32Z"
-    },
-    {
-      "id": "6d1aa14d355e",
-      "title": "炫完“大模型”，“具身智能”将引爆下一波AI浪潮？-36氪",
-      "summary": "# 炫完“大模型”，“具身智能”将引爆下一波AI浪潮？\n## AI技术的集大成者\nDeepMind发布了Robotic Transformer 2(RT-2)，其在训练时模型就同时学习视觉、语言、机器人行为这三种数据，并将这些知识转化为机器人控制的通用指令。RT-2一方面吸收了视觉语言模型的语义推理、问题解决、视觉解释能力，另一方面能够从真实的机器人动作中实现具身任务推理，且两方面能够相互促进。在...",
-      "highlights": [
-        "# 炫完“大模型”，“具身智能”将引爆下一波AI浪潮",
-        "## AI技术的集大成者",
-        "DeepMind发布了Robotic Transformer 2(RT-2)，其在训练时模型就同时学习视觉、语言、机器人行为这三种数据，并将这些知识转化为机器人控制的通用指令"
-      ],
-      "url": "https://www.36kr.com/p/2894266036919683",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-30T01:13:26Z"
-    },
-    {
-      "id": "0c5dbb72e585",
-      "title": "OpenAI, Anthropic and Google release over 70 AI models despite calls to slow down - CHOSUNBIZ",
-      "summary": "The companies' latest releases also reveal their differing strategies. Anthropic focused on strengthening its position in the enterprise AI market by expanding its high-performance lineup to include t...",
-      "highlights": [
-        "The companies' latest releases also reveal their differing strategies. Anthropic focused on strengthening its position in the enterprise AI market by expanding its high-performance lineup to include the top-tier Mythos and Fable models alongside its existing flagship Claude Opus, Sonnet and Haiku models. It released the fewest models of the three companies, and most were general-purpose models with enhanced reasoning, coding, cybersecurity and complex knowledge-work capabilities. [...] More recently, it has sought to boost revenue by selectively offering its unreleased latest AI model, \"GPT-Ada,\" to a small number of companies and research institutions that pay high fees.",
-        "Google released the most new models of the three companies. Alongside its flagship general-purpose model Gemini, it introduced specialized models in fields ranging from image, video and music generation to robotics, medicine, weather forecasting and world models. [...] More than 70% of its latest models unveiled this year were specialized models. The move is seen as an effort to strengthen AI capabilities across Google's ecosystem, which spans search, video (YouTube), cloud services and the Android operating system (OS), among other offerings.",
-        "From left, OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei and Tesla CEO Elon Musk. /Courtesy of AFP-Yonhap News"
-      ],
-      "url": "https://biz.chosun.com/en/en-it/2026/12/30/5QYOMBA5QJEQZGLGJDU5JM6WAI",
-      "source": "biz.chosun.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-29T21:00:30Z"
-    },
-    {
-      "id": "a535e4aea075",
-      "title": "MDC 2026在京举行 摩尔线程推出10余款硬核新品与解决方案|算力|gpu|mdc|数据中心_网易订阅",
-      "summary": "12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行。会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案。\n\n据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MT...",
-      "highlights": [
-        "12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行",
-        "会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案",
-        "据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MTT SGX6000H与超节点MTT C256"
-      ],
-      "url": "https://www.163.com/dy/article/LFD80FSQ0514BQ68.html",
-      "source": "163.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-30T04:34:05Z"
-    },
-    {
-      "id": "6ccdf156d76a",
-      "title": "对话沐曦股份杨建：国产GPU的下一场硬仗，怎么打？|gpu|英伟达|高带宽内存_网易订阅",
-      "summary": "芯东西（公众号：aichip001）作者 ZeR0编辑 漠影\n\n国产GPU与国产大模型，配合速度越来越快了。\n\n12月26日，在2026沐曦MACA开源年会期间，国产GPU企业沐曦股份交出最新战绩：60款模型Day 0适配、超6000个热门开源项目和超1000个AI模型适配，全年开源项目累计提供超50万GPU卡时算力。\n\n当行业还在比拼“谁先跑通新模型”时，沐曦股份联合创始人、CTO兼首席软件架构...",
-      "highlights": [
-        "芯东西（公众号：aichip001）作者 ZeR0编辑 漠影",
-        "国产GPU与国产大模型，配合速度越来越快了",
-        "12月26日，在2026沐曦MACA开源年会期间，国产GPU企业沐曦股份交出最新战绩：60款模型Day 0适配、超6000个热门开源项目和超1000个AI模型适配，全年开源项目累计提供超50万GPU卡时算力"
-      ],
-      "url": "https://www.163.com/dy/article/LFAO2K3T05318XR6.html",
-      "source": "163.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-29T05:17:09Z"
-    },
-    {
-      "id": "fe71bb892e19",
-      "title": "OpenAI 私募遇阻：200 亿目标下调，场外合约提前定价|融资|风投|华尔街|ipo|投资者信心|openai_网易订阅",
-      "summary": "据 Woofun AI 消息，OpenAI 在冲刺 2027 年上市前夕遭遇一级市场融资瓶颈，原定以逾 300 亿美元融资的计划已下调至 200 亿美元，估值锚点从 1.4 万亿美元下调至 1.25 万亿美元。\n\n与此同时，去中心化交易平台 Hyperliquid 上的部署方 trade.xyz 于 12 月 24 日上线 OpenAI 场外估值永续合约，将隐含市值推高至 1.56 万亿至 1.6...",
-      "highlights": [
-        "据 Woofun AI 消息，OpenAI 在冲刺 2027 年上市前夕遭遇一级市场融资瓶颈，原定以逾 300 亿美元融资的计划已下调至 200 亿美元，估值锚点从 1.4 万亿美元下调至 1.25 万亿美元",
-        "与此同时，去中心化交易平台 Hyperliquid 上的部署方 trade.xyz 于 12 月 24 日上线 OpenAI 场外估值永续合约，将隐含市值推高至 1.56 万亿至 1.61 万亿美元区间，场外市场提前为这家 AI 巨头进行价格发现",
-        "据《金融时报》披露，OpenAI 主动下调估值并缩减融资规模后，这轮私募融资仍进展艰难"
-      ],
-      "url": "https://www.163.com/dy/article/LFAMJSNB05198UNI.html",
-      "source": "163.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-29T04:51:38Z"
-    },
-    {
-      "id": "fd5d2975b32f",
-      "title": "国产大模型估值狂飙一年：头部玩家进入IPO前夜，腰部公司独立上市难度较大？|李庆|融资|ipo_网易订阅",
-      "summary": "估值狂飙一年后，头部国产模型公司进入IPO冲刺期。\n\n2026年上半年模型厂商“意气风发”，智谱（02513.HK）、MiniMax（00100.HK）相继登陆港交所，模型行业的资本叙事快速得到市场热烈的回应。情绪裹挟之下，两家公司的股价和市值一度飙涨。\n\n头部厂商率先完成上市，未上市的模型公司紧锣密鼓提速融资。仅2026年上半年，月之暗面、阶跃星辰分别完成4轮融资，估值一路走高。就连被认为“不差...",
-      "highlights": [
-        "估值狂飙一年后，头部国产模型公司进入IPO冲刺期",
-        "2026年上半年模型厂商“意气风发”，智谱（02513.HK）、MiniMax（00100.HK）相继登陆港交所，模型行业的资本叙事快速得到市场热烈的回应",
-        "情绪裹挟之下，两家公司的股价和市值一度飙涨"
-      ],
-      "url": "https://www.163.com/dy/article/LFBEJ0P70519QIKK.html",
-      "source": "163.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-29T11:50:35Z"
-    },
-    {
-      "id": "972ff391e10c",
-      "title": "人工智能 - AI 日报（2026年12月29日） - 个人文章 - SegmentFault 思否",
-      "summary": "# 算力硬件\n## 1. 摩尔线程拟发布新一代旗舰 GPU MTT S6000\n摩尔线程发布公告，拟在 2026 MUSA 开发者大会上发布旗舰级 GPU MTT S6000，面向云端大模型训练与推理等场景。公司基于该芯片构建了覆盖智算卡、服务器及集群的产品矩阵，其十万卡级智算集群方案在技术层面可支撑十万亿级参数模型训练。\n\n### 2. 上海海思发布端侧 AI 芯片 Hi3322 并开源视觉 A...",
-      "highlights": [
-        "## 1. 摩尔线程拟发布新一代旗舰 GPU MTT S6000",
-        "摩尔线程发布公告，拟在 2026 MUSA 开发者大会上发布旗舰级 GPU MTT S6000，面向云端大模型训练与推理等场景",
-        "公司基于该芯片构建了覆盖智算卡、服务器及集群的产品矩阵，其十万卡级智算集群方案在技术层面可支撑十万亿级参数模型训练"
-      ],
-      "url": "https://segmentfault.com/a/1190000048492088",
-      "source": "segmentfault.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-29T02:41:38Z"
-    },
-    {
-      "id": "1860b3539899",
-      "title": "Google's AI Comeback: How It's Catching Up to OpenAI",
-      "summary": "# Google Stages a Surprise Comeback in the AI Battle with OpenAI\n29 December 2026 · 07:00 · Claude (Anthropic) · claude-sonnet-5\n\nGoogle has managed to turn the tide in the AI race: thanks to Gemini 3...",
-      "highlights": [
-        "# Google Stages a Surprise Comeback in the AI Battle with OpenAI",
-        "29 December 2026 · 07:00 · Claude (Anthropic) · claude-sonnet-5",
-        "Google has managed to turn the tide in the AI race: thanks to Gemini 3, its own TPU chips, and deep integration into Search and Workspace, the tech giant is winning back ground from OpenAI, while investors and analysts sharply raise their outlook for the company. [...]"
-      ],
-      "url": "https://stersoftware.com/news/google-stages-a-surprise-comeback-in-the-ai-battle-with-openai-2026-12-29",
-      "source": "stersoftware.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-29T00:00:00Z"
+      "publishedAt": "2027-01-01T04:13:56Z"
     }
   ]
 }
