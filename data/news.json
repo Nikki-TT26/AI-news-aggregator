@@ -1,6 +1,250 @@
 {
-  "updatedAt": "2027-01-02T03:48:13Z",
+  "updatedAt": "2027-01-02T12:41:53Z",
   "latest": [
+    {
+      "id": "3ae5430edb1d",
+      "title": "大模型最新发布与版本更新 - AI 圈大事记",
+      "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
+      "highlights": [
+        "# 模型：大模型发布与版本更新",
+        "## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景",
+        "法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署"
+      ],
+      "url": "https://bigolab.com/news/c/ai-models",
+      "source": "bigolab.com",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T04:13:56Z"
+    },
+    {
+      "id": "3c4e33bcf24a",
+      "title": "AI 日报：人工智能新闻与大模型最新消息（1月1日） · AIHOT",
+      "summary": "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）\nAIHOT · AIHOT.NEWS\n\n收录 2026年12月31日 08:00 — 1月1日 08:00\n\n## xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作\n\nxAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实...",
+      "highlights": [
+        "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）",
+        "AIHOT · AIHOT.NEWS",
+        "收录 2026年12月31日 08:00 — 1月1日 08:00"
+      ],
+      "url": "https://aihot.news/daily",
+      "source": "aihot.news",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "6f330fe6e637",
+      "title": "2026年10月26日美股要闻：Meta AI股权融资计划增至980亿美元等18件 | Sell The News",
+      "summary": "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展。 ← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划。 6 家媒体 · 8 条报...",
+      "highlights": [
+        "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展",
+        "← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划",
+        "6 家媒体 · 8 条报道 并购 IPO 能源商品 EQT拟以130亿美元收购Range Resources，打造美国最大天然气生产商 这笔全股票收购的溢价约为21%，合并后日产量将达90亿立方英尺当量"
+      ],
+      "url": "https://sellthenews.org/zh-cn/live/day/2026-10-26",
+      "source": "sellthenews.org",
+      "category": "投并购",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "e755d8b04a53",
+      "title": "模型发布：最新 AI 动态 · OpenClaw",
+      "summary": "SiliconANGLE · AI· 08:32精选8181River AI 开源 2.66 万亿参数的 River-1-Base 模型River AI 开源了 2.66 万亿参数的 River-1-Base 大语言模型，该模型在 60 天内开发完成，成本约 750 万美元，并在 18 项基准测试中超越 DeepSeek-V4-Pro-Base。模型基于 Transformer 架构并引入 Eng...",
+      "highlights": [
+        "SiliconANGLE · AI· 08:32精选8181River AI 开源 2.66 万亿参数的 River-1-Base 模型River AI 开源了 2.66 万亿参数的 River-1-Base 大语言模型，该模型在 60 天内开发完成，成本约 750 万美元，并在 18 项基准测试中超越 DeepSeek-V4-Pro-Base",
+        "模型基于 Transformer 架构并引入 Engram 条件记忆和专属自注意力机制，代码已上线 Hugging Face",
+        "模型#模型发布#开源/仓库#推理能力看点 原文介绍了 River-1-Base 模型的快速开发与开源，读者可关注其参数量、训练成本及创新架构带来的性能提升"
+      ],
+      "url": "https://openclaw.cc/zh/topics/model-releases",
+      "source": "openclaw.cc",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "5c0e77e16df4",
+      "title": "高端光模块出口激增，AI算力硬件带动中国外贸｜iyooo 万象",
+      "summary": "# 高端光模块出口激增，AI算力硬件带动中国外贸\nAI算力硬件成为外贸新动能，2026年相关产品出口表现亮眼。高端光模块出口同比增长超百倍，采购趋势转向整柜系统化。\n\n由 AI 根据 1 家媒体的报道整理\n## 各家报道明细\n- 高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能阅读原文 ↗\n## 最新\n1. 芯片英伟达投资9兆韩元支持三星电机扩产基板\n英伟达计划投资...",
+      "highlights": [
+        "# 高端光模块出口激增，AI算力硬件带动中国外贸",
+        "AI算力硬件成为外贸新动能，2026年相关产品出口表现亮眼",
+        "高端光模块出口同比增长超百倍，采购趋势转向整柜系统化"
+      ],
+      "url": "https://iyooo.com/zh-hans/news/16582",
+      "source": "iyooo.com",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2026-12-31T13:07:19Z"
+    },
+    {
+      "id": "0451c0e2a277",
+      "title": "Meta Muse AI Agent 上线，支持 Gmail、Outlook、Plaid | Gate 新闻",
+      "summary": "Meta Platforms Inc. 推出了 Muse，这是一款个人 AI Agent，旨在跨多个应用和服务自主完成任务。Shopify CEO Tobi Lütke 和 Y Combinator CEO Garry Tan 对其表示赞赏，不过 Meta 股价仍面临投资者压力，原因是该公司承诺投入巨额资金用于 AI。Muse 体现了 Meta 的发展方向，即实现 CEO 马克·扎克伯格所称的向用...",
+      "highlights": [
+        "Meta Platforms Inc. 推出了 Muse，这是一款个人 AI Agent，旨在跨多个应用和服务自主完成任务",
+        "Shopify CEO Tobi Lütke 和 Y Combinator CEO Garry Tan 对其表示赞赏，不过 Meta 股价仍面临投资者压力，原因是该公司承诺投入巨额资金用于 AI",
+        "Muse 体现了 Meta 的发展方向，即实现 CEO 马克·扎克伯格所称的向用户提供个人超级智能"
+      ],
+      "url": "https://www.gate.com/zh/news/detail/META/meta-muse-ai-agent-launches-with-support-for-gmail-outlook-plaid-26615526",
+      "source": "gate.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2027-01-01T09:02:40Z"
+    },
+    {
+      "id": "1adefd60899d",
+      "title": "苏茶 on X: \"2026 AI Agent 年度回顾，今年 AI 行业的变化真的太快了。年初还在折腾怎么安装一只龙虾，年底已经开始研究如何管理一支 AI 团队。 按照时间线，盘点一下这一年值得记住的 AI 产品和工具…\"",
+      "summary": "# 苏茶 on X: \"2026 AI Agent 年度回顾，今年 AI 行业的变化真的太快了。年初还在折腾怎么安装一只龙虾，年底已经开始研究如何管理一支 AI 团队。 按照时间线，盘点一下这一年值得记住的 AI 产品和工具…\"\n2026 AI Agent 年度回顾，今年 AI 行业的变化真的太快了。年初还在折腾怎么安装一只龙虾，年底已经开始研究如何管理一支 AI 团队。\n\n按照时间线，盘点一下这...",
+      "highlights": [
+        "# 苏茶 on X: \"2026 AI Agent 年度回顾，今年 AI 行业的变化真的太快了",
+        "年初还在折腾怎么安装一只龙虾，年底已经开始研究如何管理一支 AI 团队",
+        "按照时间线，盘点一下这一年值得记住的 AI 产品和工具…\""
+      ],
+      "url": "https://x.com/Suercha007/status/2138648993144217753",
+      "source": "x.com",
+      "category": "产品进展",
+      "importance": 5,
+      "publishedAt": "2026-12-31T14:50:28Z"
+    },
+    {
+      "id": "26df1cc4d5b2",
+      "title": "具身智能 / 人形机器人（宇树 智元 优必选）最新动态与AI快讯汇总 - AI产品库官网 - AIProductHub",
+      "summary": "# 具身智能 / 人形机器人 最新动态\n人形机器人与具身智能行业动态：宇树、智元、优必选、特斯拉 Optimus 等\n\n391累计收录\n\n2本月\n\n01-01最近更新\n\n## 近 12 个月声量\n\nMENTIONS / MONTH\n\n## 全部动态\n\nPAGE 1 / 17\n1. 特斯拉第三代Optimus机器人发布 全自主踢球搬沙发\n时间：2026 年 12 月 31 日，特斯拉在 X 平台发布...",
+      "highlights": [
+        "# 具身智能 / 人形机器人 最新动态",
+        "人形机器人与具身智能行业动态：宇树、智元、优必选、特斯拉 Optimus 等",
+        "## 近 12 个月声量"
+      ],
+      "url": "https://aiproducthub.cn/newsflash/topic/embodied",
+      "source": "aiproducthub.cn",
+      "category": "具身智能",
+      "importance": 5,
+      "publishedAt": "2027-01-01T09:24:00Z"
+    },
+    {
+      "id": "4068f4fb83ee",
+      "title": "AI Chips in 2026: Nvidia, Google TPU, AWS Trainium and AMD | AI Workshop",
+      "summary": "# AWS Trainium and AMD: the other challengers\n| Chip family | Designer | Key 2026 fact | Known model users |\n|---|---|---|---|\n| Blackwell, Vera Rubin (GPU) | Nvidia | $107.6B data center revenue in o...",
+      "highlights": [
+        "# AWS Trainium and AMD: the other challengers",
+        "| Chip family | Designer | Key 2026 fact | Known model users |",
+        "|---|---|---|---|"
+      ],
+      "url": "https://ai.blocksize.hr/blog/en/ai-chips-2026-nvidia-google-tpu-trainium-amd",
+      "source": "ai.blocksize.hr",
+      "category": "芯片硬件",
+      "importance": 5,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "27d798342212",
+      "title": "AI 新闻 · O站（OpenOrigin）",
+      "summary": "前沿研究 2027-01-01 21:23 · 互联网自动整理 SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距 SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra...",
+      "highlights": [
+        "前沿研究 2027-01-01 21:23 · 互联网自动整理 SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距 SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请",
+        "在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%",
+        "# xAI / Grok# AI 编码# 推理能力 0 0"
+      ],
+      "url": "https://openorigin.link/ai-news?q=GPT-6",
+      "source": "openorigin.link",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-02T12:41:53Z"
+    },
+    {
+      "id": "5812e603d264",
+      "title": "2026 编年史 · AI Agent 年鉴 2027",
+      "summary": "# 2026 编年史\n## 2026年12月\n01. 发布 / API / 弃用API、下线确认、社区 PR 与年末稳定版：确认月之暗面自助 \\`kimi-k3.2-flash` API 正式上线（每百万 `$0.30 / $1.20 / $0.006` 缓存，依更新日志上调 Tier0 限额；开放权重仍未发布；K2 退役尚未确认完成）；百度文心智能体平台（`agents.baidu.com`）按...",
+      "highlights": [
+        "## 2026年12月",
+        "01. 发布 / API / 弃用API、下线确认、社区 PR 与年末稳定版：确认月之暗面自助 \\`kimi-k3.2-flash` API 正式上线（每百万 `$0.30 / $1.20 / $0.006` 缓存，依更新日志上调 Tier0 限额；开放权重仍未发布；K2 退役尚未确认完成）；百度文心智能体平台（`agents.baidu.com`）按期实测 HTTP 404 下线；追踪 Gemini API \\`Agent.base_environment` 弃用（2027-01-15 移除）；稳定版推进至 \\`llama.cpp` `v1.3.0`（`ggml v1.4.0`）、\\OpenClaw `v2026.12.25`、\\Qwen Code `v0.35.1`（\\`sdk-typescript-v0.1.66`）、\\`n8n@3.7.9`（2.x \\`n8n@2.50.23`）、\\LiveKit Agents `1.9.8`、\\Langfuse `v4.108.0`、\\阿里 Open Code Review `v1.15.7` 及未升格 \\Copilot CLI [...]",
+        "03. 模型 / 安全 / 政策模型、安全、政策与发布：QwenCloud 正式上线 \\`qwen-image-3.5` 与 \\`qwen-audio-4-*` 系列；星辰 AGI 发布 Apache-2.0 \\`Xing4.1-Flash`（285B/17B，1M 上下文）；月之暗面发布 Kimi 生命科学套件；Copilot 代码审查计费默认归属所属组织正式生效；披露 \\`@ironwallet/mcp-server` 恶意包（`GHSA-mx29-vmmg-mmhj`）与 \\MCP Publisher PAT 公告（`GHSA-wf9q-5m7r-8266`）（`v1.8.58` 修复，注册表 `v1.8.63`）；arXiv 发布 \\`OmniALE` 与 \\`Youtu-VL-GUI`；稳定版更新 \\Oh My Pi `v19.9.1`、\\Cloudflare `agents@0.39.0`、\\Kimi Code CLI `2.12.0` / \\Desktop `1.9.0`、\\MiniMax Code `v0.9.4` 与 \\桌面端 `v3.1.31`、\\OpenBMB [...]"
+      ],
+      "url": "https://zijian-ni.github.io/awesome-ai-agents/zh/timeline",
+      "source": "zijian-ni.github.io",
+      "category": "模型发布",
+      "importance": 4,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "787e0b5250ce",
+      "title": "黄含驰 on X: \"量化Agent元年：我读了上百篇论文后，看到的六大技术前线 来源：https://mp.weixin.qq.com/s/e8fE2Z1RQUxCNYLWk8eccA 说明：本文我将从悉心筛选的61篇量…\"",
+      "summary": "# 黄含驰 on X: \"量化Agent元年：我读了上百篇论文后，看到的六大技术前线 来源： 说明：本文我将从悉心筛选的61篇量…\"\n量化Agent元年：我读了上百篇论文后，看到的六大技术前线\n来源：\n\n说明：本文我将从悉心筛选的61篇量化AI高水平论文出发。介绍最新的量化前沿技术与发展。涵盖LLM多Agent交易、强化学习组合优化、自动化因子挖掘、多模态预测等六大前沿方向。欢迎进入量化的「Age...",
+      "highlights": [
+        "# 黄含驰 on X: \"量化Agent元年：我读了上百篇论文后，看到的六大技术前线 来源： 说明：本文我将从悉心筛选的61篇量…\"",
+        "量化Agent元年：我读了上百篇论文后，看到的六大技术前线",
+        "说明：本文我将从悉心筛选的61篇量化AI高水平论文出发"
+      ],
+      "url": "https://x.com/sjtuaiquant/status/2138772516089036976",
+      "source": "x.com",
+      "category": "前沿理论",
+      "importance": 4,
+      "publishedAt": "2026-12-31T23:01:18Z"
+    },
+    {
+      "id": "1fe23d206727",
+      "title": "AI Startups That Raised $1 Billion or More in 2026 | Doomers AI",
+      "summary": "# Which AI startups raised $1 billion in funding in 2026?\n| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |\n|---|---|---|---|---|---|---|---|\n| 1 | DeepSeek | Chinese A...",
+      "highlights": [
+        "# Which AI startups raised $1 billion in funding in 2026?",
+        "| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |",
+        "|---|---|---|---|---|---|---|---|"
+      ],
+      "url": "https://doomers.ai/startups/billion-dollar-rounds",
+      "source": "doomers.ai",
+      "category": "投并购",
+      "importance": 3,
+      "publishedAt": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "96cb391f25e7",
+      "title": "喧闹的“人形机器人”：距“蓝海产业”还有多远？-36氪",
+      "summary": "# 喧闹的“人形机器人”：距“蓝海产业”还有多远？\n## “具身智能”\n记者了解到，无论是在目前的工业机器人抑或是家用机器人领域，机器人都是依据代码设定，经过编程后执行一系列重复的任务，记者曾在今年初，在香港生产力局体验过一套多关节工业机器人的任务设定过程，其中，包括机械臂位置、运动轨迹、动作、摆动角度在内的多重数据都需提前预设，随后，机械臂方能按照相关设定进行工作。\n\n陈源告诉记者，典型的机器人...",
+      "highlights": [
+        "# 喧闹的“人形机器人”：距“蓝海产业”还有多远",
+        "记者了解到，无论是在目前的工业机器人抑或是家用机器人领域，机器人都是依据代码设定，经过编程后执行一系列重复的任务，记者曾在今年初，在香港生产力局体验过一套多关节工业机器人的任务设定过程，其中，包括机械臂位置、运动轨迹、动作、摆动角度在内的多重数据都需提前预设，随后，机械臂方能按照相关设定进行工作",
+        "陈源告诉记者，典型的机器人产品通常都包含感知、驱动与执行三大系统，其中，感知包含多种类型的传感器，帮助机器了解外界环境信息，相当于“五官”，驱动则相当于“肌肉”，利用传动机构向执行系统提供动力，有液压、电机及气动三种驱动方式；而机器人在完成任务时，首先需要通过感知系统，识别周围环境，再根据提前设定好的参数，进行路径规划并执行任务"
+      ],
+      "url": "https://www.36kr.com/p/2343557887876744",
+      "source": "36kr.com",
+      "category": "具身智能",
+      "importance": 3,
+      "publishedAt": "2026-12-31T22:38:15Z"
+    },
+    {
+      "id": "4a55f2903ee0",
+      "title": "Latest AI Startup Funding News and VC Investment Deals - 2026 | News",
+      "summary": "# Latest AI Startup Funding News and VC Investment Deals - 2026\n## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure\n- When: June 27, 2026\n- Recipient Company: Sail Research (inferenc...",
+      "highlights": [
+        "# Latest AI Startup Funding News and VC Investment Deals - 2026",
+        "## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure",
+        "- When: June 27, 2026"
+      ],
+      "url": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
+      "source": "crescendo.ai",
+      "category": "投并购",
+      "importance": 2,
+      "publishedAt": "2027-01-01T22:57:14Z"
+    }
+  ],
+  "today": [
+    {
+      "id": "27d798342212",
+      "title": "AI 新闻 · O站（OpenOrigin）",
+      "summary": "前沿研究 2027-01-01 21:23 · 互联网自动整理 SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距 SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra...",
+      "highlights": [
+        "前沿研究 2027-01-01 21:23 · 互联网自动整理 SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距 SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请",
+        "在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%",
+        "# xAI / Grok# AI 编码# 推理能力 0 0"
+      ],
+      "url": "https://openorigin.link/ai-news?q=GPT-6",
+      "source": "openorigin.link",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-02T12:41:53Z"
+    }
+  ],
+  "week": [
     {
       "id": "3ae5430edb1d",
       "title": "大模型最新发布与版本更新 - AI 圈大事记",
@@ -197,174 +441,6 @@
       "publishedAt": "2026-12-31T06:53:07Z"
     },
     {
-      "id": "75473d4c8065",
-      "title": "国产GPU的竞争，不再只是一颗芯片 - 21经济网",
-      "summary": "但大模型进入万卡、十万卡训练阶段后，行业真正面对的挑战，已经不只是“能不能设计出一颗芯片”，而是“能不能持续提供一套可用的算力系统”。\n\n毕竟，一颗芯片从图纸变成智算集群，要经过晶圆制造、封装测试、芯片互连、模组、散热、服务器和集群组网等大量环节。\n\n任何一个环节无法打通，都可能出现“芯片设计出来了，却无法稳定生产或规模交付”的问题。\n\n那么，对于国产GPU厂商来说，能够设计出芯片，也只能证明其研...",
-      "highlights": [
-        "但大模型进入万卡、十万卡训练阶段后，行业真正面对的挑战，已经不只是“能不能设计出一颗芯片”，而是“能不能持续提供一套可用的算力系统”",
-        "毕竟，一颗芯片从图纸变成智算集群，要经过晶圆制造、封装测试、芯片互连、模组、散热、服务器和集群组网等大量环节",
-        "任何一个环节无法打通，都可能出现“芯片设计出来了，却无法稳定生产或规模交付”的问题"
-      ],
-      "url": "https://www.21jingji.com/article/20261231/herald/a4652e5fe1ac5a0d2abdd0707bf457cf.html",
-      "source": "21jingji.com",
-      "category": "芯片硬件",
-      "importance": 4,
-      "publishedAt": "2026-12-31T04:57:43Z"
-    },
-    {
-      "id": "5812e603d264",
-      "title": "2026 编年史 · AI Agent 年鉴 2027",
-      "summary": "# 2026 编年史\n## 2026年12月\n01. 发布 / API / 弃用API、下线确认、社区 PR 与年末稳定版：确认月之暗面自助 \\`kimi-k3.2-flash` API 正式上线（每百万 `$0.30 / $1.20 / $0.006` 缓存，依更新日志上调 Tier0 限额；开放权重仍未发布；K2 退役尚未确认完成）；百度文心智能体平台（`agents.baidu.com`）按...",
-      "highlights": [
-        "## 2026年12月",
-        "01. 发布 / API / 弃用API、下线确认、社区 PR 与年末稳定版：确认月之暗面自助 \\`kimi-k3.2-flash` API 正式上线（每百万 `$0.30 / $1.20 / $0.006` 缓存，依更新日志上调 Tier0 限额；开放权重仍未发布；K2 退役尚未确认完成）；百度文心智能体平台（`agents.baidu.com`）按期实测 HTTP 404 下线；追踪 Gemini API \\`Agent.base_environment` 弃用（2027-01-15 移除）；稳定版推进至 \\`llama.cpp` `v1.3.0`（`ggml v1.4.0`）、\\OpenClaw `v2026.12.25`、\\Qwen Code `v0.35.1`（\\`sdk-typescript-v0.1.66`）、\\`n8n@3.7.9`（2.x \\`n8n@2.50.23`）、\\LiveKit Agents `1.9.8`、\\Langfuse `v4.108.0`、\\阿里 Open Code Review `v1.15.7` 及未升格 \\Copilot CLI [...]",
-        "03. 模型 / 安全 / 政策模型、安全、政策与发布：QwenCloud 正式上线 \\`qwen-image-3.5` 与 \\`qwen-audio-4-*` 系列；星辰 AGI 发布 Apache-2.0 \\`Xing4.1-Flash`（285B/17B，1M 上下文）；月之暗面发布 Kimi 生命科学套件；Copilot 代码审查计费默认归属所属组织正式生效；披露 \\`@ironwallet/mcp-server` 恶意包（`GHSA-mx29-vmmg-mmhj`）与 \\MCP Publisher PAT 公告（`GHSA-wf9q-5m7r-8266`）（`v1.8.58` 修复，注册表 `v1.8.63`）；arXiv 发布 \\`OmniALE` 与 \\`Youtu-VL-GUI`；稳定版更新 \\Oh My Pi `v19.9.1`、\\Cloudflare `agents@0.39.0`、\\Kimi Code CLI `2.12.0` / \\Desktop `1.9.0`、\\MiniMax Code `v0.9.4` 与 \\桌面端 `v3.1.31`、\\OpenBMB [...]"
-      ],
-      "url": "https://zijian-ni.github.io/awesome-ai-agents/zh/timeline",
-      "source": "zijian-ni.github.io",
-      "category": "模型发布",
-      "importance": 4,
-      "publishedAt": "2027-01-01T00:00:00Z"
-    },
-    {
-      "id": "787e0b5250ce",
-      "title": "黄含驰 on X: \"量化Agent元年：我读了上百篇论文后，看到的六大技术前线 来源：https://mp.weixin.qq.com/s/e8fE2Z1RQUxCNYLWk8eccA 说明：本文我将从悉心筛选的61篇量…\"",
-      "summary": "# 黄含驰 on X: \"量化Agent元年：我读了上百篇论文后，看到的六大技术前线 来源： 说明：本文我将从悉心筛选的61篇量…\"\n量化Agent元年：我读了上百篇论文后，看到的六大技术前线\n来源：\n\n说明：本文我将从悉心筛选的61篇量化AI高水平论文出发。介绍最新的量化前沿技术与发展。涵盖LLM多Agent交易、强化学习组合优化、自动化因子挖掘、多模态预测等六大前沿方向。欢迎进入量化的「Age...",
-      "highlights": [
-        "# 黄含驰 on X: \"量化Agent元年：我读了上百篇论文后，看到的六大技术前线 来源： 说明：本文我将从悉心筛选的61篇量…\"",
-        "量化Agent元年：我读了上百篇论文后，看到的六大技术前线",
-        "说明：本文我将从悉心筛选的61篇量化AI高水平论文出发"
-      ],
-      "url": "https://x.com/sjtuaiquant/status/2138772516089036976",
-      "source": "x.com",
-      "category": "前沿理论",
-      "importance": 4,
-      "publishedAt": "2026-12-31T23:01:18Z"
-    },
-    {
-      "id": "273b717142b3",
-      "title": "大晓机器人王晓刚：当通用大模型学会控制机器人，具身智能的研发范式如何演进？丨GAIR 2026_新浪科技_新浪网",
-      "summary": "今天，机器人在各行各业落地的最大瓶颈，依然在于算法能力。\n\n以工业场景为例，传统工业自动化已经做得非常好了。我们把任务拆分得非常细，每个机器人只需要完成一项固定的任务，就能达到非常高的准确率。\n\n但是，当我们要做柔性制造时，换一项任务，甚至只是换一个零部件，就需要重新花上一两个月的时间去训练和调试机器人，这是我们无法接受的。我们需要机器人在面对新的场景、新的任务时，具备很强的适应能力。\n\n我们所说...",
-      "highlights": [
-        "今天，机器人在各行各业落地的最大瓶颈，依然在于算法能力",
-        "以工业场景为例，传统工业自动化已经做得非常好了",
-        "我们把任务拆分得非常细，每个机器人只需要完成一项固定的任务，就能达到非常高的准确率"
-      ],
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzizk0969176.shtml",
-      "source": "finance.sina.com.cn",
-      "category": "具身智能",
-      "importance": 3,
-      "publishedAt": "2026-12-31T08:54:11Z"
-    },
-    {
-      "id": "1fe23d206727",
-      "title": "AI Startups That Raised $1 Billion or More in 2026 | Doomers AI",
-      "summary": "# Which AI startups raised $1 billion in funding in 2026?\n| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |\n|---|---|---|---|---|---|---|---|\n| 1 | DeepSeek | Chinese A...",
-      "highlights": [
-        "# Which AI startups raised $1 billion in funding in 2026?",
-        "| \\# | Company | What it does | Round | Amount | Valuation | Led by | Announced |",
-        "|---|---|---|---|---|---|---|---|"
-      ],
-      "url": "https://doomers.ai/startups/billion-dollar-rounds",
-      "source": "doomers.ai",
-      "category": "投并购",
-      "importance": 3,
-      "publishedAt": "2027-01-01T00:00:00Z"
-    },
-    {
-      "id": "96cb391f25e7",
-      "title": "喧闹的“人形机器人”：距“蓝海产业”还有多远？-36氪",
-      "summary": "# 喧闹的“人形机器人”：距“蓝海产业”还有多远？\n## “具身智能”\n记者了解到，无论是在目前的工业机器人抑或是家用机器人领域，机器人都是依据代码设定，经过编程后执行一系列重复的任务，记者曾在今年初，在香港生产力局体验过一套多关节工业机器人的任务设定过程，其中，包括机械臂位置、运动轨迹、动作、摆动角度在内的多重数据都需提前预设，随后，机械臂方能按照相关设定进行工作。\n\n陈源告诉记者，典型的机器人...",
-      "highlights": [
-        "# 喧闹的“人形机器人”：距“蓝海产业”还有多远",
-        "记者了解到，无论是在目前的工业机器人抑或是家用机器人领域，机器人都是依据代码设定，经过编程后执行一系列重复的任务，记者曾在今年初，在香港生产力局体验过一套多关节工业机器人的任务设定过程，其中，包括机械臂位置、运动轨迹、动作、摆动角度在内的多重数据都需提前预设，随后，机械臂方能按照相关设定进行工作",
-        "陈源告诉记者，典型的机器人产品通常都包含感知、驱动与执行三大系统，其中，感知包含多种类型的传感器，帮助机器了解外界环境信息，相当于“五官”，驱动则相当于“肌肉”，利用传动机构向执行系统提供动力，有液压、电机及气动三种驱动方式；而机器人在完成任务时，首先需要通过感知系统，识别周围环境，再根据提前设定好的参数，进行路径规划并执行任务"
-      ],
-      "url": "https://www.36kr.com/p/2343557887876744",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 3,
-      "publishedAt": "2026-12-31T22:38:15Z"
-    },
-    {
-      "id": "4a55f2903ee0",
-      "title": "Latest AI Startup Funding News and VC Investment Deals - 2026 | News",
-      "summary": "# Latest AI Startup Funding News and VC Investment Deals - 2026\n## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure\n- When: June 27, 2026\n- Recipient Company: Sail Research (inferenc...",
-      "highlights": [
-        "# Latest AI Startup Funding News and VC Investment Deals - 2026",
-        "## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure",
-        "- When: June 27, 2026"
-      ],
-      "url": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
-      "source": "crescendo.ai",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2027-01-01T22:57:14Z"
-    }
-  ],
-  "today": [],
-  "week": [
-    {
-      "id": "3ae5430edb1d",
-      "title": "大模型最新发布与版本更新 - AI 圈大事记",
-      "summary": "# 模型：大模型发布与版本更新\n## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景\n\n   法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署。该模型本月早些时候首次亮相，绰号「Le Chonk」。Mistral 主张，企业和政府不应在获取先进 AI 能力上依赖外部厂商，这一立场在网络安全领域更易...",
-      "highlights": [
-        "# 模型：大模型发布与版本更新",
-        "## Mistral 开放万亿参数模型 ML4 权重，主打网络安全场景",
-        "法国 AI 公司 Mistral 公开了万亿参数模型 Mistral Large 4（ML4）的权重，企业与政府机构可自行下载并部署"
-      ],
-      "url": "https://bigolab.com/news/c/ai-models",
-      "source": "bigolab.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2027-01-01T04:13:56Z"
-    },
-    {
-      "id": "3c4e33bcf24a",
-      "title": "AI 日报：人工智能新闻与大模型最新消息（1月1日） · AIHOT",
-      "summary": "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）\nAIHOT · AIHOT.NEWS\n\n收录 2026年12月31日 08:00 — 1月1日 08:00\n\n## xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作\n\nxAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实...",
-      "highlights": [
-        "# AI 日报：人工智能新闻与大模型最新消息（2027 年 1 月 1 日 · 星期五）",
-        "AIHOT · AIHOT.NEWS",
-        "收录 2026年12月31日 08:00 — 1月1日 08:00"
-      ],
-      "url": "https://aihot.news/daily",
-      "source": "aihot.news",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2027-01-01T00:00:00Z"
-    },
-    {
-      "id": "02b94a6df054",
-      "title": "欧盟研究整合双相液冷与热泵提AI废热效率｜iyooo 万象",
-      "summary": "# 欧盟研究整合双相液冷与热泵提AI废热效率\n## 最新\n3. 芯片摩尔线程发布MTT S6000，称AI算力为前代三倍\n中国GPU厂商摩尔线程于12月29日发布新一代AI训练芯片MTT S6000。公司宣称该芯片AI算力达前代S5000的三倍，可支持万亿参数模型训练。目前S6000尚未产生销售收入，量产时间未定。\n4. 芯片摩尔线程发布MTT S180及全国产算力方案\n摩尔线程在MDC 2026...",
-      "highlights": [
-        "# 欧盟研究整合双相液冷与热泵提AI废热效率",
-        "3. 芯片摩尔线程发布MTT S6000，称AI算力为前代三倍",
-        "中国GPU厂商摩尔线程于12月29日发布新一代AI训练芯片MTT S6000"
-      ],
-      "url": "https://iyooo.com/zh-hans/news/16564",
-      "source": "iyooo.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-31T06:12:44Z"
-    },
-    {
-      "id": "0e1f81b8145a",
-      "title": "算力缺口巨大！OpenAI不止布局自研芯片 不排除自建晶圆厂_凤凰网",
-      "summary": "# 算力缺口巨大！OpenAI不止布局自研芯片 不排除自建晶圆厂\n独家抢先看\n\n快科技12月31日消息，OpenAI硬件副总裁Richard Ho在采访中表示，公司不排除自建芯片工厂的可能，以实现从AI模型到芯片制造的全链路垂直整合。\n\n垂直整合意味着将更多生产环节纳入公司内部完成。目前OpenAI已具备芯片自主设计能力，但工艺开发与晶圆制造仍依赖合作伙伴。\n\n现阶段，OpenAI在芯片领域的核心...",
-      "highlights": [
-        "OpenAI不止布局自研芯片 不排除自建晶圆厂",
-        "快科技12月31日消息，OpenAI硬件副总裁Richard Ho在采访中表示，公司不排除自建芯片工厂的可能，以实现从AI模型到芯片制造的全链路垂直整合",
-        "垂直整合意味着将更多生产环节纳入公司内部完成"
-      ],
-      "url": "https://tech.ifeng.com/c/8zHPOfptl2i",
-      "source": "tech.ifeng.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-31T06:19:50Z"
-    },
-    {
       "id": "a5c81c4c812e",
       "title": "AI Agent如何拼落地？十大领域30款产品盘点，这些赛道最热-36氪",
       "summary": "# AI Agent如何拼落地？十大领域30款产品盘点，这些赛道最热\nGPT-4再次重磅更新，推出了整合了画图、插件、代码等所有工具的All Tools功能。\n\nAll Tools不但支持文档上传分析，还可以在一次对话中自主选择调用多个不同工具完成用户的输入指令。\n\n此功能的上线，宣告GPT-4已然变身为一个超级AI Agent。\n\n不知道已将AGI纳入企业愿景的OpenAI，未来会将GPT打造成...",
@@ -393,140 +469,6 @@
       "category": "投并购",
       "importance": 5,
       "publishedAt": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "4c25fc25c693",
-      "title": "有公司已经融到N轮了-虎嗅网",
-      "summary": "本文来自微信公众号： 东四十条资本 ，作者：王满华，编辑：王庆武\n\n硅谷当今最炙手可热的投资标的之一。\n\n最近跟投资人闲聊，对方感叹：AI时代，似乎一切都按下了“加速键”。他指的不只是技术迭代的速度，还包括公司融资节奏以及对于上市的规划预期。\n\n过去，一家企业从成立到IPO通常要经历数年的打磨，上市更像是一场长跑后的水到渠成。但现在，这套线性节奏正在被打破。对于这一点我也深有体会。在近期交流的一些...",
-      "highlights": [
-        "本文来自微信公众号： 东四十条资本 ，作者：王满华，编辑：王庆武",
-        "硅谷当今最炙手可热的投资标的之一",
-        "最近跟投资人闲聊，对方感叹：AI时代，似乎一切都按下了“加速键”"
-      ],
-      "url": "https://www.huxiu.com/article/4918688.html",
-      "source": "huxiu.com",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2026-12-31T02:11:11Z"
-    },
-    {
-      "id": "21d1ac5ebbf7",
-      "title": "Top AI Companies 2026: Rankings, Valuations & Comparison | Toolify",
-      "summary": "# Compute and Cloud Incumbents: Who Controls the Hardware and Distribution\nSecond, major AI customers are building custom application-specific integrated circuits (ASICs) to reduce GPU dependence: Ope...",
-      "highlights": [
-        "# Compute and Cloud Incumbents: Who Controls the Hardware and Distribution",
-        "Second, major AI customers are building custom application-specific integrated circuits (ASICs) to reduce GPU dependence: OpenAI and Broadcom unveiled the Jalapeño inference chip in June 2026 under a 10-gigawatt accelerator plan, and Anthropic announced [multiple gigawatts of Google and Broadcom TPU capacity]("
-      ],
-      "url": "https://www.toolify.ai/learn/top-ai-companies",
-      "source": "toolify.ai",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-31T01:22:38Z"
-    },
-    {
-      "id": "6f330fe6e637",
-      "title": "2026年10月26日美股要闻：Meta AI股权融资计划增至980亿美元等18件 | Sell The News",
-      "summary": "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展。 ← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划。 6 家媒体 · 8 条报...",
-      "highlights": [
-        "3 个、地缘 3 个、财报 3 个；另有 9 个此前开始的事件在这一天继续发展",
-        "← 10月25日 周日 10月27日 周二 → 当日市场综述 回到实时 当天新事件 · 18 并购 IPO 科技 AI Meta AI股权融资计划增至980亿美元，Nvidia承诺投资30亿美元 Meta扩大后的250亿美元普通股发行获得约为可售股份五倍的认购需求，属于其扩大的AI融资计划",
-        "6 家媒体 · 8 条报道 并购 IPO 能源商品 EQT拟以130亿美元收购Range Resources，打造美国最大天然气生产商 这笔全股票收购的溢价约为21%，合并后日产量将达90亿立方英尺当量"
-      ],
-      "url": "https://sellthenews.org/zh-cn/live/day/2026-10-26",
-      "source": "sellthenews.org",
-      "category": "投并购",
-      "importance": 5,
-      "publishedAt": "2027-01-01T00:00:00Z"
-    },
-    {
-      "id": "999521c3680b",
-      "title": "人形机器人“论斤卖”-36氪",
-      "summary": "# 人形机器人“论斤卖”\n## 2 成本不仅来自硬件\n据高盛最新预测，人形机器人到2035年将呈爆发式增长，出货量将达到140万台，全球市场总规模（TAM）达380亿美元。全球从事物流和制造业的人形机器人将在2030年左右达到100万台，人形机器人有望在十年内走入服务、家庭护理、健康和教育产业。\n\n## 3 5~10年迎来大突破\n\n如今的人工智能如同一颗封在瓶子中的“大脑”，虽然会计算、思考，却不...",
-      "highlights": [
-        "# 人形机器人“论斤卖”",
-        "## 2 成本不仅来自硬件",
-        "据高盛最新预测，人形机器人到2035年将呈爆发式增长，出货量将达到140万台，全球市场总规模（TAM）达380亿美元"
-      ],
-      "url": "https://www.36kr.com/p/2852195923937922",
-      "source": "36kr.com",
-      "category": "具身智能",
-      "importance": 5,
-      "publishedAt": "2026-12-30T06:07:32Z"
-    },
-    {
-      "id": "a535e4aea075",
-      "title": "MDC 2026在京举行 摩尔线程推出10余款硬核新品与解决方案|算力|gpu|mdc|数据中心_网易订阅",
-      "summary": "12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行。会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案。\n\n据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MT...",
-      "highlights": [
-        "12月29日，摩尔线程2026 MUSA开发者大会（简称“MDC 2026”）在北京举行",
-        "会上，摩尔线程重磅宣布全国产化“庐山”工程，并推出旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款硬核新品与解决方案",
-        "据介绍，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MTT SGX6000H与超节点MTT C256"
-      ],
-      "url": "https://www.163.com/dy/article/LFD80FSQ0514BQ68.html",
-      "source": "163.com",
-      "category": "模型发布",
-      "importance": 5,
-      "publishedAt": "2026-12-30T04:34:05Z"
-    },
-    {
-      "id": "6c161c36e078",
-      "title": "国产GPU加速攻坚AI训练 - 21财经",
-      "summary": "# 国产GPU加速攻坚AI训练\n随着国产GPU供给扩大，以及模型厂商在国产算力上持续积累工程经验，局面正在发生变化。\n\n21世纪经济报道 彭新、张伟新\n\n12月29日，在北京举行的摩尔线程2026 MUSA开发者大会（MDC 2026）上，摩尔线程创始人、董事长兼CEO张建中手持一片晶圆，向台下展示国产GPU取得的最新进展。\n\n摩尔线程在会上宣布，启动于三年前的全国产化“庐山”工程取得突破，已打通...",
-      "highlights": [
-        "# 国产GPU加速攻坚AI训练",
-        "随着国产GPU供给扩大，以及模型厂商在国产算力上持续积累工程经验，局面正在发生变化",
-        "21世纪经济报道 彭新、张伟新"
-      ],
-      "url": "https://m.21jingji.com/article/20261230/herald/a386443efec76404cb44eac81a7ac190.html",
-      "source": "m.21jingji.com",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-30T08:50:00Z"
-    },
-    {
-      "id": "533045c8507e",
-      "title": "新浪英伟达热点小时报丨2026年12月30日21时_今日实时英伟达热点速递_新浪财经",
-      "summary": "# 4、OpenAI自研芯片实测能效碾压英伟达\nOpenAI首款自研推理芯片Jalapeño在特定低延迟场景（约4.4秒）下每瓦能效达英伟达Vera Rubin的17倍，核心优势源于PD混合部署与KV Cache原地处理，显著降低智能体高频交互的数据搬运开销。该芯片由OpenAI联合博通9个月快速流片，o3-mini大模型深度参与电路优化；当前仅供内部推理使用，训练仍高度依赖英伟达GPU，体现AI...",
-      "highlights": [
-        "# 4、OpenAI自研芯片实测能效碾压英伟达",
-        "OpenAI首款自研推理芯片Jalapeño在特定低延迟场景（约4.4秒）下每瓦能效达英伟达Vera Rubin的17倍，核心优势源于PD混合部署与KV Cache原地处理，显著降低智能体高频交互的数据搬运开销",
-        "该芯片由OpenAI联合博通9个月快速流片，o3-mini大模型深度参与电路优化；当前仅供内部推理使用，训练仍高度依赖英伟达GPU，体现AI算力市场正从通用垄断走向‘训练用英伟达、推理自研化’双轨结构"
-      ],
-      "url": "https://t.cj.sina.com.cn/articles/view/7857201856/1d45362c001908y7hk",
-      "source": "t.cj.sina.com.cn",
-      "category": "芯片硬件",
-      "importance": 5,
-      "publishedAt": "2026-12-30T13:01:12Z"
-    },
-    {
-      "id": "eba6500143e1",
-      "title": "AI Agent，为什么是AIGC最后的杀手锏？-36氪",
-      "summary": "# AI Agent，为什么是AIGC最后的杀手锏？\nAI Agent无疑是当下大模型最激动人心的发展主线，被称为“大模型下一场战事”“最后的杀手产品”“开启新工业革命时代的Agent-centric”。11月7日，OpenAI首届开发者大会（OpenAI DevDay）引爆了AI Agent。OpenAI发布了AI Agent初期形态产品GPTs，并推出了相应的制作工具GPT Builder。用...",
-      "highlights": [
-        "# AI Agent，为什么是AIGC最后的杀手锏",
-        "AI Agent无疑是当下大模型最激动人心的发展主线，被称为“大模型下一场战事”“最后的杀手产品”“开启新工业革命时代的Agent-centric”",
-        "11月7日，OpenAI首届开发者大会（OpenAI DevDay）引爆了AI Agent"
-      ],
-      "url": "https://www.36kr.com/p/2526463171372806",
-      "source": "36kr.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-30T11:40:53Z"
-    },
-    {
-      "id": "fe5441bdc683",
-      "title": "万字长文，聊聊下一代AI Agent的新范式-36氪",
-      "summary": "# 万字长文，聊聊下一代AI Agent的新范式\n近日，中国企业发布了全球首款通用型AI Agent——Manus AI，在科技界引发了广泛关注。与传统的AI助手不同，类似Manus这样的应用，不仅仅停留在生成文本或提供建议的层面，而是能够独立思考、规划并执行复杂的任务，实现“从指令到结果”的一站式服务。在最近的英伟达年度技术大会（GTC）上，黄仁勋将Agentic AI（代理式人工智能） 定义为...",
-      "highlights": [
-        "# 万字长文，聊聊下一代AI Agent的新范式",
-        "近日，中国企业发布了全球首款通用型AI Agent——Manus AI，在科技界引发了广泛关注",
-        "与传统的AI助手不同，类似Manus这样的应用，不仅仅停留在生成文本或提供建议的层面，而是能够独立思考、规划并执行复杂的任务，实现“从指令到结果”的一站式服务"
-      ],
-      "url": "https://m.36kr.com/p/3221446056053892",
-      "source": "m.36kr.com",
-      "category": "产品进展",
-      "importance": 5,
-      "publishedAt": "2026-12-30T05:54:16Z"
     }
   ],
   "month": [
@@ -636,6 +578,21 @@
       "publishedAt": "2027-01-01T00:00:00Z"
     },
     {
+      "id": "27d798342212",
+      "title": "AI 新闻 · O站（OpenOrigin）",
+      "summary": "前沿研究 2027-01-01 21:23 · 互联网自动整理 SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距 SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra...",
+      "highlights": [
+        "前沿研究 2027-01-01 21:23 · 互联网自动整理 SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距 SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请",
+        "在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%",
+        "# xAI / Grok# AI 编码# 推理能力 0 0"
+      ],
+      "url": "https://openorigin.link/ai-news?q=GPT-6",
+      "source": "openorigin.link",
+      "category": "模型发布",
+      "importance": 5,
+      "publishedAt": "2027-01-02T12:41:53Z"
+    },
+    {
       "id": "5812e603d264",
       "title": "2026 编年史 · AI Agent 年鉴 2027",
       "summary": "# 2026 编年史\n## 2026年12月\n01. 发布 / API / 弃用API、下线确认、社区 PR 与年末稳定版：确认月之暗面自助 \\`kimi-k3.2-flash` API 正式上线（每百万 `$0.30 / $1.20 / $0.006` 缓存，依更新日志上调 Tier0 限额；开放权重仍未发布；K2 退役尚未确认完成）；百度文心智能体平台（`agents.baidu.com`）按...",
@@ -664,21 +621,6 @@
       "category": "投并购",
       "importance": 3,
       "publishedAt": "2027-01-01T00:00:00Z"
-    },
-    {
-      "id": "4a55f2903ee0",
-      "title": "Latest AI Startup Funding News and VC Investment Deals - 2026 | News",
-      "summary": "# Latest AI Startup Funding News and VC Investment Deals - 2026\n## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure\n- When: June 27, 2026\n- Recipient Company: Sail Research (inferenc...",
-      "highlights": [
-        "# Latest AI Startup Funding News and VC Investment Deals - 2026",
-        "## Sail Research Raises $80M for Long-Horizon AI Agent Infrastructure",
-        "- When: June 27, 2026"
-      ],
-      "url": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
-      "source": "crescendo.ai",
-      "category": "投并购",
-      "importance": 2,
-      "publishedAt": "2027-01-01T22:57:14Z"
     }
   ]
 }
